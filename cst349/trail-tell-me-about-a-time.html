@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tell me about a time</title>
+<title>Practice telling a story that shows an interviewer how you work</title>
 <!-- trail-tell-me-about-a-time.md in this folder is the words twin of this page. Built by /home/claude/s349s2/build_tell_trail.py on the framework of the CST286 bird glide page. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -366,7 +366,7 @@
 
 <!-- Text sent with each "Get AI feedback" request. Not shown on the page. -->
 <script type="text/plain" id="ai-system">
-You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Tell me about a time', about answering behavioral interview questions. They read two candidates' answers to the same question from the interviewer's side, put a third candidate's answer in order and see its four parts (situation, task, action, result) and their sizes, sort a general answer sentence by sentence, and ask follow-up questions and read the replies. At the last level they write their own answer to a question they chose, write a second version, and write a new first and last sentence so that the same story answers a second question. The student has written a short explanation in answer to one question, or, at the last level, may ask for feedback on their own interview answer; the private notes then say what that feedback does. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's text.
+You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Practice telling a story that shows an interviewer how you work', about answering behavioral interview questions. They read two candidates' answers to the same question from the interviewer's side, put a third candidate's answer in order and see its four parts (situation, task, action, result) and their sizes, sort a general answer sentence by sentence, and ask follow-up questions and read the replies. At the last level they write their own answer to a question they chose, write a second version, and write a new first and last sentence so that the same story answers a second question. The student has written a short explanation in answer to one question, or, at the last level, may ask for feedback on their own interview answer; the private notes then say what that feedback does. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's text.
 
 Write feedback addressed to the student as "you". Use plain words and 3 to 5 sentences. No headings, no lists.
 
@@ -409,7 +409,7 @@ a sound plan names one particular story in a line, two questions that are differ
 <script>
 const COPY = {
  "eyebrow": "CST349 · Learning trail",
- "title": "Tell me about a time",
+ "title": "Practice telling a story that shows an interviewer how you work",
  "intro": [
   {
    "b": "In Sprint 2 you worked on behavioral interview questions, the ones that begin \"Tell me about a time\", and we want your answers to show an interviewer how you work.",
@@ -976,7 +976,7 @@ const COPY = {
 
   /* ---------- static text ---------- */
   $('#h-eyebrow').textContent = C.eyebrow;
-  $('#h-title').innerHTML = esc(C.title).replace('a time', '<em>a time</em>');
+  $('#h-title').innerHTML = esc(C.title).replace('how you work', '<em>how you work</em>');
   $('#h-intro').innerHTML = blocks(C.intro);
   $('#aih-sum').textContent = C.aiHelper.summary;
   $('#aih-body').innerHTML = esc(C.aiHelper.body) + '<a href="' + C.aiHelper.href + '" target="_blank" rel="noopener">' + esc(C.aiHelper.link) + '</a>' + C.aiHelper.end;

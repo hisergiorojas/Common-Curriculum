@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Check it before someone else does</title>
+<title>Practice checking the quality of your own work before someone else sees it</title>
 <!-- trail-check-your-work.md in this folder is the words twin of this page. Built by /home/claude/s349s3/build_check_trail.py on the framework of the CST286 bird glide page. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -378,7 +378,7 @@
 
 <!-- Text sent with each "Get AI feedback" request. Not shown on the page. -->
 <script type="text/plain" id="ai-system">
-You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Check it before someone else does'. They check a one-page project update, written by a student named Casey, against the request it answers and the table of numbers it reports on: first with one read, then with a list written from the request, then in three other ways (reading it as the person who receives it, following its steps, trying its numbers against the table). Before each check they write down what they expect to find, and the page then shows them what was there. At the last level they compare two prepared example replies from an AI assistant and decide which points of one of them are right. The student has written a short explanation in answer to one question. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's explanation.
+You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Practice checking the quality of your own work before someone else sees it'. They check a one-page project update, written by a student named Casey, against the request it answers and the table of numbers it reports on: first with one read, then with a list written from the request, then in three other ways (reading it as the person who receives it, following its steps, trying its numbers against the table). Before each check they write down what they expect to find, and the page then shows them what was there. At the last level they compare two prepared example replies from an AI assistant and decide which points of one of them are right. The student has written a short explanation in answer to one question. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's explanation.
 
 Write feedback addressed to the student as "you". Use plain words and 3 to 5 sentences. No headings, no lists.
 
@@ -418,11 +418,11 @@ a sound plan names one real piece of work, three checks that are things the stud
 <script>
 const COPY = {
  "eyebrow": "CST349 · Learning trail",
- "title": "Check it before someone else does",
+ "title": "Practice checking the quality of your own work before someone else sees it",
  "intro": [
   {
    "b": "In Sprint 3 you began checking the quality of your own work before anyone else saw it, and we want that to become a habit you keep throughout your career.",
-   "t": "This learning trail is practice in finding what is wrong with a piece of work before the next person does. That is hard to do on your own work, because you already know what you meant to say, so the best way to practice is on a piece of work that is not yours."
+   "t": "This learning trail is practice in finding what is wrong with a piece of work before the next person does. That is hard to practice on your own work, because you already know what you meant to say, so the best way to get started is by reviewing and providing feedback on work that is not yours."
   },
   "Check the same one-page update several times, each time in a different way. Before each check, write down what you expect to find, and then compare it with what the page shows was there. The comparison shows you how much a single read catches, and you finish with three checks to apply to your own work.",
   "About 70 minutes, with a place to stop after about 35. Your work is saved in this browser as you go."
@@ -1194,7 +1194,7 @@ const COPY = {
 
   /* ---------- static text ---------- */
   $('#h-eyebrow').textContent = C.eyebrow;
-  $('#h-title').innerHTML = esc(C.title).replace('someone else', '<em>someone else</em>');
+  $('#h-title').innerHTML = esc(C.title).replace('the quality of your own work', '<em>the quality of your own work</em>');
   $('#h-intro').innerHTML = blocks(C.intro);
   $('#aih-sum').textContent = C.aiHelper.summary;
   $('#aih-body').innerHTML = esc(C.aiHelper.body) + '<a href="' + C.aiHelper.href + '" target="_blank" rel="noopener">' + esc(C.aiHelper.link) + '</a>' + C.aiHelper.end;

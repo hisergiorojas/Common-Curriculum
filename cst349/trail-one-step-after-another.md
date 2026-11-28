@@ -2,7 +2,7 @@
 
 (Page note: Front page: title and description, then the button 'Get started'. Each stage is shown alone under the stage sequence; the description is not repeated. Where a level has headed sections, they are its steps: the step names are a second row under the level sequence, one step is shown at a time, and Next goes to the next step, then to the next level.)
 
-# One step after another
+# Practice turning a goal into steps you can finish
 
 CST349 · Learning trail
 
@@ -14,7 +14,7 @@ Start · 1 The whole sprint · 2 The goal · 3 The steps · 4 The week · Check 
 
 ## The opening paragraph of the page
 
-**One step after another**
+**Practice turning a goal into steps you can finish**
 
 **In Sprint 1 you set a goal and worked on it one step at a time, and we want you to be able to do that with any goal you set after this course.** This learning trail is practice in the thinking that makes a plan work:
 
@@ -22,7 +22,7 @@ Start · 1 The whole sprint · 2 The goal · 3 The steps · 4 The week · Check 
 - breaking it into steps you can finish, and
 - deciding what to do when a week does not go as planned.
 
-The best way to practice is on a plan where you can try things without spending weeks of your own time. So you will plan a four-week sprint for an (imaginary) classmate named Quinn and run it several times, changing one thing each time. Before each run, predict what will happen, compare your prediction with what four weeks do to the plan, and then apply what you learn to your own Sprint 1 goal.
+That is hard to practice on your own goal, because each try takes weeks of your own time, so the best way to get started is by planning a four-week sprint for an (imaginary) classmate named Quinn and running it several times, changing one thing each time. Before each run, predict what will happen, compare your prediction with what four weeks do to the plan, and then apply what you learn to your own Sprint 1 goal.
 
 About 70 minutes, with a place to stop after about 35. Your work is saved in this browser as you go.
 
@@ -492,7 +492,7 @@ Teach-back 2 opener (classmate): I cut my project into small steps like you said
 - The page could not copy your work by itself. Select all of the text in the box below, copy it, and paste it into a Gmail message.
 - Open a Gmail message
 - If no new tab opened:
-- My work on One step after another, saved {date}
+- My work on Practice turning a goal into steps you can finish, saved {date}
 - Paste your saved work under this line.
 - Saved data for this page. Keep everything from the START line to the END line.
 - Open your draft, select everything (Ctrl+A or Cmd+A), copy it, and paste it here.
@@ -605,7 +605,7 @@ Helping is welcome. On this learning trail the student learns by planning and ru
 ### Explain your thinking: system prompt
 
 ```text
-You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'One step after another'. They plan a four-week sprint for a made-up classmate named Quinn, who is building a small budget tracker for a hiking club's treasurer, and the page runs the plan on a board of four week columns, with fewer hours arriving than were planned. At Level 1 they run Quinn's first plan of three large steps; at Level 2 they compare three wordings of the goal and choose or write one; at Level 3 the work is cut into eight steps and they put the steps in their own order; at Level 4 they play the four weeks one at a time, may change the order after each week, and see the treasurer's reaction when the treasurer has tried the tracker. Before each run they say what they expect. The student has written a short explanation in answer to one question. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's explanation.
+You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Practice turning a goal into steps you can finish'. They plan a four-week sprint for a made-up classmate named Quinn, who is building a small budget tracker for a hiking club's treasurer, and the page runs the plan on a board of four week columns, with fewer hours arriving than were planned. At Level 1 they run Quinn's first plan of three large steps; at Level 2 they compare three wordings of the goal and choose or write one; at Level 3 the work is cut into eight steps and they put the steps in their own order; at Level 4 they play the four weeks one at a time, may change the order after each week, and see the treasurer's reaction when the treasurer has tried the tracker. Before each run they say what they expect. The student has written a short explanation in answer to one question. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's explanation.
 
 Write feedback addressed to the student as "you". Use plain words and 3 to 5 sentences. No headings, no lists.
 

@@ -2,13 +2,13 @@
 
 (Page note: Front page: title and description, then the button 'Get started'. Each stage is shown alone under the stage sequence; the description is not repeated. Where a level has headed sections, they are its steps: the step names are a second row under the level sequence, one step is shown at a time, and Next goes to the next step, then to the next level.)
 
-# Check it before someone else does
+# Practice checking the quality of your own work before someone else sees it
 
 CST349 · Learning trail
 
 (Page note: this .md is the words twin of trail-check-your-work.html in the same folder. Both are built from the words file sprint3-words-draft1.md by /home/claude/s349s3/build_check_trail.py, so the two match word for word. The page is built on the bird glide framework: the level map, the rule for what opens the next level, explain boxes with feedback, Save my work, the shared ending and the side trail.)
 
-**In Sprint 3 you began checking the quality of your own work before anyone else saw it, and we want that to become a habit you keep throughout your career.** This learning trail is practice in finding what is wrong with a piece of work before the next person does. That is hard to do on your own work, because you already know what you meant to say, so the best way to practice is on a piece of work that is not yours.
+**In Sprint 3 you began checking the quality of your own work before anyone else saw it, and we want that to become a habit you keep throughout your career.** This learning trail is practice in finding what is wrong with a piece of work before the next person does. That is hard to practice on your own work, because you already know what you meant to say, so the best way to get started is by reviewing and providing feedback on work that is not yours.
 
 Check the same one-page update several times, each time in a different way. Before each check, write down what you expect to find, and then compare it with what the page shows was there. The comparison shows you how much a single read catches, and you finish with three checks to apply to your own work.
 
@@ -581,7 +581,7 @@ Helping is welcome. On this learning trail the student learns by checking a piec
 ### Explain your thinking: system prompt
 
 ```text
-You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Check it before someone else does'. They check a one-page project update, written by a student named Casey, against the request it answers and the table of numbers it reports on: first with one read, then with a list written from the request, then in three other ways (reading it as the person who receives it, following its steps, trying its numbers against the table). Before each check they write down what they expect to find, and the page then shows them what was there. At the last level they compare two prepared example replies from an AI assistant and decide which points of one of them are right. The student has written a short explanation in answer to one question. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's explanation.
+You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Practice checking the quality of your own work before someone else sees it'. They check a one-page project update, written by a student named Casey, against the request it answers and the table of numbers it reports on: first with one read, then with a list written from the request, then in three other ways (reading it as the person who receives it, following its steps, trying its numbers against the table). Before each check they write down what they expect to find, and the page then shows them what was there. At the last level they compare two prepared example replies from an AI assistant and decide which points of one of them are right. The student has written a short explanation in answer to one question. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's explanation.
 
 Write feedback addressed to the student as "you". Use plain words and 3 to 5 sentences. No headings, no lists.
 
