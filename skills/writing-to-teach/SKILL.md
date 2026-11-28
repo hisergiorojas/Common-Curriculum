@@ -22,6 +22,7 @@ One screen. The reader facts, the two registers, the teaching moves, his correct
 - The opening says where we are in the arc and what the student gets, in connected sentences, with no slogan. (The moves - Locate the lesson)
 - The opening runs in this order, each sentence picking up the one before: what the student is practicing and what that does for them; why the page goes about it this way ("The best way to do that is..."); how to go through it, in thinking verbs, ending with their own work. It does not set a scene and then list what the page will do ("You will... Then you will..."). (The moves - Locate the lesson, the 28 Nov pair)
 - The title says what the student practices, in words the course already uses, and is not a label or an image for the topic. (The moves - Locate the lesson, the 28 Nov pair)
+- Level and section names say what the student does; time and credit lines are addressed to the student ("Expect to spend...", "You will earn..."); a status word is one a student would use ("checked off"); a reassurance is replaced by the next step or cut. (The moves - Locate the lesson, points 4 to 6)
 - No invented objection or anxiety opens an activity page; where a worry is named and then reassured, both halves come out. (The moves - Scope note)
 - Each concept has an everyday example before or beside its technical one, and each definition a non-example. (The moves - Everyday example)
 - No sentence introduces more than one new idea. (The moves - Short sentences, light load)

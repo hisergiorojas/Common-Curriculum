@@ -12,17 +12,17 @@ CST349 · Learning trail
 
 Listen to two (imaginary) candidates answer the same question, decide which answer told you more and why, take one answer apart, and ask follow-up questions. Then apply what you learned to your own story: write an answer of your own, and practice it with an interviewer who asks you two questions about it.
 
-About 70 minutes, with a place to stop after about 35. Your work is saved in this browser as you go.
+Expect to spend about 70 minutes. You can take a break after about 35. Your work will be saved in this browser as you go.
 
 (Page note: the level map at the top reads as below. Locked stops are greyed. With ?review=1 every stop is open and the page shows "Review mode: every level is open." With ?reset=1 the saved work and the time record are cleared.)
 
-Start · 1 The interviewer's chair · 2 The parts · 3 The follow-up · 4 Your answer · The interview · Your side trail
+Start · 1 Interviewer's view · 2 Parts of an answer · 3 Asking follow-up questions · 4 Prepare your own answer · The interview · Your side trail
 
-(Page note: every level opens on the student's own attempt. No right answer is needed anywhere and no number of words. The line under the exit button says what is missing, one thing at a time. Exit buttons: "Next: the parts", "Next: the follow-up", "Next: your answer", "Next: the interview", "Next: your side trail".)
+(Page note: every level opens on the student's own attempt. No right answer is needed anywhere and no number of words. The line under the exit button says what is missing, one thing at a time. Exit buttons: "Next: parts of an answer", "Next: asking follow-up questions", "Next: prepare your own answer", "Next: the interview", "Next: your side trail".)
 
 ## Start
 
-**Two candidates answer the same question. Both have a real story. After ninety seconds, the interviewer knows how one of them works and knows nothing about the other.** This trail is about what made the difference, and how to be the first candidate.
+**Two candidates answer the same question. Both have a real story. After ninety seconds, the interviewer knows how one of them works and knows nothing about the other.** On this learning trail you work out what made the difference, so that your own answers work the way the first candidate's did.
 
 Before you start, write two things.
 
@@ -31,7 +31,7 @@ Before you start, write two things.
 
 (Page note: two boxes. Something written in each opens Level 1. Button: "Start the trail". With a box empty the button is closed and the line under it reads: "Write something in each box first. A few words are enough.")
 
-## Level 1: The interviewer's chair
+## Level 1: Interviewer's view
 
 **You are hiring a student assistant for a campus lab. You have two candidates and time for a few questions each.** You ask both of them the same one:
 
@@ -88,7 +88,7 @@ Avery's answer takes about a minute to say and Devon's about half that. Length i
 
 (Page note: Level 2 opens when the prediction is chosen, the two answers are compared and something is written in the explain box. Lines: "Choose an answer to the prediction first." / "Write one thing the answer told you, and press Compare the two answers." / "Write something in the explain box. Your first thoughts are enough.")
 
-## Level 2: The parts
+## Level 2: Parts of an answer
 
 **An answer like Avery's has four parts, and they come in an order.** Before the names, try the order yourself.
 
@@ -156,7 +156,7 @@ Something still came of it: what you fixed, what you learned and did differently
 
 (Page note: Level 3 opens when the order has been checked once, the prediction is chosen, the five sentences are tagged and shown, and something is written in the explain box. Lines: "Check your order once first. It does not have to be right." / "Choose an answer to the prediction first." / "Choose a part for each of Devon's five sentences and press Show me." / "Write something in the explain box. Your first thoughts are enough.")
 
-## Level 3: The follow-up
+## Level 3: Asking follow-up questions
 
 **You have time for one more question to each candidate. A follow-up question is how an interviewer settles the one thing an answer left unclear.**
 
@@ -236,11 +236,11 @@ Avery's first answer told you what Avery did. It did not tell you whether Avery 
 
 You cannot know the exact question. You can know the kinds: What exactly happened? What did you do, as opposed to the team? Why that and not something else? What did the other person think? What would you do differently? Say your story to someone and ask them which of these they still want to ask. Those are the details to add.
 
-**A place to stop.** Levels 1 to 3 are the first sitting of this learning trail. Your answer, the interview and your side trail are the second. You can stop here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
+**A good place to take a break.** Levels 1 to 3 are the first sitting of this learning trail. Prepare your own answer, the interview and your side trail are the second. You can take a break here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
 
 (Page note: Level 4 opens when something is written about what Devon's answer left unclear, one follow-up has been asked of each candidate, the prediction is chosen and something is written in the explain box. Lines: "Write what Devon's answer left unclear, and ask Devon one question." / "Choose an answer to the prediction, and ask Avery one question." / "Write something in the explain box. Your first thoughts are enough.")
 
-## Level 4: Your answer
+## Level 4: Prepare your own answer
 
 **Now the chairs turn. You are the candidate.**
 
@@ -305,8 +305,8 @@ The story does not have to be impressive. It has to be particular. A shift where
 (Page note: the shared ending's code (ending_module.py, not edited), with an interviewer where the other trails have a classmate. Two interview questions take the place of the teach-backs. These words replace the shared ones; anything not listed stays as on the bird glide.)
 
 - Heading: The interview
-- Lead: **Now say it to someone.** An interviewer asks you two questions and follows up on each one. Answer the way you would in a real interview, with the story you prepared. Afterwards the page shows which of this trail's five ideas your answers showed, and each idea that is still open gets one question.
-- Under the list of ideas: An idea is confirmed when your interview answers show it, or when you explain it soundly in an answer below. You can try as many times as you want.
+- Lead: **Now say it to someone.** An interviewer asks you two questions and follows up on each one. Answer the way you would in a real interview, with the story you prepared. Afterwards the page shows which of this trail's five ideas your answers showed, and you answer one question for each idea that is not checked off yet.
+- Under the list of ideas: An idea is checked off when your interview answers show it, or when you explain it well in an answer below. You can try as many times as you want.
 - Heading of each part: Interview question {n} of 2
 - How it works: Type your answer the way you would say it. The interviewer will ask one follow-up. Ask for feedback after your second reply.
 - A part that is not open yet: This question opens when the one before it is finished.
@@ -329,7 +329,7 @@ The story does not have to be impressive. It has to be particular. A shift where
 
 (Page note: the module's line for a feedback that does not come names its own button; here it reads: "The feedback helper is not answering right now, and your conversation is saved here. You can try again, or press Save my answers anyway and go on.")
 
-**Now say it to someone.** An interviewer asks you two questions and follows up on each one. Answer the way you would in a real interview, with the story you prepared. Afterwards the page shows which of this trail's five ideas your answers showed, and each idea that is still open gets one question.
+**Now say it to someone.** An interviewer asks you two questions and follows up on each one. Answer the way you would in a real interview, with the story you prepared. Afterwards the page shows which of this trail's five ideas your answers showed, and you answer one question for each idea that is not checked off yet.
 
 ### The five ideas of this trail
 
@@ -343,7 +343,7 @@ The story does not have to be impressive. It has to be particular. A shift where
 
 (Page note: each idea carries one of two marks, "confirmed" or "not confirmed yet".)
 
-An idea is confirmed when your interview answers show it, or when you explain it soundly in an answer below. You can try as many times as you want.
+An idea is checked off when your interview answers show it, or when you explain it well in an answer below. You can try as many times as you want.
 
 **Interview question 1 of 2** (ideas 1 and 3)
 
@@ -361,11 +361,11 @@ Under a part before it starts: Type your answer the way you would say it. The in
 
 (Page note: the second part opens when the first is finished: "This question opens when the one before it is finished." Buttons: "Send", "I am done - show me what my answers showed", "Start this question again". Answer the follow-up first. The feedback opens after your second reply. While waiting: "The interviewer is writing..." and "Reading your answers...". After "Save my answers anyway": Saved without feedback. This part confirms no idea; the questions below can. If the feedback comes back without a line for each idea: The feedback came back without a line for each idea, so no idea is marked from it. Press Try the feedback again. The marks are shown as "shown", "partly shown" and "not shown yet".)
 
-### One question for each idea that is still open
+### One question for each idea that is not checked off yet
 
 Before the two interview questions are finished: The questions open when the two interview questions above are finished.
 
-(Page note: each idea that is not confirmed shows its easier question, a box and the button "Check my answer". Idea 2 is in neither interview question, so its question is always asked. A sound answer: "This idea is confirmed." After two answers that are not yet sound: "This idea was taught at [level]. You can go back to it and return here; your answers are kept." Beside a confirmed idea: "Do you want a harder one?" When no idea is open: "All five ideas are confirmed. There is nothing left to answer here. If you want to go further, each idea has a harder question." If the helper does not answer: "The helper is not answering right now. Your answer is saved here, and you can check it again in a moment.")
+(Page note: each idea that is not confirmed shows its easier question, a box and the button "Check my answer". Idea 2 is in neither interview question, so its question is always asked. A sound answer: "This idea is checked off." After two answers that are not yet sound: "This idea was taught at [level]. You can go back to it and return here; your answers are kept." Beside a confirmed idea: "Do you want a harder one?" When no idea is open: "All five ideas are checked off. There is nothing left to answer here. If you want to go further, each idea has a harder question." If the helper does not answer: "The helper is not answering right now. Your answer is saved here, and you can check it again in a moment.")
 
 Under the whole section: What you type here is sent to the course AI helper so that it can reply. The course does not store it, and it is kept only in this browser.
 
@@ -406,7 +406,7 @@ When your report is written, press Copy my work to submit.
 - This replaces the work kept in this browser with the work you pasted. Bring it back?
 - Your saved work is back.
 - This does not look like work saved from this trail. Copy the whole saved text, from its first line to its last, and paste it again.
-- You have been working on this trail for about 30 minutes. This is a good place to save your work. You can stop here and come back, or keep going.
+- You have been working on this trail for about 30 minutes. This is a good place to save your work. You can take a break here and come back, or keep going.
 
 ## Copy my work to submit
 

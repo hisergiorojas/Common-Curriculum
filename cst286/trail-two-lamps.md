@@ -18,7 +18,7 @@ CST286 · Learning trail
 
 At each level, predict what will happen, use the simulation to check, and then explain what you saw in your own words. We ask you to predict first because comparing what you expected with what happened shows you what you already understand and what you still need to learn. You can ask for feedback on an explanation, improve it, and ask again.
 
-About 100 minutes in two sittings, with a place to stop after Level 4. Your work is saved in this browser as you go.
+Expect to spend about 100 minutes in two sittings. You can take a break after Level 4. Your work will be saved in this browser as you go.
 
 (Page note: level map at the top: Start · 1 The ride · 2 One lamp · 3 One after the other · 4 Side by side · 5 Inside the simulation · Check what you can explain · Your side trail. Locked levels are greyed. With ?review=1 in the address every level is open and the page shows "Review mode: every level is open." With ?reset=1 the page starts from nothing: the saved work and the time record are cleared.)
 
@@ -37,7 +37,7 @@ About 100 minutes in two sittings, with a place to stop after Level 4. Your work
 **Every light you switch on tonight is on a circuit, and somebody decided how to wire it.** Before you find out what they were deciding, write down what you think.
 
 1. Why did you choose this trail?
-2. Two lamps and one battery pack. What do you think changes when the lamps are wired one after the other and when they are wired side by side? Or write what you wonder about it. There is no wrong answer here; you will come back to it at the end.
+2. Two lamps and one battery pack. What do you think changes when the lamps are wired one after the other and when they are wired side by side? Or write what you wonder about it. You will come back to your answer at the end.
 
 (Page note: two boxes. Something written in each opens Level 1. Button: "Start the trail". With a box empty the button is closed and the line under it reads: "Write something in each box first. A guess is enough.")
 
@@ -307,7 +307,7 @@ Side by side. Every outlet gets the full voltage, and switching one lamp off doe
 
 It is the same unit. A phone battery holds about 10 to 20 Wh. A charger marked 20 W could, at best, put 20 Wh into it in an hour.
 
-**A place to stop.** Levels 1 to 4 are the first sitting of this learning trail. Level 5, the stop named Check what you can explain and your side trail are the second. You can stop here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
+**A good place to take a break.** Levels 1 to 4 are the first sitting of this learning trail. Level 5, the stop named Check what you can explain and your side trail are the second. You can take a break here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
 
 (Page note: Level 5 opens when the prediction is chosen, both practices of Task 1 have been checked once, one ride has finished in Task 2 and something is written in the explain box. Lines: "Choose an answer to the prediction first." / "Press Check on each practice problem of Task 1 once. It does not have to be right." / "In Task 2, press Ride until the pack is empty once." / "Write something in the explain box. Your first thoughts are enough.")
 
@@ -495,7 +495,7 @@ For this circuit it is not needed: the power never changes, so one division is e
 
 (Page note: the shared ending, the same code and words as on the bird glide and the step counter; only the ideas, the conversations and the question bank differ.)
 
-**Doing each level and explaining the whole thing are different skills, and explaining is the one this learning trail is meant to leave you with.** Here you teach a classmate in three short conversations. After that, each idea that is still open gets one question.
+**We want you to leave this learning trail able to explain the whole thing, which is a different skill from doing each level.** The best way to practice explaining is to teach someone, so here you teach a classmate in three short conversations. After that, you answer one question for each idea that is not checked off yet.
 
 ### The six ideas of this trail
 
@@ -508,7 +508,7 @@ For this circuit it is not needed: the power never changes, so one division is e
 
 (Page note: taught at: idea 1, Level 2; idea 2, Level 2; idea 3, Level 3; idea 4, Level 4; idea 5, Level 4; idea 6, Level 5. Each idea carries one of two marks, "confirmed" or "not confirmed yet".)
 
-An idea is confirmed when you explain it soundly, in a conversation or in an answer. You can try as many times as you want.
+An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want.
 
 ### The three teach-backs
 
@@ -556,17 +556,17 @@ After "Save my explanation anyway": Saved without feedback. This conversation co
 
 If the feedback comes back without a line for each idea: The feedback came back without a line for each idea, so no idea is marked from it. Press Try the feedback again.
 
-### One question for each idea that is still open
+### One question for each idea that is not checked off yet
 
 Before the three conversations are finished: The questions open when the three conversations above are finished.
 
-(Page note: each idea that is not confirmed shows its easier question (listed at the end of this file), a box for the answer and the button "Check my answer". Ideas with trouble on the trail come first: a prediction whose first choice was not the right one, or a practice problem or puzzle that was checked and never correct. Idea 1: the Level 2 prediction. Idea 2: the Level 2 practices. Idea 3: the Level 3 prediction and practices. Idea 4: the Level 4 prediction. Idea 5: the two Level 1 predictions and the Level 4 practices. Idea 6: everything at Level 5. A sound answer confirms the idea: This idea is confirmed. While waiting: Reading your answer...)
+(Page note: each idea that is not confirmed shows its easier question (listed at the end of this file), a box for the answer and the button "Check my answer". Ideas with trouble on the trail come first: a prediction whose first choice was not the right one, or a practice problem or puzzle that was checked and never correct. Idea 1: the Level 2 prediction. Idea 2: the Level 2 practices. Idea 3: the Level 3 prediction and practices. Idea 4: the Level 4 prediction. Idea 5: the two Level 1 predictions and the Level 4 practices. Idea 6: everything at Level 5. A sound answer confirms the idea: This idea is checked off. While waiting: Reading your answer...)
 
 After two answers that are not yet sound: This idea was taught at [Level N]. You can go back to it and return here; your answers are kept. (button "Go to [Level N]")
 
-Beside every confirmed idea, closed until the student clicks it: **Do you want a harder one?** (Page note: it opens that idea's harder question. Nothing depends on it. A sound answer: Your answer to the harder question is sound.)
+Beside every checked-off idea, closed until the student clicks it: **Do you want a harder one?** (Page note: it opens that idea's harder question. Nothing depends on it. A sound answer: Your answer to the harder question is sound.)
 
-When no idea is open: All six ideas are confirmed. There is nothing left to answer here. If you want to go further, each idea has a harder question.
+When no idea is open: All six ideas are checked off. There is nothing left to answer here. If you want to go further, each idea has a harder question.
 
 If the helper does not answer: The helper is not answering right now. Your answer is saved here, and you can check it again in a moment.
 
@@ -630,7 +630,7 @@ If the pasted text is not a save from this trail: This does not look like work s
 
 **After about 30 minutes.** (Page note: when 30 minutes with the page open have gone by since the trail was started or since the last save that succeeded, the next time the student finishes a stop the page shows this once, above the two buttons:)
 
-You have been working on this trail for about 30 minutes. This is a good place to save your work. You can stop here and come back, or keep going.
+You have been working on this trail for about 30 minutes. This is a good place to save your work. You can take a break here and come back, or keep going.
 
 ## Copy my work to submit
 

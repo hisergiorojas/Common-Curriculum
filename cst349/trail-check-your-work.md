@@ -12,24 +12,24 @@ CST349 · Learning trail
 
 Check the same one-page update several times, each time in a different way. Before each check, write down what you expect to find, and then compare it with what the page shows was there. The comparison shows you how much a single read catches, and you finish with three checks to apply to your own work.
 
-About 70 minutes, with a place to stop after about 35. Your work is saved in this browser as you go.
+Expect to spend about 70 minutes. You can take a break after about 35. Your work will be saved in this browser as you go.
 
-(Page note: the level map at the top reads: Start · 1 One read · 2 The list · 3 Another way to read · 4 A second checker · Check what you can explain · Your side trail. Locked stops are greyed. With ?review=1 every stop is open and the page shows "Review mode: every level is open." With ?reset=1 the saved work and the time record are cleared.)
+(Page note: the level map at the top reads: Start · 1 Reading it once · 2 Checking against a list · 3 Reading it as the next person · 4 Asking for a second check · Check what you can explain · Your side trail. Locked stops are greyed. With ?review=1 every stop is open and the page shows "Review mode: every level is open." With ?reset=1 the saved work and the time record are cleared.)
 
-Start · 1 One read · 2 The list · 3 Another way to read · 4 A second checker · Check what you can explain · Your side trail
+Start · 1 Reading it once · 2 Checking against a list · 3 Reading it as the next person · 4 Asking for a second check · Check what you can explain · Your side trail
 
 ## Start
 
-**You send an update to your team lead. An hour later the reply comes back: "The number in your second line is wrong." You had read the update before you sent it.** This trail is about why one read does not catch what the next person sees at once, and what does.
+**You send an update to your team lead. An hour later the reply comes back: "The number in your second line is wrong." You had read the update before you sent it.** On this learning trail you find out why one read does not catch what the next person sees at once, and you practice the checks that do.
 
 Before you start, write two things.
 
 1. Why did you choose this trail?
-2. Think of one thing you handed in or sent this semester that came back with a fault you could have caught yourself: a wrong number, a part that was missing, a step that did not work. What was it? If nothing comes to mind, write that. You will not be asked to make one up.
+2. Think of one thing you handed in or sent this semester that came back with a fault you could have caught yourself: a wrong number, a part that was missing, a step that did not work. What was it? If nothing comes to mind, write that.
 
 (Page note: two boxes. Something written in each opens Level 1. Button: "Start the trail". With a box empty the button is closed and the line under it reads: "Write something in each box first. A few words are enough.")
 
-(Page note: every level opens on the student's own attempt. No right answer is needed anywhere and no number of words. The line under the exit button says what is missing, one thing at a time. Exit buttons: "Next: the list", "Next: another way to read", "Next: a second checker", "Next: check what you can explain", "Next: your side trail".)
+(Page note: every level opens on the student's own attempt. No right answer is needed anywhere and no number of words. The line under the exit button says what is missing, one thing at a time. Exit buttons: "Next: checking against a list", "Next: reading it as the next person", "Next: asking for a second check", "Next: check what you can explain", "Next: your side trail".)
 
 ## The work you will check (shown at Levels 1, 2 and 3, the same each time)
 
@@ -71,7 +71,7 @@ Casey is on a four-person student team that built a sign-up page for the campus 
 
 (Page note: the request, the table and the update sit together and stay in view while the student works; on a narrow screen they stack in that order. Each sentence is a button (keyboard reachable, with aria-pressed). Clicking one marks it and opens a small box under it: "What is wrong with it? A few words." Clicking again removes the mark. A mark keeps the stage it was made at and shows it: "marked on your first read", "marked with your list", "marked reading as Alex", "marked following the steps", "marked trying the numbers". Marking is open only while a check is going on: at Level 1 until the read is finished, at Level 2 until the check against the list, at Level 3 from the moment the number is entered until the third way is done. A mark from a closed stage stays, with its words, and cannot be removed. A fault the page has shown is outlined from then on; before that nothing on the page, seen or unseen, marks a sentence as a fault.)
 
-## Level 1: One read
+## Level 1: Reading it once
 
 (Page note: the paragraph on Casey above is shown at the top of Level 1; the work itself sits under the prediction.)
 
@@ -123,7 +123,7 @@ It is more than a careful update has. They are packed into one page so that one 
 
 (Page note: Level 2 opens when the prediction is chosen, the read is finished and something is written in the explain box. Lines: "Choose an answer to the prediction first." / "Finish your read first: enter how many you think are left and press the button." / "Write something in the explain box. Your first thoughts are enough.")
 
-## Level 2: The list
+## Level 2: Checking against a list
 
 **A read checks the update against whatever you happen to remember of the request. A list checks it against the request.**
 
@@ -183,7 +183,7 @@ Then the list comes from somewhere else: the assignment's rubric, the ticket, th
 
 (Page note: Level 3 opens when the check against the list has been made and something is written in the explain box. Lines: "Check the update against your list first." / "Write something in the explain box. Your first thoughts are enough.")
 
-## Level 3: Another way to read
+## Level 3: Reading it as the next person
 
 **The four faults that are left are inside sentences that are there. A list of what must be there walks past them.** To find them you have to stop reading as the person who wrote the update. Here are three ways to do that. Take them one at a time.
 
@@ -251,11 +251,11 @@ Each one found a kind of fault that the others walked past. The list found what 
 
 On this page the three ways took a few minutes for twelve sentences. On your own work, start with the one that fits the work: numbers for a report with data, steps for instructions or code, the receiver's eyes for anything a person has to act on.
 
-**A place to stop.** Levels 1 to 3 are the first sitting of this learning trail. A second checker, the stop named Check what you can explain and your side trail are the second. You can stop here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
+**A good place to take a break.** Levels 1 to 3 are the first sitting of this learning trail. Asking for a second check, the stop named Check what you can explain and your side trail are the second. You can take a break here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
 
 (Page note: Level 4 opens when the number of the prediction is entered, the three ways are done and something is written in the explain box. Lines: "Enter how many of the four you expect to have marked first." / "Finish the three ways first: Alex, the steps, the numbers." / "Write something in the explain box. Your first thoughts are enough.")
 
-## Level 4: A second checker
+## Level 4: Asking for a second check
 
 **Casey fixed the six faults. Before sending, Casey wants one more check and asks an AI assistant. How Casey asks decides what comes back.**
 
@@ -339,7 +339,7 @@ Think of the kind of work you do most in your path: code, a lab write-up, an ana
 
 ## Check what you can explain
 
-**One more update, which you have not seen.** Check it the way you now would. Nobody is timing you.
+**One more update, which you have not seen.** Check it the way you now would, and take the time you need.
 
 **What Rowan asked for**
 
@@ -389,7 +389,7 @@ What did you do this time that you did not do on your first read at Level 1?
 
 (Page note: then the shared ending, the same code and words as on the bird glide page, with "two" where the bird has three conversations. Its words follow.)
 
-**Doing each level and explaining the whole thing are different skills, and explaining is the one this learning trail is meant to leave you with.** Here you teach a classmate in two short conversations. After that, each idea that is still open gets one question.
+**We want you to leave this learning trail able to explain the whole thing, which is a different skill from doing each level.** The best way to practice explaining is to teach someone, so here you teach a classmate in two short conversations. After that, you answer one question for each idea that is not checked off yet.
 
 ### The five ideas of this trail
 
@@ -401,7 +401,7 @@ What did you do this time that you did not do on your first read at Level 1?
 
 (Page note: taught at: idea 1, Levels 1 and 2; idea 2, Level 2; idea 3, Level 3; idea 4, Level 3; idea 5, Level 4. Each idea carries one of two marks, "confirmed" or "not confirmed yet".)
 
-An idea is confirmed when you explain it soundly, in a conversation or in an answer. You can try as many times as you want.
+An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want.
 
 ### The two teach-backs
 
@@ -434,11 +434,11 @@ Under the feedback, and in the copied work: Your classmate said one thing back t
 
 (Page note: the second conversation opens when the first is finished: "This conversation opens when the one before it is finished." Buttons: "Send", "I am done - give me feedback", "Start a new conversation". That is as long as this conversation can run. Ask for feedback now. Explain a little more first. The feedback button opens after your second reply. While waiting: "Your classmate is thinking..." and "Reading your explanation...". If the classmate does not answer: The AI helper did not answer. Your reply is saved here. You can send another reply, or press Save my explanation anyway. If the feedback does not come: The feedback helper is not answering right now, and your conversation is saved here. You can try again, or press Save my explanation anyway and go on. After "Save my explanation anyway": Saved without feedback. This conversation confirms no idea; the questions below can. If the feedback comes back without a line for each idea: The feedback came back without a line for each idea, so no idea is marked from it. Press Try the feedback again.)
 
-### One question for each idea that is still open
+### One question for each idea that is not checked off yet
 
 Before the two conversations are finished: The questions open when the two conversations above are finished.
 
-(Page note: each idea that is not confirmed shows its easier question, a box and the button "Check my answer". Idea 5 is in no teach-back, so its question is always asked. Ideas with trouble on the trail come first: idea 1 when the first read found fewer than 3 of 6; idea 2 when sentence 8 or 11 was still unmarked after the list check; idea 3 when one of sentences 2, 4, 9, 12 was never marked; idea 4 when the number expected after the first read was off by 2 or more; idea 5 when a decision at Level 4 did not match. A sound answer: "This idea is confirmed." After two answers that are not yet sound: "This idea was taught at [level]. You can go back to it and return here; your answers are kept." Beside a confirmed idea: "Do you want a harder one?" When no idea is open: "All five ideas are confirmed. There is nothing left to answer here. If you want to go further, each idea has a harder question." If the helper does not answer: "The helper is not answering right now. Your answer is saved here, and you can check it again in a moment.")
+(Page note: each idea that is not confirmed shows its easier question, a box and the button "Check my answer". Idea 5 is in no teach-back, so its question is always asked. Ideas with trouble on the trail come first: idea 1 when the first read found fewer than 3 of 6; idea 2 when sentence 8 or 11 was still unmarked after the list check; idea 3 when one of sentences 2, 4, 9, 12 was never marked; idea 4 when the number expected after the first read was off by 2 or more; idea 5 when a decision at Level 4 did not match. A sound answer: "This idea is checked off." After two answers that are not yet sound: "This idea was taught at [level]. You can go back to it and return here; your answers are kept." Beside a confirmed idea: "Do you want a harder one?" When no idea is open: "All five ideas are checked off. There is nothing left to answer here. If you want to go further, each idea has a harder question." If the helper does not answer: "The helper is not answering right now. Your answer is saved here, and you can check it again in a moment.")
 
 Under the whole section: What you type here is sent to the course AI helper so that it can reply. The course does not store it, and it is kept only in this browser.
 
@@ -482,7 +482,7 @@ When your report is written, press Copy my work to submit.
 - This replaces the work kept in this browser with the work you pasted. Bring it back?
 - Your saved work is back.
 - This does not look like work saved from this trail. Copy the whole saved text, from its first line to its last, and paste it again.
-- You have been working on this trail for about 30 minutes. This is a good place to save your work. You can stop here and come back, or keep going.
+- You have been working on this trail for about 30 minutes. This is a good place to save your work. You can take a break here and come back, or keep going.
 
 ## Copy my work to submit
 

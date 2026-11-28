@@ -10,7 +10,7 @@ CST349 · Learning trail
 
 ## The level map
 
-Start · 1 The whole sprint · 2 The goal · 3 The steps · 4 The week · Check what you can explain · Your side trail
+Start · 1 Running the whole sprint · 2 Wording the goal · 3 Breaking the goal into steps · 4 Adapting when a week changes · Check what you can explain · Your side trail
 
 ## The opening paragraph of the page
 
@@ -24,11 +24,11 @@ Start · 1 The whole sprint · 2 The goal · 3 The steps · 4 The week · Check 
 
 That is hard to practice on your own goal, because each try takes weeks of your own time, so the best way to get started is by planning a four-week sprint for an (imaginary) classmate named Quinn and running it several times, changing one thing each time. Before each run, predict what will happen, compare your prediction with what four weeks do to the plan, and then apply what you learn to your own Sprint 1 goal.
 
-About 70 minutes, with a place to stop after about 35. Your work is saved in this browser as you go.
+Expect to spend about 70 minutes. You can take a break after about 35. Your work will be saved in this browser as you go.
 
 ## Start
 
-**Quinn worked on one goal for four weeks, put in thirteen hours, and at the end had nothing to show anyone.** Quinn did not waste the time. The plan did. This trail lets you find out how, and fix it.
+**Quinn worked on one goal for four weeks, put in thirteen hours, and at the end had nothing to show anyone.** Quinn did not waste the time, so the reason has to be in how the sprint was planned. On this learning trail you find that reason and fix the plan, and then apply what you learn to your own goal.
 
 Before you start, write two things.
 
@@ -75,7 +75,7 @@ Quinn has four weeks and plans to give the project 5 hours a week: 20 hours.
 
 ---
 
-## Level 1: The whole sprint
+## Level 1: Running the whole sprint
 
 **Here is Quinn's goal and Quinn's plan, as Quinn wrote them on the first day.**
 
@@ -108,7 +108,7 @@ Quinn put in 13 hours, and every one of them went into the first step. That step
 
 **Explain.** Quinn worked 13 hours. In your own words, why is there nothing to show?
 
-(Page note: the private notes for the feedback helper here are at the end of this file, under "Level 1: The whole sprint".)
+(Page note: the private notes for the feedback helper here are at the end of this file, under "Level 1: Running the whole sprint".)
 
 **Are you wondering whether losing 7 of 20 hours is realistic?**
 
@@ -120,11 +120,11 @@ Because the question here is what a plan does when hours are lost, and in a real
 
 (Page note: Level 2 opens when the prediction is chosen, the four weeks have run once and something is written in the explain box. Lines: "Choose an answer to the prediction first." / "Run the four weeks first." / "Write something in the explain box. Your first thoughts are enough.")
 
-(Page note: the exit button reads "Next: the goal →"; the line under it gives the missing thing, one at a time.)
+(Page note: the exit button reads "Next: wording the goal →"; the line under it gives the missing thing, one at a time.)
 
 ---
 
-## Level 2: The goal
+## Level 2: Wording the goal
 
 **At the end of week 4, was Quinn's goal done? With Quinn's wording, nobody can say.** "Make good progress" has no test. Quinn can always answer yes, and so the goal never tells Quinn that something has to change.
 
@@ -172,7 +172,7 @@ Wording C is also harder to be pleased with. Under A, Quinn's first plan was a s
 
 **Explain.** What does wording C let Quinn find out at the end of week 4 that wording A hides?
 
-(Page note: the private notes for the feedback helper here are at the end of this file, under "Level 2: The goal".)
+(Page note: the private notes for the feedback helper here are at the end of this file, under "Level 2: Wording the goal".)
 
 **Are you wondering whether a goal you can check has to be small?**
 
@@ -184,11 +184,11 @@ Ask what someone could see if it were true. "By the 20th I have answered three p
 
 (Page note: Level 3 opens when the prediction is chosen, a goal is chosen or written with its three answers, and something is written in the explain box. Lines: "Choose an answer to the prediction first." / "Choose wording C or write your own goal, and answer the three questions about it." / "Write something in the explain box. Your first thoughts are enough.")
 
-(Page note: the exit button reads "Next: the steps →"; the line under it gives the missing thing, one at a time.)
+(Page note: the exit button reads "Next: breaking the goal into steps →"; the line under it gives the missing thing, one at a time.)
 
 ---
 
-## Level 3: The steps
+## Level 3: Breaking the goal into steps
 
 **Quinn's first step was "Build the tracker (14 hours)". Thirteen hours went in and nothing came out, because a step gives you nothing until all of it is finished.** A step that takes one sitting gives you something at the end of that sitting.
 
@@ -252,7 +252,7 @@ The three plans hold the same 20 hours of work and met the same four weeks. What
 
 **Explain.** Quinn's order and your order have the same eight steps and the same hours. Why does the end of week 4 look different?
 
-(Page note: the private notes for the feedback helper here are at the end of this file, under "Level 3: The steps".)
+(Page note: the private notes for the feedback helper here are at the end of this file, under "Level 3: Breaking the goal into steps".)
 
 **Are you wondering how small a step should be?**
 
@@ -266,15 +266,15 @@ Because every other step needs it, and it needs nothing. Look for that step in y
 
 Step f does not show unfinished work. It shows a finished small thing: a tracker that takes an expense and gives a total. It does less than Quinn hopes the tracker will do in the end, and it is complete at what it does.
 
-**A place to stop.** Levels 1 to 3 are the first sitting of this learning trail. The week, the stop named Check what you can explain and your side trail are the second. You can stop here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
+**A good place to take a break.** Levels 1 to 3 are the first sitting of this learning trail. Adapting when a week changes, the stop named Check what you can explain and your side trail are the second. You can take a break here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
 
 (Page note: Level 4 opens when both predictions are chosen, both runs are made and something is written in the explain box. Lines: "Choose an answer to the first prediction and run Quinn's order." / "Put the steps in your own order, choose an answer to the prediction, and run it." / "Write something in the explain box. Your first thoughts are enough.")
 
-(Page note: the exit button reads "Next: the week →"; the line under it gives the missing thing, one at a time.)
+(Page note: the exit button reads "Next: adapting when a week changes →"; the line under it gives the missing thing, one at a time.)
 
 ---
 
-## Level 4: The week
+## Level 4: Adapting when a week changes
 
 **So far the page told you in advance which hours would be lost. A real sprint does not.** This time you play the four weeks one at a time. After each week you see what happened, and you may change the order of what is left before the next week starts.
 
@@ -318,7 +318,7 @@ The treasurer's reaction made Quinn's plan look worse: one step doubled, and som
 
 (Page note: if the reaction never came, the question reads: "The treasurer never tried the tracker. Looking at your four weeks, what would you change in the order, and when?")
 
-(Page note: the private notes for the feedback helper here are at the end of this file, under "Level 4: The week".)
+(Page note: the private notes for the feedback helper here are at the end of this file, under "Level 4: Adapting when a week changes".)
 
 **Are you wondering whether Quinn should have planned for fewer than 5 hours a week?**
 
@@ -421,11 +421,11 @@ Take one real piece of work that is due this week, in any class. This is not a n
 (Page note: the shared ending of the bird glide, the same code and words, with "two" where the bird has three conversations. The exit to the side trail reads "Next: your side trail →". The side trail opens when Level 4 is complete.)
 
 - Check what you can explain
-- Doing each level and explaining the whole thing are different skills, and explaining is the one this learning trail is meant to leave you with. Here you teach a classmate in two short conversations. After that, each idea that is still open gets one question.
+- We want you to leave this learning trail able to explain the whole thing, which is a different skill from doing each level. The best way to practice explaining is to teach someone, so here you teach a classmate in two short conversations. After that, you answer one question for each idea that is not checked off yet.
 - The {n} ideas of this trail
-- An idea is confirmed when you explain it soundly, in a conversation or in an answer. You can try as many times as you want.
-- confirmed
-- not confirmed yet
+- An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want.
+- checked off
+- not checked off yet
 - Teach-back {n} of 2
 - Your classmate has not done this trail. Answer in your own words, a few sentences at a time. Your classmate may say something back to you wrong; when that happens, correct it. Ask for feedback after your second reply, or when you have gone as far as you can.
 
@@ -461,14 +461,14 @@ Under the feedback, and in the copied work: Your classmate said one thing back t
 - The reasoning for this idea is not complete in your explanation yet. It was taught at {level}, and a question on it follows below.
 - Your explanation did not get to this idea. It was taught at {level}, and a question on it follows below.
 - marks: explained / partly explained / not reached
-- One question for each idea that is still open
+- One question for each idea that is not checked off yet
 - The questions open when the two conversations above are finished.
-- All {n} ideas are confirmed. There is nothing left to answer here. If you want to go further, each idea has a harder question.
+- All {n} ideas are checked off. There is nothing left to answer here. If you want to go further, each idea has a harder question.
 - Idea {n}
 - Your answer
 - Check my answer
 - Reading your answer...
-- This idea is confirmed.
+- This idea is checked off.
 - Your answer to the harder question is sound.
 - This idea was taught at {level}. You can go back to it and return here; your answers are kept.
 - Go to {level}
@@ -502,7 +502,7 @@ Teach-back 2 opener (classmate): I cut my project into small steps like you said
 - Yes, bring it back
 - Cancel
 - Your saved work is back.
-- You have been working on this trail for about 30 minutes. This is a good place to save your work. You can stop here and come back, or keep going.
+- You have been working on this trail for about 30 minutes. This is a good place to save your work. You can take a break here and come back, or keep going.
 
 ## Copy my work to submit
 
@@ -624,19 +624,19 @@ Never write the full correct explanation for the student. If the explanation is 
 - Before you say that something is missing, read the student's words again. If they have said it, in any words, treat it as there. Your one question may take their idea a step further; it must not ask for something they already wrote. The page asks for a few sentences: do not ask for a complete account.
 ```
 
-### Private notes for Level 1: The whole sprint
+### Private notes for Level 1: Running the whole sprint
 
 a sound explanation says that all the hours went into one large step that had to be complete before anything could be shown, and that the lost hours left it unfinished; it may add that the goal's wording gave no way to tell done from not done. Common gaps: "Quinn did not work enough" or "Quinn should not have lost hours", which blames the week and not the plan; "the plan was too ambitious" with nothing about the size of the step. At this stop the student sees the board with one long bar filled to 13 of 14, two empty bars, the table of hours that arrived, and the three lines under the board. They have not yet seen the eight smaller steps or the three wordings of the goal; do not describe them.
 
-### Private notes for Level 2: The goal
+### Private notes for Level 2: Wording the goal
 
 a sound explanation says that C names a result another person can see and a date, so the end of the sprint gives a yes or a no that does not depend on Quinn's own opinion; and that under A the plan's failure stays hidden, so nothing prompts a change. Common gaps: "C is more specific" with nothing about who can check or by when; "C is more ambitious", which it is not: it asks for less of the tracker than B does. At this stop the student sees the three wordings, what each says about the first run, and their own chosen or written goal with their answers to the three questions. Do not rewrite the student's wording for them.
 
-### Private notes for Level 3: The steps
+### Private notes for Level 3: Breaking the goal into steps
 
 a sound explanation says that the order decides which steps get the hours that arrive, so putting the step that another person can try early means it is finished before the lost hours run out; it may add that cutting alone gave finished pieces and did not decide which came first. A student whose own order did no better than Quinn's (for example with f still late) should say what they would move and why; that is a sound answer too. Common gaps: "smaller steps are better", which Quinn's order shows is not enough; "I did the important things first" with nothing about what makes f important, which is that someone else sees the work. At this stop the student sees the table of eight steps with what each needs, the board, their own order, and the comparison table of three plans.
 
-### Private notes for Level 4: The week
+### Private notes for Level 4: Adapting when a week changes
 
 a sound explanation names what was moved or left out and gives a reason that goes back to the goal or to the person the tracker is for: for example "I left out 'make it look good' because the treasurer will not use it at all without splitting". It may say that the plan changed and the goal did not. If the student's order already had the changed step ahead of what they left at the bottom, keeping that order is a sound choice of what to leave out and not a mistake: "changes of order: none" in what the page sends you is then what to expect, and the question is why those steps can wait. Common gaps: describing the change with no reason; treating the reaction as bad luck and not as information; "I would work more hours". At this stop the student sees the board week by week, the hours that arrived each week with the reason, the treasurer's reaction if step f was finished, the changed step g, their changes of order, and the four lines after week 4.
 

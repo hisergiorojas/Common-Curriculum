@@ -24,7 +24,7 @@ When you are ready to submit, press Copy my work to submit. The button appears a
 
 **Your phone counts your steps from inside your pocket, and it has never seen your feet.** Before you find out how, write down what you think.
 
-How do you think a phone knows that you took a step? Or write what you wonder about it. There is no wrong answer here; you will come back to it at the end.
+How do you think a phone knows that you took a step? Or write what you wonder about it. You will come back to your answer at the end.
 
 (Page note: one box. Anything written opens Level 1. Button: "Start the trail". With the box empty the button is closed and the line under it reads: "Write a sentence first. A guess is enough.")
 
@@ -264,7 +264,7 @@ Write one sentence: where did the count differ from the feet that landed? If it 
 
 This page treats the rise and fall of the hip as a smooth wave. A real walk is bumpier, with a sharp jolt as the heel lands, and the phone also moves forward and sideways. A real phone can sit at any angle in the pocket, so it combines three sensors pointing in three directions, and it filters the signal more carefully than a single count line. The page also evens out the signal a little before it counts, by averaging the last three readings, as real phones do far more carefully. The chain you followed is the same in a real phone: force on the phone, stretch in the sensor, a signal over time, and a rule for counting.
 
-**A place to stop.** Levels 1 to 4 are the first sitting of this learning trail. Level 5, the stop named Check what you can explain, and your side trail are the second sitting. Everything you have done is kept in this browser, so you can close the page and come back to it in the same browser on this computer. If you want a copy outside this browser, press Save my work at the bottom of the page.
+**A good place to take a break.** Levels 1 to 4 are the first sitting of this learning trail. Level 5, the stop named Check what you can explain, and your side trail are the second sitting. Everything you have done is kept in this browser, so you can close the page and come back to it in the same browser on this computer. If you want a copy outside this browser, press Save my work at the bottom of the page.
 
 (Page note: Level 5 opens when the stroll test has run, Task 1a has been checked once, one 20-second run has been made in Task 1b and one in Task 2, and something is written in the explain box. The line under the exit button names the first of these that is missing: "Press Test my prediction first." (while the test runs: "The stroll test is running. It takes about six seconds."), "Press Check on the practice problem once. It does not have to be right.", "In Task 1b, press Run for 20 seconds once.", "In Task 2, press Run for 20 seconds once.", "Write something in the explain box. Your first thoughts are enough.")
 
@@ -559,7 +559,7 @@ Change the program to test one idea, and run it. Three places to start, if you w
 
 (Page note: the shared ending, the same code and words as on the bird glide page; only the ideas, the conversations and the question bank differ.)
 
-**Doing each level and explaining the whole thing are different skills, and explaining is the one this learning trail is meant to leave you with.** Here you teach a classmate in three short conversations. After that, each idea that is still open gets one question.
+**We want you to leave this learning trail able to explain the whole thing, which is a different skill from doing each level.** The best way to practice explaining is to teach someone, so here you teach a classmate in three short conversations. After that, you answer one question for each idea that is not checked off yet.
 
 ### The six ideas of this trail
 
@@ -572,7 +572,7 @@ Change the program to test one idea, and run it. Three places to start, if you w
 
 (Page note: each idea carries one of two marks, "confirmed" or "not confirmed yet".)
 
-An idea is confirmed when you explain it soundly, in a conversation or in an answer. You can try as many times as you want.
+An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want.
 
 ### The three teach-backs
 
@@ -622,17 +622,17 @@ After "Save my explanation anyway": Saved without feedback. This conversation co
 
 If the feedback comes back without a line for each idea: The feedback came back without a line for each idea, so no idea is marked from it. Press Try the feedback again.
 
-### One question for each idea that is still open
+### One question for each idea that is not checked off yet
 
 Before the three conversations are finished: The questions open when the three conversations above are finished.
 
-(Page note: each idea that is not confirmed shows its easier question, a box for the answer and the button "Check my answer". Ideas with trouble on the trail come first: a prediction whose first choice was not the right one (at Level 3, a first choice other than B on the stroll prediction, which is counted against idea 4), a practice problem or puzzle that was checked and never correct, or a Task 1b prediction that was checked and never 10.7 (idea 5). A sound answer confirms the idea: This idea is confirmed. While waiting: Reading your answer...)
+(Page note: each idea that is not confirmed shows its easier question, a box for the answer and the button "Check my answer". Ideas with trouble on the trail come first: a prediction whose first choice was not the right one (at Level 3, a first choice other than B on the stroll prediction, which is counted against idea 4), a practice problem or puzzle that was checked and never correct, or a Task 1b prediction that was checked and never 10.7 (idea 5). A sound answer confirms the idea: This idea is checked off. While waiting: Reading your answer...)
 
 After two answers that are not yet sound: This idea was taught at [Level N]. You can go back to it and return here; your answers are kept. (button "Go to [Level N]")
 
-Beside every confirmed idea, closed until the student clicks it: **Do you want a harder one?** (Page note: it opens that idea's harder question. Nothing depends on it. A sound answer: Your answer to the harder question is sound.)
+Beside every checked-off idea, closed until the student clicks it: **Do you want a harder one?** (Page note: it opens that idea's harder question. Nothing depends on it. A sound answer: Your answer to the harder question is sound.)
 
-When no idea is open: All six ideas are confirmed. There is nothing left to answer here. If you want to go further, each idea has a harder question.
+When no idea is open: All six ideas are checked off. There is nothing left to answer here. If you want to go further, each idea has a harder question.
 
 If the helper does not answer: The helper is not answering right now. Your answer is saved here, and you can check it again in a moment.
 
@@ -698,7 +698,7 @@ If the pasted text is not a save from this trail: This does not look like work s
 
 **After about 30 minutes.** (Page note: when 30 minutes with the page open have gone by since the trail was started or since the last save that succeeded, the next time the student finishes a stop the page shows this once, above the two buttons:)
 
-You have been working on this trail for about 30 minutes. This is a good place to save your work. You can stop here and come back, or keep going.
+You have been working on this trail for about 30 minutes. This is a good place to save your work. You can take a break here and come back, or keep going.
 
 ## Copy my work to submit
 

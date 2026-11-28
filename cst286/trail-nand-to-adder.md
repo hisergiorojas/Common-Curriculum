@@ -568,7 +568,7 @@ A wire can go to more than one part. An output pin you do not need can be left o
 
 ## Check what you can explain (on the last page, under the picture of the adder and the table of chips)
 
-**Doing each level and explaining the whole thing are different skills, and explaining is the one this learning trail is meant to leave you with.** Here you teach a classmate in three short conversations. After that, each idea that is still open gets one question.
+**We want you to leave this learning trail able to explain the whole thing, which is a different skill from doing each level.** The best way to practice explaining is to teach someone, so here you teach a classmate in three short conversations. After that, you answer one question for each idea that is not checked off yet.
 
 ### The six ideas of this trail
 
@@ -581,7 +581,7 @@ A wire can go to more than one part. An output pin you do not need can be left o
 
 (Page note: each idea carries one of two marks, "confirmed" or "not confirmed yet".)
 
-An idea is confirmed when you explain it soundly, in a conversation or in an answer. You can try as many times as you want.
+An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want.
 
 ### The three teach-backs
 
@@ -639,17 +639,17 @@ If the feedback comes back without a line for each idea: The feedback came back 
 
 (Page note: "Start a new conversation" keeps the earlier conversation for the copied work.)
 
-### One question for each idea that is still open
+### One question for each idea that is not checked off yet
 
 Before the three conversations are finished: The questions open when the three conversations above are finished.
 
-(Page note: each idea that is not confirmed shows its easier question, a box for the answer and the button "Check my answer". Ideas whose levels have a hint opened or a failed test run on record come first; the others follow by number. The helper replies with one thing that is in the answer, one thing that is not there yet, and one question. It never rewrites the answer. A sound answer confirms the idea: This idea is confirmed. While waiting: Reading your answer...)
+(Page note: each idea that is not confirmed shows its easier question, a box for the answer and the button "Check my answer". Ideas whose levels have a hint opened or a failed test run on record come first; the others follow by number. The helper replies with one thing that is in the answer, one thing that is not there yet, and one question. It never rewrites the answer. A sound answer confirms the idea: This idea is checked off. While waiting: Reading your answer...)
 
 After two answers that are not yet sound: This idea was taught at [Level N]. You can go back to it and return here; your answers are kept. (button "Go to [Level N]")
 
-Beside every confirmed idea, closed until the student clicks it: **Do you want a harder one?** (Page note: it opens that idea's harder question. Nothing depends on it, and an answer to it never changes a mark. A sound answer: Your answer to the harder question is sound.)
+Beside every checked-off idea, closed until the student clicks it: **Do you want a harder one?** (Page note: it opens that idea's harder question. Nothing depends on it, and an answer to it never changes a mark. A sound answer: Your answer to the harder question is sound.)
 
-When no idea is open: All six ideas are confirmed. There is nothing left to answer here. If you want to go further, each idea has a harder question.
+When no idea is open: All six ideas are checked off. There is nothing left to answer here. If you want to go further, each idea has a harder question.
 
 If the helper does not answer: The helper is not answering right now. Your answer is saved here, and you can check it again in a moment. (Page note: the answer still counts as an attempt. The same line is shown when, after one more try, the helper's reply does not have the shape the page asks for: one line for each thing the question asks for, saying yes or no, then the feedback, then one verdict line. The page confirms an idea only when the verdict is SOUND and no part is marked no; SOUND beside a part marked no counts as not yet. The lines for the parts and the verdict are not shown to the student. A reply the page could not use is kept in the copied work.)
 
@@ -690,7 +690,7 @@ If the pasted text is not a save from this trail: This does not look like work s
 
 **After about 30 minutes.** (Page note: the page counts the minutes it is open and in front of the student. When 30 have gone by since the trail was started or since the last save that succeeded, the next time the student finishes a level the page shows this once, above the two buttons. The Level 2 warm-up chip counts as finishing a level here; because the buttons are far down the page at that point, a line under the warm-up result says: You have been working on this trail for about 30 minutes. If you want to save your work, the Save my work button is at the bottom of this page.)
 
-You have been working on this trail for about 30 minutes. This is a good place to save your work. You can stop here and come back, or keep going.
+You have been working on this trail for about 30 minutes. This is a good place to save your work. You can take a break here and come back, or keep going.
 
 ## Submit (a section on the last page; the button is also at the bottom of the screen from the halfway point on)
 

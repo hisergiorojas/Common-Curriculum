@@ -318,7 +318,7 @@ The numbers for this bird (mass 1.0 kg, wing area 0.20 m², best glide ratio abo
 
 A place to start: think about what this model held fixed. The air was still, the wing kept one shape, and the bird did not flap.
 
-**A place to stop.** Levels 1 to 4 are the first sitting of this learning trail. Level 5, the stop named Check what you can explain, and your side trail are the second sitting. Everything you have done is kept in this browser, so you can close the page and come back to it in the same browser on this computer. If you want a copy outside this browser, press Save my work at the bottom of the page.
+**A good place to take a break.** Levels 1 to 4 are the first sitting of this learning trail. Level 5, the stop named Check what you can explain, and your side trail are the second sitting. Everything you have done is kept in this browser, so you can close the page and come back to it in the same browser on this computer. If you want a copy outside this browser, press Save my work at the bottom of the page.
 
 (Page note: exit button "Zoom in: inside the simulation" opens once the prediction about the fish has been answered and something is written in the explain box. Until then, the line under the button reads, in turn: "Move the speed slider first. The prediction appears when you have found the lowest point of the curve or tried three speeds." then "Answer the prediction above. The explain box appears after it." then "The next level opens when you have answered the prediction and written your explanation.")
 
@@ -709,7 +709,7 @@ At Level 4 each bird flew at its own best speed. Here the launch speed is still 
 
 ## Check what you can explain (the stop after Level 5, where "Teach it back" was)
 
-**Doing each level and explaining the whole thing are different skills, and explaining is the one this learning trail is meant to leave you with.** Here you teach a classmate in three short conversations. After that, each idea that is still open gets one question.
+**We want you to leave this learning trail able to explain the whole thing, which is a different skill from doing each level.** The best way to practice explaining is to teach someone, so here you teach a classmate in three short conversations. After that, you answer one question for each idea that is not checked off yet.
 
 ### The six ideas of this trail
 
@@ -722,7 +722,7 @@ At Level 4 each bird flew at its own best speed. Here the launch speed is still 
 
 (Page note: each idea carries one of two marks, "confirmed" or "not confirmed yet".)
 
-An idea is confirmed when you explain it soundly, in a conversation or in an answer. You can try as many times as you want.
+An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want.
 
 ### The three teach-backs
 
@@ -780,17 +780,17 @@ If the feedback comes back without a line for each idea: The feedback came back 
 
 (Page note: "Start a new conversation" keeps the earlier conversation for the copied work.)
 
-### One question for each idea that is still open
+### One question for each idea that is not checked off yet
 
 Before the three conversations are finished: The questions open when the three conversations above are finished.
 
-(Page note: each idea that is not confirmed shows its easier question, a box for the answer and the button "Check my answer". Ideas with trouble on the trail come first: a prediction whose first choice was not the right one (at Level 4, a first choice other than B), or a practice step or puzzle that was checked and never correct. The others follow by number. The helper replies with one thing that is in the answer, one thing that is not there yet, and one question. It never rewrites the answer. A sound answer confirms the idea: This idea is confirmed. While waiting: Reading your answer...)
+(Page note: each idea that is not confirmed shows its easier question, a box for the answer and the button "Check my answer". Ideas with trouble on the trail come first: a prediction whose first choice was not the right one (at Level 4, a first choice other than B), or a practice step or puzzle that was checked and never correct. The others follow by number. The helper replies with one thing that is in the answer, one thing that is not there yet, and one question. It never rewrites the answer. A sound answer confirms the idea: This idea is checked off. While waiting: Reading your answer...)
 
 After two answers that are not yet sound: This idea was taught at [Level N]. You can go back to it and return here; your answers are kept. (button "Go to [Level N]")
 
-Beside every confirmed idea, closed until the student clicks it: **Do you want a harder one?** (Page note: it opens that idea's harder question. Nothing depends on it, and an answer to it never changes a mark. A sound answer: Your answer to the harder question is sound.)
+Beside every checked-off idea, closed until the student clicks it: **Do you want a harder one?** (Page note: it opens that idea's harder question. Nothing depends on it, and an answer to it never changes a mark. A sound answer: Your answer to the harder question is sound.)
 
-When no idea is open: All six ideas are confirmed. There is nothing left to answer here. If you want to go further, each idea has a harder question.
+When no idea is open: All six ideas are checked off. There is nothing left to answer here. If you want to go further, each idea has a harder question.
 
 If the helper does not answer: The helper is not answering right now. Your answer is saved here, and you can check it again in a moment. (Page note: the answer still counts as an attempt. The same line is shown when, after one more try, the helper's reply does not have the shape the page asks for: one line for each thing the question asks for, saying yes or no, then the feedback, then one verdict line. The page confirms an idea only when the verdict is SOUND and no part is marked no; SOUND beside a part marked no counts as not yet. The lines for the parts and the verdict are not shown to the student. A reply the page could not use is kept in the copied work.)
 
@@ -802,7 +802,7 @@ Under the whole section: What you type here is sent to the course AI helper so t
 
 ## Your side trail
 
-**A learning trail that someone else laid out only takes you so far.** The skill this course has been building all semester is finding your own next question and following it.
+**The skill this course has been building all semester is finding your own next question and following it.** A learning trail that someone else laid out cannot do that for you, so this is where you practice it on a question of your own.
 
 Here you plan a short side trail of your own, do it, and report what you found. Plan for about 20 minutes of work.
 
@@ -882,7 +882,7 @@ If the pasted text is not a save from this trail: This does not look like work s
 
 **After about 30 minutes.** (Page note: the page counts the minutes it is open and in front of the student. When 30 have gone by since the trail was started or since the last save that succeeded, the next time the student finishes a level the page shows this once, above the two buttons:)
 
-You have been working on this trail for about 30 minutes. This is a good place to save your work. You can stop here and come back, or keep going.
+You have been working on this trail for about 30 minutes. This is a good place to save your work. You can take a break here and come back, or keep going.
 
 ## Copy my work to submit
 

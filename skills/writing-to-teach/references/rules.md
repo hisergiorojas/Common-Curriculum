@@ -161,6 +161,19 @@ told it. Three things his version does:
    (explore, apply), and a plain statement of what a thing is ("a composite created by AI"). The
    draft staged a moment in which the student is judged ("decides whether to believe it").
 
+His second round of edits on the same page (28 Nov 2026) added three more:
+
+4. **Speak to the student about what they will do and get, not about the page.** "Expect to
+   spend about 2 to 2.5 hours" and "You will earn back... when you complete the trail", where the
+   draft had "About two and a half hours, in five levels" and "A finished trail earns back...".
+5. **A label says what the student does, in the course's plain words.** "Hiring manager's view",
+   "Adapting to feedback", "Reflect on your own work", where the draft had "The hiring seat",
+   "The change they made", "Your own claim".
+6. **Use the word a student would use, and give the next step in place of a reassurance.** "Take a
+   break" for "stop"; "checked off" for "confirmed" (his note: "students will not understand
+   either"); "work on your poster before working on this trail" for "You will not be asked to
+   make one up now".
+
 **Meet the feeling, and bound what's not needed — where a concept is being taught.**
 Name the likely intimidation or misconception, then shrink it: "this may sound daunting —
 yes and no"; "you don't have to become an expert in how the brain works." Every bounded
