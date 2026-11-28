@@ -8,14 +8,14 @@ CST286 · Learning trail
 
 (Page note: this .md is the words twin of trail-bird-glide.html in the same folder. It is generated from the page, so the two match word for word.)
 
-**A gull can cross a whole bay without moving its wings once.** No engine pulls it forward, and yet it keeps going. On this learning trail you fly a gliding bird yourself, and then you open the flight up one level at a time:
+**A gull can cross a whole bay without moving its wings once, and we want you to be able to explain how it does that.** This learning trail is practice in a way of learning that works for anything you are curious about: start with the whole thing working, and then go one level deeper at a time until you understand the physics and the math relationships behind it. The best way to start is to fly a gliding bird yourself, so that you have flights of your own to explain. After that, explore one level at a time:
 
 - the forces on the bird,
 - where the lifting force comes from,
 - why one speed carries the bird farther than any other, and
 - finally the program that calculates the whole flight.
 
-At each level you predict first, then test your prediction on the simulation, then explain what you saw in your own words.
+At each level, predict what will happen, test your prediction on the simulation, and then explain what you saw in your own words. We ask you to predict first because comparing what you expected with what happened shows you what you already understand and what you still need to learn.
 
 You can ask for feedback on an explanation, improve it, and ask again.
 

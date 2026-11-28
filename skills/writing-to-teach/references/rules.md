@@ -134,6 +134,33 @@ where are we in the arc, and what does the student get from this page. State the
 purpose and how the course serves it in connected sentences. Avoid slogans such as
 "Professionals grow on purpose" followed by an unclear "build that" (Sathya, 15 Sep 2026).
 
+**The opening guides; it does not set a scene and list what will happen (Sathya, 28 Nov 2026).**
+This rule was already here and the learning trails were still written against it, so the pair is
+kept as the example to write from. His edit of the front page of a CST499 learning trail:
+
+| The draft | His edit |
+|---|---|
+| Title: "What sits under a claim" | "Practice thinking deeply about a unique value proposition you claim" |
+| "At the Capstone Festival, a visitor reads one sentence on your laptop and decides whether to believe it." | "At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project." |
+| "This learning trail is about what makes that sentence believable." | "This learning trail is practicing the thinking skills that will help you make that sentence have the impact (believable and impressive)." |
+| "You will sit where the visitor sits, with another student's finished poster in front of you. Then you will open what is underneath it, one layer at a time, and at each layer you will turn to your own capstone." | "The best way to do that is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. Go through the poster with a critical eye, exploring each layer underneath, and apply what you learn to your own capstone." |
+| "The other student is made up. The decisions you will judge are the kind that came up in real capstones this semester." | "The other student is a composite created by AI based on the kind of decisions in real capstones this semester." |
+
+Every sentence of the draft is true, and the student still has to work out why they are being
+told it. Three things his version does:
+
+1. **It says what the student is practicing and what that does for them.** The title and the
+   second sentence name a thinking skill and its use, in words the course already uses ("unique
+   value proposition"). The draft named a topic ("is about...") and gave the page its own image
+   ("what sits under", "one layer at a time").
+2. **Each sentence picks up the one before and gives the reason for the next.** Purpose, then
+   "the best way to do that is...", then how to go through it. The draft listed what the page
+   would do to the student ("You will... Then you will...") and left the reason for each step out.
+3. **It speaks as the instructor beside the student.** "We are preparing", plain everyday
+   phrases ("put yourself in the audience's shoes", "with a critical eye"), thinking verbs
+   (explore, apply), and a plain statement of what a thing is ("a composite created by AI"). The
+   draft staged a moment in which the student is judged ("decides whether to believe it").
+
 **Meet the feeling, and bound what's not needed — where a concept is being taught.**
 Name the likely intimidation or misconception, then shrink it: "this may sound daunting —
 yes and no"; "you don't have to become an expert in how the brain works." Every bounded
@@ -351,7 +378,7 @@ analysis.*
 
 ## History
 
-_Status: v6 (17 October 2026) — added pairing formal course-outcome terms with the everyday student term in parentheses ("quantitative relationship (math formula)") and framing formula boundaries as "where it is applicable / not applicable" (Sathya's direct edits to `cst286/five-real-world-scenarios.md` and the Week 9 Wednesday slide sequence). v5 (18 September 2026) — read `skills/writing-foundation/SKILL.md` first; it holds the prose rules that apply to all of Sathya's writing (start with the action, keep who does what, no telegrams, walk the chain, cut what does not change the reader's next action). This skill adds what teaching requires. Where the two overlap, the foundation is the current wording; overlapping passages here are due to move out in the next revision. v4 (8 September 2026) — added "no telegrams" after the CST286 week-3 deck: noun-phrase-plus-em-dash lines that label an idea instead of saying it, on slides as much as on pages. v3 (2 September 2026) — added "concise means low load, not few words" after the cryptic preview lists on the Week 2 pages; v2 (29 August 2026) — the register moves were scoped to concept teaching after they were traced to the argumentative Week 2 activity pages: "meet the feeling" no longer applies to activity-page openings and never invents an objection; "the why at every seam" became the why once, locally only when it changes a decision; the achiever example stopped being a "bar". v1 (August 2026). Born from the CST499 lock-ladder session: the named defect
+_Status: v7 (28 November 2026) - added the learning-trail opening pair under "Locate the lesson" (Sathya's edit of `cst499/trail-under-the-claim.md`) with two tests in SKILL.md, and learning trails to the description; the rule existed, the trails were written without this skill being run, so the change is an example and a trigger, not a new rule. v6 (17 October 2026) — added pairing formal course-outcome terms with the everyday student term in parentheses ("quantitative relationship (math formula)") and framing formula boundaries as "where it is applicable / not applicable" (Sathya's direct edits to `cst286/five-real-world-scenarios.md` and the Week 9 Wednesday slide sequence). v5 (18 September 2026) — read `skills/writing-foundation/SKILL.md` first; it holds the prose rules that apply to all of Sathya's writing (start with the action, keep who does what, no telegrams, walk the chain, cut what does not change the reader's next action). This skill adds what teaching requires. Where the two overlap, the foundation is the current wording; overlapping passages here are due to move out in the next revision. v4 (8 September 2026) — added "no telegrams" after the CST286 week-3 deck: noun-phrase-plus-em-dash lines that label an idea instead of saying it, on slides as much as on pages. v3 (2 September 2026) — added "concise means low load, not few words" after the cryptic preview lists on the Week 2 pages; v2 (29 August 2026) — the register moves were scoped to concept teaching after they were traced to the argumentative Week 2 activity pages: "meet the feeling" no longer applies to activity-page openings and never invents an objection; "the why at every seam" became the why once, locally only when it changes a decision; the achiever example stopped being a "bar". v1 (August 2026). Born from the CST499 lock-ladder session: the named defect
 was presentation-register writing — describing the end state to readers who don't yet
 have what they need to get there. First test passed 2026-08-04, rewriting the CST499
 home page against it._

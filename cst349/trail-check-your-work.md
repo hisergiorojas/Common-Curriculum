@@ -8,7 +8,9 @@ CST349 · Learning trail
 
 (Page note: this .md is the words twin of trail-check-your-work.html in the same folder. Both are built from the words file sprint3-words-draft1.md by /home/claude/s349s3/build_check_trail.py, so the two match word for word. The page is built on the bird glide framework: the level map, the rule for what opens the next level, explain boxes with feedback, Save my work, the shared ending and the side trail.)
 
-In Sprint 3 you began checking the quality of your own work before anyone else saw it. This learning trail is practice at that, on a piece of work that is not yours. You will check the same one-page update several times, each time in a different way. Before each check you will write down what you expect to find, and afterwards the page will show you what was there. By the end you will know how close your expectations were, and you will have three checks to use on your own work.
+**In Sprint 3 you began checking the quality of your own work before anyone else saw it, and we want that to become a habit you keep throughout your career.** This learning trail is practice in finding what is wrong with a piece of work before the next person does. That is hard to do on your own work, because you already know what you meant to say, so the best way to practice is on a piece of work that is not yours.
+
+Check the same one-page update several times, each time in a different way. Before each check, write down what you expect to find, and then compare it with what the page shows was there. The comparison shows you how much a single read catches, and you finish with three checks to apply to your own work.
 
 About 70 minutes, with a place to stop after about 35. Your work is saved in this browser as you go.
 

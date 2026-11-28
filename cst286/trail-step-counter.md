@@ -8,7 +8,9 @@ CST286 · Learning trail
 
 (Page note: this .md is the words twin of trail-step-counter.html in the same folder. The page is built from the same data by build_step_counter.py, so the two match word for word. It is built on the framework of the bird glide page: the dark theme, the level map, predictions, practice, explain boxes with AI feedback, wondering questions, line-ordering puzzles, Save my work and the shared ending.)
 
-Your phone counts your steps from inside your pocket. It cannot see your feet, and nobody tells it when a foot lands. The only thing it can feel is how it is being pushed. On this page you follow that push all the way down: from your body, to the phone, to a tiny sensor inside the phone, to the number on your screen. At each level you predict first, then run the simulation to check, then explain what you saw in your own words. You can ask for feedback on an explanation, improve it, and ask again.
+**Your phone counts your steps from inside your pocket, and we want you to be able to explain how it does that.** It cannot see your feet, and nobody tells it when a foot lands, so the only thing it can use is how it is being pushed. This learning trail is practice in a way of learning that works for anything you are curious about: start with the whole thing working, and then go one level deeper at a time until you understand the physics and the math relationships behind it. Here you follow that push from your body, to the phone, to a tiny sensor inside the phone, to the number on your screen.
+
+At each level, predict what will happen, run the simulation to check, and then explain what you saw in your own words. We ask you to predict first because comparing what you expected with what happened shows you what you already understand and what you still need to learn. You can ask for feedback on an explanation, improve it, and ask again.
 
 When you are ready to submit, press Copy my work to submit. The button appears at the bottom of the screen once you are halfway through the learning trail.
 

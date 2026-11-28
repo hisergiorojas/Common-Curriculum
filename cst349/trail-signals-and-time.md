@@ -28,7 +28,7 @@ What changed on 18 Nov 2026 (Nancy's review):
 
 CST349 · Backward-chain simulation
 
-Picture your first day in a job or internship you want. Then work backward, one step at a time, until you reach what you will do this week.
+We want what you do this week to connect to the role you want after graduation. This learning trail is practice in planning backward from that role, which will help you decide where your time goes now. The best way to do that is to picture your first day in a job or internship you want, and then work backward one step at a time, asking what had to happen before each step, until you reach what you will do this week.
 
 **Where you end up:** you can explain how what you do this week leads toward the role you want, and you have checked that explanation against recent studies of how hiring works now.
 

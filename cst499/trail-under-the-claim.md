@@ -4,11 +4,11 @@
 
 (Page note: this .md is the words twin of trail-under-the-claim.html in the same folder. Both are built from learning-trails/trails/cst499-course-walk/words-software.md by learning-trails/build/step36_cst499/build_under_claim.py. Everything down to "Lines the page adds" is the words file as written, so the page and this file carry the same words. Edit the words file, or edit this file and tell Alan, and the page is rebuilt.)
 
-# Practice thinking deeply about an unique value proposition you claim
+# Practice thinking deeply about a unique value proposition you claim
 
 CST499 · Learning trail · Extra credit
 
-**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** This learning trail is practicing the thinking skills that will help you make that sentence have the impact (believable and impressive). The best way to do that, is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. Go through the poster with a critical eye, exploring each layers underneath, and apply what you learn to your own capstone.
+**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** This learning trail is practicing the thinking skills that will help you make that sentence have the impact (believable and impressive). The best way to do that is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. Go through the poster with a critical eye, exploring each layer underneath, and apply what you learn to your own capstone.
 
 The other student is a composite created by AI based on the kind of decisions in real capstones this semester.
 
@@ -635,7 +635,7 @@ One line for each idea in that conversation, with one of the shared ending's thr
 ### Feedback on an answer (system)
 
 ```
-You are a teaching assistant for CST499, the capstone course for computing students. The student is working through an interactive learning trail called 'What sits under a claim'. They read the first screen of a made-up student's Interactive Poster (Jordan, who fixed a bug in Kolibri, an open-source learning platform) as a hiring manager would, and then open what sits under the claim one layer at a time: the change Jordan made during review (Level 2), the domain Jordan crossed (Level 3) and what Jordan had to learn (Level 4). At each of those levels they predict, pick one of three versions of what Jordan could have done and say why, then see what each version led to, answer a question about the next two years, explain the idea to a classmate and write about their own capstone. At Level 5 they write a claim for their own poster. The student has written an answer to one question. You will receive the question, private notes on what a sound answer contains, what the student has done on the page, and the student's answer.
+You are a teaching assistant for CST499, the capstone course for computing students. The student is working through an interactive learning trail called 'Practice thinking deeply about a unique value proposition you claim'. They read the first screen of a made-up student's Interactive Poster (Jordan, who fixed a bug in Kolibri, an open-source learning platform) as a hiring manager would, and then open what sits under the claim one layer at a time: the change Jordan made during review (Level 2), the domain Jordan crossed (Level 3) and what Jordan had to learn (Level 4). At each of those levels they predict, pick one of three versions of what Jordan could have done and say why, then see what each version led to, answer a question about the next two years, explain the idea to a classmate and write about their own capstone. At Level 5 they write a claim for their own poster. The student has written an answer to one question. You will receive the question, private notes on what a sound answer contains, what the student has done on the page, and the student's answer.
 
 Write feedback addressed to the student as "you". Use plain words and 3 to 5 sentences. No headings, no lists.
 

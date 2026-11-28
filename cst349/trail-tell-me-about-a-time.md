@@ -8,7 +8,9 @@ CST349 · Learning trail
 
 (Page note: this .md is the words twin of trail-tell-me-about-a-time.html in the same folder. Both are built from the words file sprint2-words-draft1.md by /home/claude/s349s2/build_tell_trail.py, so the two match word for word. The page is built on the bird glide framework: the level map, the rule for what opens the next level, explain boxes with feedback, Save my work, the shared ending (here as an interview) and the side trail.)
 
-In Sprint 2 you worked on behavioral interview questions, the ones that begin "Tell me about a time". This learning trail starts on the other side of the table. You will hear two candidates answer the same question, decide which answer told you more, take one answer apart, and ask follow-up questions. Then the chairs turn: you write an answer of your own, and an interviewer asks you two questions about it.
+**In Sprint 2 you worked on behavioral interview questions, the ones that begin "Tell me about a time", and we want your answers to show an interviewer how you work.** This learning trail is practice in the thinking behind a strong answer: what an interviewer is listening for, and how to tell your story so that they hear it. The best way to learn that is to put yourself in the interviewer's chair first.
+
+Listen to two (imaginary) candidates answer the same question, decide which answer told you more and why, take one answer apart, and ask follow-up questions. Then apply what you learned to your own story: write an answer of your own, and practice it with an interviewer who asks you two questions about it.
 
 About 70 minutes, with a place to stop after about 35. Your work is saved in this browser as you go.
 

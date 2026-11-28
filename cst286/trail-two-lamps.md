@@ -8,7 +8,7 @@ CST286 · Learning trail
 
 (Page note: this .md is the words twin of trail-two-lamps.html in the same folder. Both are built from the same data by /home/claude/circuits/build_two_lamps.py, so the two match word for word. The page is built on the framework of the step counter page, which is built on the bird glide page: the dark theme, the level map, predictions, practice, explain boxes with AI feedback, wondering questions, line-ordering puzzles, Save my work and the shared ending. Words marked MINE in cl_words.py were not in the words file and are listed in /home/claude/circuits/NOTES.md.)
 
-You have a bike, a battery pack, a front lamp and a rear lamp, and a ride home in the dark. There are two ways to wire the lamps to the pack. One gives you bright lamps for two hours. The other gives you dim lamps for eight. On this learning trail you find out why, one level at a time, and you finish inside the program that calculates the ride.
+**Two lamps wired to one battery pack can be bright for two hours or dim for eight, and we want you to be able to explain why the wiring makes that difference.** This learning trail is practice in a way of learning that works for anything you are curious about: start with the whole thing working, and then go one level deeper at a time until you understand the physics and the math relationships behind it. The best way to start is with a decision you could face yourself. You have a bike, a battery pack, a front lamp and a rear lamp, and a ride home in the dark, and there are two ways to wire the lamps to the pack. Explore why they differ, one level at a time:
 
 - **Level 1, The ride:** wire the lamps both ways and see what changes.
 - **Level 2, One lamp:** what a circuit is, and how volts, amps and ohms belong together.
@@ -16,7 +16,7 @@ You have a bike, a battery pack, a front lamp and a rear lamp, and a ride home i
 - **Level 4, Side by side:** two lamps on two paths, and what each wiring costs the pack.
 - **Level 5, Inside the simulation:** the program that works out the ride, part by part.
 
-At each level you predict first, then use the simulation to check, then explain what you saw in your own words. You can ask for feedback on an explanation, improve it, and ask again.
+At each level, predict what will happen, use the simulation to check, and then explain what you saw in your own words. We ask you to predict first because comparing what you expected with what happened shows you what you already understand and what you still need to learn. You can ask for feedback on an explanation, improve it, and ask again.
 
 About 100 minutes in two sittings, with a place to stop after Level 4. Your work is saved in this browser as you go.
 

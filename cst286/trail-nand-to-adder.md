@@ -12,7 +12,7 @@ Revised 12 Nov 2026 after the three-way review for repetition and skipped steps 
 
 CST286 - Learning trail - Nand to Tetris
 
-Every computer you have used could be built from millions of copies of one tiny part. You start at the top, with a working machine that adds two numbers. Then you open it box by box, and at every level you rebuild what you just saw, until you reach that one part.
+Every computer you have used could be built from millions of copies of one tiny part, and we want you to be able to explain how. This learning trail is practice in understanding a complicated system by opening it one level at a time, which is a skill you can use on any system that is too large to understand all at once. The best way to do that is to start at the top, with a working machine that adds two numbers, and open it box by box. At every level, rebuild what you just saw, because building a part yourself shows you whether you understand it. Keep going until you reach that one part and the switches inside it.
 
 **Where you end up:** you can explain how a machine adds numbers, all the way down to one kind of gate.
 
@@ -721,7 +721,7 @@ The copy holds your progress on each level, the HDL you wrote, your transistor c
 
 - On the page around the levels: ← CST286 home
 - On the page around the levels: CST286 · Learning trail · Nand to Tetris
-- On the page around the levels: Every computer you have used could be built from millions of copies of one tiny part. You start at the top, with a working machine that adds two numbers. Then you open it box by box, and at every level you rebuild what you just saw, until you reach that one part and the switches inside it.
+- On the page around the levels: Every computer you have used could be built from millions of copies of one tiny part, and we want you to be able to explain how. This learning trail is practice in understanding a complicated system by opening it one level at a time, which is a skill you can use on any system that is too large to understand all at once. The best way to do that is to start at the top, with a working machine that adds two numbers, and open it box by box. At every level, rebuild what you just saw, because building a part yourself shows you whether you understand it. Keep going until you reach that one part and the switches inside it.
 - On the page around the levels: Where you end up: you can explain how a machine adds numbers, all the way down to one kind of gate and the transistors it is made of.
 - On the page around the levels: Start the trail
 - On the page around the levels: 10 levels · best on a laptop screen
