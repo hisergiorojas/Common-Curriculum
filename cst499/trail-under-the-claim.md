@@ -4,13 +4,13 @@
 
 (Page note: this .md is the words twin of trail-under-the-claim.html in the same folder. Both are built from learning-trails/trails/cst499-course-walk/words-software.md by learning-trails/build/step36_cst499/build_under_claim.py. Everything down to "Lines the page adds" is the words file as written, so the page and this file carry the same words. Edit the words file, or edit this file and tell Alan, and the page is rebuilt.)
 
-# What sits under a claim
+# Practice thinking deeply about an unique value proposition you claim
 
 CST499 · Learning trail · Extra credit
 
-**At the Capstone Festival, a visitor reads one sentence on your laptop and decides whether to believe it.** This learning trail is about what makes that sentence believable. You will sit where the visitor sits, with another student's finished poster in front of you. Then you will open what is underneath it, one layer at a time, and at each layer you will turn to your own capstone.
+**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** This learning trail is practicing the thinking skills that will help you make that sentence have the impact (believable and impressive). The best way to do that, is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. Go through the poster with a critical eye, exploring each layers underneath, and apply what you learn to your own capstone.
 
-The other student is made up. The decisions you will judge are the kind that came up in real capstones this semester.
+The other student is a composite created by AI based on the kind of decisions in real capstones this semester.
 
 - About two and a half hours, in five levels of about 30 minutes. You can stop after any of them. Your work is saved in this browser as you go.
 - A finished trail earns back up to half of the points you lost in CST499. A trail that is not finished earns none. The trail is finished when both conversations at the last level have feedback and all five ideas of the trail are confirmed. You can try as many times as you want.
