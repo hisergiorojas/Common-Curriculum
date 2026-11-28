@@ -12,10 +12,10 @@ CST499 · Learning trail · Extra credit
 
 The other student is a composite created by AI based on the kind of decisions in real capstones this semester.
 
-- About two and a half hours, in five levels of about 30 minutes. You can stop after any of them. Your work is saved in this browser as you go.
-- A finished trail earns back up to half of the points you lost in CST499. A trail that is not finished earns none. The trail is finished when both conversations at the last level have feedback and all five ideas of the trail are confirmed. You can try as many times as you want.
+- Expect to sepnd about 2-2.5 hours, spending 30 min per level. You can take a break after any of them. Your work will be saved in this browser as you go (<<Alan: is a warning about safari needed here?>>).
+- You will earn back up to half of the points you lost in CST499 when you complete the trail. There is no partial credit for this activity. The trail is finished when both conversations at the last level have AI feedback and all five ideas of the trail are confirmed <<Alan: what does confirmed mean here? not sure I understand, students will not understand either>>. You can try as many times as you want.
 
-(Page note: level map: Start · 1 The hiring seat · 2 The change they made · 3 The domain they crossed · 4 What they had to learn · 5 Your own claim · Check what you can explain. Locked levels greyed. ?review=1 opens every level. Copy my work appears after Level 3.)
+(Page note: level map: Start · 1 Hiring manager's view · 2 Changes · 3 Crossing domain · 4 Learn to learn · 5 Reflect on your own work · Check what you can explain. Locked levels greyed. ?review=1 opens every level. Copy my work appears after Level 3.) <<Alan: not sure my changes are good, do they communicate the right idea? Also, why do we tell them about review=1, may be it is a good idea, just want to understand>>
 
 ## Start
 
@@ -29,8 +29,8 @@ The other student is a composite created by AI based on the kind of decisions in
 
 Before you start, write two things.
 
-1. What job do you want after graduation, and why did you choose this student?
-2. What is the claim on your own Interactive Poster today? Copy it here as it stands. If you do not have a claim yet, write that. You will not be asked to make one up now.
+1. What type of job or domain in which you would like to work after graduation? 
+2. What is the claim on your own Interactive Poster today? Copy it here as it stands. If you do not have a claim yet, work on your poster before working on this trail.
 
 (Page note: two boxes. Something in each opens Level 1. Button "Start the trail". Line when a box is empty: "Write something in each box first. A few words are enough.")
 
