@@ -56,19 +56,18 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 1. How would you rate your reaction to Jordan as a candidate? Choose one: Very interested · Maybe · Not particularly interested.
 2. Which card would you open first to learn more, and what would you need to see inside it to be confident in your evaluation of Jordan as a candidate?
-3. The claim says Jordan can "see it through its maintainers' review". Suppose you were the person reviewing Jordan's first fix. What is one thing you would ask Jordan to check before you accepted it? You will see what the reviewer asked at the next level.
 
-(Page note: one choice and two boxes. All three are needed. Button "I have made my call".)
+(Page note: one choice and one box. Both are needed. Button "I have made my call".)
 
 (Page note: after the button, the page shows the paragraph below. It does not judge the answers.)
 
 **A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Jordan's claim: a change Jordan made, a domain Jordan crossed, and something Jordan had to learn.
 
-- **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) Because this is the order a visitor meets your work in. They see the claim first and ask what is under it. The course ran in the other direction: you read the market, named a gap, built the work and then explained it. Walking it backward shows what each of those steps was for.
+- **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) Starting from the end and working backward is a good way to see the purpose of each stage, and it is an excellent approach to practice. A well-known book, Start with Why by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
 
 **Your own work.** Look at the claim you copied at Start.
 
-4. If a visitor had only your first screen, which part of your claim could they check for themselves, and which part would they have to take your word for?
+3. If a visitor had only your first screen, which part of your claim could they check for themselves, and which part would they have to take your word for?
 
 (Page note: one box, with an "Explain your thinking" feedback button. An attempt opens Level 2. Exit button: "Next: adapting to feedback".)
 
@@ -344,7 +343,7 @@ In CST499 this is the Interactive Poster, the rehearsal, the Capstone Festival a
 
 At each level you wrote about your own capstone. The page has put those answers together below, under the claim you copied at Start.
 
-(Page note: the page shows, read-only and in this order: the claim from Start; the answer to Level 1 question 4; the "your own work" answers from Levels 2, 3 and 4, each under its heading "The change I made", "The domain I crossed", "What I had to learn". Where the student took a planning route, the heading reads "The change I would make", "A domain I could cross", "What I will learn".)
+(Page note: the page shows, read-only and in this order: the claim from Start; the answer to Level 1 question 3; the "your own work" answers from Levels 2, 3 and 4, each under its heading "The change I made", "The domain I crossed", "What I had to learn". Where the student took a planning route, the heading reads "The change I would make", "A domain I could cross", "What I will learn".)
 
 **1. Sit in the visitor's seat.** Read the three layers as someone new to your project would. For each one, choose what a visitor could do with it today.
 
@@ -560,7 +559,7 @@ The current level by number and title. On a "why", "look again" or "trend" reque
 
 ### Private notes for Level 1
 
-The student is reading a poster as a hiring manager would. Do not grade the belief choice. For question 4, a sound answer separates what a visitor can check on the first screen from what they must take on trust. If the student has no claim, accept one sentence about the work done so far and ask what a visitor could check in it. "Nothing a visitor can check yet" is an honest and acceptable answer from a student with no working piece; do not treat having read Jordan's case as evidence for the student's own capstone.
+The student is reading a poster as a hiring manager would. Do not grade the interest choice. For question 3, a sound answer separates what a visitor can check on the first screen from what they must take on trust. If the student has no claim, accept one sentence about the work done so far and ask what a visitor could check in it. "Nothing a visitor can check yet" is an honest and acceptable answer from a student with no working piece; do not treat having read Jordan's case as evidence for the student's own capstone.
 
 ### Private notes for Level 2
 
@@ -653,7 +652,7 @@ What every request to the helper carries: The current level by number and title.
 ### Private notes sent with the box s1q4
 
 ```
-The student is reading a poster as a hiring manager would. Do not grade the belief choice. For question 4, a sound answer separates what a visitor can check on the first screen from what they must take on trust. If the student has no claim, accept one sentence about the work done so far and ask what a visitor could check in it. "Nothing a visitor can check yet" is an honest and acceptable answer from a student with no working piece; do not treat having read Jordan's case as evidence for the student's own capstone.
+The student is reading a poster as a hiring manager would. Do not grade the interest choice. For question 3, a sound answer separates what a visitor can check on the first screen from what they must take on trust. If the student has no claim, accept one sentence about the work done so far and ask what a visitor could check in it. "Nothing a visitor can check yet" is an honest and acceptable answer from a student with no working piece; do not treat having read Jordan's case as evidence for the student's own capstone.
 
 Page note for this box: one box, with an "Explain your thinking" feedback button. An attempt opens Level 2. Exit button: "Next: adapting to feedback". Before you call anything missing, find the student's own words on it: if they are there, in any wording, it is not missing.
 ```

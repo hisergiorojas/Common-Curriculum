@@ -388,7 +388,7 @@ Never pick a version for the student, and never write their reasons, their claim
 What every request to the helper carries: The current level by number and title. On a "why", "look again" or "trend" request: the full text of the three version cards at this level and the letter and heading of the version the student clicked, so the helper never asks which version was picked. On Level 5 task 3: the student's own claim from task 2; "this claim" there always means the student's claim, never Jordan's. Criteria are written out in full for each request. Never send the student to another level to find criteria or versions. Clicking a version card IS the student's answer to "which version": never say the answer does not mention a version and never ask which one they chose; ask only for what is missing in the reason or the evidence. Every request also carries today's date, so that a date the student writes is judged against it; an explicit date within the next few weeks is a first step, not a distant deadline.
 </script>
 <script type="text/plain" id="ai-notes-s1q4">
-The student is reading a poster as a hiring manager would. Do not grade the belief choice. For question 4, a sound answer separates what a visitor can check on the first screen from what they must take on trust. If the student has no claim, accept one sentence about the work done so far and ask what a visitor could check in it. "Nothing a visitor can check yet" is an honest and acceptable answer from a student with no working piece; do not treat having read Jordan's case as evidence for the student's own capstone.
+The student is reading a poster as a hiring manager would. Do not grade the interest choice. For question 3, a sound answer separates what a visitor can check on the first screen from what they must take on trust. If the student has no claim, accept one sentence about the work done so far and ask what a visitor could check in it. "Nothing a visitor can check yet" is an honest and acceptable answer from a student with no working piece; do not treat having read Jordan's case as evidence for the student's own capstone.
 
 Page note for this box: one box, with an "Explain your thinking" feedback button. An attempt opens Level 2. Exit button: "Next: adapting to feedback". Before you call anything missing, find the student's own words on it: if they are there, in any wording, it is not missing.
 </script>
@@ -711,10 +711,6 @@ const COPY = {
    {
     "h": "Which card would you open first to learn more, and what would you need to see inside it to be confident in your evaluation of Jordan as a candidate?",
     "t": "Which card would you open first to learn more, and what would you need to see inside it to be confident in your evaluation of Jordan as a candidate?"
-   },
-   {
-    "h": "The claim says Jordan can \"see it through its maintainers' review\". Suppose you were the person reviewing Jordan's first fix. What is one thing you would ask Jordan to check before you accepted it? You will see what the reviewer asked at the next level.",
-    "t": "The claim says Jordan can \"see it through its maintainers' review\". Suppose you were the person reviewing Jordan's first fix. What is one thing you would ask Jordan to check before you accepted it? You will see what the reviewer asked at the next level."
    }
   ],
   "opts": [
@@ -730,8 +726,8 @@ const COPY = {
   "w": [
    {
     "q": "Are you wondering why the trail starts at the end of the semester?",
-    "a": "Because this is the order a visitor meets your work in. They see the claim first and ask what is under it. The course ran in the other direction: you read the market, named a gap, built the work and then explained it. Walking it backward shows what each of those steps was for.",
-    "at": "Because this is the order a visitor meets your work in. They see the claim first and ask what is under it. The course ran in the other direction: you read the market, named a gap, built the work and then explained it. Walking it backward shows what each of those steps was for."
+    "a": "Starting from the end and working backward is a good way to see the purpose of each stage, and it is an excellent approach to practice. A well-known book, Start with Why by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.",
+    "at": "Starting from the end and working backward is a good way to see the purpose of each stage, and it is an excellent approach to practice. A well-known book, Start with Why by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course."
    }
   ],
   "own": {
@@ -1786,18 +1782,17 @@ const COPY = {
     const W = C.s1, s = S.s1;
     main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><p>' + W.p.h + '</p>' + posterHTML() +
       '<p>' + W.call.h + '</p><div class="q"><p class="ask">1. ' + W.q[0].h + '</p>' + choiceHTML('belief', W.opts.map(esc), s.belief) + '</div>' +
-      plainBox('s1q2', '2. ' + W.q[1].h, s.q[0]) + plainBox('s1q3', '3. ' + W.q[2].h, s.q[1]) +
+      plainBox('s1q2', '2. ' + W.q[1].h, s.q[0]) +
       '<div class="row"><button type="button" class="btn" id="s1made">' + esc(W.btn) + '</button></div>' +
       '<div id="s1rev"></div>' + foot(l) + goodStop(W.stop.h);
     const b = $('#s1made');
-    const ok = () => s.belief !== null && has(s.q[0]) && has(s.q[1]);
+    const ok = () => s.belief !== null && has(s.q[0]);   // 28 Nov: the third question (what would you ask Jordan to check) was cut; s.q[1] is kept only so old saved work loads
     function paint(){
       b.disabled = !REVIEW && (s.made || !ok());
-      if (reveal('s1rev', s.made, () => '<div class="step"><p>' + W.reveal.h + '</p>' + W.w.map(wHTML).join('') + '<p>' + W.own.h + '</p>' + boxHTML('s1q4', '4. ' + W.q4.h) + '</div>')) bindBox('s1q4', W.q4.t);
+      if (reveal('s1rev', s.made, () => '<div class="step"><p>' + W.reveal.h + '</p>' + W.w.map(wHTML).join('') + '<p>' + W.own.h + '</p>' + boxHTML('s1q4', '3. ' + W.q4.h) + '</div>')) bindBox('s1q4', W.q4.t);
     }
     bindChoice('belief', i => { s.belief = i; save(); paint(); });
     bindPlain('s1q2', () => s.q[0], v => { s.q[0] = v; }, paint);
-    bindPlain('s1q3', () => s.q[1], v => { s.q[1] = v; }, paint);
     b.onclick = () => { if (!ok() && !REVIEW) return; s.made = true; save(); paint(); refresh(); };
     paint(); bindFoot(l);
   };
@@ -2278,8 +2273,8 @@ const COPY = {
     L.push(C.start.heading, 'The student I chose: ' + C.start.cards[0].t);
     C.start.q.forEach((q, i) => P((i + 1) + '. ' + q.t, S.start[i])); L.push('');
     L.push(C.s1.heading, '1. ' + C.s1.q[0].t, '  ' + (S.s1.belief !== null ? C.s1.opts[S.s1.belief] : 'not answered yet'));
-    P('2. ' + C.s1.q[1].t, S.s1.q[0]); P('3. ' + C.s1.q[2].t, S.s1.q[1]); L.push('');
-    exReport(L, 's1q4', '4. ' + C.s1.q4.t);
+    P('2. ' + C.s1.q[1].t, S.s1.q[0]); L.push('');
+    exReport(L, 's1q4', '3. ' + C.s1.q4.t);
     ['s2', 's3', 's4'].forEach(k => {
       const W = C[k], s = S[k];
       L.push(W.heading); P(W.pred.t, s.pred);
