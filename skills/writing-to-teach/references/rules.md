@@ -173,6 +173,13 @@ His second round of edits on the same page (28 Nov 2026) added three more:
    break" for "stop"; "checked off" for "confirmed" (his note: "students will not understand
    either"); "work on your poster before working on this trail" for "You will not be asked to
    make one up now".
+7. **A reflection question is asked so that more than one answer is a good one.** His words:
+   "these reflections don't have a single good answer, we should frame the questions with that
+   flexibility open rather than making it sound like there is a fixed answer." He cut a question
+   that asked the student to guess what a reviewer had asked, and changed "which part could they
+   check for themselves, and which part would they have to take your word for?" to "which part
+   would seem convincingly demonstrated to them, and which part would they likely have more
+   questions about?".
 
 **Meet the feeling, and bound what's not needed — where a concept is being taught.**
 Name the likely intimidation or misconception, then shrink it: "this may sound daunting —

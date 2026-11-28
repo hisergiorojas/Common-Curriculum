@@ -63,11 +63,11 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 **A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Jordan's claim: a change Jordan made, a domain Jordan crossed, and something Jordan had to learn.
 
-- **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) Starting from the end and working backward is a good way to see the purpose of each stage, and it is an excellent approach to practice. A well-known book, Start with Why by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
+- **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) Starting from the end and working backward is a good way to see the purpose of each stage, and it is an excellent approach to practice. A well-known book, [Start with Why](https://www.penguinrandomhouse.com/books/304046/start-with-why-by-simon-sinek) by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
 
 **Your own work.** Look at the claim you copied at Start.
 
-3. If a visitor had only your first screen, which part of your claim could they check for themselves, and which part would they have to take your word for?
+3. If a visitor had only your first screen, which part of your claim would seem convincingly demonstrated to them, and which part would they likely have more questions about?
 
 (Page note: one box, with an "Explain your thinking" feedback button. An attempt opens Level 2. Exit button: "Next: adapting to feedback".)
 
@@ -507,7 +507,7 @@ An idea is checked off when you explain it well, in a conversation or in an answ
 - Trend choices at Levels 2, 3 and 4: More · Less · About the same
 - A level teach-back saved while the helper did not answer: "Saved without feedback."
 - Level 5, task 4: the date box, labelled for screen readers "The day you will do it"
-- Level 5 recap: the claim and the Level 1 answer sit under the first sentence of the question that asked for them ("What is the claim on your own Interactive Poster today?" and "If a visitor had only your first screen, which part of your claim could they check for themselves, and which part would they have to take your word for??")
+- Level 5 recap: the claim and the Level 1 answer sit under the first sentence of the question that asked for them ("What is the claim on your own Interactive Poster today?" and "If a visitor had only your first screen, which part of your claim would seem convincingly demonstrated to them, and which part would they likely have more questions about??")
 - Explain boxes: label "Explain your thinking"; buttons "Get AI feedback" / "Get feedback again"; with the box empty: "Write your explanation first."
 - Copy my work to submit (from halfway, as on the bird glide): pressed before the trail is finished, "You are not done yet. Click again to copy anyway."
 - The shared ending, as on the other trails, with these changes: "Teach-back n of 2"; "The questions open when the two conversations above are finished."; its lead and its line under the list are the words file's.
