@@ -75,7 +75,7 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 ## Level 2: Adapting to feedback
 
-**Jordan's first fix was not the one that got merged. What changed during the review is the first thing a visitor can check under Jordan's claim.**
+**What Jordan learned during the review, and the change in approach that followed, is one of the first things a visitor would notice when they open the cards.**
 
 In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them put your work in front of someone else and asked what you would change.
 
