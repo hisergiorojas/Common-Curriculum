@@ -8,7 +8,7 @@
 
 CST499 · Learning trail · Extra credit
 
-**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** This learning trail is practicing the thinking skills that will help you make that sentence have the impact (believable and impressive) you would like. The best way to do that is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. Go through the poster with a critical eye, exploring each layer underneath, and apply what you learn to your own capstone.
+**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** This learning trail is practicing the thinking skills that will help you make that sentence have the impact (demonstrable and impressive) you would like. The best way to do that is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. Go through the poster with a critical eye, exploring each layer underneath, and apply what you learn to your own capstone.
 
 The other student is a composite created by AI based on the kind of decisions in real capstones this semester.
 
@@ -54,15 +54,15 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 **Make your first call.** You have read one screen and nothing else.
 
-1. How would you rate your reaction to Jordan as a candidate? Choose one: Very interested · May be · Not particularly interested.
-2. Which card would you open first to learn more, and why do you expect that to help you with your evaluation of Jordan as a candidate?
+1. How would you rate your reaction to Jordan as a candidate? Choose one: Very interested · Maybe · Not particularly interested.
+2. Which card would you open first to learn more, and what would you need to see inside it to be confident in your evaluation of Jordan as a candidate?
 3. The claim says Jordan can "see it through its maintainers' review". Suppose you were the person reviewing Jordan's first fix. What is one thing you would ask Jordan to check before you accepted it? You will see what the reviewer asked at the next level.
 
 (Page note: one choice and two boxes. All three are needed. Button "I have made my call".)
 
 (Page note: after the button, the page shows the paragraph below. It does not judge the answers.)
 
-**A visitor believes your claim when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. What they can check for themselves is what moves them from "partly" to "I believe it". The next three levels open what sits under Jordan's claim: a change Jordan made, a domain Jordan crossed, and something Jordan had to learn.
+**A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Jordan's claim: a change Jordan made, a domain Jordan crossed, and something Jordan had to learn.
 
 - **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) Because this is the order a visitor meets your work in. They see the claim first and ask what is under it. The course ran in the other direction: you read the market, named a gap, built the work and then explained it. Walking it backward shows what each of those steps was for.
 
@@ -381,7 +381,7 @@ At each level you wrote about your own capstone. The page has put those answers 
 
 (Page note: the checklist. Each idea shows "checked off" or "not checked off yet". The full list below sits at the top of this level. The small copy beside each teach-back and question shows the bold titles only, so the descriptions do not hand over the answers.)
 
-1. **A visitor believes a claim when they can check the evidence themselves.** The first screen makes the claim. The cards under it are why anyone believes it.
+1. **A visitor is confident in a claim when they can check the evidence themselves.** The first screen makes the claim. The cards under it are how a visitor checks it.
 2. **Feedback changed the work.** You can say what changed and what you checked before you changed it.
 3. **Something from another field changed a decision.** There is evidence of it that someone else can look at.
 4. **You chose what to learn against a gap the market shows.** You checked that you learned it, and you know where it levels.
@@ -393,11 +393,11 @@ An idea is checked off when you explain it well, in a conversation or in an answ
 
 ### The two teach-backs
 
-**Conversation 1. A classmate shows you the first screen of their poster.** Their claim reads: "I am a hard worker and a fast learner who is passionate about technology." They ask you, "This is true about me. Why would a visitor not believe it?" Explain it to them. They will ask you questions.
+**Conversation 1. A classmate shows you the first screen of their poster.** Their claim reads: "I am a hard worker and a fast learner who is passionate about technology." They ask you, "This is true about me. Why is that not enough for a visitor?" Explain it to them. They will ask you questions.
 
 (Page note: ideas 1 and 5. Two replies before feedback. The feedback gives one line for each idea.)
 
-**Conversation 2. A student who takes CST499 next semester asks you, "What should I do in the first month so that my poster is believable in December?"** Walk them through the semester in the order it happens: how job postings tell them what to learn, how the people who will use their work shape what they build, and what to do when someone reviews it. They will ask you questions.
+**Conversation 2. A student who takes CST499 next semester asks you, "What should I do in the first month so that I can demonstrate my claim in December?"** Walk them through the semester in the order it happens: how job postings tell them what to learn, how the people who will use their work shape what they build, and what to do when someone reviews it. They will ask you questions.
 
 (Page note: ideas 4, 3 and 2, in that order: the trail went backward, and here the student explains it forward. Up to three replies before feedback; after the student's last allowed reply the classmate does not ask anything more and the page goes straight to "Ask for feedback". For an idea that was already confirmed before this conversation, the feedback line reads "Already checked off at Level N." and nothing else. The feedback gives one line for each idea; an idea confirmed at a level stays confirmed whatever happens here. Whether or not the three are already confirmed, the classmate asks one connecting question: "How would what you learn from the people who will use your project change what you ask someone to review?")
 
@@ -918,7 +918,7 @@ You are playing a college classmate in CST499. You have not done the learning tr
 - At each level the student based their reasons on what employers ask for and where that is heading.
 
 This is one of two short conversations. In this one your job is to get the student to explain two ideas by asking questions:
-1. A visitor believes a claim when they can check the evidence themselves. The first screen makes the claim. The cards under it are why anyone believes it.
+1. A visitor is confident in a claim when they can check the evidence themselves. The first screen makes the claim. The cards under it are how a visitor checks it.
 5. The reason comes from outside you. It rests on what employers ask for today and on where that is heading.
 Ask about the second idea only if the student leaves it out of their answer.
 
@@ -946,7 +946,7 @@ What every request to the helper carries: The current level by number and title.
 You are a teaching assistant for CST499. You will read a transcript in which a student explained two ideas to a classmate. Write feedback addressed to the student as "you".
 
 The two ideas, and what a sound explanation of each contains:
-1. A visitor believes a claim when they can check the evidence themselves. A sound explanation says, in the student's own words: A visitor believes a claim when they can check the evidence themselves. The first screen makes the claim. The cards under it are why anyone believes it.
+1. A visitor is confident in a claim when they can check the evidence themselves. A sound explanation says, in the student's own words: A visitor is confident in a claim when they can check the evidence themselves. The first screen makes the claim. The cards under it are how a visitor checks it.
 5. The reason comes from outside you. A sound explanation says, in the student's own words: The reason comes from outside you. It rests on what employers ask for today and on where that is heading.
 
 Format, exactly:
