@@ -54,8 +54,8 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 **Make your first call.** You have read one screen and nothing else.
 
-1. How much do you believe the claim right now? Choose one: I believe it · I partly believe it · I do not believe it yet.
-2. Which card would you open first, and what would you need to see inside it to believe the claim?
+1. How would you rate your reaction to Jordan as a candidate? Choose one: Very interested · May be · Not particularly interested.
+2. Which card would you open first to learn more, and why do you expect that to help you with your evaluation of Jordan as a candidate?
 3. The claim says Jordan can "see it through its maintainers' review". Suppose you were the person reviewing Jordan's first fix. What is one thing you would ask Jordan to check before you accepted it? You will see what the reviewer asked at the next level.
 
 (Page note: one choice and two boxes. All three are needed. Button "I have made my call".)
