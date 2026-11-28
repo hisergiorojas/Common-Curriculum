@@ -12,10 +12,10 @@ CST499 · Learning trail · Extra credit
 
 The other student is a composite created by AI based on the kind of decisions in real capstones this semester.
 
-- Expect to sepnd about 2-2.5 hours, spending 30 min per level. You can take a break after any of them. Your work will be saved in this browser as you go (<<Alan: is a warning about safari needed here?>>).
-- You will earn back up to half of the points you lost in CST499 when you complete the trail. There is no partial credit for this activity. The trail is finished when both conversations at the last level have AI feedback and all five ideas of the trail are confirmed <<Alan: what does confirmed mean here? not sure I understand, students will not understand either>>. You can try as many times as you want.
+- Expect to spend about 2 to 2.5 hours, about 30 minutes per level. You can take a break after any of them. Your work will be saved in this browser as you go.
+- You will earn back up to half of the points you lost in CST499 when you complete the trail. There is no partial credit for this activity. The trail is finished when you have AI feedback on both conversations at the last level and you have explained each of the trail's five ideas well enough for it to be checked off. You can try as many times as you want.
 
-(Page note: level map: Start · 1 Hiring manager's view · 2 Changes · 3 Crossing domain · 4 Learn to learn · 5 Reflect on your own work · Check what you can explain. Locked levels greyed. ?review=1 opens every level. Copy my work appears after Level 3.) <<Alan: not sure my changes are good, do they communicate the right idea? Also, why do we tell them about review=1, may be it is a good idea, just want to understand>>
+(Page note: level map: Start · 1 Hiring manager's view · 2 Adapting to feedback · 3 Crossing domains · 4 Directing your own learning · 5 Reflect on your own work · Check what you can explain. Locked levels greyed. ?review=1 opens every level. Copy my work appears after Level 3.)
 
 ## Start
 
@@ -29,12 +29,12 @@ The other student is a composite created by AI based on the kind of decisions in
 
 Before you start, write two things.
 
-1. What type of job or domain in which you would like to work after graduation? 
+1. What type of job or domain would you like to work in after graduation?
 2. What is the claim on your own Interactive Poster today? Copy it here as it stands. If you do not have a claim yet, work on your poster before working on this trail.
 
 (Page note: two boxes. Something in each opens Level 1. Button "Start the trail". Line when a box is empty: "Write something in each box first. A few words are enough.")
 
-## Level 1: The hiring seat
+## Level 1: Hiring manager's view
 
 **You are a software engineer, and your team is hiring one junior engineer. You have five minutes with this student's poster before you talk to them.**
 
@@ -68,13 +68,13 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 **Your own work.** Look at the claim you copied at Start.
 
-4. If a visitor had only your first screen, which part of your claim could they check for themselves, and which part would they have to take your word for? If you have no claim yet, write one sentence that says what you have done so far, and then say what in it a visitor could check.
+4. If a visitor had only your first screen, which part of your claim could they check for themselves, and which part would they have to take your word for?
 
-(Page note: one box, with an "Explain your thinking" feedback button. An attempt opens Level 2. Exit button: "Next: the change they made".)
+(Page note: one box, with an "Explain your thinking" feedback button. An attempt opens Level 2. Exit button: "Next: adapting to feedback".)
 
-*A good place to stop. Your work is saved.*
+*A good place to take a break. Your work is saved.*
 
-## Level 2: The change they made
+## Level 2: Adapting to feedback
 
 **Jordan's first fix was not the one that got merged. What changed during the review is the first thing a visitor can check under Jordan's claim.**
 
@@ -159,11 +159,11 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 (Page note: a choice between the two routes ABOVE the boxes, as at Levels 3 and 4, then two boxes labelled with the chosen route's questions, both needed. One feedback button for the whole block. The helper is sent ONLY the chosen route's questions and criteria. Criteria, first route: a specific piece of feedback is named; the change follows from it; something was checked before the change. Criteria, second route: a specific piece of feedback is named, or a specific thing to show and to ask; the next step follows from it; a first check is named. A planned check is accepted. The feedback never tells the student that no change or no feedback was a failure. At Level 5 the first route's recap heading is "The change I made" and the second's is "The change I would make".)
 
-(Page note: exit button "Next: the domain they crossed".)
+(Page note: exit button "Next: crossing domains".)
 
-*A good place to stop. Your work is saved.*
+*A good place to take a break. Your work is saved.*
 
-## Level 3: The domain they crossed
+## Level 3: Crossing domains
 
 **Jordan's fix is a few lines of code. Deciding what the screen should say took longer than writing them.**
 
@@ -246,11 +246,11 @@ If your work stays in one domain:
 
 (Page note: a choice between the two routes, then three boxes, all needed. One feedback button for the whole block. Feedback criteria, second-domain route: a field outside the main skill is identified; a specific change is given; the evidence is something another person can look at. One-domain route: a person and a field are identified; the first step is something the student can do in a week. The feedback does not push a student from one route to the other.)
 
-(Page note: exit button "Next: what they had to learn". Copy my work appears from here on.)
+(Page note: exit button "Next: directing your own learning". Copy my work appears from here on.)
 
-*A good place to stop. Your work is saved.*
+*A good place to take a break. Your work is saved.*
 
-## Level 4: What they had to learn
+## Level 4: Directing your own learning
 
 **Which part of Jordan's August explains the project you saw in December?**
 
@@ -332,11 +332,11 @@ If you did not set a learning goal, or cannot recall it, choose one now:
 
 (Page note: a choice between the two routes ABOVE the boxes, as at Level 3, then three boxes labelled with the chosen route's questions, all needed. One feedback button for the whole block. The helper is sent ONLY the chosen route's questions and criteria. Criteria, goal route: a source outside the student is given; the check is something another person could observe; a limit is given. Criteria, no-goal route: a source outside the student is given; the check is something another person could observe; a dated first step is given. The feedback never treats "I did not set a goal" as a failure.)
 
-(Page note: exit button "Next: your own claim".)
+(Page note: exit button "Next: reflect on your own work".)
 
-*A good place to stop. Your work is saved.*
+*A good place to take a break. Your work is saved.*
 
-## Level 5: Your own claim
+## Level 5: Reflect on your own work
 
 **Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen.**
 
@@ -369,17 +369,17 @@ At each level you wrote about your own capstone. The page has put those answers 
 
 (Page note: one box and a date. An attempt is needed. This step is this trail's side trail: the student plans it and carries it out after the trail. Exit button "Next: check what you can explain".)
 
-*A good place to stop. Your work is saved.*
+*A good place to take a break. Your work is saved.*
 
 ## Check what you can explain
 
-**Help one classmate explain a claim, and another decide how to spend their first month.** These are two short conversations. After them, each idea that is still open gets one question.
+**Help one classmate explain a claim, and another decide how to spend their first month.** These are two short conversations. After them, you answer one question for each idea that is not checked off yet.
 
 (Page note: difference 1 from the shared ending: two teach-backs here, not three, because Levels 2, 3 and 4 each held one. An idea marked "explained" in a level's teach-back is already confirmed when the student arrives here. Once an idea is confirmed anywhere, it stays confirmed; a later conversation cannot take the mark away.)
 
 ### The five ideas of this trail
 
-(Page note: the checklist. Each idea shows "confirmed" or "not confirmed yet". The full list below sits at the top of this level. The small copy beside each teach-back and question shows the bold titles only, so the descriptions do not hand over the answers.)
+(Page note: the checklist. Each idea shows "checked off" or "not checked off yet". The full list below sits at the top of this level. The small copy beside each teach-back and question shows the bold titles only, so the descriptions do not hand over the answers.)
 
 1. **A visitor believes a claim when they can check the evidence themselves.** The first screen makes the claim. The cards under it are why anyone believes it.
 2. **Feedback changed the work.** You can say what changed and what you checked before you changed it.
@@ -387,7 +387,7 @@ At each level you wrote about your own capstone. The page has put those answers 
 4. **You chose what to learn against a gap the market shows.** You checked that you learned it, and you know where it levels.
 5. **The reason comes from outside you.** It rests on what employers ask for today and on where that is heading.
 
-An idea is confirmed when you explain it soundly, in a conversation or in an answer. You can try as many times as you want. The trail is finished when both conversations have feedback and all five ideas are confirmed.
+An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want. The trail is finished when both conversations have feedback and all five ideas are checked off.
 
 (Page note: difference 2 from the shared ending: finished here means all five confirmed, because this trail is all or nothing. Marked for Sathya's check. The helper-down rule from `2026-11-26-ending-words/agreed.md` item 1 holds: if the AI helper fails or times out, "Save my explanation anyway" and a submitted answer let the student finish and copy without the red "You are not done yet" block. The idea is then marked "not checked: the helper did not answer", for the student and for the instructor, and is not shown as confirmed.)
 
@@ -399,9 +399,9 @@ An idea is confirmed when you explain it soundly, in a conversation or in an ans
 
 **Conversation 2. A student who takes CST499 next semester asks you, "What should I do in the first month so that my poster is believable in December?"** Walk them through the semester in the order it happens: how job postings tell them what to learn, how the people who will use their work shape what they build, and what to do when someone reviews it. They will ask you questions.
 
-(Page note: ideas 4, 3 and 2, in that order: the trail went backward, and here the student explains it forward. Up to three replies before feedback; after the student's last allowed reply the classmate does not ask anything more and the page goes straight to "Ask for feedback". For an idea that was already confirmed before this conversation, the feedback line reads "Already confirmed at Level N." and nothing else. The feedback gives one line for each idea; an idea confirmed at a level stays confirmed whatever happens here. Whether or not the three are already confirmed, the classmate asks one connecting question: "How would what you learn from the people who will use your project change what you ask someone to review?")
+(Page note: ideas 4, 3 and 2, in that order: the trail went backward, and here the student explains it forward. Up to three replies before feedback; after the student's last allowed reply the classmate does not ask anything more and the page goes straight to "Ask for feedback". For an idea that was already confirmed before this conversation, the feedback line reads "Already checked off at Level N." and nothing else. The feedback gives one line for each idea; an idea confirmed at a level stays confirmed whatever happens here. Whether or not the three are already confirmed, the classmate asks one connecting question: "How would what you learn from the people who will use your project change what you ask someone to review?")
 
-### One question for each idea that is still open
+### One question for each idea that is not checked off yet
 
 (Page note: as in the shared ending. Every idea that is not confirmed after the teach-backs gets the easier question. The helper replies with what is already in the answer, what is not there yet and one question, and never rewrites the answer. A sound answer confirms the idea. Once confirmed, the harder question is offered behind "Do you want a harder one?" and nothing depends on it. After two answers that are not yet sound, the page adds a line pointing to the level where the idea was taught, with a button that goes there.)
 
@@ -508,7 +508,7 @@ An idea is confirmed when you explain it soundly, in a conversation or in an ans
 - Trend choices at Levels 2, 3 and 4: More · Less · About the same
 - A level teach-back saved while the helper did not answer: "Saved without feedback."
 - Level 5, task 4: the date box, labelled for screen readers "The day you will do it"
-- Level 5 recap: the claim and the Level 1 answer sit under the first sentence of the question that asked for them ("What is the claim on your own Interactive Poster today?" and "If a visitor had only your first screen, which part of your claim could they check for themselves, and which part would they have to take your word for?")
+- Level 5 recap: the claim and the Level 1 answer sit under the first sentence of the question that asked for them ("What is the claim on your own Interactive Poster today?" and "If a visitor had only your first screen, which part of your claim could they check for themselves, and which part would they have to take your word for??")
 - Explain boxes: label "Explain your thinking"; buttons "Get AI feedback" / "Get feedback again"; with the box empty: "Write your explanation first."
 - Copy my work to submit (from halfway, as on the bird glide): pressed before the trail is finished, "You are not done yet. Click again to copy anyway."
 - The shared ending, as on the other trails, with these changes: "Teach-back n of 2"; "The questions open when the two conversations above are finished."; its lead and its line under the list are the words file's.
@@ -533,19 +533,19 @@ An idea is confirmed when you explain it soundly, in a conversation or in an ans
 - Ending, fbPartly: The reasoning for this idea is not complete in your explanation yet. It was taught at {level}, and a question on it follows below.
 - Ending, fbNot: Your explanation did not get to this idea. It was taught at {level}, and a question on it follows below.
 - Ending, qLocked: The questions open when the two conversations above are finished.
-- Ending, qNone: All {n} ideas are confirmed. There is nothing left to answer here. If you want to go further, each idea has a harder question.
+- Ending, qNone: All {n} ideas are checked off. There is nothing left to answer here. If you want to go further, each idea has a harder question.
 - Ending, ideaLbl: Idea {n}
 - Ending, check: Check my answer
 - Ending, checking: Reading your answer...
-- Ending, sound: This idea is confirmed.
+- Ending, sound: This idea is checked off.
 - Ending, hardSound: Your answer to the harder question is sound.
 - Ending, back: This idea was taught at {level}. You can go back to it and return here; your answers are kept.
 - Ending, backBtn: Go to {level}
 - Ending, hard: Do you want a harder one?
 - Ending, down: The helper is not answering right now. Your answer is saved here, and you can check it again in a moment.
 - Ending, privacy: What you type here is sent to the course AI helper so that it can reply. The course does not store it, and it is kept only in this browser.
-- Ending, yes: confirmed
-- Ending, no: not confirmed yet
+- Ending, yes: checked off
+- Ending, no: not checked off yet
 
 ---
 
@@ -655,7 +655,7 @@ What every request to the helper carries: The current level by number and title.
 ```
 The student is reading a poster as a hiring manager would. Do not grade the belief choice. For question 4, a sound answer separates what a visitor can check on the first screen from what they must take on trust. If the student has no claim, accept one sentence about the work done so far and ask what a visitor could check in it. "Nothing a visitor can check yet" is an honest and acceptable answer from a student with no working piece; do not treat having read Jordan's case as evidence for the student's own capstone.
 
-Page note for this box: one box, with an "Explain your thinking" feedback button. An attempt opens Level 2. Exit button: "Next: the change they made". Before you call anything missing, find the student's own words on it: if they are there, in any wording, it is not missing.
+Page note for this box: one box, with an "Explain your thinking" feedback button. An attempt opens Level 2. Exit button: "Next: adapting to feedback". Before you call anything missing, find the student's own words on it: if they are there, in any wording, it is not missing.
 ```
 
 ### Private notes sent with the box s2why
