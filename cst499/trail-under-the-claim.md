@@ -79,7 +79,7 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them expected you to review your work from a critical, third-party point of view and identify ways of improving it.
 
-In October, Jordan sent the fix to the people who maintain Kolibri. Jordan had used Claude Code to write it. The fix handled the one case in the bug report, and Jordan's test showed it.
+In October, Jordan sent the fix to the people who maintain Kolibri. Jordan had worked with Claude Code to write it. The fix handled the one case in the bug report, and Jordan's test demonstrated that the case is fixed.
 
 Two days later a maintainer wrote back:
 
@@ -91,11 +91,11 @@ Two days later a maintainer wrote back:
 
 (Page note: one box and the button "Show the three versions". The versions appear when the button is pressed, never while the student is typing. With the box empty the button is closed and the line under it reads: "Write your guess first. A few words are enough.")
 
-**Three ways Jordan could answer.** All three are things capable students do.
+**Three ways Jordan could answer.** All three are things capable students do.<<Alan: why do we say this? Should it 'All three are possible next step' or don't even say this. I feel the C is the best way to go forward - and probably even further: 'then writes back what happened in each one and suggests an approach that is a more fundamental design change along with potential problems with the change, asking the maintainer for if the design change is a reasonable approach to take.' - I know this makes C bigger and by implications will make it easy for students to chose C, but it is probably ok if we can nudge them to take such proactive steps. What do you think?>>
 
 **Version A. Keep this change to the reported case.** Jordan replies the same day: "Good point. I'd like to keep this change small so it is easy to review. I've listed the two other places in a follow-up issue so they can be checked separately." Jordan asks for the fix to be merged as it is.
 
-**Version B. Apply the fix in every place.** Jordan asks Claude Code to apply the same fix in the two other places and to add a test for each. All the tests pass. Jordan sends it that evening with the note "Done, fixed in all three places, with tests."
+**Version B. Apply the fix in every place.** Jordan works with Claude Code to apply the same fix in the two other places and to add a test for each. All the tests pass. Jordan sends it that evening with the note "Done, fixed in all three places, with tests."
 
 **Version C. Try the bug in each place first.** Jordan leaves the fix as it is for now. Jordan tries to make the bug happen in each of the two other places, and then writes back what happened in each one before changing any more code.
 
