@@ -61,7 +61,7 @@ Quinn has four weeks and plans to give the project 5 hours a week: 20 hours.
 - Work on a step adds up from week to week. A step is finished only when all of its hours are in.
 - Only a finished step can be shown to someone.
 - Some steps need another step finished first.
-- Cutting a step into smaller ones does not make the work smaller. The pieces add up to the same hours.
+- Cutting a step into smaller ones does not make the work smaller, because the pieces add up to the same hours.
 - When a week loses hours, they are gone. The plan does not get them back.
 
 **The hours that arrive** (Levels 1 to 3)
@@ -112,7 +112,7 @@ Quinn put in 13 hours, and every one of them went into the first step. That step
 
 **Are you wondering whether losing 7 of 20 hours is realistic?**
 
-Count your own last four weeks. Most plans are made for the week that goes well. This page takes away between one and three hours each week, for reasons you have probably met: an exam, a meeting, a shift, a cold.
+Count your own last four weeks. Psychologists call it the planning fallacy: people tend to plan for the week that goes well, even when they remember weeks that did not. This page takes away between one and three hours each week, for reasons you have probably met: an exam, a meeting, a shift, a cold.
 
 **Are you wondering why the page does not let Quinn catch up on the weekend?**
 
@@ -151,7 +151,7 @@ Here are three ways Quinn could word the goal.
 
 Wording C does two things that the others do not. It names a result that someone other than Quinn can see: a person, doing a thing, with the tracker. And it has a date. With those two, the end of week 4 gives an answer, and the answer does not depend on how Quinn feels about the month.
 
-Wording C is also harder to be pleased with. Under A, Quinn's first plan was a success. Under C it failed. The plan and the four weeks are the same; the wording is what makes the failure visible while there is still a next sprint to fix it in.
+Wording C is also harder to be pleased with: under A, Quinn's first plan was a success, and under C it failed. The plan and the four weeks are the same in both, so it is the wording that shows Quinn the failure while there is still a next sprint to fix it in.
 
 **Choose the goal for the rest of this trail.** Use wording C, or write your own for Quinn.
 
@@ -264,7 +264,7 @@ Because every other step needs it, and it needs nothing. Look for that step in y
 
 **Are you wondering whether showing unfinished work early is risky?**
 
-Step f does not show unfinished work. It shows a finished small thing: a tracker that takes an expense and gives a total. It does less than Quinn hopes the tracker will do in the end, and it is complete at what it does.
+Step f shows a finished small thing: a tracker that takes an expense and gives a total. It does less than Quinn hopes the tracker will do in the end, and it is complete at what it does.
 
 **A good place to take a break.** Levels 1 to 3 are the first sitting of this learning trail. Adapting when a week changes, the stop named Check what you can explain and your side trail are the second. You can take a break here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
 

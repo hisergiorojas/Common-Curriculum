@@ -55,7 +55,7 @@ You now know when the machine goes wrong. Before you look inside, write what you
 
 **Open the box:** The reason is inside the machine. Double-click the Adder box on the drawing to go inside it, or use the button.
 
-**What you just showed (appears when the level is complete):** You found the limit of the machine from the outside. It never shows more than 15, and when the true sum is larger, it shows a number that is exactly 16 too small. The next level shows why.
+**What you just showed (appears when the level is complete):** You found the limit of the machine from the outside. It never shows more than 15, and when the true sum is larger, it shows a number that is exactly 16 too small. When you open the box at the next level, you will see why.
 
 ---
 
@@ -229,7 +229,7 @@ Build the FullAdder from the parts below. Two HalfAdders do the two adding steps
 2. The second HalfAdder adds s1 and c. Its sum is the chip's sum. Its carry is a second carry wire, for example c2.
 3. The chip's carry should be 1 when either step produced a carry. That is an Or of c1 and c2 going to carry.
 
-**What you just showed (appears when the level is complete):** Something worth explaining to someone: the two HalfAdders inside your FullAdder never both produce a carry for the same inputs. You can check it in the part-by-part list under your chip. Set a = 1 and b = 1. The first step carries and its sum is 0, so the second step adds 0 and c, which is at most 1 and cannot produce a carry.
+**What you just showed (appears when the level is complete):** Something worth explaining to someone: the two HalfAdders inside your FullAdder never both produce a carry for the same inputs, so joining their carry wires with an Or never has to count past 1. You can check it in the part-by-part list under your chip. Set a = 1 and b = 1. The first step carries and its sum is 0, so the second step adds 0 and c, which is at most 1 and cannot produce a carry.
 
 ---
 
@@ -445,7 +445,7 @@ One part is enough.
 
 Nand is the last logic gate on the trail. Every box you opened on the way down was built from the boxes below it, and all of them end here.
 
-The Nand gate is still not the bottom, though. A gate is an idea about 0s and 1s, and something physical has to carry it out. Inside a Nand gate there are four transistors, which are tiny electrical switches. That is the next level down, and it is where logic meets physics.
+The Nand gate is still not the bottom, though. A gate is an idea about 0s and 1s, and something physical has to carry it out, the way the switch on your wall carries out the idea of on and off. Inside a Nand gate there are four transistors, which are tiny electrical switches. That is the next level down, and it is where logic meets physics.
 
 **Video:** none yet (slot is hidden until a video is added)
 
@@ -467,7 +467,7 @@ The Nand gate is still not the bottom, though. A gate is an idea about 0s and 1s
 - Describe a transistor as a switch that an electrical signal opens and closes.
 - Build a Nand gate from four transistors, and explain why each pair is arranged the way it is.
 
-**See it run:** Here are two transistors, each between the power supply and a lamp. Click `in` and watch each one. A transistor has no moving parts: the signal on its control wire decides whether the path through it is closed, which lets electricity through, or open, which blocks it.
+**See it run:** Here are two transistors, each between the power supply and a lamp. Click `in` and watch each one. A transistor has no moving parts: the signal on its control wire decides whether the path through it is closed, which lets electricity through, or open, which blocks it. A drawbridge works the same way: closed, traffic crosses, and open, nothing does.
 
 **Kept in view (a small panel that stays at the top of the screen while the student scrolls through this level; the student can close it)**
 - A closed transistor lets electricity through. An open transistor blocks it.

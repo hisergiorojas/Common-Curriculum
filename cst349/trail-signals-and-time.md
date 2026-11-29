@@ -185,7 +185,7 @@ Describe in a line or two how your name and your work reached a person who makes
   - do a project for a client or a community organization, or
   - take a short micro-internship.
 - **For your first answer** (by the option picked):
-  - Applying online: Online applications are crowded: hiring data from 2026 shows more than 300 applications for each hire. Applying online can be part of your plan, and it works better alongside a second way for a person to see your work.
+  - Applying online: Online applications are crowded: hiring data from 2026 shows more than 300 applications for each hire, so a single online application is easy for a person to miss. Applying online can still be part of your plan, alongside a second way for a person to see your work.
   - Internship: An internship is a strong path, because large employers hire about half of their interns. Fewer than half of students at less-selective public universities get an internship, so it helps to plan a second path alongside it.
   - Referral or conversation: This path helps your work reach a person. Someone who knows how you think can bring your work to a hiring manager directly, while online applications wait in a queue of more than 300.
   - Work that real people use: This path gives you proof that other people can check. When real users or partners depend on your work, you gain experience with real consequences and people who can speak for you.
@@ -217,7 +217,7 @@ Briefly describe what you built or improved, and how AI, courses, peers or mento
 - **From the options you selected** (first, when the student marked one or two: "You said you will rely most on these this month: [the options]."; then at most two of these, by what was selected):
   - You selected fast AI drafts without checking what AI produced. Adding the checking step gives you work you can explain and stand behind.
   - Consider adding work on an existing codebase or a messy dataset, because it lets you practice fitting into what is already there.
-  - Consider adding feedback from peers, mentors, alumni or real users, because judgment grows faster when other people question your choices.
+  - Consider adding feedback from peers, mentors, alumni or real users, because their questions show you choices you did not know you were making.
   - Consider where a second field (health, finance, education, operations or players) could enter your work, so that you practice working with real-world limits.
 - **What this study cannot tell you:** The authors say their results describe a pattern and do not prove that AI caused it. A St. Louis Fed study (June 2026) found that the overall drop in job openings explains more of the weaker job market for young workers than AI does.
 - Expander: Stanford *Canaries in the Coal Mine?* (revised Aug 2026; payroll records, 730+ occupations; about a 19% gap for ages 22 - 25 in the most AI-exposed jobs, through slower hiring; codified and tacit knowledge); St. Louis Fed (June 2026); Narayanan and Kapoor (June 2026) on deciding, writing and being accountable.
@@ -267,7 +267,7 @@ For example: a list of the problems you found in a specific repository or datase
 
 ## Box 6 - Does your next month actually build toward Day 1?
 
-**How this check works:** read your chain forward, from this week up to Day 1. There is no single correct plan. What matters is that each step leads to the next one, and that you can explain your choices in a conversation. The check-in looks at the five ideas of this trail. After the summary, the page shows which of them your conversation checked off.
+**How this check works:** read your chain forward, from this week up to Day 1. Two students can write very different plans that both work, as long as each step leads to the next one and they can explain their choices in a conversation. The check-in looks at the five ideas of this trail. After the summary, the page shows which of them your conversation checked off.
 
 **1. Read your chain forward, from this week to Day 1.** The page shows the student's chain (next 7 days, next 30 days, Box 4, Box 3, Box 2, Day 1) and notes where the hours support an answer or leave a gap (for example "No hours yet for fundamentals without AI").
 

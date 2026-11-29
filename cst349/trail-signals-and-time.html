@@ -1169,7 +1169,7 @@
     const canOpen = !!S.l3Pick && S.l3First.trim().length >= 1;
 
     const doorFeedback = {
-      cold: 'Online applications are crowded: hiring data from 2026 shows more than 300 applications for each hire. Applying online can be part of your plan, and it works better alongside a second way for a person to see your work.',
+      cold: 'Online applications are crowded: hiring data from 2026 shows more than 300 applications for each hire, so a single online application is easy for a person to miss. Applying online can still be part of your plan, alongside a second way for a person to see your work.',
       intern: 'An internship is a strong path, because large employers hire about half of their interns. Fewer than half of students at less-selective public universities get an internship, so it helps to plan a second path alongside it.',
       warm: 'This path helps your work reach a person. Someone who knows how you think can bring your work to a hiring manager directly, while online applications wait in a queue of more than 300.',
       public: 'This path gives you proof that other people can check. When real users or partners depend on your work, you gain experience with real consequences and people who can speak for you.'
@@ -1263,7 +1263,7 @@
     let chipDiag = [];
     if (S.l4Chips.includes('ai_fast') && !S.l4Chips.includes('ai_check')) chipDiag.push('You selected fast AI drafts without checking what AI produced. Adding the checking step gives you work you can explain and stand behind.');
     if (!S.l4Chips.includes('existing')) chipDiag.push('Consider adding work on an existing codebase or a messy dataset, because it lets you practice fitting into what is already there.');
-    if (!S.l4Chips.includes('humans')) chipDiag.push('Consider adding feedback from peers, mentors, alumni or real users, because judgment grows faster when other people question your choices.');
+    if (!S.l4Chips.includes('humans')) chipDiag.push('Consider adding feedback from peers, mentors, alumni or real users, because their questions show you choices you did not know you were making.');
     if (!S.l4Chips.includes('domain2')) chipDiag.push('Consider where a second field (health, finance, education, operations or players) could enter your work, so that you practice working with real-world limits.');
     chipDiag = chipDiag.slice(0, 2);
     if (!chipDiag.length) chipDiag.push('Your selections include existing or messy work, a second field, AI output that you check, and feedback from other people.');
@@ -1423,7 +1423,7 @@
 
     let h = '<div class="eyebrow">Box 6 of 6 &middot; Walk your chain forward</div>' +
       '<h2>Does your next month actually build toward Day 1?</h2>' +
-      '<div class="objs"><b>How this check works</b>: read your chain forward, from this week up to Day 1. There is no single correct plan. What matters is that each step leads to the next one, and that you can explain your choices in a conversation. ' + esc(IDW.intro) + '</div>' +
+      '<div class="objs"><b>How this check works</b>: read your chain forward, from this week up to Day 1. Two students can write very different plans that both work, as long as each step leads to the next one and they can explain their choices in a conversation. ' + esc(IDW.intro) + '</div>' +
 
       '<div class="step"><h3><span class="stepn">1</span>Read your chain forward, from this week to Day 1</h3>' +
       '<div class="fchain">' +

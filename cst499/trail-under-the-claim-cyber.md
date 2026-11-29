@@ -78,7 +78,7 @@ Riley is graduating in December. This is the first screen of Riley's Interactive
 
 **When a visitor opens Riley's cards, they can see how Riley answered the developer's reply and what Riley changed because of it, and that tells them how Riley would handle feedback on their team.**
 
-In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them expected you to review your work from a critical, third-party point of view and identify ways of improving it.
+In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.
 
 In October, Riley sent the report to the volunteer developer who maintains the food bank's site. Riley had worked with Claude to turn the test notes into the report. The report described one weakness, on the page where a volunteer views their own sign-up: changing one number in the page address showed another volunteer's phone number and address. Riley's screenshots demonstrated it.
 

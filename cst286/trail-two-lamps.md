@@ -84,7 +84,7 @@ Expect to spend about 100 minutes in two sittings. You can take a break after Le
 
 (Page note: the next paragraph shows once both rows are in the table.)
 
-Side by side, each lamp is four times as bright, and the pack is empty in a quarter of the time. Nothing about the lamps or the pack changed between the two rides. Only the wires did.
+Side by side, each lamp is four times as bright, and the pack is empty in a quarter of the time. Nothing about the lamps or the pack changed between the two rides, so the difference has to come from the wires.
 
 **Explain.** Your ride home takes three hours. Looking at these two rides, which wiring would you choose, and what would you still want to know before you decide?
 
@@ -116,7 +116,7 @@ Exit button: Next: one lamp
 
 (Page note: one choice opens the simulation with one lamp. The student opens and closes the switch.)
 
-Open the switch and watch the dots. They stop everywhere at once, on both sides of the gap and on both sides of the lamp. **A circuit is a closed loop.** Current flows only when there is a complete path from one end of the pack, through the lamp, and back to the other end. A gap anywhere stops it everywhere.
+Open the switch and watch the dots. They stop everywhere at once, on both sides of the gap and on both sides of the lamp. **A circuit is a closed loop.** Current flows only when there is a complete path from one end of the pack, through the lamp, and back to the other end. A gap anywhere stops it everywhere. A bicycle chain works the same way: break one link and the whole chain stops turning.
 
 **Three quantities, and how they belong together.**
 
@@ -186,7 +186,7 @@ Leave the rear lamp at 12 Ω for now, and look at the three current readings: be
 
 **Why 0.25 A, when one lamp alone carried 0.5 A?** The current now has to get through both lamps, and their resistances add: 12 Ω + 12 Ω = 24 Ω. The same 6 V pushing through 24 Ω gives 6 / 24 = 0.25 A.
 
-**The lamps share the pack's voltage.** Look at the voltage beside each lamp: 3 V and 3 V. For one lamp, voltage = current × resistance = 0.25 A × 12 Ω = 3 V. The two add up to the pack's 6 V. Each lamp gets half the push it would get alone, and carries half the current. That is why both are dim.
+**The lamps share the pack's voltage.** Look at the voltage beside each lamp: 3 V and 3 V. For one lamp, voltage = current × resistance = 0.25 A × 12 Ω = 3 V. The two add up to the pack's 6 V. Each lamp gets half the push it would get alone and carries half the current, so both are dim.
 
 **Try it.** Move the Rear lamp resistance slider to 24 Ω and read the two voltages.
 
@@ -244,7 +244,7 @@ Exit button: Next: side by side
 
 Because each lamp gets the full 6 V and carries the full 0.5 A, both are as bright as one lamp alone. Because the pack supplies both currents at once, it also empties fast.
 
-**What a lamp uses: power.** A lamp's brightness follows the rate at which it uses energy. That rate is its **power**, in watts (W):
+**What a lamp uses: power.** A 100 W bulb is brighter than a 40 W bulb because it uses energy faster. That rate is a lamp's **power**, in watts (W):
 
 Formula box: power = voltage × current
 
@@ -253,7 +253,7 @@ Formula box: power = voltage × current
 
 One after the other, each lamp had half the voltage and half the current, and power is voltage × current, so each lamp used a quarter of the power. That is the "four times as bright" you saw at Level 1.
 
-**What the pack holds: energy.** A pack holds a fixed amount of energy. This one holds 12 watt-hours (Wh): enough to supply 12 watts for one hour, or 1 watt for twelve hours.
+**What the pack holds: energy.** Like a gas tank, a pack holds a fixed amount of energy. This one holds 12 watt-hours (Wh): enough to supply 12 watts for one hour, or 1 watt for twelve hours.
 
 Formula box: time = energy / power
 

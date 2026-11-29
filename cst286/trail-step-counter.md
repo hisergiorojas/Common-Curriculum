@@ -61,7 +61,7 @@ Wondering questions, closed until the student clicks them:
 
 **Are you wondering why the hip goes down when the foot lands, and not up?**
 
-When your foot lands, your leg is stretched out in front of you, at an angle, so your hip is closer to the ground. As your body moves forward over that foot, the leg stands straight up under you and lifts the hip. So the lowest point comes as a foot lands, and the highest comes halfway through the step.
+When your foot lands, your leg is stretched out in front of you, at an angle, so your hip is closer to the ground. As your body moves forward over that foot, the leg stands straight up under you and lifts the hip. So the lowest point comes as a foot lands, and the highest comes halfway through the step. You can feel it if you walk slowly with a hand on your hip.
 
 **Are you wondering what "pushing the hardest" has to do with counting steps?** (Page note: offered after a first choice of A or C on the prediction.)
 
@@ -140,7 +140,7 @@ Wondering questions:
 
 **Are you wondering why the spring stretches when the phone is pushed up?**
 
-The frame is fixed to the phone, so it goes up with the phone. The small mass is joined to the frame only by the spring. By Newton's first law the mass keeps doing what it was doing until something pushes it, so for a moment it stays behind, and the spring between them gets longer. The longer spring pulls harder, and that pull is what brings the mass along.
+The frame is fixed to the phone, so it goes up with the phone. The small mass is joined to the frame only by the spring. By Newton's first law the mass keeps doing what it was doing until something pushes it, so for a moment it stays behind, and the spring between them gets longer. The longer spring pulls harder, and that pull is what brings the mass along. You feel the same thing in an elevator that starts going up: for a moment your body lags behind, and you feel pressed into the floor.
 
 **Are you wondering how a spring fits inside a phone?**
 
@@ -187,7 +187,7 @@ Exit button: Zoom in: the signal
 
 ## Level 4: From the signal to a step count
 
-This is what the phone actually has to work with: one number from the sensor, changing over time. Each step makes one hill in the signal. The phone counts a step each time the signal climbs above a count line.
+This is what the phone actually has to work with: one number from the sensor, changing over time. Each step makes one hill in the signal, so the phone counts a step each time the signal climbs above a count line.
 
 The height of each hill depends on two things, the bounce of the hip and the walking pace, but not in the same way. Doubling the bounce doubles the extra reading. Doubling the pace makes the extra reading four times larger, because the pace is squared in the relationship. That is why a slow stroll can slip under the count line.
 
@@ -211,7 +211,7 @@ Wondering questions:
 
 **Are you wondering where the 2π comes from?**
 
-One step is one full turn of the wave, and a full turn is 2π when angles are measured in radians. So 2π × f is how fast the wave turns: the number of turns per second, times 2π for each turn.
+Picture a clock hand that goes around once for every step. One step is one full turn of the wave, and a full turn is 2π when angles are measured in radians. So 2π × f is how fast the wave turns: the number of turns per second, times 2π for each turn.
 
 **Are you wondering why the pace is squared?**
 

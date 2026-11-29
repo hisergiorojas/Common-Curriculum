@@ -127,7 +127,7 @@ It is more than a careful update has. They are packed into one page so that one 
 
 **A read checks the update against whatever you happen to remember of the request. A list checks it against the request.**
 
-When you read something you wrote, you already know what you meant. So where a part is missing, you fill it in without noticing, and your eyes move on. A list written from the request does not know what you meant. It asks one small question at a time, and each question has to be answered from the page in front of you.
+When you read something you wrote, you already know what you meant. So where a part is missing, you fill it in without noticing, and your eyes move on. Psychologists call this the curse of knowledge. In a 1990 Stanford study, people who tapped out a well-known song guessed that half of their listeners would name it, and the listeners named 3 of 120, because only the tapper could hear the tune. A list written from the request does not know what you meant. It asks one small question at a time, and each question has to be answered from the page in front of you.
 
 **Write the list.** Open Alex's request again. Turn it into a list of things that must be true of the update before it can be sent. Write each item so that it can be answered with yes or no. The page gives you the first one.
 
@@ -165,7 +165,7 @@ Here is one list that could be written from Alex's request. Compare it with your
 7. Every next step has a person.
 8. Every next step has a date.
 
-**What a list does not find.** A list made from the request checks that every part that was asked for is there. It does not check that what is there is right. Four faults are still in the update. None of them is a missing part, so this list does not see them.
+**What a list does not find.** A list made from the request checks that every part that was asked for is there, but it cannot tell whether what is there is right. Four faults are still in the update. None of them is a missing part, so this list does not see them.
 
 **Explain.** Which item on your list found something, or which item was missing from your list? Say what that tells you about how to write a list the next time.
 
@@ -294,7 +294,7 @@ On this page the three ways took a few minutes for twelve sentences. On your own
 
 In A the assistant had only the update. So it could judge how the update reads and nothing else: it had no request to hold the update against and no table to try the numbers on. In B it had both, and it was asked for mismatches and not for a verdict. That is what you did at Levels 2 and 3.
 
-These two replies are examples. A real assistant may do better or worse than they do. What it is able to check depends on what you hand it.
+These two replies are examples, and a real assistant may do better or worse, but what it can check depends on what you hand it.
 
 **Now check the checker.** The reply to B makes three points. For each one, go to the request or the table and decide.
 

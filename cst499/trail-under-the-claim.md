@@ -78,7 +78,7 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 **When a visitor opens Jordan's cards, they can see how Jordan answered a maintainer's review and what Jordan changed because of it, and that tells them how Jordan would handle feedback on their team.**
 
-In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them expected you to review your work from a critical, third-party point of view and identify ways of improving it.
+In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.
 
 In October, Jordan sent the fix to the people who maintain Kolibri. Jordan had worked with Claude Code to write it. The fix handled the one case in the bug report, and Jordan's test demonstrated that the case was fixed.
 
@@ -294,7 +294,7 @@ In August Jordan saved 12 postings for junior software engineer roles and read t
 
 **Version C led to a working app and reviews from classmates.** The app ran at the festival, and Jordan was proud of it. The classmates' reviews were real: one of them found a place where the app lost a user's data, and Jordan fixed it. In December Jordan can show the app and those reviews. A visitor then has to decide whether review by two classmates with about Jordan's experience is what the 9 postings meant by "reviewed by other engineers".
 
-- **Are you wondering why the course is not the strongest, when courses are how you have learned until now?** (Page note: opens on a click.) A course decides for you what to learn and in what order, and tells you when you are done. That is useful when you do not know the field at all. Jordan already knew what the postings asked for. What Jordan needed was to do that thing once, with someone qualified judging the result.
+- **Are you wondering why the course is not the strongest, when courses are how you have learned until now?** (Page note: opens on a click.) A course decides for you what to learn and in what order, and tells you when you are done. That is useful when you do not know the field at all, but Jordan already knew what the postings asked for, so what Jordan needed was to do that thing once, with someone qualified judging the result.
 - **Are you wondering whether building your own app is ever the strongest?** (Page note: opens on a click.) Yes, when that is the gap. If the postings had asked for a product built from nothing, Version C would fit best. What to learn depends on what the gap is, and Jordan found the gap by reading the postings first.
 - **Are you wondering why this is the last level, when it happened first?** (Page note: opens on a click.) You have now walked Jordan's semester backward: the change in October, the screen in September, the postings in August. Each layer rests on the one under it. The review went well because Jordan knew who the fix was for, and Jordan was in that project at all because of what the postings asked for.
 

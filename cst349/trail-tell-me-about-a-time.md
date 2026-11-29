@@ -70,7 +70,7 @@ Read both answers once, as you would hear them.
 
 Nothing in Devon's answer is wrong. Devon may have handled a disagreement as well as Avery did. The trouble is that you, in the interviewer's chair, cannot tell. Every sentence of it could be said by anyone about any project.
 
-**An interviewer who asks "tell me about a time" is listening for three things: one real situation, what you yourself did in it, and what came of it.** The question asks for one example, because how a person acted once tells an interviewer more about the choices they make than what they say they believe about teamwork.
+**An interviewer who asks "tell me about a time" is listening for one real situation, for what you yourself did in it, and for what came of it.** The question asks for one example, because how a person acted once tells an interviewer more about the choices they make than what they say they believe about teamwork. Studies of hiring back this up. Frank Schmidt and John Hunter reviewed 85 years of research and found that structured interviews, where every candidate gets the same specific questions, predict job performance better than open conversation.
 
 **Explain.** In your own words: what does Avery's answer let an interviewer do that Devon's does not?
 
@@ -82,7 +82,7 @@ You do not know yet, and that is the point. At Level 3 you get to ask Devon one 
 
 **Are you wondering whether a longer answer is a better one?**
 
-Avery's answer takes about a minute to say and Devon's about half that. Length is not what separates them. Devon could talk for three minutes about communication and you would still not know what happened.
+Avery's answer takes about a minute to say and Devon's about half that. Length does not separate them, because Devon could talk for three minutes about communication and you would still not know what happened.
 
 (Page note: the wondering questions are closed until the student clicks them, as on the bird glide.)
 
@@ -273,7 +273,7 @@ You cannot know the exact question. You can know the kinds: What exactly happene
 
 **The same story for a second question**
 
-Interviewers do not all ask the same question, and you cannot prepare a separate story for each one. You do not have to. The middle of a true story stays the same whoever asks: what happened is what happened. What changes is where you point the listener at the start, and what you draw out at the end.
+Interviewers do not all ask the same question, and you cannot prepare a separate story for each one, and you do not have to, because the middle of a true story stays the same whoever asks. What changes is where you point the listener at the start, and what you draw out at the end.
 
 Here is a different question:
 
