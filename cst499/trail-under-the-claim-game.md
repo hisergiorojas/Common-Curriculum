@@ -78,7 +78,7 @@ Robin is graduating in December. This is the first screen of Robin's Interactive
 
 **When a visitor opens Robin's cards, they can see how Robin answered a maintainer's review and what Robin changed because of it, and that tells them how Robin would handle feedback on their team.**
 
-In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them expected you to review your work from a critical, third-party point of view and identify ways of improving it.
+In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.
 
 In October, Robin sent the fix to the people who maintain Godot's physics code. Robin had worked with Claude Code to write it. The fix handled the one case in the bug report, a moving platform in a 2D game, and Robin's small test game demonstrated that the case was fixed.
 

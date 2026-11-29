@@ -78,7 +78,7 @@ Taylor is graduating in December. This is the first screen of Taylor's Interacti
 
 **When a visitor opens Taylor's cards, they can see how Taylor answered the reviewer's reply and what Taylor changed because of it, and that tells them how Taylor would handle feedback on their team.**
 
-In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them expected you to review your work from a critical, third-party point of view and identify ways of improving it.
+In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.
 
 In October, Taylor sent the draft finding to a data analyst in the university's research office who had agreed to review it. Taylor had worked with Claude to write the analysis code. The draft said that students waited longest on weekday evenings, an average of 24 minutes between 6 and 8 pm against 7 minutes at other times, and that this was when the center had the fewest tutors. Taylor's chart demonstrated it for the records as a whole.
 
