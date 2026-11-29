@@ -272,7 +272,7 @@
   @media print{ #subfab,#subbox,body.hasfab::after{display:none} }
   @media (prefers-reduced-motion: reduce){ .heroart .path{animation:none} #stop.arrive{animation:none} .zooming{transition:none} }
   /* the CST499 claim trail: case cards, the poster's first screen, version cards, the shelf */
-  .cases{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; margin:12px 0}
+  .cases{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; margin:12px 0}
   .case{font:inherit; color:var(--ink); text-align:left; border:1px solid var(--line); background:var(--card); border-radius:10px; padding:12px 14px; cursor:pointer; line-height:1.45}
   .case.on{border-color:var(--tc); background:var(--tsoft)}
   .case.soon{opacity:.45; cursor:default}
@@ -636,12 +636,16 @@ const COPY = {
     "t": "Software: Jordan fixed a bug in a large open-source project."
    },
    {
-    "h": "Cybersecurity (coming)",
-    "t": "Cybersecurity (coming)"
+    "h": "Cybersecurity: Riley tested a food bank's volunteer sign-up site and reported what was found.",
+    "t": "Cybersecurity: Riley tested a food bank's volunteer sign-up site and reported what was found."
    },
    {
-    "h": "Data science (coming)",
-    "t": "Data science (coming)"
+    "h": "Data science: Taylor analyzed a tutoring center's visit records to help its director plan staffing.",
+    "t": "Data science: Taylor analyzed a tutoring center's visit records to help its director plan staffing."
+   },
+   {
+    "h": "Game development: Robin fixed a bug in Godot, an open-source game engine.",
+    "t": "Game development: Robin fixed a bug in Godot, an open-source game engine."
    }
   ],
   "before": {
@@ -1400,6 +1404,7 @@ const COPY = {
 
   /* ---------- saved state ---------- */
   const KEY = 'cst499-under-the-claim-v1';
+  const CASEI = 0, CASEPAGES = ['trail-under-the-claim.html', 'trail-under-the-claim-cyber.html', 'trail-under-the-claim-data.html', 'trail-under-the-claim-game.html'];
   const REVIEW = /[?&]review=1/.test(location.search);
   if (/[?&]reset=1/.test(location.search)){ try { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '.save'); } catch (e) {} }   // the work and the time record
   const b3 = () => ['', '', ''];
@@ -1761,9 +1766,11 @@ const COPY = {
 
   VIEW.start = function(l){
     const W = C.start;
-    main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><div class="cases" role="radiogroup">' + W.cards.map((c, i) => '<button type="button" class="case' + (i === 0 ? (S.kase === 0 ? ' on' : '') : ' soon') + '" role="radio" aria-checked="' + (i === 0 && S.kase === 0 ? 'true' : 'false') + '"' + (i ? ' disabled' : '') + '>' + c.h + '</button>').join('') + '</div>' +
+    // step 41 (28 Nov): four cases, each its own page with its own saved work. The card of this page's case is selected; another card opens that case's page.
+    main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><div class="cases" role="radiogroup">' + W.cards.map((c, i) => '<button type="button" class="case' + (i === CASEI ? ' on' : '') + '" role="radio" aria-checked="' + (i === CASEI ? 'true' : 'false') + '" data-case="' + i + '">' + c.h + '</button>').join('') + '</div>' +
       '<p>' + W.before.h + '</p>' + W.q.map((q, i) => plainBox('st' + i, (i + 1) + '. ' + q.h, S.start[i])).join('') +
       '<div class="row"><button type="button" class="btn" id="startgo">' + esc(W.btn) + '</button></div><p class="muted" id="startmsg" role="status"></p>';
+    main.querySelectorAll('.case').forEach(x => { x.onclick = () => { const i = +x.dataset.case; if (i !== CASEI) location.href = CASEPAGES[i] + location.search; }; });
     const b = $('#startgo'), m = $('#startmsg');
     const upd = () => { const e = !REVIEW && !S.start.every(has); b.disabled = e; m.textContent = e ? W.empty : ''; };
     [0, 1].forEach(i => { const ta = $('#st' + i); ta.oninput = () => { S.start[i] = ta.value; save(); upd(); }; });
@@ -2270,7 +2277,7 @@ const COPY = {
   function workReport(){
     const L = [], P = (q, a) => L.push(q, '  ' + (has(a) ? String(a).trim() : 'not written yet'));
     L.push(C.title + ' (CST499 learning trail)', 'Copied on ' + new Date().toLocaleString(), 'Levels opened: ' + LV.filter((l, i) => unlocked(i)).map(l => l.short).join(', '), 'Trail finished: ' + (trailFinished() ? 'yes' : 'not yet'), '');
-    L.push(C.start.heading, 'The student I chose: ' + C.start.cards[0].t);
+    L.push(C.start.heading, 'The student I chose: ' + C.start.cards[CASEI].t);
     C.start.q.forEach((q, i) => P((i + 1) + '. ' + q.t, S.start[i])); L.push('');
     L.push(C.s1.heading, '1. ' + C.s1.q[0].t, '  ' + (S.s1.belief !== null ? C.s1.opts[S.s1.belief] : 'not answered yet'));
     P('2. ' + C.s1.q[1].t, S.s1.q[0]); L.push('');

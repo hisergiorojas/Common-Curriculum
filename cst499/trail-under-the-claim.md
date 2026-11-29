@@ -22,10 +22,11 @@ The other student is a composite created by AI based on the kind of decisions in
 **Choose the student whose semester you will walk through.** Pick the one closest to the job you want. You do not need to have done the same kind of capstone.
 
 - Software: Jordan fixed a bug in a large open-source project.
-- Cybersecurity (coming)
-- Data science (coming)
+- Cybersecurity: Riley tested a food bank's volunteer sign-up site and reported what was found.
+- Data science: Taylor analyzed a tutoring center's visit records to help its director plan staffing.
+- Game development: Robin fixed a bug in Godot, an open-source game engine.
 
-(Page note: three cards. In the first build only Software can be chosen; the other two are shown greyed with "coming".)
+(Page note: four cards. Choosing a card opens that case. Each case is its own page with its own saved work, so a student who changes case starts that case from its beginning.)
 
 Before you start, write two things.
 
