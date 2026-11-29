@@ -86,11 +86,11 @@ When a flight passes the buoy: You passed the buoy.
 
 ## Level 2: The forces on the bird
 
-**Three forces act on a gliding bird, and none of them points along the direction the bird is moving:**
+**If you drew an arrow for each force on a gliding bird, you would draw three, and none of them would point in the direction the bird is moving:**
 
 - Weight. The Earth pulls the bird down with 9.8 N for this 1.0 kg bird, and that never changes.
-- Lift. It is the part of the air's push on the wings that is at a right angle to the direction the bird is moving.
-- Drag. It is the other part of the air's push. It points straight back along that direction, against the motion.
+- Lift. The air pushes on the wings, and lift is the part of that push that is at a right angle to the direction the bird is moving.
+- Drag. The rest of the air's push is drag, and it points straight back along that direction, against the motion.
 
 (Page note: canvas: the bird large and centered, flying the same model; it relaunches from the cliff each time it reaches the water. Arrows: weight straight down, lift at a right angle to the direction of travel, drag back along it from the tail (at least 10 px long), and the dashed direction-of-travel arrow; 9.8 N is about 110 px. A small inset shows the glide path from the side. Same nose-angle slider and readouts as Level 1. The button "Add the forces" draws the three arrows tip to tail in a side panel, with the leftover arrow outlined in red and labelled "net force N.N N".)
 
@@ -111,7 +111,7 @@ The nose starts at 3° here. Leave it there and watch the three arrows for a few
 
 Shown after the first prediction choice, right or wrong:
 
-Press Add the forces to see why. Placed tip to tail, the three arrows close into a triangle, which means they add up to zero. If you have moved the nose and the arrows do not close, set it back to 3° and wait a few seconds.
+Press Add the forces to see why. Placed tip to tail, the three arrows close into a triangle, so following them brings you back to where you started, which means they add up to zero. If you have moved the nose and the arrows do not close, set it back to 3° and wait a few seconds.
 
 By Newton's first law, an object with zero net force keeps moving in a straight line at a constant speed, so a bird whose forces add up to zero keeps gliding steadily without any forward push.
 
@@ -121,13 +121,13 @@ Wondering question, closed until the student clicks it:
 
 (Page note: a picture opens with the question. It shows the bird on its downhill path with the weight arrow split into a short part along the path and a long part across it, the drag pointing back along the path and the lift across it. Caption: The slope is drawn steeper than a real glide, so that the small part of the weight can be seen.)
 
-Look at the direction of travel. The bird is always heading slightly downhill. Because the path slopes down, a small part of the weight points along the path, and that part balances the drag. The rest of the weight points across the path, and the lift balances it.
+Look at the direction of travel: the bird is always heading slightly downhill. A ball on a gentle ramp is pulled along the slope by a little of its weight, and the same happens to the bird. Because the path slopes down, a small part of the weight points along the path, and that part balances the drag. The rest of the weight points across the path, and the lift balances it.
 
 So a glider is always coming down, slowly and at an angle, and every meter it moves forward costs it a little height.
 
 (Page note: when the student chooses "It points forward", the page shows above the question: A place to start: look at the direction of travel. The bird is always heading slightly downhill. The question below goes on from there.)
 
-The triangle also tells you how far the bird goes. The force triangle has the same shape as the triangle of the bird's path, so in a steady glide, lift divided by drag equals the distance travelled forward for each meter of height lost. This number is called the glide ratio.
+The triangle also tells you how far the bird goes. Draw a second triangle from the bird's path, with the distance it moves forward along the bottom and the height it loses up the side. It has the same shape as the force triangle, so in a steady glide, lift divided by drag equals the distance travelled forward for each meter of height lost. This number is called the glide ratio.
 
 > glide ratio = lift ÷ drag = distance forward ÷ height lost  
 > live line from the flight, for example: 9.77 N ÷ 0.81 N = 12.1
@@ -162,7 +162,7 @@ Offered after the first correct check on the practice, closed until the student 
 
 **A wing makes lift by pushing air down.** Look at the air leaving the back of the wing: it is heading downward, although it arrived level.
 
-The wing changed the air's direction, and changing the motion of something takes a force. The wing pushes the air down, and by Newton's third law the air pushes the wing up with an equal force. That upward push is lift.
+The wing changed the air's direction, and changing the motion of something takes a force. The wing pushes the air down, and by Newton's third law the air pushes the wing up with an equal force. That upward push is lift. If you have held your hand out of a car window and tilted it, you have felt this push.
 
 (Page note: canvas: a wing cross-section in the middle with 10 animated streamlines arriving level from the left and leaving downward behind it; the downward turn grows with the tilt. Sliders "Wing tilt" 0° to 20° (step 0.1, default 6°) and "Air speed" 4 to 20 m/s (step 0.5, default 10). Blue arrows behind the wing labelled "air pushed down"; a teal arrow up from the wing labelled "lift N.N N". Beside the canvas a gauge: a teal bar for lift and a purple line at 9.8 N labelled "the bird's weight". Above 15° the flow over the top breaks into eddies, lift falls and a "stalled" label appears. Caption inside the canvas: "A sketch of the airflow, not a calculation of it.")
 
@@ -196,7 +196,7 @@ Two wondering questions, closed until the student clicks them:
 
 **Are you wondering why the answer is in newtons?** Multiply the units the same way as the numbers: kg/m³ × m²/s² × m² = kg·m/s². One kg·m/s² is one newton, the unit of force. The lift coefficient has no unit, so it does not change this.
 
-**Are you wondering why the lift drops when the wing tilts past 15 degrees?** Past 15° the air can no longer follow the top of the wing. It breaks away, the wing turns much less air, and the lift coefficient falls. That is a stall. You can see it on the drawing: move the wing tilt above 15°.
+**Are you wondering why the lift drops when the wing tilts past 15 degrees?** Past 15° the air can no longer follow the curve of the wing's top, so it breaks away, the wing turns much less air, and the lift coefficient falls. That is a stall. You can see it on the drawing: move the wing tilt above 15°.
 
 (Page note: when the wing tilt passes 15° at an air speed of 10 m/s, the page shows under the two questions: The lift fell when the tilt passed 15°. The question above says why. When a practice answer has the right number and the wrong unit, it shows under that practice: A place to start: multiply the units the same way as the numbers. The question "Are you wondering why the answer is in newtons?" above goes on from there.)
 
@@ -277,9 +277,9 @@ That is why the bird goes farthest at the speed where drag is smallest. The grap
 
 Two wondering questions under the graph, closed until the student clicks them. Opening one switches its curve on.
 
-**Are you wondering why drag rises when the bird flies fast?** One part of drag comes from pushing the body and wings through the air. Like lift, it grows with the square of the speed, so flying fast is expensive. The curve "drag from pushing through the air" is now on the graph.
+**Are you wondering why drag rises when the bird flies fast?** One part of drag comes from pushing the body and wings through the air. Like lift, it grows with the square of the speed, so flying twice as fast makes this drag four times larger. The curve "drag from pushing through the air" is now on the graph.
 
-**Are you wondering why drag is also high when the bird flies slowly?** The other part of drag is the price of making lift. A slow bird has to tilt its wings steeply to hold itself up, and a steeply tilted wing throws air downward hard and leaves more disturbed air behind it. This part is largest at low speed and shrinks as the bird speeds up. The curve "drag from making lift" is now on the graph. Add the two parts and you get the total, a curve shaped like a valley.
+**Are you wondering why drag is also high when the bird flies slowly?** The other part of drag comes from making lift. A slow bird has to tilt its wings steeply to hold itself up, and a steeply tilted wing throws air downward hard and leaves more disturbed air behind it. So this part is largest at low speed and shrinks as the bird speeds up. The curve "drag from making lift" is now on the graph. Add the two parts and you get the total, a curve shaped like a valley.
 
 When the slider is within 0.3 m/s of the best speed: You found it. At about 10.3 m/s the total drag is smallest, the glide ratio is about 13, and the bird reaches about 387 m from a height of 30 m. Compare that with your best flight at Level 1.
 
@@ -296,9 +296,9 @@ When the slider is within 0.3 m/s of the best speed: You found it. At about 10.3
 - C. Farther, because it has more weight pulling it forward
   - Feedback: More weight does pull harder along the path. Test it: choose the heavier bird, with the button under the graph above, and find the bottom of its valley. Compare the best distance, and then compare the speed.
 
-When the heavier bird is chosen and the slider is within 0.3 m/s of its best speed: The heavier bird glides just as far. Its best glide ratio is the same, about 13, because the glide ratio at the bottom of the valley depends only on the shape of the bird and its wings, and the fish did not change that.
+When the heavier bird is chosen and the slider is within 0.3 m/s of its best speed: The heavier bird glides just as far. Its best glide ratio is still about 13, because the glide ratio at the lowest point of the drag curve depends only on the shape of the bird and its wings, and the fish did not change that.
 
-What changed is the speed. The heavier bird needs more lift, and the wings make more lift at a higher speed, so the whole valley of the drag curve moves to a higher speed, about 11.7 m/s. It covers the same distance and arrives sooner.
+What changed is the speed. The heavier bird needs more lift, and lift grows with speed, so the low point of the drag curve shifts to about 11.7 m/s. It covers the same distance and arrives sooner.
 
 Wondering question under that message, closed until the student clicks it:
 

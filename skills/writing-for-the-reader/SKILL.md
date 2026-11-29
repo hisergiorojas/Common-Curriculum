@@ -52,7 +52,7 @@ The pattern in his versions: one short sentence, about the student and not about
 
 **Write connected sentences.** Use full, plain sentences that name who acts. Write the link between ideas with "because", "so" or "but". Avoid clipped noun phrases the reader must unpack, and avoid a run of short declarations.
 
-**When the piece teaches, draft the key sentences five ways.** Write each sentence that carries the explanation five different ways and compare them. Keep the version that sounds most like a well-known writer known for an easy-to-follow style, for explaining complex ideas well, and for sound pedagogy. Show only the chosen sentence. (Sathya, 28 November 2026; also in Alan `Agent.md`.)
+**When the piece teaches, draft the key sentences five ways and keep the record.** Write each sentence that carries the explanation five different ways and compare them. For science and technical topics the model is Isaac Asimov (start from what the reader knows, one new idea at a time, every "because" written out), with Brian Greene's everyday picture before the math. Keep the version closest to that model, and write all five, the choice and the reason into a record file beside the work. The page shows only the chosen sentence. (Sathya, 28-29 November 2026; the full rule is in Alan `Agent.md`.)
 
 **Be specific to this piece.** Test each sentence by asking whether it could be pasted into a different assignment or a different memo without anyone noticing. If it could, replace it with the specific thing or cut it.
 
