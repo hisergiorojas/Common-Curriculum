@@ -2424,6 +2424,23 @@ const COPY = {
         B.forEach(b => { if (b.head && !joinNext(b.el)) steps.push({name: name(b.el), el: b.el}); });
         let k = 0;
         B.forEach((b, bi) => { if (b.head){ const t = joinNext(b.el) ? (B.slice(bi + 1).find(x => x.head && !joinNext(x.el)) || {}).el : b.el; const j = steps.findIndex(x => x.el === t); if (j >= 0) k = j; } b.step = b.top ? -1 : k; });
+        // 29 Nov (Sathya): a step with nothing to do (no box, button, simulation, video or picture of its own) and only a few lines
+        // to read joins the step after it, so no step is a title, or a sentence, and Next. The ideas checklist always keeps its step.
+        (function(){
+          const nS = steps.length; if (nS < 2) return;
+          const len = new Array(nS).fill(0), act = new Array(nS).fill(false);
+          const CT = 'input,textarea,select,button,svg,canvas,iframe,img,video';
+          B.forEach(b => { if (b.pin && b.step >= 0) act[b.step] = true; if (b.top || b.head || b.box || b.pin || !(b.step >= 0)) return; len[b.step] += b.el.textContent.replace(/\s+/g, ' ').trim().length; if (b.el.matches(CT) || b.el.querySelector(CT)) act[b.step] = true; });
+          const keep = i => act[i] || len[i] >= 400 || /ideas of this trail/i.test(String(steps[i].name || ''));
+          const tgt = new Array(nS); tgt[nS - 1] = nS - 1;
+          for (let i = nS - 2; i >= 0; i--) tgt[i] = keep(i) ? i : tgt[i + 1];
+          if (tgt.every((t, i) => t === i)) return;
+          const kept = [], map = {}, gone = [];
+          steps.forEach((s, i) => { if (tgt[i] === i){ map[i] = kept.length; kept.push(s); } else gone.push(String(s.name || '')); });
+          B.forEach(b => { if (b.step >= 0) b.step = map[tgt[b.step]]; });
+          steps.length = 0; kept.forEach(s => steps.push(s));
+          try { (window.__s37merged = window.__s37merged || {})[String(lv)] = gone; } catch (e) {}
+        })();
         const names = steps.map(s => s.name), n = Math.max(1, steps.length);
         const fresh = st.level !== lv;
         if (fresh){

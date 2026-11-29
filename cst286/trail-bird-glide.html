@@ -292,6 +292,9 @@
 
   /* step 38: "About this trail" beside the one-line title, and its panel */
   .s38about{display:none}
+  body.s37stage .hero > .s38about#s38about{margin-left:auto}
+  .em39msg:empty{display:none}
+  .em39msg{margin:0 0 10px}
   body.s37stage .hero{display:flex !important; align-items:center; justify-content:space-between; gap:10px}
   body.s37stage .hero > :first-child{min-width:0; flex:1 1 auto}
   body.s37stage .hero > .s38about{display:inline-flex !important; flex:none; font-size:.82rem; padding:4px 10px; white-space:nowrap}
@@ -3038,6 +3041,60 @@ const COPY = {
     setInterval(() => { if (document.visibilityState === 'visible'){ const st = tsStore(); st.ms = (st.ms || 0) + 15000; tsPut(st); } }, 15000);
   }
   setTimeout(tsInit, 0);
+  /* ---------- step 39 (29 Nov 2026): Email Prof. Sathya, beside About this trail. It reads the page and the saved work; it stores nothing. ---------- */
+  (function(){
+    const EW = {"label": "Email Prof. Sathya", "okIn": "A Gmail message to Prof. Sathya is opening in a new tab, with your work so far at the bottom. Write your question or suggestion at the top and send it.", "okLong": "A Gmail message to Prof. Sathya is opening in a new tab. Your work is too long to place in the message automatically, so the page has copied it. Press Ctrl+V (Cmd+V on a Mac) under the last line of the message. Then write your question or suggestion at the top and send it.", "okLongStart": "A Gmail message to Prof. Sathya is opening in a new tab.", "noTab": "If no new tab opened:", "link": "Open the Gmail message to Prof. Sathya", "fail": "The page could not copy your work by itself. Select the text in the box below, copy it, and paste it under the last line of the Gmail message.", "subject": "{trail}: question or suggestion ({where})", "top": "Write your question or suggestion here:", "sep": "----------", "where": "Where I am: {at}. {kinds} finished: {done}.", "noneYet": "none yet", "workHead": "My work so far:", "nothing": "(nothing written yet)", "paste": "Paste your work under this line."};
+    const TO = 'snarayanan%40csumb.edu', LIMIT = 7600;
+    const dec = s => { const t = document.createElement('textarea'); t.innerHTML = String(s || '').replace(/<[^>]+>/g, ''); return t.value.trim(); };
+    const strip = s => dec(s).replace(/^(Level|Box)\s+\d+\s*[:\-–]\s*/, '');
+    function where(){
+      let n = '', title = '', kind = 'Level'; const fin = [];
+      try {
+        if (typeof LEVELS !== 'undefined' && Array.isArray(LEVELS) && typeof isDone === 'function'){
+          const l = LEVELS[S.level]; if (l){ if (l.kind !== 'out') n = String(S.level + 1); title = l.title || l.short || ''; }
+          LEVELS.forEach((x, j) => { try { if (x.kind !== 'out' && isDone(x)) fin.push(String(j + 1)); } catch (e) {} });
+        } else if (typeof LV !== 'undefined' && Array.isArray(LV) && LV.length && LV[0] && typeof LV[0].done === 'function'){
+          const l = LV[S.level]; if (l){ if (l.n) n = String(l.n); title = l.title || l.short || ''; }
+          LV.forEach(x => { try { if (x.n && x.done()) fin.push(String(x.n)); } catch (e) {} });
+        }
+      } catch (e) {}
+      if (!title){
+        const boxes = Array.from(document.querySelectorAll('#map .cbox'));
+        if (boxes.length){ kind = 'Box'; fin.length = 0; boxes.forEach((b, j) => { if (b.classList.contains('cur')){ n = String(j + 1); const t = b.querySelector('.cbox-title'); title = t ? t.textContent : ''; } if (b.classList.contains('done')) fin.push(String(j + 1)); }); }
+      }
+      if (!title){ const h = document.querySelector('#stop h2, main h2'); title = h ? h.textContent : ''; }
+      let step = ''; try { const s = window.__s37 && window.__s37.state(); if (s && s.names && s.names.length > 1) step = dec(s.names[s.cur] || ''); } catch (e) {}
+      return { n: n, title: strip(title), step: step, fin: fin, kind: kind };
+    }
+    const list = a => !a.length ? EW.noneYet : a.length === 1 ? a[0] : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+    function hasWork(){ try { return localStorage.getItem(TSC.key) !== null; } catch (e) { return true; } }
+    function build(withWork){
+      const w = where(), lvl = w.n ? w.kind + ' ' + w.n : w.title;
+      const su = EW.subject.replace('{trail}', TSC.name).replace('{where}', lvl + (w.step ? ', ' + w.step : ''));
+      const at = (w.n ? w.kind + ' ' + w.n + ' (' + w.title + ')' : w.title) + (w.step ? ', step "' + w.step + '"' : '');
+      const work = hasWork() ? tsText() : EW.nothing;
+      const head = EW.top + '\n\n\n\n' + EW.sep + '\n' + EW.where.replace('{at}', at).replace('{kinds}', w.kind === 'Box' ? 'Boxes' : 'Levels').replace('{done}', list(w.fin)) + '\n\n' + EW.workHead + '\n';
+      const body = head + (withWork ? work : EW.paste + '\n');
+      return { url: 'https://mail.google.com/mail/?view=cm&fs=1&to=' + TO + '&su=' + encodeURIComponent(su) + '&body=' + encodeURIComponent(body), work: work };
+    }
+    function press(){
+      let b = build(true); const long = b.url.length > LIMIT; if (long) b = build(false);
+      let w = null; try { w = window.open(b.url, '_blank'); if (w) w.opener = null; } catch (e) { w = null; }   // on the click itself, so the browser lets the tab open
+      const msg = document.getElementById('em39-msg'), link = '<p>' + EW.noTab + ' <a href="' + b.url + '" target="_blank" rel="noopener">' + EW.link + '</a></p>';
+      if (!long){ msg.innerHTML = '<div class="msg info" id="em39-ok"><p>' + EW.okIn + '</p>' + link + '</div>'; return; }
+      const fail = () => { msg.innerHTML = '<div class="msg info" id="em39-fail"><p>' + EW.okLongStart + '</p><p>' + EW.fail + '</p>' + link + '</div><textarea class="ts-ta" id="em39-out" rows="8" readonly></textarea>'; document.getElementById('em39-out').value = b.work; };
+      try { navigator.clipboard.writeText(b.work).then(() => { msg.innerHTML = '<div class="msg info" id="em39-ok"><p>' + EW.okLong + '</p>' + link + '</div>'; }, fail); } catch (e) { fail(); }
+    }
+    function init(){
+      const about = document.getElementById('s38about'); if (!about){ setTimeout(init, 50); return; }
+      if (document.getElementById('em39')) return;
+      const btn = document.createElement('button'); btn.type = 'button'; btn.id = 'em39'; btn.className = 'btn ghost s38about em39'; btn.textContent = EW.label; btn.onclick = press;
+      about.insertAdjacentElement('afterend', btn);
+      const m = document.createElement('div'); m.id = 'em39-msg'; m.setAttribute('role', 'status'); m.className = 'em39msg';
+      (document.querySelector('.page > .hero, .hero') || about).insertAdjacentElement('afterend', m);
+    }
+    setTimeout(init, 0);
+  })();
 
   function workReport(){
     const L = [], f = S.flights;
@@ -3182,6 +3239,23 @@ const COPY = {
         B.forEach(b => { if (b.head) steps.push({name: name(b.el), el: b.el}); });
         let k = 0;
         B.forEach(b => { if (b.head) k = steps.findIndex(x => x.el === b.el); b.step = b.top ? -1 : k; });
+        // 29 Nov (Sathya): a step with nothing to do (no box, button, simulation, video or picture of its own) and only a few lines
+        // to read joins the step after it, so no step is a title, or a sentence, and Next. The ideas checklist always keeps its step.
+        (function(){
+          const nS = steps.length; if (nS < 2) return;
+          const len = new Array(nS).fill(0), act = new Array(nS).fill(false);
+          const CT = 'input,textarea,select,button,svg,canvas,iframe,img,video';
+          B.forEach(b => { if (b.pin && b.step >= 0) act[b.step] = true; if (b.top || b.head || b.box || b.pin || !(b.step >= 0)) return; len[b.step] += b.el.textContent.replace(/\s+/g, ' ').trim().length; if (b.el.matches(CT) || b.el.querySelector(CT)) act[b.step] = true; });
+          const keep = i => act[i] || len[i] >= 400 || /ideas of this trail/i.test(String(steps[i].name || ''));
+          const tgt = new Array(nS); tgt[nS - 1] = nS - 1;
+          for (let i = nS - 2; i >= 0; i--) tgt[i] = keep(i) ? i : tgt[i + 1];
+          if (tgt.every((t, i) => t === i)) return;
+          const kept = [], map = {}, gone = [];
+          steps.forEach((s, i) => { if (tgt[i] === i){ map[i] = kept.length; kept.push(s); } else gone.push(String(s.name || '')); });
+          B.forEach(b => { if (b.step >= 0) b.step = map[tgt[b.step]]; });
+          steps.length = 0; kept.forEach(s => steps.push(s));
+          try { (window.__s37merged = window.__s37merged || {})[String(lv)] = gone; } catch (e) {}
+        })();
         const names = steps.map(s => s.name), n = Math.max(1, steps.length);
         const fresh = st.level !== lv;
         if (fresh){
