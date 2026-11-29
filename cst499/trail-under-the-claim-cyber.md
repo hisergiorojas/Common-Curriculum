@@ -371,7 +371,7 @@ At each level you wrote about your own capstone. The page has put those answers 
 
 ### The five ideas of this trail
 
-(Page note: the checklist. Each idea shows "checked off" or "not checked off yet". The full list below sits at the top of this level. The small copy beside each teach-back and question shows the bold titles only, so the descriptions do not hand over the answers.)
+(Page note: the checklist. Each idea shows "checked off" or "not checked off yet". The full list below sits at the top of this level. The two conversations show no checklist under their prompts and no classmate bubble that repeats the prompt (Sathya, 29 Nov); the prompt is followed by the line on how to answer. Beside each question, the small copy shows the bold titles only, so the descriptions do not hand over the answers.)
 
 1. **A hiring manager can be confident in a claim when they can check the evidence themselves.** You can make your claim clearly and back it up with evidence they can check.
 2. **You use feedback to improve your work.** You can explain what you learned from the feedback, how it changed your work, and how you verified the feedback before you accepted it.

@@ -573,7 +573,7 @@ A wire can go to more than one part. An output pin you do not need can be left o
 ### The six ideas of this trail
 
 1. **A machine has a limit you can find from the outside.** Four wires hold 0 to 15, so a larger sum comes out 16 too small.
-2. **Numbers on wires.** A number sits on four wires worth 8, 4, 2 and 1.
+2. **Numbers on wires.** A number sits on four wires worth 8, 4, 2 and 1, and it is the sum of the wires that are on.
 3. **One column.** A column adds two bits and a carry in, and gives a sum bit and a carry out.
 4. **From a column to gates.** For a HalfAdder, the sum bit is an Xor and the carry is an And. A truth table can be turned into a circuit.
 5. **From gates to Nand.** Not, And and Or can each be made from Nand gates alone.
@@ -1010,7 +1010,7 @@ You are playing a college classmate in CST286, an introductory computer systems 
 
 This is one of three short conversations. In this one your job is to get the student to explain two ideas by asking questions:
 1. A machine has a limit you can find from the outside. Four wires hold 0 to 15, so a larger sum comes out 16 too small.
-2. Numbers on wires. A number sits on four wires worth 8, 4, 2 and 1.
+2. Numbers on wires. A number sits on four wires worth 8, 4, 2 and 1, and it is the sum of the wires that are on.
 Ask about the second idea only if the student leaves it out of their answer.
 
 Rules:

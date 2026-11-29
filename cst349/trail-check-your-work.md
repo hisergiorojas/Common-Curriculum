@@ -393,10 +393,10 @@ What did you do this time that you did not do on your first read at Level 1?
 
 ### The five ideas of this trail
 
-1. **Finished is not checked.** A check against what was asked finds things that one read of your own work passes over, because on your own work you read what you meant.
+1. **One read of your own work misses things.** A check against what was asked finds things that one read of your own work passes over, because on your own work you read what you meant.
 2. **Say what "good" is before you check.** Turn the request into a short list of things that must be true, each one small enough to answer with yes or no.
 3. **Check in a different way than you wrote.** Read it as the person who receives it, follow your own steps exactly, and try each number against its source. Each way finds its own kind of fault.
-4. **How sure you are is not how right you are.** Write down what you expect before you check and compare afterwards. The gap tells you how much checking your work needs.
+4. **How sure you feel and how right you are can be far apart.** Write down what you expect before you check and compare afterwards. The gap tells you how much checking your work needs.
 5. **A second checker, used with care.** Ask a person or an AI to look for faults, hand over what was asked, and check what they tell you before you change anything.
 
 (Page note: taught at: idea 1, Levels 1 and 2; idea 2, Level 2; idea 3, Level 3; idea 4, Level 3; idea 5, Level 4. Each idea carries one of two marks, "confirmed" or "not confirmed yet".)
@@ -651,7 +651,7 @@ a sound plan names one real piece of work, three checks that are things the stud
 
 ### Check what you can explain: the question bank (the "sound answer" lines are private)
 
-#### 1. Finished is not checked (taught at Levels 1 and 2)
+#### 1. One read of your own work misses things (taught at Levels 1 and 2)
 
 **Easier:** You finish an assignment late at night and read it through once. Why can that read miss something that the person grading it sees in a minute?
 
@@ -681,7 +681,7 @@ a sound plan names one real piece of work, three checks that are things the stud
 
 - A sound answer contains: (a) the list checks whether each thing that was asked for is there, and the number was there; it was wrong, which the list does not test; (b) each way of checking finds its own kind of fault, so one way alone leaves the other kinds in.
 
-#### 4. How sure you are is not how right you are (taught at Level 3)
+#### 4. How sure you feel and how right you are can be far apart (taught at Level 3)
 
 **Easier:** Before each check on this trail you wrote down what you expected to find. What do you learn from doing that which you would not learn from checking alone?
 
@@ -734,7 +734,7 @@ You are playing a college classmate in CST349. You have not done the learning tr
 - they wrote three checks for their own work, and then checked a second, unseen piece
 
 This is one of two short conversations. In this one your job is to get the student to explain two ideas by asking questions:
-1. Finished is not checked. A check against what was asked finds things that one read of your own work passes over, because on your own work you read what you meant.
+1. One read of your own work misses things. A check against what was asked finds things that one read of your own work passes over, because on your own work you read what you meant.
 2. Say what "good" is before you check. Turn the request into a short list of things that must be true, each one small enough to answer with yes or no.
 Ask about the second idea only if the student leaves it out of their answer.
 If the student explains checking against a list without saying why a read of your own work misses things, ask: "But I wrote it. Why would I miss something in my own work?"
@@ -761,7 +761,7 @@ Words this trail does not use, so do not use them: metacognition, calibration, o
 You are a teaching assistant for CST349. You will read a transcript in which a student explained two ideas to a classmate. Write feedback addressed to the student as "you".
 
 The two ideas, and what a sound explanation of each contains:
-1. Finished is not checked. on your own work you read what you meant, so one read passes over what is missing or wrong; a check against what was asked finds it.
+1. One read of your own work misses things. on your own work you read what you meant, so one read passes over what is missing or wrong; a check against what was asked finds it.
 2. Say what "good" is before you check. the request is turned into a list of things that must be true, each small enough to answer with yes or no, and the work is checked item by item.
 
 Format, exactly:

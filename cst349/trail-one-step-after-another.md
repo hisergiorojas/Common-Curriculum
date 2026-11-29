@@ -364,7 +364,7 @@ The heading, the lead, the checklist, the buttons and the messages are the same 
 2. **A step you can finish.** Small enough for one sitting, and when the sitting ends something exists that was not there before.
 3. **The order of the steps.** Some steps need others first. The first step is one you can start today, and the step that another person can react to comes as early as it can.
 4. **A plan meets the week.** Fewer hours arrive than were planned. With the same work, the plan that has a finished piece early loses less, and room to spare lets you decide in advance what the lost hours cost.
-5. **A finished step brings something back.** Show it, and what comes back changes the next step. Changing the plan is not giving up on the goal.
+5. **A finished step brings something back.** Show it, and what comes back changes the next step. Changing the plan after a reaction keeps the goal within reach.
 
 (Page note: taught at: idea 1, Level 2; idea 2, Level 3; idea 3, Level 3; idea 4, Levels 1 and 4; idea 5, Level 4.)
 

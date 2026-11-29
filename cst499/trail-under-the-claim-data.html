@@ -2039,12 +2039,12 @@ const COPY = {
   }
   function endTbHTML(i){
     const E = endState(), t = E.tb[i], cfg = ENDC.teach[i], open = ENDC.all() || i === 0 || endTbDone(E.tb[i - 1]), n = endMine(t), full = n >= (cfg.max || END_MAX), busy = endUI.busy && endUI.busy.tb === i ? endUI.busy.what : null, any = !!endUI.busy;
-    let h = '<div class="endtb" id="end-tb-' + i + '"><h4 class="sub">' + esc(endTxt(ENDW.tbHead, { n: i + 1 })) + '</h4>' + (cfg.intro || '') + endMini(cfg.ideas);
+    let h = '<div class="endtb" id="end-tb-' + i + '"><h4 class="sub">' + esc(endTxt(ENDW.tbHead, { n: i + 1 })) + '</h4>' + (cfg.intro || '');
     if (!open) return h + '<p class="muted">' + esc(ENDW.tbLocked) + '</p></div>';
-    h += '<div class="chat" aria-live="polite"><div class="say them"><span class="who">Classmate</span>' + esc(cfg.opener) + '</div>' +
+    if (!t.msgs.length && !t.fb) h += '<p class="muted">' + esc(ENDW.tbHow) + '</p>';
+    h += '<div class="chat" aria-live="polite">' +
       t.msgs.map(m => '<div class="say ' + (m.r === 'u' ? 'me' : 'them') + '"><span class="who">' + (m.r === 'u' ? 'You' : 'Classmate') + '</span>' + esc(m.t).replace(/\n/g, '<br>') + '</div>').join('') +
       (busy ? '<div class="say them wait">' + (busy === 'fb' ? ENDW.waitFb : ENDW.wait) + '</div>' : '') + '</div>';
-    if (!t.msgs.length && !t.fb) h += '<p class="muted">' + esc(ENDW.tbHow) + '</p>';
     if (t.fb) h += endFbHTML(t, cfg);
     else if (t.saved) h += '<div class="msg info" data-end-saved>' + esc(ENDW.savedNote) + '</div>';
     else h += '<label class="sr" for="end-say-' + i + '">' + ENDW.place + '</label><textarea id="end-say-' + i + '" class="editor small say-in" rows="3" maxlength="1500" placeholder="' + ENDW.place + '"' + (any || full ? ' disabled' : '') + '>' + esc(endUI.draft['tb' + i] || '') + '</textarea>' + (full ? '<div class="msg info">' + esc(ENDW.full) + '</div>' : '');
@@ -2378,7 +2378,7 @@ const COPY = {
   })();
   /* ---------- step 37: the front page, one level at a time, and the steps of a level (27 Nov 2026). Visibility and navigation only. ---------- */
   (function(){
-    const CFG = {"main": "#stop", "map": "#map", "steps": "h3, #ending h4.sub", "exclude": "details, .chat, .fb, .endq, .say, .vcards, .vcard, .layer, .work, .pmap, .quinn, .runner, .shelf", "pin": "", "top": "nav.zoompath, .eyebrow, h2"};
+    const CFG = {"main": "#stop", "map": "#map", "steps": "h3, #ending h4.sub", "exclude": "details, .chat, .fb, .endq, .say, .vcards, .vcard, .layer, .work, .pmap, .quinn, .runner, .shelf", "pin": "", "top": "nav.zoompath, .eyebrow, h2", "mergeLead": true, "joinNext": ["The two teach-backs"]};
     const W37 = {go: "Get started", back: "Back", next: "Next"};
     const M = () => document.querySelector(CFG.main);
     const lvl = () => (S.level);
@@ -2416,10 +2416,14 @@ const COPY = {
         const steps = [];
         const firstHead = B.findIndex(b => b.head);
         const leadReal = firstHead > 0 && B.slice(0, firstHead).some(b => !b.top && !b.box && meaningful(b.el));
-        if (leadReal) steps.push({name: short(), lead: true});
-        B.forEach(b => { if (b.head) steps.push({name: name(b.el), el: b.el}); });
+        // 29 Nov (Sathya): in the ending ('#ending' in the level), a short lead joins the first step, and a heading in CFG.joinNext (a heading with
+        // only a line under it) joins the step after it, so "Check what you can explain" has no steps that hold one sentence and Next
+        const inEnd = !!m.querySelector('#ending');
+        const joinNext = el => !!(CFG.joinNext && inEnd && el && CFG.joinNext.indexOf(name(el)) >= 0);
+        if (leadReal && !(CFG.mergeLead && inEnd)) steps.push({name: short(), lead: true});
+        B.forEach(b => { if (b.head && !joinNext(b.el)) steps.push({name: name(b.el), el: b.el}); });
         let k = 0;
-        B.forEach(b => { if (b.head) k = steps.findIndex(x => x.el === b.el); b.step = b.top ? -1 : k; });
+        B.forEach((b, bi) => { if (b.head){ const t = joinNext(b.el) ? (B.slice(bi + 1).find(x => x.head && !joinNext(x.el)) || {}).el : b.el; const j = steps.findIndex(x => x.el === t); if (j >= 0) k = j; } b.step = b.top ? -1 : k; });
         const names = steps.map(s => s.name), n = Math.max(1, steps.length);
         const fresh = st.level !== lv;
         if (fresh){

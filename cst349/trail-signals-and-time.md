@@ -300,7 +300,7 @@ When every idea is checked off: Your check-in checked off all five ideas.
 
 **The question bank** (the interviewer asks from it in the page's own words, fitted to the student's chain: in the check-in at most one question per idea, the easier one, in the order the page gives)
 
-1. **Work that runs is not enough.** Work that runs does not, by itself, show how well someone can check it, explain a choice and change it.
+1. **Employers look for people who can check and explain their work.** Many applicants can show work that runs, so what stands out is checking it, explaining a choice in it and changing it.
    - Easier: A demo runs. Identify one check that would make you trust it more, and explain why.
    - Harder: Two fixes pass the same tests. What would you compare before choosing between them, and what change in the requirements might reverse your choice?
    - What to listen for (private, for the interviewer and the summary): a concrete check, and a choice the student can defend; working output alone does not settle it.
@@ -312,7 +312,7 @@ When every idea is checked off: Your check-in checked off all five ideas.
    - Easier: An AI draft works on the example you gave it. What would you try yourself before trusting it, and what would you ask a reviewer?
    - Harder: A reviewer disagrees with a choice you made. What evidence could change your mind, and how would you check both suggestions in the time you have?
    - What to listen for (private, for the interviewer and the summary): testing, asking for specific feedback, and keeping responsibility for the decision.
-4. **A chain.** Each step of your plan leads to the next, from this week to Day 1.
+4. **A connected plan.** Each step of your plan leads to the next, from this week to Day 1.
    - Easier: Point to one thing you will do this week, and explain which later step it supports.
    - Harder: Your time drops by half and your contact cancels. Change one activity in your plan and keep a believable link to Day 1.
    - What to listen for (private, for the interviewer and the summary): a reason that connects one step to the next, an action someone could see, a realistic amount of time, and uncertainty said out loud.
