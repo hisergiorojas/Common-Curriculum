@@ -2216,12 +2216,16 @@ if (typeof module !== 'undefined' && module.exports) module.exports = {LEVELS, L
       return { n: n, title: strip(title), step: step, fin: fin, kind: kind };
     }
     const list = a => !a.length ? EW.noneYet : a.length === 1 ? a[0] : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
-    function hasWork(){ try { return localStorage.getItem(TSC.key) !== null; } catch (e) { return true; } }
+    // the student has written something when the saved work holds any typed text (three or more characters)
+    function hasWork(){ let found = false; const walk = v => { if (found) return; if (typeof v === 'string'){ if (v.trim().length >= 3) found = true; } else if (v && typeof v === 'object') Object.keys(v).forEach(k => walk(v[k])); };
+      try { walk(TSC.state()); } catch (e) { return true; } return found; }
+    // the readable part of what Save my work produces; the restore block is left out of the email
+    function workText(){ try { const w = TSC.work(); return String(w && typeof w === 'object' && 'text' in w ? w.text : w).trim(); } catch (e) { return ''; } }
     function build(withWork){
       const w = where(), lvl = w.n ? w.kind + ' ' + w.n : w.title;
       const su = EW.subject.replace('{trail}', TSC.name).replace('{where}', lvl + (w.step ? ', ' + w.step : ''));
       const at = (w.n ? w.kind + ' ' + w.n + ' (' + w.title + ')' : w.title) + (w.step ? ', step "' + w.step + '"' : '');
-      const work = hasWork() ? tsText() : EW.nothing;
+      const work = hasWork() ? workText() : EW.nothing;
       const head = EW.top + '\n\n\n\n' + EW.sep + '\n' + EW.where.replace('{at}', at).replace('{kinds}', w.kind === 'Box' ? 'Boxes' : 'Levels').replace('{done}', list(w.fin)) + '\n\n' + EW.workHead + '\n';
       const body = head + (withWork ? work : EW.paste + '\n');
       return { url: 'https://mail.google.com/mail/?view=cm&fs=1&to=' + TO + '&su=' + encodeURIComponent(su) + '&body=' + encodeURIComponent(body), work: work };

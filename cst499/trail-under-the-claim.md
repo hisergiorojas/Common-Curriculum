@@ -488,6 +488,18 @@ An idea is checked off when you explain it well, in a conversation or in an answ
 - About this trail: About this trail
 - Step navigation: Back
 
+
+---
+
+### Email Prof. Sathya (a button beside "About this trail", shown wherever that button is shown; added 29 Nov 2026)
+
+- Button: Email Prof. Sathya
+- (Page note: it opens a Gmail message to snarayanan@csumb.edu in a new tab. Subject: "{trail name}: question or suggestion (Level {n}, {step name})", without the step name on a level with no steps. The message reads: "Write your question or suggestion here:", three blank lines, "----------", "Where I am: Level {n} ({level title}), step "{step name}". Levels finished: {1 and 2 | none yet}.", a blank line, "My work so far:" and the readable work text that Save my work copies (without the block that restores the page), or "(nothing written yet)". When the whole link would be longer than 7,600 characters, the work is replaced by "Paste your work under this line." and copied to the clipboard instead.)
+- Shown when the work fits in the message: A Gmail message to Prof. Sathya is opening in a new tab, with your work so far at the bottom. Write your question or suggestion at the top and send it.
+- Shown when the work is too long and was copied: A Gmail message to Prof. Sathya is opening in a new tab. Your work is too long to place in the message automatically, so the page has copied it. Press Ctrl+V (Cmd+V on a Mac) under the last line of the message. Then write your question or suggestion at the top and send it.
+- Always shown under it: If no new tab opened: Open the Gmail message to Prof. Sathya
+- Shown when the copy fails, above a box with the work: The page could not copy your work by itself. Select the text in the box below, copy it, and paste it under the last line of the Gmail message.
+
 ## Lines the page adds (not in the words file)
 
 (Page note: button labels and short status lines the page shows. Those from the bird glide page and the shared ending are as on the other trails.)
