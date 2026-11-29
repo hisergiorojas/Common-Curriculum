@@ -50,9 +50,9 @@ Describe your learning journey in Sprint 3 as a story. Choose three or four of t
 
 What motivated you to learn this particular topic? How did you go about it? Did you use AI, and how? When did you work on it, and for how much time? What surprised you? Who or what helped?
 
-Include specifics such as dates, time spent, resources or people. Trace one learning decision to its effect on your understanding, using evidence from your work, and say what that suggests for your next learning decision.
+Include specifics such as dates, time spent, resources or people. Then pick one decision you made about how to learn, show what it did to your understanding with evidence from your work, and say what it suggests for next time. For example: "I tried the scenarios before rereading my source, got stuck on the units, and next time I will reread first."
 
-Include how you used one piece of feedback from your pre-exam meeting: a revision, a reasoned decision to retain your answer, or an unresolved question and proposed check.
+Include one piece of feedback from your pre-exam meeting and what you did with it. You may have changed your work, kept your answer for a reason you can give, or still have a question and know how you would check it.
 
    **My Sprint 3 story.** Start with a blank response.
 
@@ -62,7 +62,7 @@ Include how you used one piece of feedback from your pre-exam meeting: a revisio
 
 ### Step 2 · What do you remember about your quantitative relationship
 
-Can you describe your Sprint 3 quantitative relationship now, without looking at your scenarios form? If yes, write it in words, as a formula with units, and with the condition it depends on. Whether your recall is complete or partial, explain what helped you remember. If parts are uncertain, record what you remember and what might help you recall the rest.
+Without looking at your scenarios form, write your Sprint 3 relationship in words, as a formula with units, and with its condition, as far as you can. Then say what helped you remember, and what might help you recall any part that did not come back.
 
    **My relationship from memory.** The relationship as far as I can write it without looking, and if parts are missing, why I think that is.
 

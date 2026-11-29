@@ -55,7 +55,7 @@ AI Dojo Passcode for this Graded Item: **POSTER-1207**
 
 Review the Dojo output, paste each section into its matching answer box, and select the look-back and look-forward choices yourself. Complete any unsettled answers before using the Self-check and Copy my answers.
 
-Write the first screen for a visitor who is unfamiliar with your specialty. Use the cards to let an interested reviewer inspect the technical details and evidence.
+Write the first screen for a visitor from outside your specialty, such as a recruiter or a student from another major. The cards are where an interested reviewer can open the technical details and the evidence.
 
 ## The form
 

@@ -28,7 +28,7 @@ Before reviewing your classmate, score this sample independently. The practice i
 
 After recording both scores and reasons, reveal the interpretation. The original attempt is preserved.
 
-For the formula-and-units criterion (15 points), 15/15 is defensible here: the formula and quantity units are given correctly and the substitution is consistent. For the assumptions criterion (20 points), full credit is not justified. A heavy bob does not establish a small angle, and 60° is outside the small-angle approximation. A suggested score is 0/20 because no relevant applicability assumption is justified; partial credit would require some relevant assumption supported by the setup. The arithmetic can be correct while the physical prediction is not justified. Explain any different score using the criterion and evidence; discuss remaining differences with Prof. Sathya or the TA.
+For the formula-and-units criterion (15 points), 15/15 is defensible here: the formula and quantity units are given correctly and the substitution is consistent. For the assumptions criterion (20 points), full credit is not justified. The small-angle formula works only for small swings, roughly 15° or less, because only then does the pull back toward the middle grow in step with how far the bob is pulled aside. A heavy bob does nothing to make the angle small, and at 60° the real period is about 7% longer than the formula gives. A suggested score is 0/20 because no relevant applicability assumption is justified; partial credit would require some relevant assumption supported by the setup. The arithmetic can be correct while the physical prediction is not justified. Explain any different score using the criterion and evidence; discuss remaining differences with Prof. Sathya or the TA.
 
 **What I would keep or change in my scoring, and why:**
 
@@ -62,13 +62,13 @@ Use the work appropriate to their path:
 
 - **Path A:** Follow their spinning question, whether about spin speed or axis direction. Use their recorded predictions, video summaries, comparisons and reflection to understand how they reached their explanation.
 - **Path B:** Follow their chosen phenomenon, sources and independent check.
-- **Path C:** Inspect their build tool and reproducible settings, input, predicted and observed outputs, and comparison. Distinguish a model implementing the formula from independent evidence for the physical relationship.
+- **Path C:** Inspect their build tool and reproducible settings, input, predicted and observed outputs, and comparison. Check whether their build only runs the formula they already wrote down, or whether it gives independent evidence that the relationship is true, such as a measurement or a simulation built from forces.
 
 **Score each criterion in both assignments.** For every criterion, enter the points you recommend, from zero to its maximum, and a sentence locating the evidence that supports your score. If evidence is missing, identify what you looked for. Explain partial credit by identifying what is supported and what remains incomplete. The form shows each criterion with its original points and totals each assignment separately. A blank score means you have not scored it yet.
 
 **Question and response.** Ask your partner one question that checks their reasoning about a condition, prediction or look-alike. Record your question, their response in your own notes, and whether it supports your judgment or leaves something to check. If they have not replied, record the question and that the response is pending.
 
-**Feedback for this partner.** Identify one specific strength to keep and one next question or check that would help. Refer to their work and allow the evidence to confirm their reasoning, reveal a problem, or remain uncertain.
+**Feedback for this partner.** Identify one specific strength to keep and one next question or check that would help. Point to their work, and let the evidence decide: it may confirm their reasoning, show a problem, or leave the question open.
 
 ### Criteria from the reviewed assignments
 
