@@ -52,6 +52,8 @@ The pattern in his versions: one short sentence, about the student and not about
 
 **Write connected sentences.** Use full, plain sentences that name who acts. Write the link between ideas with "because", "so" or "but". Avoid clipped noun phrases the reader must unpack, and avoid a run of short declarations.
 
+**When the piece teaches, draft the key sentences five ways.** Write each sentence that carries the explanation five different ways and compare them. Keep the version that sounds most like a well-known writer known for an easy-to-follow style, for explaining complex ideas well, and for sound pedagogy. Show only the chosen sentence. (Sathya, 28 November 2026; also in Alan `Agent.md`.)
+
 **Be specific to this piece.** Test each sentence by asking whether it could be pasted into a different assignment or a different memo without anyone noticing. If it could, replace it with the specific thing or cut it.
 
 **Match the register to the reader.**
