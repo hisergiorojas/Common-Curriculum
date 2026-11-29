@@ -2,13 +2,13 @@
      DRAFT 1, 22 Nov 2026. Carried over from sprint-2-exam-paired.md (Prof. Sathya's wording) with only what Sprint 3 needs changed:
      - Six answer boxes instead of four. The six questions are the Sprint 3 paper's, verbatim (cowork/fall-2026-courses/cst286-sprint3-exam-words-2026-11-18.md, as he edited it on 22 Nov).
      - The new-partner rule he confirmed on 22 Nov: a partner who was not the student's partner in the Sprint 1 or the Sprint 2 Exam.
-     - Date and week: Week 15, Wednesday 2 December.
+     - Date and week: Week 16, Wednesday 9 December.
      - One added worked pair for question 2 in Task 3, and the words "the moment they described, the change they made" in the list of things a follow-up question can point at. Both are Alan's and are marked [for Sathya's read]; the marker is not shown on the page.
      Everything else - purpose, task wording, the two routes, the single "Checked by the writer" tick, the nine self-check lines and their points, Read it aloud, Copy my answers - is his Sprint 2 wording, with "four" changed to "six". -->
 
 # Sprint 3 Exam - the paired half
 
-Week 15 - Wednesday 2 December, in class - 100 points - Sprint 3 Exam
+Week 16 - Wednesday 9 December, in class - 100 points - Sprint 3 Exam
 
 ## Purpose
 

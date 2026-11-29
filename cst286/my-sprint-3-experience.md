@@ -1,10 +1,10 @@
 <!-- Revised 31 October 2026: approved distinct A/B/C paths, empty initial drafts, curiosity-led coaching and an embedded Path A learning record. -->
 
-CST286 · Fall 2026 · Sprint 3 · Week 15 · Look back on Sprint 3
+CST286 · Fall 2026 · Sprint 3 · Week 17 · Look back on Sprint 3
 
 # My Sprint 3 experience
 
-Graded item · Due Date: Monday 7 December · 100 pts
+Graded item · Due Date: Monday 14 December · 100 pts
 
 This graded item will affect your final grade, and the late penalty applies.
 
@@ -28,7 +28,7 @@ This graded item will affect your final grade, and the late penalty applies.
 
 ## Think it through with your AI Dojo first (shown right under the Dojo tick, before the form, while the box is ticked)
 
-AI Dojo Passcode for this Graded Item: **STORY3-1207-R3**
+AI Dojo Passcode for this Graded Item: **STORY3-1214-R4**
 
 **1. Start the conversation.** Paste this into your AI Dojo:
 
@@ -111,7 +111,7 @@ This graded item is complete when your path is chosen and all four steps have te
 
 ## For your AI Dojo (hidden on the page; copied into the course Google Doc)
 
-Graded item: My Sprint 3 experience. Course: CST286. Due: Monday 7 December. Passcode: STORY3-1207-R3.
+Graded item: My Sprint 3 experience. Course: CST286. Due: Monday 14 December. Passcode: STORY3-1214-R4.
 
 When a student asks to be walked through this graded item, state the passcode, the title and the due date first, before anything else.
 

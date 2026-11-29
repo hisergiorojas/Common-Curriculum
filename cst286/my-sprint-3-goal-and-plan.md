@@ -103,7 +103,7 @@ Inside the phenomenon you chose sits a relationship between quantities. Write it
 
 Your plan has two parts: when you will work on your goal outside class, and the classmate who will review your work.
 
-1. **When I will work on it.** Identify the days and times outside class you will give to this goal between now and the exam on Wednesday 2 December, and block them in your calendar now. Find and confirm the relevant quantitative relationship is due Monday 16 November and Five real-world scenarios Monday 30 November, and nothing is due in fall break, 23 to 27 November. (Page note, Path A only: "Include time for the videos, interactive activities and a test that fits your chosen spinning phenomenon.")
+1. **When I will work on it.** Identify the days and times outside class you will give to this goal between now and the exam on Wednesday 9 December, and block them in your calendar now. Find and confirm the relevant quantitative relationship is due Monday 16 November and Five real-world scenarios Monday 30 November, and nothing is due in fall break, 23 to 27 November. (Page note, Path A only: "Include time for the videos, interactive activities and a test that fits your chosen spinning phenomenon.")
 
    **I will work on this on ...** The days and times, blocked in my calendar, between now and the exam.
 

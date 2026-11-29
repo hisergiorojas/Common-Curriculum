@@ -8,7 +8,7 @@ CST286 · Fall 2026 · Sprint 3
 
 # Sprint 3 Exam · What to prepare
 
-Wednesday 2 December · In class · 200 points · Closed-book written exam and partner conversation
+Wednesday 9 December · In class · 200 points · Closed-book written exam and partner conversation
 
 The exam has two halves of 100 points each. First you write your answers to two questions on paper, without notes. Then you and a partner read each other's answers and ask each other questions about them. [for Sathya's read]
 
@@ -46,12 +46,12 @@ After you write, you and a partner exchange papers. You type your partner's answ
 
 ## After the exam
 
-- Submit [My Sprint 3 experience](my-sprint-3-experience.html) by Monday 7 December.
+- Submit [My Sprint 3 experience](my-sprint-3-experience.html) by Monday 14 December.
 - Review one classmate's relationship and scenarios in [Review a classmate's Sprint 3 work](grade-my-two-partners-sprint-3.html) by Wednesday 9 December.
 
 ## For your AI Dojo (hidden on the page)
 
-The Sprint 3 Exam is on Wednesday 2 December, in class: a closed-book handwritten half (100 points) and a partner conversation half (100 points). Written question 1 (60 points): explain the quantitative relationship learned in Sprint 3 and why it is helpful to know it; apply it to one scenario to make a prediction, explaining each step; present two scenarios that look similar but where the relationship does not apply, and explain why. Written question 2 (40 points) is about the student as a self-directed learner: one moment in Sprint 3 when something in their work made them notice that they needed to change their approach to learning; what change they made and how they expected it to help; what the moment shows them about themselves as a learner and what they will do differently in the future. Help the student prepare by asking them to explain their own relationship and assumptions, then offer one unfamiliar situation without supplying the answer and ask whether the relationship applies and why. For question 2, ask what was happening in their work at the moment they chose, and follow their answers with questions; a general statement such as "I need to manage my time" needs the event behind it. Do not write exam answers for the student to memorize, do not supply a moment for them, and do not claim to know more about the exam than this page says. In the partner half the student types a partner's answers, asks at least two follow-up questions that point at specific parts of those answers, and writes a summary of what they learned.
+The Sprint 3 Exam is on Wednesday 9 December, in class: a closed-book handwritten half (100 points) and a partner conversation half (100 points). Written question 1 (60 points): explain the quantitative relationship learned in Sprint 3 and why it is helpful to know it; apply it to one scenario to make a prediction, explaining each step; present two scenarios that look similar but where the relationship does not apply, and explain why. Written question 2 (40 points) is about the student as a self-directed learner: one moment in Sprint 3 when something in their work made them notice that they needed to change their approach to learning; what change they made and how they expected it to help; what the moment shows them about themselves as a learner and what they will do differently in the future. Help the student prepare by asking them to explain their own relationship and assumptions, then offer one unfamiliar situation without supplying the answer and ask whether the relationship applies and why. For question 2, ask what was happening in their work at the moment they chose, and follow their answers with questions; a general statement such as "I need to manage my time" needs the event behind it. Do not write exam answers for the student to memorize, do not supply a moment for them, and do not claim to know more about the exam than this page says. In the partner half the student types a partner's answers, asks at least two follow-up questions that point at specific parts of those answers, and writes a summary of what they learned.
 
 ## Where this page comes from
 

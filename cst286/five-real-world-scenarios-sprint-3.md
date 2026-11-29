@@ -16,7 +16,7 @@ This graded item will affect your final grade, and the late penalty applies.
 
 **This Learning Experience.** Learn to tell whether what you've learned applies to a situation you haven't seen before.
 
-**Prepare you for.** The [Sprint 3 Exam](sprint-3-exam.html) on Wednesday 2 December.
+**Prepare you for.** The [Sprint 3 Exam](sprint-3-exam.html) on Wednesday 9 December.
 
 ## Your path for Sprint 3
 
@@ -140,7 +140,7 @@ Choose two situations from your quiz where your relationship does not apply.
 
 ## Look forward
 
-Prepare for the [Sprint 3 Exam on Wednesday 2 December](sprint-3-exam.html) by practicing your reasoning. Which of your three working scenarios do you understand well enough to work through on paper without your notes? Choose one.
+Prepare for the [Sprint 3 Exam on Wednesday 9 December](sprint-3-exam.html) by practicing your reasoning. Which of your three working scenarios do you understand well enough to work through on paper without your notes? Choose one.
 
 ○ Scenario 1 ○ Scenario 2 ○ Scenario 3
 

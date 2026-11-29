@@ -24,7 +24,7 @@ Each week gives you **one to three 🌱 Own your progress guidance activities, a
 
 **The reflection is the inside half of your evidence.** A few honest lines on how the work went and how you feel about it. Why ask for it? With the help of AI, you could produce the work without much learning happening. And you could be superficial with the reflection, writing a few lines just to be done with it. But bringing the two together — and talking about them in your check-ins — holds us accountable to our learning together. Some weeks the reflection sits in your Own your progress guidance; some weeks it is the graded item.
 
-**Most weeks have one graded item or none. In the final week, My Sprint 3 experience is due Monday 7 December and the classmate review is due Wednesday 9 December.** It is the work your check-ins and Sprint Exams sample. **Late graded items lose 10% a day.** That means you cannot drift far behind before the credit is gone, which is deliberate.
+**Most weeks have one graded item or none. The classmate review is due Wednesday 9 December, and My Sprint 3 experience is due Monday 14 December.** It is the work your check-ins and Sprint Exams sample. **Late graded items lose 10% a day.** That means you cannot drift far behind before the credit is gone, which is deliberate.
 
 ## How the grade works
 
