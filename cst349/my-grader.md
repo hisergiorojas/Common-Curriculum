@@ -20,7 +20,7 @@ Week 12 · due Monday 16 November, 11:59 p.m. · 100 points · Graded items
 
 **This Learning Experience.** Learn to ask someone to hold you accountable to terms you set yourself: choose a classmate, ask them, and record the agreement.
 
-**Prepare you for.** Send your quality assurance partner your [Sprint 3 report](my-sprint-3-report.html) on 30 November, and make sure they enter your evaluation in [Grade your partners](grade-your-partners.html) by Monday 7 December.
+**Prepare you for.** Send your quality assurance partner your [Sprint 3 report](my-sprint-3-report.html) on 30 November, and make sure they enter your evaluation in [Grade your partners](grade-your-partners.html) by Monday 14 December.
 
 ## Look back
 
@@ -36,14 +36,14 @@ At the end of your plan you named the part that could be difficult for your part
 
 ## How this works
 
-Choose one classmate to evaluate (grade) your Sprint 3 report against your quality assurance plan. Ask them before recording their name, agree on how to share the report and feedback, and follow up before Monday 7 December. If they become unavailable, send Prof. Sathya or the TA your agreement and follow-up messages for help arranging the review.
+Choose one classmate to evaluate (grade) your Sprint 3 report against your quality assurance plan. Ask them before recording their name, agree on how to share the report and feedback, and follow up before Monday 14 December. If they become unavailable, send Prof. Sathya or the TA your agreement and follow-up messages for help arranging the review.
 
 Two conditions on who you can choose:
 
 1. **Not each other.** The two of you cannot grade each other. If a classmate has already picked you, or plans to, pick someone else.
 2. **Not your exam partner.** Your quality assurance partner cannot be the classmate you talked with in the Sprint 1 Exam or the Sprint 2 Exam conversation.
 
-Agreeing to grade more than one classmate is fine; one is the minimum. Confirm that you can return each review by 7 December. If you have no quality assurance partner, no report to review, or more reviews than you can complete, contact Prof. Sathya or the TA before the agreement is due.
+Agreeing to grade more than one classmate is fine; one is the minimum. Confirm that you can return each review by 14 December. If you have no quality assurance partner, no report to review, or more reviews than you can complete, contact Prof. Sathya or the TA before the agreement is due.
 
 After the due date Prof. Sathya checks eligibility, whether everyone has a quality assurance partner and a report to review, and whether volunteers have taken on too many reports. If a match needs to change, he or the TA will help arrange it.
 

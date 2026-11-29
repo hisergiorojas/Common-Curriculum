@@ -1,7 +1,7 @@
 <!-- CST349 - Sprint 3 Exam, the paired half - editable source for sprint-3-exam-paired.html.
      23 Nov 2026 (Alan). Carried over from cst349/sprint-2-exam-paired.md, with only what the Sprint 3 Exam needs changed:
      - The six questions are the Sprint 3 exam paper's (cowork/fall-2026-courses/cst349-sprint3-exam-words-2026-11-18.md, his edit of 22 Nov), verbatim: 1a, 1b, 1c, 2a, 2b, 2c.
-     - Date and week: Week 15, Wednesday 2 December.
+     - Date and week: Week 16, Wednesday 9 December.
      - The new-partner rule names both earlier exams, as he set for CST286 on 22 Nov.
      - Alan's wording he has not read, marked [for Sathya's read] here and unmarked on the page: the list of specific things in Task 3, the worked question pair, Task 4, self-check line 8 and "What makes it strong".
      Everything else - purpose, task wording, the two routes, the single "Checked by the writer" tick, the self-check points, Read it aloud, Copy my answers - is his Sprint 2 wording, with "four" changed to "six".
@@ -9,7 +9,7 @@
 
 # Sprint 3 Exam - the paired half
 
-Week 15 - Wednesday 2 December, in class - 100 points - Sprint 3 Exam
+Week 16 - Wednesday 9 December, in class - 100 points - Sprint 3 Exam
 
 ## Purpose
 
