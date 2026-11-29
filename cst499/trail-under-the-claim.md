@@ -79,7 +79,7 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them expected you to review your work from a critical, third-party point of view and identify ways of improving it.
 
-In October, Jordan sent the fix to the people who maintain Kolibri. Jordan had worked with Claude Code to write it. The fix handled the one case in the bug report, and Jordan's test demonstrated that the case is fixed.
+In October, Jordan sent the fix to the people who maintain Kolibri. Jordan had worked with Claude Code to write it. The fix handled the one case in the bug report, and Jordan's test demonstrated that the case was fixed.
 
 Two days later a maintainer wrote back:
 
@@ -91,7 +91,7 @@ Two days later a maintainer wrote back:
 
 (Page note: one box and the button "Show the three versions". The versions appear when the button is pressed, never while the student is typing. With the box empty the button is closed and the line under it reads: "Write your guess first. A few words are enough.")
 
-**Three ways Jordan could answer.** All three are things capable students do.<<Alan: why do we say this? Should it 'All three are possible next step' or don't even say this. I feel the C is the best way to go forward - and probably even further: 'then writes back what happened in each one and suggests an approach that is a more fundamental design change along with potential problems with the change, asking the maintainer for if the design change is a reasonable approach to take.' - I know this makes C bigger and by implications will make it easy for students to chose C, but it is probably ok if we can nudge them to take such proactive steps. What do you think?>>
+**Three ways Jordan could answer.** All three are possible next steps.
 
 **Version A. Keep this change to the reported case.** Jordan replies the same day: "Good point. I'd like to keep this change small so it is easy to review. I've listed the two other places in a follow-up issue so they can be checked separately." Jordan asks for the fix to be merged as it is.
 
@@ -121,7 +121,7 @@ Two days later a maintainer wrote back:
 
 **Version B led to a second review that went worse than the first.** One of the two other places already handled missing files in its own way. The new fix changed how that place behaved, and a maintainer caught it. The tests had passed because the tool wrote them to match the code it had just written. The review took two more weeks, and most of that time went to undoing the change. Jordan had answered fast, but the maintainer could see that Jordan had not tried what Claude Code changed.
 
-**Version C led to the poster you read.** One of the two places had the bug. The other already handled missing files in its own way, so Jordan left it alone and said why. The maintainers merged the original fix after this second round, and asked Jordan to fix the second place as a separate change. That is the line on the poster: "I'm now working on the second place I found with the same problem." The work card shows the back and forth with the tool: what it gave, what Jordan asked next, and how Jordan checked.
+**Version C led to the poster you read.** One of the two places had the bug. The other already handled missing files in its own way, so Jordan left it alone and said why. Jordan then suggested a more fundamental design change, one shared check that all three places would use, described the problems it could cause, and asked the maintainers whether it was a reasonable approach. The maintainers merged the original fix after this second round, asked Jordan to fix the second place as a separate change, and said the shared check was worth discussing once both fixes were in. That is the line on the poster: "I'm now working on the second place I found with the same problem." The work card shows the back and forth with the tool: what it gave, what Jordan asked next, and how Jordan checked.
 
 - **Are you wondering whether Version A is wrong?** (Page note: opens on a click.) It is not wrong. Many teams prefer small changes, and a follow-up issue is a normal move. In Version C the fix that was merged is just as small. The difference is who found out whether the other places had the bug. In A someone else did. In C Jordan did, and that is something a visitor can check.
 - **Are you wondering what the AI tool has to do with it?** (Page note: opens on a click.) In all three versions the tool wrote code quickly. In B what the tool wrote went straight to the maintainers. In C Jordan decided what needed checking and did the checking before anyone else saw more code.

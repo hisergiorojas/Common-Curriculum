@@ -71,7 +71,7 @@ Fill in a section for each classmate who presents. Press **Add another presenter
 
 **Summary, in your own words.** Without the microphone, write what you learned from this conversation and how it helped the presenter. (Page note: no mic button on this box.)
 
-(Page note: at the end of the Listening tab, a button reads "When every turn is done, go to My turn →". Up to four presenter sections, each with up to three questions.)
+(Page note: at the end of the Listening tab, a button reads "When every turn is done, go to My turn →". Up to five presenter sections, each with up to three questions.)
 
 ## My turn (tab 2; this is also the look forward)
 
