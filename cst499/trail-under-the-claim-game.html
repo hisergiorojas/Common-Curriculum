@@ -1419,6 +1419,14 @@ const COPY = {
   let S = fresh();
   try { const j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j && typeof j === 'object') S = merge(fresh(), j); } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+  // 29 Nov (Sathya): one starting point. A student who chose another student's card at Start arrives here with the two Start answers,
+  // goes straight to Level 1 and does not see the front page again. Work already started on this case is kept as it is.
+  const HANDOFF = 'cst499-under-the-claim-handoff';
+  try { const h = JSON.parse(localStorage.getItem(HANDOFF) || 'null');
+    if (h && h.to === CASEI && Date.now() - (h.t || 0) < 600000){
+      if (!S.started){ S.start = [String(h.start && h.start[0] || ''), String(h.start && h.start[1] || '')]; S.started = true; S.level = 1; }
+      localStorage.removeItem(HANDOFF); save();
+    } } catch (e) {}
   const G = {};
   let END_AT_STOP = false;   // true while a stop's teach-back feedback is drawn: its lines end "a question on it comes at the last stop"
 
@@ -1770,11 +1778,18 @@ const COPY = {
     main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><div class="cases" role="radiogroup">' + W.cards.map((c, i) => '<button type="button" class="case' + (i === CASEI ? ' on' : '') + '" role="radio" aria-checked="' + (i === CASEI ? 'true' : 'false') + '" data-case="' + i + '">' + c.h + '</button>').join('') + '</div>' +
       '<p>' + W.before.h + '</p>' + W.q.map((q, i) => plainBox('st' + i, (i + 1) + '. ' + q.h, S.start[i])).join('') +
       '<div class="row"><button type="button" class="btn" id="startgo">' + esc(W.btn) + '</button></div><p class="muted" id="startmsg" role="status"></p>';
-    main.querySelectorAll('.case').forEach(x => { x.onclick = () => { const i = +x.dataset.case; if (i !== CASEI) location.href = CASEPAGES[i] + location.search; }; });
+    // 29 Nov: choosing a card only marks the choice; the student stays here, answers the two questions, and Start the trail opens the chosen case at Level 1
+    let sel = CASEI;
+    main.querySelectorAll('.case').forEach(x => { x.onclick = () => { sel = +x.dataset.case;
+      main.querySelectorAll('.case').forEach(y => { const on = +y.dataset.case === sel; y.classList.toggle('on', on); y.setAttribute('aria-checked', on ? 'true' : 'false'); }); }; });
     const b = $('#startgo'), m = $('#startmsg');
     const upd = () => { const e = !REVIEW && !S.start.every(has); b.disabled = e; m.textContent = e ? W.empty : ''; };
     [0, 1].forEach(i => { const ta = $('#st' + i); ta.oninput = () => { S.start[i] = ta.value; save(); upd(); }; });
-    b.onclick = () => { if (!REVIEW && !S.start.every(has)) return; S.started = true; save(); go(1, true); };
+    b.onclick = () => { if (!REVIEW && !S.start.every(has)) return;
+      if (sel !== CASEI){
+        try { localStorage.setItem(HANDOFF, JSON.stringify({to: sel, start: S.start.slice(), t: Date.now()})); if (!S.started) localStorage.removeItem(KEY); } catch (e) {}
+        location.href = CASEPAGES[sel] + location.search.replace(/[?&]reset=1/, ''); return; }
+      S.started = true; save(); go(1, true); };
     upd();
   };
 

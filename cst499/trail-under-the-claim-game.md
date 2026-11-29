@@ -26,7 +26,7 @@ The other student is a composite created by AI based on the kind of decisions in
 - Data science: Taylor analyzed a tutoring center's visit records to help its director plan staffing.
 - Game development: Robin fixed a bug in Godot, an open-source game engine.
 
-(Page note: four cards. Choosing a card opens that case. Each case is its own page with its own saved work, so a student who changes case starts that case from its beginning.)
+(Page note: four cards. Choosing a card only selects it: the student stays here and answers the two questions. "Start the trail" then opens the chosen student's case at Level 1, with the two answers carried over, and the front page is not shown again. Each case keeps its own saved work; a student who later chooses a case they have already started picks up where they left off there.)
 
 Before you start, write two things.
 
