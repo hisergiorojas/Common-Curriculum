@@ -62,7 +62,7 @@ Robin is graduating in December. This is the first screen of Robin's Interactive
 
 (Page note: after the button, the page shows the paragraph below. It does not judge the answers.)
 
-**A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Robin's claim: a change Robin made, a domain Robin crossed, and something Robin had to learn.
+**This level stands for a moment when someone you want to impress, such as a hiring manager, looks at your work. Their interest in you turns into confidence when they can see the evidence for themselves in your work.** We kept the cards closed for now, so you had to decide how interested you were from one sentence and three lines.
 
 - **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) When you start from the finished poster and work backward, you can see what each earlier stage was for, because each one explains something on the poster. You can use the same habit on your own projects. A well-known book, [Start with Why](https://www.penguinrandomhouse.com/books/304046/start-with-why-by-simon-sinek) by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
 
@@ -77,8 +77,6 @@ Robin is graduating in December. This is the first screen of Robin's Interactive
 ## Level 2: Adapting to feedback
 
 **When a visitor opens Robin's cards, they can see how Robin answered a maintainer's review and what Robin changed because of it, and that tells them how Robin would handle feedback on their team.**
-
-In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.
 
 In October, Robin sent the fix to the people who maintain Godot's physics code. Robin had worked with Claude Code to write it. The fix handled the one case in the bug report, a moving platform in a 2D game, and Robin's small test game demonstrated that the case was fixed.
 
@@ -167,8 +165,6 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 **Robin's fix is a few lines of code. Deciding what should happen to the character took longer than writing them.**
 
-In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work.
-
 Go back to September, before Robin had written any fix. Robin could make the bug happen: slow the game down to 20 frames a second, put a character on a platform that moves up quickly, and the character fell through. The next question was what the engine should do instead. The bug report did not say.
 
 **Predict.** Between one frame and the next, the platform has moved through the character. What should the engine do with the character? Write what you would have it do.
@@ -254,8 +250,6 @@ If your work stays in one domain:
 
 **Which part of Robin's August explains the project you saw in December?**
 
-In CST499 this layer was where the semester began: Explore my job options and the Learning Plan. You read what the jobs you want ask for, identified what you could not do yet, and planned how to learn it.
-
 In August Robin saved 12 postings for junior gameplay and engine programmer roles and read them side by side. 9 of the 12 asked for experience working in a large existing codebase with code review. Robin had made four small games. Each one started from an empty project, and each was made alone or with one classmate. No engineer had ever reviewed Robin's code.
 
 **Predict.** Robin has one semester. What would you do first to close that gap? Write it in a sentence.
@@ -339,8 +333,6 @@ If you did not set a learning goal, or cannot recall it, choose one now:
 ## Level 5: Reflect on your own work
 
 **Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen.**
-
-In CST499 this is the Interactive Poster, the rehearsal, the Capstone Festival and the final interview.
 
 At each level you wrote about your own capstone. The page has put those answers together below, under the claim you copied at Start.
 

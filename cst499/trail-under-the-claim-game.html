@@ -724,8 +724,8 @@ const COPY = {
   ],
   "btn": "I have made my call",
   "reveal": {
-   "h": "<b>A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.<\/b> You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Robin's claim: a change Robin made, a domain Robin crossed, and something Robin had to learn.",
-   "t": "A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves. You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Robin's claim: a change Robin made, a domain Robin crossed, and something Robin had to learn."
+   "h": "<b>This level stands for a moment when someone you want to impress, such as a hiring manager, looks at your work. Their interest in you turns into confidence when they can see the evidence for themselves in your work.<\/b> We kept the cards closed for now, so you had to decide how interested you were from one sentence and three lines.",
+   "t": "This level stands for a moment when someone you want to impress, such as a hiring manager, looks at your work. Their interest in you turns into confidence when they can see the evidence for themselves in your work. We kept the cards closed for now, so you had to decide how interested you were from one sentence and three lines."
   },
   "w": [
    {
@@ -754,10 +754,7 @@ const COPY = {
    "h": "<b>When a visitor opens Robin's cards, they can see how Robin answered a maintainer's review and what Robin changed because of it, and that tells them how Robin would handle feedback on their team.<\/b>",
    "t": "When a visitor opens Robin's cards, they can see how Robin answered a maintainer's review and what Robin changed because of it, and that tells them how Robin would handle feedback on their team."
   },
-  "layer": {
-   "h": "In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.",
-   "t": "In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it."
-  },
+  "layer": null,
   "moment": [
    {
     "h": "In October, Robin sent the fix to the people who maintain Godot's physics code. Robin had worked with Claude Code to write it. The fix handled the one case in the bug report, a moving platform in a 2D game, and Robin's small test game demonstrated that the case was fixed.",
@@ -923,10 +920,7 @@ const COPY = {
    "h": "<b>Robin's fix is a few lines of code. Deciding what should happen to the character took longer than writing them.<\/b>",
    "t": "Robin's fix is a few lines of code. Deciding what should happen to the character took longer than writing them."
   },
-  "layer": {
-   "h": "In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work.",
-   "t": "In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work."
-  },
+  "layer": null,
   "moment": [
    {
     "h": "Go back to September, before Robin had written any fix. Robin could make the bug happen: slow the game down to 20 frames a second, put a character on a platform that moves up quickly, and the character fell through. The next question was what the engine should do instead. The bug report did not say.",
@@ -1106,10 +1100,7 @@ const COPY = {
    "h": "<b>Which part of Robin's August explains the project you saw in December?<\/b>",
    "t": "Which part of Robin's August explains the project you saw in December?"
   },
-  "layer": {
-   "h": "In CST499 this layer was where the semester began: Explore my job options and the Learning Plan. You read what the jobs you want ask for, identified what you could not do yet, and planned how to learn it.",
-   "t": "In CST499 this layer was where the semester began: Explore my job options and the Learning Plan. You read what the jobs you want ask for, identified what you could not do yet, and planned how to learn it."
-  },
+  "layer": null,
   "moment": [
    {
     "h": "In August Robin saved 12 postings for junior gameplay and engine programmer roles and read them side by side. 9 of the 12 asked for experience working in a large existing codebase with code review. Robin had made four small games. Each one started from an empty project, and each was made alone or with one classmate. No engineer had ever reviewed Robin's code.",
@@ -1280,10 +1271,7 @@ const COPY = {
    "h": "<b>Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen.<\/b>",
    "t": "Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen."
   },
-  "p1": {
-   "h": "In CST499 this is the Interactive Poster, the rehearsal, the Capstone Festival and the final interview.",
-   "t": "In CST499 this is the Interactive Poster, the rehearsal, the Capstone Festival and the final interview."
-  },
+  "p1": null,
   "p2": {
    "h": "At each level you wrote about your own capstone. The page has put those answers together below, under the claim you copied at Start.",
    "t": "At each level you wrote about your own capstone. The page has put those answers together below, under the claim you copied at Start."
@@ -1863,7 +1851,7 @@ const COPY = {
   function stopView(k){
     return function(l){
       const W = C[k], s = S[k];
-      main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><p>' + W.layer.h + '</p>' +
+      main.innerHTML = head(l) + '<p>' + W.lead.h + '</p>' + (W.layer ? '<p>' + W.layer.h + '</p>' : '') +
         W.moment.map(m => m.quote ? '<blockquote class="review"><p>' + m.h + '</p></blockquote>' : '<p>' + m.h + '</p>').join('') +
         plainBox(k + 'pred', W.pred.h, s.pred) +
         '<div class="row"><button type="button" class="btn" id="' + k + 'show">' + esc(W.showBtn) + '</button></div><p class="muted" id="' + k + 'showwhy" role="status"></p>' +
@@ -1909,7 +1897,7 @@ const COPY = {
   VIEW.s5 = function(l){
     const W = C.s5, s = S.s5;
     const firstSentence = h => h.split(/(?<=[.?!])\s/)[0];
-    main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><p>' + W.p1.h + '</p><p>' + W.p2.h + '</p>' +
+    main.innerHTML = head(l) + '<p>' + W.lead.h + '</p>' + (W.p1 ? '<p>' + W.p1.h + '</p>' : '') + '<p>' + W.p2.h + '</p>' +
       '<div class="recap"><div class="lbl">' + firstSentence(C.start.q[1].h) + '</div><blockquote class="mine">' + (has(S.start[1]) ? esc(S.start[1].trim()) : '&nbsp;') + '</blockquote>' +
       '<div class="lbl">' + firstSentence(C.s1.q4.h) + '</div><blockquote class="mine">' + (exOK('s1q4') ? esc(exText('s1q4').trim()) : '&nbsp;') + '</blockquote></div>' +
       '<p>' + W.t1.h + '</p>' +

@@ -724,8 +724,8 @@ const COPY = {
   ],
   "btn": "I have made my call",
   "reveal": {
-   "h": "<b>A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.<\/b> You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Riley's claim: a change Riley made, a domain Riley crossed, and something Riley had to learn.",
-   "t": "A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves. You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Riley's claim: a change Riley made, a domain Riley crossed, and something Riley had to learn."
+   "h": "<b>This level stands for a moment when someone you want to impress, such as a hiring manager, looks at your work. Their interest in you turns into confidence when they can see the evidence for themselves in your work.<\/b> We kept the cards closed for now, so you had to decide how interested you were from one sentence and three lines.",
+   "t": "This level stands for a moment when someone you want to impress, such as a hiring manager, looks at your work. Their interest in you turns into confidence when they can see the evidence for themselves in your work. We kept the cards closed for now, so you had to decide how interested you were from one sentence and three lines."
   },
   "w": [
    {
@@ -754,10 +754,7 @@ const COPY = {
    "h": "<b>When a visitor opens Riley's cards, they can see how Riley answered the developer's reply and what Riley changed because of it, and that tells them how Riley would handle feedback on their team.<\/b>",
    "t": "When a visitor opens Riley's cards, they can see how Riley answered the developer's reply and what Riley changed because of it, and that tells them how Riley would handle feedback on their team."
   },
-  "layer": {
-   "h": "In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.",
-   "t": "In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it."
-  },
+  "layer": null,
   "moment": [
    {
     "h": "In October, Riley sent the report to the volunteer developer who maintains the food bank's site. Riley had worked with Claude to turn the test notes into the report. The report described one weakness, on the page where a volunteer views their own sign-up: changing one number in the page address showed another volunteer's phone number and address. Riley's screenshots demonstrated it.",
@@ -923,10 +920,7 @@ const COPY = {
    "h": "<b>Riley found the weakness in an afternoon. Deciding what the report should tell the director took longer than finding it.<\/b>",
    "t": "Riley found the weakness in an afternoon. Deciding what the report should tell the director took longer than finding it."
   },
-  "layer": {
-   "h": "In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work.",
-   "t": "In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work."
-  },
+  "layer": null,
   "moment": [
    {
     "h": "Go back to September, before Riley had sent any report. Riley could show the weakness: log in as one volunteer, change one number in the page address, and read another volunteer's phone number and address. The next question was what to tell the food bank's director, who is not a technical person and who would decide what happened next. The permission letter did not say.",
@@ -1106,10 +1100,7 @@ const COPY = {
    "h": "<b>Which part of Riley's August explains the project you saw in December?<\/b>",
    "t": "Which part of Riley's August explains the project you saw in December?"
   },
-  "layer": {
-   "h": "In CST499 this layer was where the semester began: Explore my job options and the Learning Plan. You read what the jobs you want ask for, identified what you could not do yet, and planned how to learn it.",
-   "t": "In CST499 this layer was where the semester began: Explore my job options and the Learning Plan. You read what the jobs you want ask for, identified what you could not do yet, and planned how to learn it."
-  },
+  "layer": null,
   "moment": [
    {
     "h": "In August Riley saved 12 postings for junior security analyst roles and read them side by side. 9 of the 12 asked for experience reporting findings to the people who own a system and seeing them fixed. Riley had done every lab in two security courses. Each lab was a practice system that was built to be broken, and each ended when the weakness was found. Nobody had ever had to act on anything Riley reported.",
@@ -1280,10 +1271,7 @@ const COPY = {
    "h": "<b>Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen.<\/b>",
    "t": "Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen."
   },
-  "p1": {
-   "h": "In CST499 this is the Interactive Poster, the rehearsal, the Capstone Festival and the final interview.",
-   "t": "In CST499 this is the Interactive Poster, the rehearsal, the Capstone Festival and the final interview."
-  },
+  "p1": null,
   "p2": {
    "h": "At each level you wrote about your own capstone. The page has put those answers together below, under the claim you copied at Start.",
    "t": "At each level you wrote about your own capstone. The page has put those answers together below, under the claim you copied at Start."
@@ -1863,7 +1851,7 @@ const COPY = {
   function stopView(k){
     return function(l){
       const W = C[k], s = S[k];
-      main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><p>' + W.layer.h + '</p>' +
+      main.innerHTML = head(l) + '<p>' + W.lead.h + '</p>' + (W.layer ? '<p>' + W.layer.h + '</p>' : '') +
         W.moment.map(m => m.quote ? '<blockquote class="review"><p>' + m.h + '</p></blockquote>' : '<p>' + m.h + '</p>').join('') +
         plainBox(k + 'pred', W.pred.h, s.pred) +
         '<div class="row"><button type="button" class="btn" id="' + k + 'show">' + esc(W.showBtn) + '</button></div><p class="muted" id="' + k + 'showwhy" role="status"></p>' +
@@ -1909,7 +1897,7 @@ const COPY = {
   VIEW.s5 = function(l){
     const W = C.s5, s = S.s5;
     const firstSentence = h => h.split(/(?<=[.?!])\s/)[0];
-    main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><p>' + W.p1.h + '</p><p>' + W.p2.h + '</p>' +
+    main.innerHTML = head(l) + '<p>' + W.lead.h + '</p>' + (W.p1 ? '<p>' + W.p1.h + '</p>' : '') + '<p>' + W.p2.h + '</p>' +
       '<div class="recap"><div class="lbl">' + firstSentence(C.start.q[1].h) + '</div><blockquote class="mine">' + (has(S.start[1]) ? esc(S.start[1].trim()) : '&nbsp;') + '</blockquote>' +
       '<div class="lbl">' + firstSentence(C.s1.q4.h) + '</div><blockquote class="mine">' + (exOK('s1q4') ? esc(exText('s1q4').trim()) : '&nbsp;') + '</blockquote></div>' +
       '<p>' + W.t1.h + '</p>' +

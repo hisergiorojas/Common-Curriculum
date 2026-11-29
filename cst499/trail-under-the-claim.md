@@ -62,7 +62,7 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 (Page note: after the button, the page shows the paragraph below. It does not judge the answers.)
 
-**A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Jordan's claim: a change Jordan made, a domain Jordan crossed, and something Jordan had to learn.
+**This level stands for a moment when someone you want to impress, such as a hiring manager, looks at your work. Their interest in you turns into confidence when they can see the evidence for themselves in your work.** We kept the cards closed for now, so you had to decide how interested you were from one sentence and three lines.
 
 - **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) When you start from the finished poster and work backward, you can see what each earlier stage was for, because each one explains something on the poster. You can use the same habit on your own projects. A well-known book, [Start with Why](https://www.penguinrandomhouse.com/books/304046/start-with-why-by-simon-sinek) by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
 
@@ -77,8 +77,6 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 ## Level 2: Adapting to feedback
 
 **When a visitor opens Jordan's cards, they can see how Jordan answered a maintainer's review and what Jordan changed because of it, and that tells them how Jordan would handle feedback on their team.**
-
-In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.
 
 In October, Jordan sent the fix to the people who maintain Kolibri. Jordan had worked with Claude Code to write it. The fix handled the one case in the bug report, and Jordan's test demonstrated that the case was fixed.
 
@@ -167,8 +165,6 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 **Jordan's fix is a few lines of code, but deciding what the screen should say took longer than writing them, because it needed knowledge about schools that the code could not supply.**
 
-In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work.
-
 Go back to September, before Jordan had written any fix. Jordan could make the bug happen: copy 40 lesson files, make 3 of them fail, and Kolibri still said "complete". The next question was what Kolibri should say instead. The bug report did not say.
 
 **Predict.** Three files are missing. What should the screen say when the copy ends? Write the words you would put on it.
@@ -254,8 +250,6 @@ If your work stays in one domain:
 
 **Which part of Jordan's August explains the project you saw in December?**
 
-In CST499 this layer was where the semester began: Explore my job options and the Learning Plan. You read what the jobs you want ask for, identified what you could not do yet, and planned how to learn it.
-
 In August Jordan saved 12 postings for junior software engineer roles and read them side by side. 9 of the 12 asked for experience having code reviewed by other engineers. Jordan had built four class projects. Each one started from an empty folder, and each was built alone or with one classmate. No engineer had ever reviewed Jordan's code.
 
 **Predict.** Jordan has one semester. What would you do first to close that gap? Write it in a sentence.
@@ -339,8 +333,6 @@ If you did not set a learning goal, or cannot recall it, choose one now:
 ## Level 5: Reflect on your own work
 
 **Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen.**
-
-In CST499 this is the Interactive Poster, the rehearsal, the Capstone Festival and the final interview.
 
 At each level you wrote about your own capstone. The page has put those answers together below, under the claim you copied at Start.
 

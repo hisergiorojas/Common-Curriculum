@@ -62,7 +62,7 @@ Riley is graduating in December. This is the first screen of Riley's Interactive
 
 (Page note: after the button, the page shows the paragraph below. It does not judge the answers.)
 
-**A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Riley's claim: a change Riley made, a domain Riley crossed, and something Riley had to learn.
+**This level stands for a moment when someone you want to impress, such as a hiring manager, looks at your work. Their interest in you turns into confidence when they can see the evidence for themselves in your work.** We kept the cards closed for now, so you had to decide how interested you were from one sentence and three lines.
 
 - **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) When you start from the finished poster and work backward, you can see what each earlier stage was for, because each one explains something on the poster. You can use the same habit on your own projects. A well-known book, [Start with Why](https://www.penguinrandomhouse.com/books/304046/start-with-why-by-simon-sinek) by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
 
@@ -77,8 +77,6 @@ Riley is graduating in December. This is the first screen of Riley's Interactive
 ## Level 2: Adapting to feedback
 
 **When a visitor opens Riley's cards, they can see how Riley answered the developer's reply and what Riley changed because of it, and that tells them how Riley would handle feedback on their team.**
-
-In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them asked you to look at your work the way someone who did not make it would, and to identify ways of improving it.
 
 In October, Riley sent the report to the volunteer developer who maintains the food bank's site. Riley had worked with Claude to turn the test notes into the report. The report described one weakness, on the page where a volunteer views their own sign-up: changing one number in the page address showed another volunteer's phone number and address. Riley's screenshots demonstrated it.
 
@@ -167,8 +165,6 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 **Riley found the weakness in an afternoon. Deciding what the report should tell the director took longer than finding it.**
 
-In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work.
-
 Go back to September, before Riley had sent any report. Riley could show the weakness: log in as one volunteer, change one number in the page address, and read another volunteer's phone number and address. The next question was what to tell the food bank's director, who is not a technical person and who would decide what happened next. The permission letter did not say.
 
 **Predict.** The director will read the report before anyone else does. What should its first three lines say? Write them.
@@ -254,8 +250,6 @@ If your work stays in one domain:
 
 **Which part of Riley's August explains the project you saw in December?**
 
-In CST499 this layer was where the semester began: Explore my job options and the Learning Plan. You read what the jobs you want ask for, identified what you could not do yet, and planned how to learn it.
-
 In August Riley saved 12 postings for junior security analyst roles and read them side by side. 9 of the 12 asked for experience reporting findings to the people who own a system and seeing them fixed. Riley had done every lab in two security courses. Each lab was a practice system that was built to be broken, and each ended when the weakness was found. Nobody had ever had to act on anything Riley reported.
 
 **Predict.** Riley has one semester. What would you do first to close that gap? Write it in a sentence.
@@ -339,8 +333,6 @@ If you did not set a learning goal, or cannot recall it, choose one now:
 ## Level 5: Reflect on your own work
 
 **Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen.**
-
-In CST499 this is the Interactive Poster, the rehearsal, the Capstone Festival and the final interview.
 
 At each level you wrote about your own capstone. The page has put those answers together below, under the claim you copied at Start.
 
