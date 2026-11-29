@@ -162,7 +162,7 @@ That direction was agreed on long before anyone knew about electrons, and circui
 
 **Are you wondering why more resistance means less current?**
 
-The pack's push is fixed at its voltage. A lamp with more resistance lets less through for the same push. A narrow straw and a wide one, with the same breath behind them, is a fair picture.
+The pack always pushes with the same voltage, so the lamp's resistance decides how much current gets through, and a lamp with more resistance lets less through. Blowing with the same breath through a narrow straw and a wide one is a fair picture: less air comes out of the narrow one.
 
 (Page note: Level 3 opens when the prediction is chosen, each practice has been checked once and something is written in the explain box.)
 
@@ -182,7 +182,7 @@ Exit button: Next: one after the other
 
 (Page note: one choice opens the simulation with the two lamps one after the other and three current readings.)
 
-Leave the rear lamp at 12 Ω for now, and look at the three current readings: before the front lamp, between the lamps, and after the rear lamp. They are the same number. **On one path, the same current goes through everything.** A lamp does not use up current. What goes in comes out. What the lamp takes is energy, and you will count that at Level 4.
+Leave the rear lamp at 12 Ω for now, and look at the three current readings: before the front lamp, between the lamps, and after the rear lamp. They are the same number. **On one path, the same current goes through everything.** A lamp does not use up current, so whatever current goes into it comes out the other side. What the lamp takes from the current is energy, and you will count that at Level 4.
 
 **Why 0.25 A, when one lamp alone carried 0.5 A?** The current now has to get through both lamps, and their resistances add: 12 Ω + 12 Ω = 24 Ω. The same 6 V pushing through 24 Ω gives 6 / 24 = 0.25 A.
 
@@ -220,7 +220,7 @@ A burnt-out lamp is a gap in the wire. On one path, a gap anywhere stops the cur
 
 **Are you wondering where the "used" part goes, if the current is not used up?**
 
-Each bit of charge leaves the pack carrying energy and comes back having given it up in the lamps as light and heat. The same amount of charge returns. It returns with less energy. The pack's job is to lift it back up, and that is what empties the pack.
+Each bit of charge leaves the pack carrying energy and gives it up in the lamps as light and heat. So the same amount of charge comes back to the pack with less energy, and the pack uses its own store to lift that energy back up. That is what empties the pack.
 
 (Page note: Level 4 opens when the prediction is chosen, the slider has been moved once, each practice has been checked once and something is written in the explain box.)
 
@@ -242,7 +242,7 @@ Exit button: Next: side by side
 
 **Each lamp is connected straight across the pack, so each gets the pack's full 6 V.** Each one carries 6 / 12 = 0.5 A, exactly as if the other were not there. The pack has to supply both: 0.5 A + 0.5 A = 1.0 A. On two paths, the currents add.
 
-That is why both lamps are as bright as one lamp alone. It is also why the pack empties fast.
+Because each lamp gets the full 6 V and carries the full 0.5 A, both are as bright as one lamp alone. Because the pack supplies both currents at once, it also empties fast.
 
 **What a lamp uses: power.** A lamp's brightness follows the rate at which it uses energy. That rate is its **power**, in watts (W):
 
@@ -251,7 +251,7 @@ Formula box: power = voltage × current
 - Side by side, each lamp: 6 V × 0.5 A = 3 W.
 - One after the other, each lamp: 3 V × 0.25 A = 0.75 W.
 
-Half the voltage and half the current make a quarter of the power. That is the "four times as bright" you saw at Level 1.
+One after the other, each lamp had half the voltage and half the current, and power is voltage × current, so each lamp used a quarter of the power. That is the "four times as bright" you saw at Level 1.
 
 **What the pack holds: energy.** A pack holds a fixed amount of energy. This one holds 12 watt-hours (Wh): enough to supply 12 watts for one hour, or 1 watt for twelve hours.
 

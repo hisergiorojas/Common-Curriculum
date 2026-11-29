@@ -70,7 +70,7 @@ Read both answers once, as you would hear them.
 
 Nothing in Devon's answer is wrong. Devon may have handled a disagreement as well as Avery did. The trouble is that you, in the interviewer's chair, cannot tell. Every sentence of it could be said by anyone about any project.
 
-**An interviewer who asks "tell me about a time" is listening for three things: one real situation, what you yourself did in it, and what came of it.** The question is not a test of whether you have opinions about teamwork. It is a request for one example, because how a person acted once tells an interviewer more about the choices they make than what they say they believe.
+**An interviewer who asks "tell me about a time" is listening for three things: one real situation, what you yourself did in it, and what came of it.** The question asks for one example, because how a person acted once tells an interviewer more about the choices they make than what they say they believe about teamwork.
 
 **Explain.** In your own words: what does Avery's answer let an interviewer do that Devon's does not?
 
@@ -140,7 +140,7 @@ More than half of the answer is the action. The situation is one sentence. Peopl
 
 Two of Devon's five sentences say nothing about what happened. The action is "we talked it through". And notice the word "we": in Devon's answer there is no sentence that says what Devon did.
 
-**"I", and something you could picture.** Compare "we talked it through as a team" with "that evening I wrote three tests for booking and ran them, and two failed". The second names who did it, what they did and what they found. An interviewer can see it happen. Saying "I" is not taking credit from your team. It is answering the question that was asked, which was about you.
+**"I", and something you could picture.** Compare "we talked it through as a team" with "that evening I wrote three tests for booking and ran them, and two failed". The second names who did it, what they did and what they found. An interviewer can see it happen. When you say "I", you answer the question the interviewer asked, which was about you, and your team keeps the credit for what the team did.
 
 **Explain.** A classmate's answer spends five sentences on the project and its background and one sentence on what they did. What would you tell them to change, and why?
 
@@ -220,7 +220,7 @@ Avery's first answer told you what Avery did. It did not tell you whether Avery 
 
 (Page note: once one question has been asked of Avery, the page shows the rest of the level:)
 
-**A follow-up asks about the one thing the answer left unclear.** It does not test whether the story is true, and a smooth reply does not prove anything by itself. It gives the candidate a second chance to say what was missing. In a real interview you may not get that second chance: an interviewer with twenty minutes and six questions often moves on. So a prepared story has its details ready before anyone asks: what exactly the disagreement was, what you did next, what the other person thought.
+**A follow-up asks about the one thing the answer left unclear.** It gives the candidate a second chance to say what was missing, although a smooth reply cannot show by itself that the story is true. In a real interview you may not get that second chance: an interviewer with twenty minutes and six questions often moves on. So a prepared story has its details ready before anyone asks: what exactly the disagreement was, what you did next, what the other person thought.
 
 **Explain.** Devon gave you two very different answers about the same project. What made the difference, and what does it mean for how you prepare your own stories?
 
@@ -296,7 +296,7 @@ For example, Avery's story about the booking tests could answer "Tell me about a
 
 **Are you wondering what to do if nothing impressive has happened to you?**
 
-The story does not have to be impressive. It has to be particular. A shift where the register froze, a lab partner who stopped answering, a bug that took a week: each one shows how you act, as long as you say what you did.
+Your story can be an ordinary one, as long as it is about one particular time. A shift where the register froze, a lab partner who stopped answering, a bug that took a week: each one shows how you act, as long as you say what you did.
 
 (Page note: the stop named The interview opens when a question is chosen, the first answer is written, the second version differs from it, the looking-back box has text, both new sentences are written and something is in the explain box. Lines: "Choose your question first." / "Write your answer first." / "Your second version is still the same as your first. Change at least one thing." / "Answer the looking-back question first." / "Write a new first sentence and a new last sentence for the second question." / "Write something in the explain box. Your first thoughts are enough.")
 

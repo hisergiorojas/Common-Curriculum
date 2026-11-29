@@ -640,7 +640,7 @@ const COPY = {
     "id": "w-straw",
     "q": "Are you wondering why more resistance means less current?",
     "a": [
-     "The pack's push is fixed at its voltage. A lamp with more resistance lets less through for the same push. A narrow straw and a wide one, with the same breath behind them, is a fair picture."
+     "The pack always pushes with the same voltage, so the lamp's resistance decides how much current gets through, and a lamp with more resistance lets less through. Blowing with the same breath through a narrow straw and a wide one is a fair picture: less air comes out of the narrow one."
     ]
    }
   ],
@@ -650,7 +650,7 @@ const COPY = {
   "heading": "One after the other",
   "lead": "**Put the rear lamp back, on the same path as the front lamp.** There is one way around: out of the pack, through the front lamp, through the rear lamp, and back.",
   "p1": [
-   "Leave the rear lamp at 12 Ω for now, and look at the three current readings: before the front lamp, between the lamps, and after the rear lamp. They are the same number. **On one path, the same current goes through everything.** A lamp does not use up current. What goes in comes out. What the lamp takes is energy, and you will count that at Level 4.",
+   "Leave the rear lamp at 12 Ω for now, and look at the three current readings: before the front lamp, between the lamps, and after the rear lamp. They are the same number. **On one path, the same current goes through everything.** A lamp does not use up current, so whatever current goes into it comes out the other side. What the lamp takes from the current is energy, and you will count that at Level 4.",
    "**Why 0.25 A, when one lamp alone carried 0.5 A?** The current now has to get through both lamps, and their resistances add: 12 Ω + 12 Ω = 24 Ω. The same 6 V pushing through 24 Ω gives 6 / 24 = 0.25 A.",
    "**The lamps share the pack's voltage.** Look at the voltage beside each lamp: 3 V and 3 V. For one lamp, voltage = current × resistance = 0.25 A × 12 Ω = 3 V. The two add up to the pack's 6 V. Each lamp gets half the push it would get alone, and carries half the current. That is why both are dim."
   ],
@@ -667,7 +667,7 @@ const COPY = {
     "id": "w-used",
     "q": "Are you wondering where the \"used\" part goes, if the current is not used up?",
     "a": [
-     "Each bit of charge leaves the pack carrying energy and comes back having given it up in the lamps as light and heat. The same amount of charge returns. It returns with less energy. The pack's job is to lift it back up, and that is what empties the pack."
+     "Each bit of charge leaves the pack carrying energy and gives it up in the lamps as light and heat. So the same amount of charge comes back to the pack with less energy, and the pack uses its own store to lift that energy back up. That is what empties the pack."
     ]
    }
   ],
@@ -678,7 +678,7 @@ const COPY = {
   "lead": "**Now give each lamp its own pair of wires to the pack.** There are two ways around: one through the front lamp, one through the rear lamp.",
   "p1": [
    "**Each lamp is connected straight across the pack, so each gets the pack's full 6 V.** Each one carries 6 / 12 = 0.5 A, exactly as if the other were not there. The pack has to supply both: 0.5 A + 0.5 A = 1.0 A. On two paths, the currents add.",
-   "That is why both lamps are as bright as one lamp alone. It is also why the pack empties fast.",
+   "Because each lamp gets the full 6 V and carries the full 0.5 A, both are as bright as one lamp alone. Because the pack supplies both currents at once, it also empties fast.",
    "**What a lamp uses: power.** A lamp's brightness follows the rate at which it uses energy. That rate is its **power**, in watts (W):",
    {
     "f": "power = voltage × current"
@@ -689,7 +689,7 @@ const COPY = {
      "One after the other, each lamp: 3 V × 0.25 A = 0.75 W."
     ]
    },
-   "Half the voltage and half the current make a quarter of the power. That is the \"four times as bright\" you saw at Level 1.",
+   "One after the other, each lamp had half the voltage and half the current, and power is voltage × current, so each lamp used a quarter of the power. That is the \"four times as bright\" you saw at Level 1.",
    "**What the pack holds: energy.** A pack holds a fixed amount of energy. This one holds 12 watt-hours (Wh): enough to supply 12 watts for one hour, or 1 watt for twelve hours.",
    {
     "f": "time = energy / power"

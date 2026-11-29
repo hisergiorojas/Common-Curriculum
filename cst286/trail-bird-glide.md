@@ -113,7 +113,7 @@ Shown after the first prediction choice, right or wrong:
 
 Press Add the forces to see why. Placed tip to tail, the three arrows close into a triangle, which means they add up to zero. If you have moved the nose and the arrows do not close, set it back to 3° and wait a few seconds.
 
-By Newton's first law, an object with zero net force keeps moving in a straight line at a constant speed. That is a steady glide.
+By Newton's first law, an object with zero net force keeps moving in a straight line at a constant speed, so a bird whose forces add up to zero keeps gliding steadily without any forward push.
 
 Wondering question, closed until the student clicks it:
 
@@ -123,11 +123,11 @@ Wondering question, closed until the student clicks it:
 
 Look at the direction of travel. The bird is always heading slightly downhill. Because the path slopes down, a small part of the weight points along the path, and that part balances the drag. The rest of the weight points across the path, and the lift balances it.
 
-A glider is always falling, slowly and at an angle. It pays for every meter forward with a little height.
+So a glider is always coming down, slowly and at an angle, and every meter it moves forward costs it a little height.
 
 (Page note: when the student chooses "It points forward", the page shows above the question: A place to start: look at the direction of travel. The bird is always heading slightly downhill. The question below goes on from there.)
 
-The triangle also tells you how far the bird goes. In a steady glide, the distance travelled forward for each meter of height lost is equal to lift divided by drag. This number is called the glide ratio.
+The triangle also tells you how far the bird goes. The force triangle has the same shape as the triangle of the bird's path, so in a steady glide, lift divided by drag equals the distance travelled forward for each meter of height lost. This number is called the glide ratio.
 
 > glide ratio = lift ÷ drag = distance forward ÷ height lost  
 > live line from the flight, for example: 9.77 N ÷ 0.81 N = 12.1
@@ -190,7 +190,7 @@ The relationship is:
 > lift = ½ × air density × speed² × wing area × lift coefficient  
 > live line, for example: ½ × 1.2 kg/m³ × (10.0 m/s)² × 0.20 m² × 0.60 = 7.2 N
 
-The lift coefficient is a number with no unit that grows with the tilt of the wing: about 0.1 for each degree, up to a tilt of 15°.
+The lift coefficient describes how strongly the wing turns the air at its tilt. It is a number with no unit, and it grows by about 0.1 for each degree of tilt, up to a tilt of 15°.
 
 Two wondering questions, closed until the student clicks them:
 
@@ -226,7 +226,7 @@ Offered after the first correct check on the practice above, closed until the st
 
 Now you can explain the stall you felt at Level 1. To hold a steady glide the wings must make lift very nearly equal to the weight, 9.8 N. The glide is so shallow that the two differ by less than 1%, and the calculations here treat them as equal.
 
-When the bird slows down, it has to tilt its wings more to keep the same lift. The tilt cannot go past 15°, where the lift coefficient reaches its largest value, 1.5.
+When the bird slows down, its wings turn less air each second, so it has to tilt them more to keep the same lift. The tilt cannot go past 15°, where the lift coefficient reaches its largest value, 1.5.
 
 So there is a slowest speed at which a steady glide is possible.
 
@@ -269,9 +269,9 @@ Offered after the first correct check on the practice above, closed until the st
 
 ## Level 4: Why one speed goes farthest
 
-**At Level 2 you found that distance comes from the glide ratio, lift ÷ drag.** In a steady glide the lift is fixed: it is very nearly equal to the weight.
+**At Level 2 you found that distance comes from the glide ratio, lift ÷ drag.** In a steady glide the lift stays very nearly equal to the weight, so the only way to make lift ÷ drag larger is to make the drag smaller.
 
-So the bird goes farthest at the speed where drag is smallest. The graph shows the total drag at every glide speed. Move the speed slider and find the lowest point of the curve.
+That is why the bird goes farthest at the speed where drag is smallest. The graph shows the total drag at every glide speed. Move the speed slider and find the lowest point of the curve.
 
 (Page note: graph: x axis "glide speed (m/s)" from 6 to 20, y axis "force (N)" from 0 to 2.5. The graph opens with "total drag" only (bold amber). The legend above it names the two parts, "drag from pushing through the air" and "drag from making lift", as two buttons that show or hide each curve, with the line: Press a name to show or hide its curve. Speeds below the stall speed are shaded and labelled "stall: no steady glide". A dashed marker follows the "Glide speed" slider (6 to 20 m/s, step 0.1, default 14). Readouts: Lift (very nearly the weight), Total drag, Glide ratio, Distance from 30 m. Under the graph a strip shows the 30 m cliff and the glide at the chosen speed as a straight line to its landing point, with the best line of the visit kept faint. Bird buttons "1.0 kg bird" and "1.3 kg bird, after a large fish" appear after Prediction 4 is answered; the heavier bird redraws the curves for 12.74 N.)
 
@@ -298,7 +298,7 @@ When the slider is within 0.3 m/s of the best speed: You found it. At about 10.3
 
 When the heavier bird is chosen and the slider is within 0.3 m/s of its best speed: The heavier bird glides just as far. Its best glide ratio is the same, about 13, because the glide ratio at the bottom of the valley depends only on the shape of the bird and its wings, and the fish did not change that.
 
-What changed is the speed. The heavier bird needs more lift, so the whole valley moves to a higher speed, about 11.7 m/s. It covers the same distance and arrives sooner.
+What changed is the speed. The heavier bird needs more lift, and the wings make more lift at a higher speed, so the whole valley of the drag curve moves to a higher speed, about 11.7 m/s. It covers the same distance and arrives sooner.
 
 Wondering question under that message, closed until the student clicks it:
 

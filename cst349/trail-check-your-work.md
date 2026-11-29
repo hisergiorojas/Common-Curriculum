@@ -101,7 +101,7 @@ How many faults do you think are still in the update that you did not mark?
 
 (Page note: the forms are filled in with the student's numbers and the right singular or plural: "You marked 1 sentence.", "1 of them has a fault.", "2 of them have a fault.", "1 fault is still in the update.". With marks and no hit: "You marked 2 sentences. 0 of them have a fault. 6 faults are still in the update. You expected 3 to be left.")
 
-The page is not showing you where the faults are yet. If it did, your next checks would test what you remember, and this trail is about what you can find.
+The page does not show you where the faults are yet, because at the next levels you check the same update in new ways, and a new way of checking is only tested when you have to find the faults yourself.
 
 **Explain.** Why do you think one read left those faults behind? Write your first thoughts.
 
@@ -185,7 +185,7 @@ Then the list comes from somewhere else: the assignment's rubric, the ticket, th
 
 ## Level 3: Reading it as the next person
 
-**The four faults that are left are inside sentences that are there. A list of what must be there walks past them.** To find them you have to stop reading as the person who wrote the update. Here are three ways to do that. Take them one at a time.
+**The four faults that are left are inside sentences that are there, so a list that asks only whether each part is there walks past them.** To find them you have to stop reading as the person who wrote the update. Here are three ways to do that. Take them one at a time.
 
 **Predict.** Four faults are left, and you are about to check in three more ways. By the time the page shows each one, how many of the four do you think you will have marked?
 
@@ -235,7 +235,7 @@ The other numbers hold. In sentence 5, 23 is 14 + 9 and 17 is 6 + 11. In sentenc
 
 (Page note: every cell is the student's own number or choice, with the right singular or plural: "1 fault left", "1 was left", "2 of the last 4 were marked".)
 
-**How sure you are is one thing. How right you are is another.** The only way to find out how far apart they are for you is the thing you just did: write down what you expect before you check, and compare afterwards. Do that a few times and you get a number of your own, something like "when I feel done, about this much is usually still wrong". That number tells you how much checking a piece of work needs before it leaves your hands.
+**How sure you feel about your work and how right it is can be far apart.** The only way to find out how far apart they are for you is the thing you just did: write down what you expect before you check, and compare afterwards. Do that a few times and you get a number of your own, something like "when I feel done, about this much is usually still wrong". That number tells you how much checking a piece of work needs before it leaves your hands.
 
 **Explain.** Look at your scoreboard. In one or two sentences: what does it show about how well you can tell, before you check, how much is wrong?
 

@@ -104,7 +104,7 @@ Quinn's plan:
 - Seen by someone other than Quinn: nothing.
 - The goal, "make good progress": Quinn would say yes. Nobody else has a way to check.
 
-Quinn put in 13 hours, and every one of them went into the first step. That step needed 14. It is one hour short, so it is not finished, so it cannot be shown, so nobody has reacted to it, and steps 2 and 3 never started.
+Quinn put in 13 hours, and every one of them went into the first step. That step needed 14. It is one hour short, so it is not finished. A step that is not finished cannot be shown to anyone, so nobody has reacted to it, and steps 2 and 3 never started.
 
 **Explain.** Quinn worked 13 hours. In your own words, why is there nothing to show?
 
@@ -176,7 +176,7 @@ Wording C is also harder to be pleased with. Under A, Quinn's first plan was a s
 
 **Are you wondering whether a goal you can check has to be small?**
 
-No. Wording C is not smaller than wording B. It asks for less of the tracker and for something B never mentions: another person using it. What makes a goal checkable is that someone could look and say yes or no. How large it is, is a separate choice.
+No. Wording C is not smaller than wording B. It asks for less of the tracker and for something B never mentions: another person using it. What makes a goal checkable is that someone could look and say yes or no, and how large to make it is a separate choice.
 
 **Are you wondering what to do with a goal like "get better at interviews", where there is no thing to show?**
 
@@ -219,7 +219,7 @@ Here is what Quinn's three large steps hold when they are cut into steps of one 
 - Seen by someone other than Quinn: nothing. The treasurer answered Quinn's questions in week 1 and has not seen the tracker.
 - The goal: (by the student's goal; with wording C: "not done. The treasurer has not tried it.")
 
-Four finished steps is better than none. Still, the tracker has been running since week 2, and the one person it is for has not seen it. Smaller steps gave Quinn finished pieces. They did not decide which pieces come first.
+Four finished steps is better than none. Still, the tracker has been running since week 2, and the one person it is for has not seen it. Smaller steps gave Quinn finished pieces, but cutting the work smaller did not change which pieces came first, and so the treasurer still had nothing to try.
 
 **Now put the eight steps in your own order.** A step cannot come before a step it needs.
 
@@ -312,7 +312,7 @@ Change the order of what is left, or keep it if what can wait is already at the 
 
 (Page note: with one step: "You expected 1 step to be finished."; "1 was.". The paragraph that follows is shown when the reaction came; when it did not, the line "The treasurer never tried the tracker in these four weeks, so nothing came back to change the plan." stands in its place.)
 
-The treasurer's reaction made Quinn's plan look worse: one step doubled, and something had to be left out. Without step f Quinn would have spent those hours on categories, summaries and looks for a tracker that the one person it is for was not going to use. Changing the plan after that reaction is not giving up on the goal. It is how the goal stays reachable.
+The treasurer's reaction made Quinn's plan look worse: one step doubled, and something had to be left out. Without step f Quinn would have spent those hours on categories, summaries and looks for a tracker that the one person it is for was not going to use. When Quinn changes the plan after that reaction, the goal stays reachable, because the hours left go to what the treasurer needs.
 
 **Explain.** After the treasurer's try the plan was two hours longer, so something had to be left out. What did you move down or leave at the bottom, and why that?
 

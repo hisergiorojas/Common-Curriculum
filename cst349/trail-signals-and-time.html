@@ -1105,7 +1105,7 @@
         h += '<div class="step"><h3><span class="stepn">3</span>See what a recent study found</h3>' +
           '<div class="evcard">' +
           '<span class="lbl">What the study found</span>' +
-          '<h4>Many applicants can now show working code. Employers look for people who can check it and explain it.</h4>' +
+          '<h4>Many applicants can now show working code, so the employers in the study looked for something more: people who can check that code and explain it.</h4>' +
           '<p class="muted" id="l2-src">' + B4W.src + '</p>' +
           '<p>Employers in this study said they look for people who can:</p>' +
           '<ul><li>find what is wrong in AI-written work,</li><li>explain why they chose one approach over another, and</li><li>say what they would change if the requirements changed.</li></ul>' +
@@ -1208,8 +1208,7 @@
       if (S.l3Q !== null){
         h += '<div class="evcard">' +
           '<span class="lbl">What the study found</span>' +
-          '<h4>An internship helps, and there are other ways to gain credible experience.</h4>' +
-          '<p>If a formal internship is hard to get, you can build credible experience in other ways:</p>' +
+          '<h4>An internship helps, and when a formal internship is hard to get, you can build credible experience in other ways:</h4>' +
           '<ul><li>contribute to an open-source project,</li><li>do a project for a client or a community organization, or</li><li>take a short micro-internship.</li></ul>' +
           '<div class="msg info"><b>For your first answer:</b> ' + esc(doorFeedback[S.l3Pick] || '') + '</div>' +
           '<div class="track-lens"><b>For ' + esc(tk.name) + ' (' + esc(curRunway().short) + '):</b> ' + esc(tk.l3Lens) + '</div>' +
@@ -1314,8 +1313,8 @@
       if (S.l4Q !== null){
         h += '<div class="evcard">' +
           '<span class="lbl">What the study found</span>' +
-          '<h4>Judgment that comes from real practice and feedback keeps its value.</h4>' +
-          '<p>You build this kind of judgment by working on real problems and getting feedback from other people.</p>' +
+          '<h4>In the study, jobs built on judgment learned through practice kept growing for experienced workers.</h4>' +
+          '<p>You build that kind of judgment by working on real problems and getting feedback from other people, so it is worth starting now.</p>' +
           '<div class="msg info"><b>From the options you selected:</b><ul>' + (l4NeedTop() && top.length ? '<li id="l4-topnote">' + B4W.topNote + ' ' + esc(top.map(id => pickLabel(INGREDIENT_CHIPS, id)).join('; ')) + '.</li>' : '') + chipDiag.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div>' +
           '<div class="track-lens"><b>For ' + esc(tk.name) + ':</b> ' + esc(tk.l4Lens) + '</div>' +
           '<p class="limit"><b>What this study cannot tell you:</b> The authors say their results describe a pattern and do not prove that AI caused it. A St. Louis Fed study (June 2026) found that the overall drop in job openings explains more of the weaker job market for young workers than AI does.</p>' +

@@ -65,7 +65,7 @@ When your foot lands, your leg is stretched out in front of you, at an angle, so
 
 **Are you wondering what "pushing the hardest" has to do with counting steps?** (Page note: offered after a first choice of A or C on the prediction.)
 
-The phone cannot see where it is. All it can feel is how hard it is being pushed. So if the push is different at one moment of every step, the phone has something it can look for. The next two levels follow that push into the phone.
+The phone cannot see where it is, so the only thing it can feel is how hard it is being pushed. If that push is different at the same moment of every step, the phone has something it can look for. The next two levels follow that push into the phone.
 
 **Explain your thinking: why does the pocket have to push the hardest at that moment? Write it the way you would explain it to a classmate.**
 
@@ -128,7 +128,7 @@ Exit button: Zoom in: the sensor
 
 ## Level 3: Inside the sensor
 
-**The phone cannot feel the pocket's push directly.** It carries a sensor called an accelerometer: a tiny mass that hangs on a spring from a frame, and the frame is fixed to the phone.
+**The phone cannot feel the pocket's push directly, so it carries a sensor called an accelerometer that turns a push into a number.** Inside it, a tiny mass hangs on a spring from a frame, and the frame is fixed to the phone.
 
 Watch the spring as the person walks. Then stop the walk (set the walking pace to standing still) and read the number on the ruler.
 
@@ -170,7 +170,7 @@ Formula box: reading = 9.8 m/s² + acceleration of the phone
 
 **Are you wondering why the reading is not zero when you stand still?** (Page note: offered once the explain box has something written in it, or after a missed check on the practice problem. It is not shown before, because the explain box asks this question.)
 
-Standing still, the spring still has to hold the small mass up against gravity, exactly as the pocket holds the phone up. That much stretch is what the phone reports as 9.8 m/s². Walking adds to it and takes away from it.
+Standing still, the spring still has to hold the small mass up against gravity, exactly as the pocket holds the phone up. The sensor reports that stretch as 9.8 m/s², because what it measures is the push that holds the mass up, and gravity alone already needs that much push. When you walk, the push grows and shrinks around that value, and the reading follows it.
 
 **Predict** (Page note: nothing is marked right or wrong; any choice finishes it.)
 

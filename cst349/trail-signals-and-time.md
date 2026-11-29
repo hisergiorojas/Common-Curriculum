@@ -137,7 +137,7 @@ Both finalists claim the same three things. You have time for three questions. C
 (Page note: the button "See what a recent study found" opens the next step once three questions are asked, a finalist is chosen, and something is written for 1 and 2.)
 
 **3. See what a recent study found.**
-- **What the study found:** Many applicants can now show working code. Employers look for people who can check it and explain it.
+- **What the study found:** Many applicants can now show working code, so the employers in the study looked for something more: people who can check that code and explain it.
   - Under the heading, which finding rests on which evidence: Two kinds of evidence are behind these two sentences. The first rests on a security company's test of code written by AI tools, most of which ran. The second rests on interviews with 54 people at 46 organizations, and on what entry-level job ads ask for.
   - Employers in this study said they look for people who can:
   - find what is wrong in AI-written work,
@@ -180,7 +180,7 @@ Describe in a line or two how your name and your work reached a person who makes
 
 **2. See what a recent study found.**
 - Quick guess: A 2026 study of 65 million career histories found that about 70% of students at selective public universities did an internship. What do you think the share was at less-selective public universities? (About 65% · **About 47%** · About 25%)
-- **What the study found:** An internship helps, and there are other ways to gain credible experience. If a formal internship is hard to get, you can build credible experience in other ways:
+- **What the study found:** An internship helps, and when a formal internship is hard to get, you can build credible experience in other ways:
   - contribute to an open-source project,
   - do a project for a client or a community organization, or
   - take a short micro-internship.
@@ -213,7 +213,7 @@ Briefly describe what you built or improved, and how AI, courses, peers or mento
 **2. See what a recent study found.**
 - Quick guess: A Stanford study of payroll records found that companies have been hiring fewer 22 to 25 year-olds in the jobs most exposed to AI. Which kind of work was affected most? (**Work that follows written procedures you can learn from a textbook or tutorial** · Work that depends on judgment learned through experience · All kinds of work equally)
 - After the guess: Employment fell among young workers in jobs built on written, textbook knowledge. It rose among experienced workers in jobs built on judgment learned through practice and mentorship.
-- **What the study found:** Judgment that comes from real practice and feedback keeps its value. You build this kind of judgment by working on real problems and getting feedback from other people.
+- **What the study found:** In the study, jobs built on judgment learned through practice kept growing for experienced workers. You build that kind of judgment by working on real problems and getting feedback from other people, so it is worth starting now.
 - **From the options you selected** (first, when the student marked one or two: "You said you will rely most on these this month: [the options]."; then at most two of these, by what was selected):
   - You selected fast AI drafts without checking what AI produced. Adding the checking step gives you work you can explain and stand behind.
   - Consider adding work on an existing codebase or a messy dataset, because it lets you practice fitting into what is already there.

@@ -114,7 +114,7 @@ Wondering questions, closed until the student clicks them. The page also offers 
 
 The answer is 1000, which is 8.
 
-**Are you wondering why 15 + 1 shows 0?** When the 8s column produces a carry, there is no fifth wire to hold it, so the carry is dropped. A fifth wire would be worth double 8, which is 16. This is called overflow, and it is why 15 + 1 shows 0 and 9 + 9 shows 2: each answer is missing 16.
+**Are you wondering why 15 + 1 shows 0?** When the 8s column produces a carry, there is no fifth wire to hold it, so the carry is dropped. That carry was worth 16, because a fifth wire would be worth double 8. Losing it is called overflow, and it is why 15 + 1 shows 0 and 9 + 9 shows 2: each answer has lost the 16 that the dropped carry stood for.
 
 ### Step 3. Wire the columns
 
@@ -122,7 +122,7 @@ The answer is 1000, which is 8.
 
 This step opens when you have tried each practice once: make a number, read a number, and add once by hand.
 
-**Now rebuild the machine yourself, to see how it works.** From here on, a box is called a chip, and the boxes inside it are called its parts. Add4 has one small adder for each column, and each column sends its carry to the next one. You have two ready-made parts: `HalfAdder` adds two bits, and `FullAdder` adds three bits (two bits plus a carry coming in).
+**Now rebuild the machine yourself, because building it shows you whether you understand how it works.** From here on, a box is called a chip, and the boxes inside it are called its parts. Add4 has one small adder for each column, and each column sends its carry to the next one. You have two ready-made parts: `HalfAdder` adds two bits, and `FullAdder` adds three bits (two bits plus a carry coming in).
 
 You describe a chip in HDL (hardware description language). Each line names one part and says which wire connects to each of its pins. The editor already holds the outside of the chip, so leave the `IN` and `OUT` lines as they are and write your parts under `PARTS:`.
 
@@ -165,7 +165,7 @@ After `c=`, type the name of the wire that brings the carry in from column 0. Af
 2. The wire after carry= in one column is the wire after c= in the next column. So c1 goes from column 0 to column 1, c2 from column 1 to column 2, and c3 from column 2 to column 3.
 3. Column 2 is: FullAdder(a=a[2], b=b[2], c=c2, sum=out[2], carry=c3); Column 3 follows the same pattern, with carry= left out.
 
-**What you just showed (appears when the level is complete):** You rebuilt a machine that adds from four column adders, using HalfAdder and FullAdder as ready-made parts. That is how engineers design large chips: they use a part for what it does before they look at how it is made.
+**What you just showed (appears when the level is complete):** You rebuilt a machine that adds from four column adders, using HalfAdder and FullAdder as ready-made parts. Engineers design large chips the same way. They use a part for what it does before they look at how it is made, so they never have to hold the whole chip in their head at once.
 
 (Page note: under it, the student's guess from Level 1 comes back, in this sentence: Before you opened the box, you guessed: "[the student's own words]". Compare it with what you found inside.)
 
@@ -229,7 +229,7 @@ Build the FullAdder from the parts below. Two HalfAdders do the two adding steps
 2. The second HalfAdder adds s1 and c. Its sum is the chip's sum. Its carry is a second carry wire, for example c2.
 3. The chip's carry should be 1 when either step produced a carry. That is an Or of c1 and c2 going to carry.
 
-**What you just showed (appears when the level is complete):** Something worth explaining to someone: the two HalfAdders inside your FullAdder never both produce a carry for the same inputs. You can check it in the part-by-part list under your chip. Set a = 1 and b = 1: the first step carries and its sum is 0, so the second step has nothing to carry.
+**What you just showed (appears when the level is complete):** Something worth explaining to someone: the two HalfAdders inside your FullAdder never both produce a carry for the same inputs. You can check it in the part-by-part list under your chip. Set a = 1 and b = 1. The first step carries and its sum is 0, so the second step adds 0 and c, which is at most 1 and cannot produce a carry.
 
 ---
 
@@ -262,7 +262,7 @@ Build the HalfAdder from logic gates. Each output needs one gate.
 2. sum is 1 when exactly one input is 1. carry is 1 only when both inputs are 1.
 3. Two parts: an Xor of a and b going to sum, and an And of a and b going to carry.
 
-**What you just showed (appears when the level is complete):** Arithmetic turned out to be logic: the sum bit is an Xor and the carry bit is an And.
+**What you just showed (appears when the level is complete):** Adding two bits turned out to need only logic gates. The sum bit is 1 when the inputs are different, which is what Xor does, and the carry bit is 1 when both are 1, which is what And does.
 
 ---
 
@@ -478,7 +478,7 @@ The Nand gate is still not the bottom, though. A gate is an idea about 0s and 1s
 
 Until now a 1 or a 0 was just a value on a wire. Physically, a wire that carries 1 is connected to the power supply, and a wire that carries 0 is connected to ground, which is the other side of the supply. A gate has to connect its output wire to one of the two, depending on its inputs. The parts that make and break those connections are transistors.
 
-There are two kinds, and chips use them in pairs. The transistors that close on 0 sit between the output and power, and the transistors that close on 1 sit between the output and ground.
+There are two kinds, and chips use them in pairs, so that whatever the input is, one kind is closed and the other is open. The transistors that close on 0 sit between the output and power, and the transistors that close on 1 sit between the output and ground.
 
 **Video:** none yet (slot is hidden until a video is added)
 

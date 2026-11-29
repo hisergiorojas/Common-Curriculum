@@ -550,12 +550,12 @@ const COPY = {
    }
   ],
   "addForces": "Add the forces",
-  "ratioText": "The triangle also tells you how far the bird goes. In a steady glide, the distance travelled forward for each meter of height lost is equal to lift divided by drag. This number is called the glide ratio.",
+  "ratioText": "The triangle also tells you how far the bird goes. The force triangle has the same shape as the triangle of the bird's path, so in a steady glide, lift divided by drag equals the distance travelled forward for each meter of height lost. This number is called the glide ratio.",
   "formula": "glide ratio = lift ÷ drag = distance forward ÷ height lost",
   "exit": "Zoom in: where lift comes from",
   "task": "The nose starts at 3° here. Leave it there and watch the three arrows for a few seconds. They settle to fixed lengths, and the speed stops changing. A flight like that is called a steady glide.",
-  "why": ["Press Add the forces to see why. Placed tip to tail, the three arrows close into a triangle, which means they add up to zero. If you have moved the nose and the arrows do not close, set it back to 3° and wait a few seconds.", "By Newton's first law, an object with zero net force keeps moving in a straight line at a constant speed. That is a steady glide."],
-  "wonder": {"id": "w-steady", "q": "Are you wondering why the bird keeps a steady velocity when nothing pushes it forward?", "peek": "A place to start: look at the direction of travel. The bird is always heading slightly downhill. The question below goes on from there.", "cap": "The slope is drawn steeper than a real glide, so that the small part of the weight can be seen.", "a": ["Look at the direction of travel. The bird is always heading slightly downhill. Because the path slopes down, a small part of the weight points along the path, and that part balances the drag. The rest of the weight points across the path, and the lift balances it.", "A glider is always falling, slowly and at an angle. It pays for every meter forward with a little height."]}
+  "why": ["Press Add the forces to see why. Placed tip to tail, the three arrows close into a triangle, which means they add up to zero. If you have moved the nose and the arrows do not close, set it back to 3° and wait a few seconds.", "By Newton's first law, an object with zero net force keeps moving in a straight line at a constant speed, so a bird whose forces add up to zero keeps gliding steadily without any forward push."],
+  "wonder": {"id": "w-steady", "q": "Are you wondering why the bird keeps a steady velocity when nothing pushes it forward?", "peek": "A place to start: look at the direction of travel. The bird is always heading slightly downhill. The question below goes on from there.", "cap": "The slope is drawn steeper than a real glide, so that the small part of the weight can be seen.", "a": ["Look at the direction of travel. The bird is always heading slightly downhill. Because the path slopes down, a small part of the weight points along the path, and that part balances the drag. The rest of the weight points across the path, and the lift balances it.", "So a glider is always coming down, slowly and at an angle, and every meter it moves forward costs it a little height."]}
  },
  "gate": {"fly": "The next level opens when you have answered the prediction and written your explanation.", "forces": "The next level opens when you have answered the prediction, tried the practice and written your explanation.", "lift": "The next level opens when you have answered the prediction, tried each practice and written your explanation.", "speed": "The next level opens when you have answered the prediction and written your explanation.", "fly0": "Fly first. The prediction and the explain box appear after your third flight, or when you pass the buoy.", "speed0": "Move the speed slider first. The prediction appears when you have found the lowest point of the curve or tried three speeds.", "speed1": "Answer the prediction above. The explain box appears after it.", "code": "The next stop opens when you have tried all four parts and written your explanation under the program in Put it together."},
  "harderUI": {"q": "Do you want a harder one?"},
@@ -589,14 +589,14 @@ const COPY = {
   "formula": "lift = ½ × air density × speed² × wing area × lift coefficient",
   "unitCheck": "Unit check: kg/m³ × m²/s² × m² = kg·m/s², which is a newton.",
   "coef": [
-   "The lift coefficient is a number with no unit that grows with the tilt of the wing: about 0.1 for each degree, up to a tilt of 15°.",
+   "The lift coefficient describes how strongly the wing turns the air at its tilt. It is a number with no unit, and it grows by about 0.1 for each degree of tilt, up to a tilt of 15°.",
    "Past 15° the air can no longer follow the top of the wing. It breaks away, the wing turns much less air, and the lift coefficient falls. That is a stall."
   ],
   "task": "Set the air speed to 10 m/s. Find the wing tilt at which the lift comes closest to the bird's weight, 9.8 N.",
   "found": "You found it. At a wing tilt of 8.2° the lift is 9.8 N, as close to the bird's weight as this slider gets.",
   "stallText": [
    "Now you can explain the stall you felt at Level 1. To hold a steady glide the wings must make lift very nearly equal to the weight, 9.8 N. The glide is so shallow that the two differ by less than 1%, and the calculations here treat them as equal.",
-   "When the bird slows down, it has to tilt its wings more to keep the same lift. The tilt cannot go past 15°, where the lift coefficient reaches its largest value, 1.5.",
+   "When the bird slows down, its wings turn less air each second, so it has to tilt them more to keep the same lift. The tilt cannot go past 15°, where the lift coefficient reaches its largest value, 1.5.",
    "So there is a slowest speed at which a steady glide is possible."
   ],
   "tilt": "Wing tilt",
@@ -610,7 +610,7 @@ const COPY = {
  "l4": {
   "heading": "Why one speed goes farthest",
   "p": [
-{"b": "At Level 2 you found that distance comes from the glide ratio, lift ÷ drag.", "t": "In a steady glide the lift is fixed: it is very nearly equal to the weight."}, "So the bird goes farthest at the speed where drag is smallest. The graph shows the total drag at every glide speed. Move the speed slider and find the lowest point of the curve."
+{"b": "At Level 2 you found that distance comes from the glide ratio, lift ÷ drag.", "t": "In a steady glide the lift stays very nearly equal to the weight, so the only way to make lift ÷ drag larger is to make the drag smaller."}, "That is why the bird goes farthest at the speed where drag is smallest. The graph shows the total drag at every glide speed. Move the speed slider and find the lowest point of the curve."
   ],
   "wFast": {"id": "w-fast", "q": "Are you wondering why drag rises when the bird flies fast?", "a": ["One part of drag comes from pushing the body and wings through the air. Like lift, it grows with the square of the speed, so flying fast is expensive. The curve \"drag from pushing through the air\" is now on the graph."]},
   "wSlow": {"id": "w-slow", "q": "Are you wondering why drag is also high when the bird flies slowly?", "a": ["The other part of drag is the price of making lift. A slow bird has to tilt its wings steeply to hold itself up, and a steeply tilted wing throws air downward hard and leaves more disturbed air behind it. This part is largest at low speed and shrinks as the bird speeds up. The curve \"drag from making lift\" is now on the graph. Add the two parts and you get the total, a curve shaped like a valley."]},
@@ -631,7 +631,7 @@ const COPY = {
   "bird2": "1.3 kg bird, after a large fish",
   "heavy": [
    "The heavier bird glides just as far. Its best glide ratio is the same, about 13, because the glide ratio at the bottom of the valley depends only on the shape of the bird and its wings, and the fish did not change that.",
-   "What changed is the speed. The heavier bird needs more lift, so the whole valley moves to a higher speed, about 11.7 m/s. It covers the same distance and arrives sooner."
+   "What changed is the speed. The heavier bird needs more lift, and the wings make more lift at a higher speed, so the whole valley of the drag curve moves to a higher speed, about 11.7 m/s. It covers the same distance and arrives sooner."
   ],
   "limitsSummary": "Are you wondering where this model stops being true?",
   "limits": [
