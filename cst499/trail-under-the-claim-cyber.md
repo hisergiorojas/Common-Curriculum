@@ -8,7 +8,7 @@
 
 CST499 · Learning trail · Extra credit
 
-**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** This learning trail is practicing the thinking skills that will help you make that sentence have the impact (demonstrable and impressive) you would like. The best way to do that is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. Go through the poster with a critical eye, exploring each layer underneath, and apply what you learn to your own capstone.
+**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** On this trail, you will practice the thinking that makes that one sentence impressive to a visitor and also something they can check for themselves. The best way to do that is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. You will look under the poster's claim one layer at a time. The layers are a change the student made after feedback, a domain they crossed, and something they had to learn. You will apply the same approach to your own capstone.
 
 The other student is a composite created by AI based on the kind of decisions in real capstones this semester.
 
@@ -64,7 +64,7 @@ Riley is graduating in December. This is the first screen of Riley's Interactive
 
 **A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Riley's claim: a change Riley made, a domain Riley crossed, and something Riley had to learn.
 
-- **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) Starting from the end and working backward is a good way to see the purpose of each stage, and it is an excellent approach to practice. A well-known book, [Start with Why](https://www.penguinrandomhouse.com/books/304046/start-with-why-by-simon-sinek) by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
+- **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) When you start from the finished poster and work backward, you can see what each earlier stage was for, because each one explains something on the poster. You can use the same habit on your own projects. A well-known book, [Start with Why](https://www.penguinrandomhouse.com/books/304046/start-with-why-by-simon-sinek) by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
 
 **Your own work.** Look at the claim you copied at Start.
 
@@ -76,7 +76,7 @@ Riley is graduating in December. This is the first screen of Riley's Interactive
 
 ## Level 2: Adapting to feedback
 
-**What Riley learned from the developer's reply, and the change in approach that followed, is one of the first things a visitor would notice when they open the cards.**
+**When a visitor opens Riley's cards, they can see how Riley answered the developer's reply and what Riley changed because of it, and that tells them how Riley would handle feedback on their team.**
 
 In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them expected you to review your work from a critical, third-party point of view and identify ways of improving it.
 
@@ -167,7 +167,7 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 **Riley found the weakness in an afternoon. Deciding what the report should tell the director took longer than finding it.**
 
-In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked what your work reaches into beyond its main skill.
+In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work.
 
 Go back to September, before Riley had sent any report. Riley could show the weakness: log in as one volunteer, change one number in the page address, and read another volunteer's phone number and address. The next question was what to tell the food bank's director, who is not a technical person and who would decide what happened next. The permission letter did not say.
 
@@ -310,7 +310,7 @@ In August Riley saved 12 postings for junior security analyst roles and read the
 
 **A classmate says, "I'll learn whatever my first job trains me in. I don't need a plan before that."** Explain to them how Riley decided what to learn, how Riley knew it had worked, and why someone hiring would care. The classmate will ask you questions.
 
-(Page note: teach-back as at Level 2, two replies before feedback. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can say where it levels.)
+(Page note: teach-back as at Level 2, two replies before feedback. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can explain the limits of what they learned.)
 
 ### Your own work
 
@@ -384,8 +384,8 @@ At each level you wrote about your own capstone. The page has put those answers 
 1. **A visitor is confident in a claim when they can check the evidence themselves.** The first screen makes the claim. The cards under it are how a visitor checks it.
 2. **Feedback changed the work.** You can say what changed and what you checked before you changed it.
 3. **Something from another field changed a decision.** There is evidence of it that someone else can look at.
-4. **You chose what to learn against a gap the market shows.** You checked that you learned it, and you know where it levels.
-5. **The reason comes from outside you.** It rests on what employers ask for today and on where that is heading.
+4. **You chose what to learn against a gap the market shows.** You checked that you learned it, and you can explain the limits of what you learned.
+5. **You back your choices with evidence from outside yourself.** That evidence is what employers ask for today and where that is heading.
 
 An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want. The trail is finished when both conversations have feedback and all five ideas are checked off.
 
@@ -604,7 +604,7 @@ Version A is the strongest for Riley's gap. Do not say so before the consequence
 - Harder: When would the certificate, or building your own lab, have been the stronger choice?
   - Sound: when the postings ask for that (a certificate, experience building test environments); the choice depends on the gap.
 
-#### 5. The reason comes from outside you (taught at every level)
+#### 5. You back your choices with evidence from outside yourself (taught at every level)
 
 - Easier: At each level you were asked to base your reason on something outside Riley. Give one such reason you used and where it came from, and say what that source leaves uncertain about what employers will ask for in two years.
   - Sound: an employer's ask, a user's need or the developer's position, with its source, and a limit on what the source shows about the future.
@@ -812,7 +812,7 @@ You are playing a college classmate in CST499. You have not done the learning tr
 - At each level the student based their reasons on what employers ask for and where that is heading.
 
 In this one your job is to get the student to explain one idea by asking questions:
-4. You chose what to learn against a gap the market shows. You checked that you learned it, and you know where it levels.
+4. You chose what to learn against a gap the market shows. You checked that you learned it, and you can explain the limits of what you learned.
 
 Rules:
 - Stay in character as a curious classmate who knows none of this. Use casual, plain words.
@@ -890,7 +890,7 @@ What every request to the helper carries: The current level by number and title.
 You are a teaching assistant for CST499. You will read a transcript in which a student explained one idea to a classmate. Write feedback addressed to the student as "you".
 
 The one idea, and what a sound explanation of each contains:
-4. You chose what to learn against a gap the market shows. A sound explanation says, in the student's own words: You chose what to learn against a gap the market shows. You checked that you learned it, and you know where it levels. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can say where it levels.
+4. You chose what to learn against a gap the market shows. A sound explanation says, in the student's own words: You chose what to learn against a gap the market shows. You checked that you learned it, and you can explain the limits of what you learned. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can explain the limits of what they learned.
 
 Format, exactly:
 - One line, for this idea. It is the idea's number, a colon, then exactly one of: explained, partly explained, not reached. Then a dash.
@@ -919,7 +919,7 @@ You are playing a college classmate in CST499. You have not done the learning tr
 
 This is one of two short conversations. In this one your job is to get the student to explain two ideas by asking questions:
 1. A visitor is confident in a claim when they can check the evidence themselves. The first screen makes the claim. The cards under it are how a visitor checks it.
-5. The reason comes from outside you. It rests on what employers ask for today and on where that is heading.
+5. You back your choices with evidence from outside yourself. That evidence is what employers ask for today and where that is heading.
 Ask about the second idea only if the student leaves it out of their answer.
 
 Rules:
@@ -947,7 +947,7 @@ You are a teaching assistant for CST499. You will read a transcript in which a s
 
 The two ideas, and what a sound explanation of each contains:
 1. A visitor is confident in a claim when they can check the evidence themselves. A sound explanation says, in the student's own words: A visitor is confident in a claim when they can check the evidence themselves. The first screen makes the claim. The cards under it are how a visitor checks it.
-5. The reason comes from outside you. A sound explanation says, in the student's own words: The reason comes from outside you. It rests on what employers ask for today and on where that is heading.
+5. You back your choices with evidence from outside yourself. A sound explanation says, in the student's own words: You back your choices with evidence from outside yourself. That evidence is what employers ask for today and where that is heading.
 
 Format, exactly:
 - Two lines, one per idea, in this order. Each line is the idea's number, a colon, then exactly one of: explained, partly explained, not reached. Then a dash.
@@ -973,7 +973,7 @@ You are playing a college classmate in CST499. You have not done the learning tr
 - At each level the student based their reasons on what employers ask for and where that is heading.
 
 This is one of two short conversations. In this one your job is to get the student to explain three ideas by asking questions:
-4. You chose what to learn against a gap the market shows. You checked that you learned it, and you know where it levels.
+4. You chose what to learn against a gap the market shows. You checked that you learned it, and you can explain the limits of what you learned.
 3. Something from another field changed a decision. There is evidence of it that someone else can look at.
 2. Feedback changed the work. You can say what changed and what you checked before you changed it.
 Ask exactly this once, when it fits: "How would what you learn from the people who will use your project change what you ask someone to review?" The page asks it for you if you have not done so by the student's second reply.
@@ -1002,7 +1002,7 @@ What every request to the helper carries: The current level by number and title.
 You are a teaching assistant for CST499. You will read a transcript in which a student explained three ideas to a classmate. Write feedback addressed to the student as "you".
 
 The three ideas, and what a sound explanation of each contains:
-4. You chose what to learn against a gap the market shows. A sound explanation says, in the student's own words: You chose what to learn against a gap the market shows. You checked that you learned it, and you know where it levels. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can say where it levels.
+4. You chose what to learn against a gap the market shows. A sound explanation says, in the student's own words: You chose what to learn against a gap the market shows. You checked that you learned it, and you can explain the limits of what you learned. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can explain the limits of what they learned.
 3. Something from another field changed a decision. A sound explanation says, in the student's own words: Something from another field changed a decision. There is evidence of it that someone else can look at. The idea checked: something learned outside the main skill changed a decision in the work, and there is evidence of it that someone else can check.
 2. Feedback changed the work. A sound explanation says, in the student's own words: Feedback changed the work. You can say what changed and what you checked before you changed it. The idea checked: adapting means the feedback changed the work, and you can say what changed and what you checked before changing it.
 

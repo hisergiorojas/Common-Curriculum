@@ -8,7 +8,7 @@
 
 CST499 · Learning trail · Extra credit
 
-**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** This learning trail is practicing the thinking skills that will help you make that sentence have the impact (demonstrable and impressive) you would like. The best way to do that is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. Go through the poster with a critical eye, exploring each layer underneath, and apply what you learn to your own capstone.
+**At the Capstone Festival, we are preparing for visitors to get a sense of your capability from one claim/description of your project.** On this trail, you will practice the thinking that makes that one sentence impressive to a visitor and also something they can check for themselves. The best way to do that is to put yourself in the audience's shoes, with another (imaginary) student's finished poster in front of you. You will look under the poster's claim one layer at a time. The layers are a change the student made after feedback, a domain they crossed, and something they had to learn. You will apply the same approach to your own capstone.
 
 The other student is a composite created by AI based on the kind of decisions in real capstones this semester.
 
@@ -64,7 +64,7 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 **A visitor's interest in you turns into confidence when they can open your cards and check the evidence for themselves.** You could not open the cards, so you had to decide how interested you were from one sentence and three lines. A hiring manager at the festival is in the same seat with your poster. The next three levels open what sits under Jordan's claim: a change Jordan made, a domain Jordan crossed, and something Jordan had to learn.
 
-- **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) Starting from the end and working backward is a good way to see the purpose of each stage, and it is an excellent approach to practice. A well-known book, [Start with Why](https://www.penguinrandomhouse.com/books/304046/start-with-why-by-simon-sinek) by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
+- **Are you wondering why the trail starts at the end of the semester?** (Page note: opens on a click.) When you start from the finished poster and work backward, you can see what each earlier stage was for, because each one explains something on the poster. You can use the same habit on your own projects. A well-known book, [Start with Why](https://www.penguinrandomhouse.com/books/304046/start-with-why-by-simon-sinek) by Simon Sinek, explores the value of starting from the purpose. We are going to do that here to connect the steps we took in this course.
 
 **Your own work.** Look at the claim you copied at Start.
 
@@ -76,7 +76,7 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 ## Level 2: Adapting to feedback
 
-**What Jordan learned during the review, and the change in approach that followed, is one of the first things a visitor would notice when they open the cards.**
+**When a visitor opens Jordan's cards, they can see how Jordan answered a maintainer's review and what Jordan changed because of it, and that tells them how Jordan would handle feedback on their team.**
 
 In CST499 this layer was the quality review, the rehearsal and the Reflection on my decisions. Each of them expected you to review your work from a critical, third-party point of view and identify ways of improving it.
 
@@ -120,7 +120,7 @@ Two days later a maintainer wrote back:
 
 **Version A led to a merged fix, and to a question Jordan could not answer.** The maintainers merged the small fix. Another contributor picked up the follow-up issue three weeks later and found that one of the two places had the bug. Keeping a change small is good practice, but the maintainer had asked a direct question, and Jordan left it for someone else to answer. When a visitor asks "Did the other places have the same problem?", Jordan has to say "I don't know. Someone else looked."
 
-**Version B led to a second review that went worse than the first.** One of the two other places already handled missing files in its own way. The new fix changed how that place behaved, and a maintainer caught it. The tests had passed because the tool wrote them to match the code it had just written. The review took two more weeks, and most of that time went to undoing the change. Jordan had answered fast, but the maintainer could see that Jordan had not tried what Claude Code changed.
+**Version B led to a second review that went worse than the first.** One of the two other places already handled missing files in its own way. The new fix changed how that place behaved, and a maintainer caught it. The tests passed because Claude Code wrote them from the code it had just written. A test written that way confirms only that the code does what it was written to do, and nobody had checked what that place in Kolibri was supposed to do. The review took two more weeks, and most of that time went to undoing the change. Jordan had answered fast, but the maintainer could see that Jordan had not tried what Claude Code changed.
 
 **Version C led to the poster you read.** One of the two places had the bug. The other already handled missing files in its own way, so Jordan left it alone and said why. Jordan then suggested a more fundamental design change, one shared check that all three places would use, described the problems it could cause, and asked the maintainers whether it was a reasonable approach. The maintainers merged the original fix after this second round, asked Jordan to fix the second place as a separate change, and said the shared check was worth discussing once both fixes were in. That is the line on the poster: "I'm now working on the second place I found with the same problem." The work card shows the back and forth with the tool: what it gave, what Jordan asked next, and how Jordan checked.
 
@@ -165,9 +165,9 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 ## Level 3: Crossing domains
 
-**Jordan's fix is a few lines of code. Deciding what the screen should say took longer than writing them.**
+**Jordan's fix is a few lines of code, but deciding what the screen should say took longer than writing them, because it needed knowledge about schools that the code could not supply.**
 
-In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked what your work reaches into beyond its main skill.
+In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked you to identify a field outside your main skill whose knowledge changed a decision in your work.
 
 Go back to September, before Jordan had written any fix. Jordan could make the bug happen: copy 40 lesson files, make 3 of them fail, and Kolibri still said "complete". The next question was what Kolibri should say instead. The bug report did not say.
 
@@ -207,7 +207,7 @@ Go back to September, before Jordan had written any fix. Jordan could make the b
 **Version C led to teachers copying everything again.** The developer answered, "Mark it failed and write the missing files to the log." Jordan did that. A teacher who saw "failed" could not tell that 37 of the 40 files had arrived, and started the whole copy again. On a slow device that takes hours. Saying "failed" stopped Kolibri from saying something untrue, but it gave the teacher nothing they could act on.
 
 - **Are you wondering whether "knowing the user" counts as a second domain?** (Page note: opens on a click.) Here it does. What Jordan needed was knowledge about how a school without internet works: a coach may visit several schools with one USB drive, and cannot spend hours copying the same lessons twice. That knowledge comes from education, and reading the code would not have supplied it. A second domain is any field outside your main skill whose knowledge changes a decision in your work.
-- **Are you wondering whether Versions A and C are wrong?** (Page note: opens on a click.) Both are normal moves. Matching the code around your change is usually what maintainers want, and asking the person who reported a bug is good practice. All three versions are ways of finding out. They differ in who Jordan asked, and only B asked the people the screen is for.
+- **Are you wondering whether Versions A and C are wrong?** (Page note: opens on a click.) Both are normal moves. Matching the code around your change is usually what maintainers want, and asking the person who reported a bug is good practice. All three versions are ways of finding out. They differ in where Jordan looked for the answer. In A Jordan looked at the code around the change, in C Jordan asked the developer who reported the bug, and only in B did Jordan learn from the people the screen is for.
 
 **What a visitor can check.** Which of these could a visitor check for themselves on Jordan's poster, without taking Jordan's word for it? Choose every one that applies.
 
@@ -310,7 +310,7 @@ In August Jordan saved 12 postings for junior software engineer roles and read t
 
 **A classmate says, "I'll learn whatever my first job trains me in. I don't need a plan before that."** Explain to them how Jordan decided what to learn, how Jordan knew it had worked, and why someone hiring would care. The classmate will ask you questions.
 
-(Page note: teach-back as at Level 2, two replies before feedback. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can say where it levels.)
+(Page note: teach-back as at Level 2, two replies before feedback. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can explain the limits of what they learned.)
 
 ### Your own work
 
@@ -384,8 +384,8 @@ At each level you wrote about your own capstone. The page has put those answers 
 1. **A visitor is confident in a claim when they can check the evidence themselves.** The first screen makes the claim. The cards under it are how a visitor checks it.
 2. **Feedback changed the work.** You can say what changed and what you checked before you changed it.
 3. **Something from another field changed a decision.** There is evidence of it that someone else can look at.
-4. **You chose what to learn against a gap the market shows.** You checked that you learned it, and you know where it levels.
-5. **The reason comes from outside you.** It rests on what employers ask for today and on where that is heading.
+4. **You chose what to learn against a gap the market shows.** You checked that you learned it, and you can explain the limits of what you learned.
+5. **You back your choices with evidence from outside yourself.** That evidence is what employers ask for today and where that is heading.
 
 An idea is checked off when you explain it well, in a conversation or in an answer. You can try as many times as you want. The trail is finished when both conversations have feedback and all five ideas are checked off.
 
@@ -604,7 +604,7 @@ Version A is the strongest for Jordan's gap. Do not say so before the consequenc
 - Harder: When would the course, or building your own app, have been the stronger choice?
   - Sound: when the postings ask for that (a certificate, a product built from nothing); the choice depends on the gap.
 
-#### 5. The reason comes from outside you (taught at every level)
+#### 5. You back your choices with evidence from outside yourself (taught at every level)
 
 - Easier: At each level you were asked to base your reason on something outside Jordan. Give one such reason you used and where it came from, and say what that source leaves uncertain about what employers will ask for in two years.
   - Sound: an employer's ask, a user's need or a maintainer's position, with its source, and a limit on what the source shows about the future.
@@ -812,7 +812,7 @@ You are playing a college classmate in CST499. You have not done the learning tr
 - At each level the student based their reasons on what employers ask for and where that is heading.
 
 In this one your job is to get the student to explain one idea by asking questions:
-4. You chose what to learn against a gap the market shows. You checked that you learned it, and you know where it levels.
+4. You chose what to learn against a gap the market shows. You checked that you learned it, and you can explain the limits of what you learned.
 
 Rules:
 - Stay in character as a curious classmate who knows none of this. Use casual, plain words.
@@ -890,7 +890,7 @@ What every request to the helper carries: The current level by number and title.
 You are a teaching assistant for CST499. You will read a transcript in which a student explained one idea to a classmate. Write feedback addressed to the student as "you".
 
 The one idea, and what a sound explanation of each contains:
-4. You chose what to learn against a gap the market shows. A sound explanation says, in the student's own words: You chose what to learn against a gap the market shows. You checked that you learned it, and you know where it levels. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can say where it levels.
+4. You chose what to learn against a gap the market shows. A sound explanation says, in the student's own words: You chose what to learn against a gap the market shows. You checked that you learned it, and you can explain the limits of what you learned. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can explain the limits of what they learned.
 
 Format, exactly:
 - One line, for this idea. It is the idea's number, a colon, then exactly one of: explained, partly explained, not reached. Then a dash.
@@ -919,7 +919,7 @@ You are playing a college classmate in CST499. You have not done the learning tr
 
 This is one of two short conversations. In this one your job is to get the student to explain two ideas by asking questions:
 1. A visitor is confident in a claim when they can check the evidence themselves. The first screen makes the claim. The cards under it are how a visitor checks it.
-5. The reason comes from outside you. It rests on what employers ask for today and on where that is heading.
+5. You back your choices with evidence from outside yourself. That evidence is what employers ask for today and where that is heading.
 Ask about the second idea only if the student leaves it out of their answer.
 
 Rules:
@@ -947,7 +947,7 @@ You are a teaching assistant for CST499. You will read a transcript in which a s
 
 The two ideas, and what a sound explanation of each contains:
 1. A visitor is confident in a claim when they can check the evidence themselves. A sound explanation says, in the student's own words: A visitor is confident in a claim when they can check the evidence themselves. The first screen makes the claim. The cards under it are how a visitor checks it.
-5. The reason comes from outside you. A sound explanation says, in the student's own words: The reason comes from outside you. It rests on what employers ask for today and on where that is heading.
+5. You back your choices with evidence from outside yourself. A sound explanation says, in the student's own words: You back your choices with evidence from outside yourself. That evidence is what employers ask for today and where that is heading.
 
 Format, exactly:
 - Two lines, one per idea, in this order. Each line is the idea's number, a colon, then exactly one of: explained, partly explained, not reached. Then a dash.
@@ -973,7 +973,7 @@ You are playing a college classmate in CST499. You have not done the learning tr
 - At each level the student based their reasons on what employers ask for and where that is heading.
 
 This is one of two short conversations. In this one your job is to get the student to explain three ideas by asking questions:
-4. You chose what to learn against a gap the market shows. You checked that you learned it, and you know where it levels.
+4. You chose what to learn against a gap the market shows. You checked that you learned it, and you can explain the limits of what you learned.
 3. Something from another field changed a decision. There is evidence of it that someone else can look at.
 2. Feedback changed the work. You can say what changed and what you checked before you changed it.
 Ask exactly this once, when it fits: "How would what you learn from the people who will use your project change what you ask someone to review?" The page asks it for you if you have not done so by the student's second reply.
@@ -1002,7 +1002,7 @@ What every request to the helper carries: The current level by number and title.
 You are a teaching assistant for CST499. You will read a transcript in which a student explained three ideas to a classmate. Write feedback addressed to the student as "you".
 
 The three ideas, and what a sound explanation of each contains:
-4. You chose what to learn against a gap the market shows. A sound explanation says, in the student's own words: You chose what to learn against a gap the market shows. You checked that you learned it, and you know where it levels. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can say where it levels.
+4. You chose what to learn against a gap the market shows. A sound explanation says, in the student's own words: You chose what to learn against a gap the market shows. You checked that you learned it, and you can explain the limits of what you learned. The idea checked: what to learn was chosen against a gap the market shows, the learning was verified by something another person can observe, and the student can explain the limits of what they learned.
 3. Something from another field changed a decision. A sound explanation says, in the student's own words: Something from another field changed a decision. There is evidence of it that someone else can look at. The idea checked: something learned outside the main skill changed a decision in the work, and there is evidence of it that someone else can check.
 2. Feedback changed the work. A sound explanation says, in the student's own words: Feedback changed the work. You can say what changed and what you checked before you changed it. The idea checked: adapting means the feedback changed the work, and you can say what changed and what you checked before changing it.
 
