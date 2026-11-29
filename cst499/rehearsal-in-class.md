@@ -30,7 +30,7 @@ Bring your laptop with your Interactive Poster open. Open this page in its own t
 
 ## How the session runs [for Sathya's read]
 
-You work in a group of four or five classmates. Prof. Sathya sets the groups.
+You work in a group of four to six classmates. Prof. Sathya sets the groups.
 
 - Each of you takes a turn to walk the group through your Interactive Poster.
 - While one person walks through their poster, the rest of the group asks them questions.
