@@ -376,6 +376,12 @@
   body.s37stage .hero > .s38about#s38about{margin-left:auto}
   .em39msg:empty{display:none}
   .em39msg{margin:0 0 10px}
+  body.s37stage .hero > #subfab{display:inline-flex !important; position:static; flex:none; font-size:.82rem; line-height:1.3; padding:4px 10px; border-radius:8px; box-shadow:none; white-space:nowrap; max-width:none}
+  body.s37stage .hero > #subfab[hidden]{display:none !important}
+  body.top46 #subbox{position:static; width:auto; max-height:none; margin:0 0 10px; box-shadow:none}
+  body.top46{padding-bottom:24px}
+  body.top46.hasfab::after{display:none}
+  @media (max-width:640px){ body.s37stage .hero{flex-wrap:wrap !important; row-gap:8px} body.s37stage .hero > :first-child{flex:1 1 100% !important} body.s37stage .hero h1{white-space:normal !important} body.s37stage .hero > .s38about#s38about{margin-left:0} body.s37stage .hero > #subfab{white-space:normal} }
   body.s37stage .hero{display:flex !important; align-items:center; justify-content:space-between; gap:10px}
   body.s37stage .hero > :first-child{min-width:0; flex:1 1 auto}
   body.s37stage .hero > .s38about{display:inline-flex !important; flex:none; font-size:.82rem; padding:4px 10px; white-space:nowrap}
@@ -2455,6 +2461,19 @@ const COPY = {
     setInterval(() => { if (document.visibilityState === 'visible'){ const st = tsStore(); st.ms = (st.ms || 0) + 15000; tsPut(st); } }, 15000);
   }
   setTimeout(tsInit, 0);
+  /* ---------- step 46 (29 Nov 2026): Copy my work to submit moves to the top right, after About this trail and Email Prof. Sathya. The halfway rule and the early warning are unchanged; the button only changes place. ---------- */
+  (function(){
+    function init(){
+      const fab = document.getElementById('subfab'), em = document.getElementById('em39') || document.getElementById('s38about');
+      if (!fab) return; if (!em){ setTimeout(init, 50); return; }
+      if (fab.parentNode === em.parentNode) return;
+      em.insertAdjacentElement('afterend', fab);
+      const box = document.getElementById('subbox'), msg = document.getElementById('em39-msg');
+      if (box) (msg || em.parentNode).insertAdjacentElement('afterend', box);
+      document.body.classList.add('top46');
+    }
+    setTimeout(init, 0);
+  })();
   /* ---------- step 39 (29 Nov 2026): Email Prof. Sathya, beside About this trail. It reads the page and the saved work; it stores nothing. ---------- */
   (function(){
     const EW = {"label": "Email Prof. Sathya", "okIn": "A Gmail message to Prof. Sathya is opening in a new tab, with your work so far at the bottom. Write your question or suggestion at the top and send it.", "okLong": "A Gmail message to Prof. Sathya is opening in a new tab. Your work is too long to place in the message automatically, so the page has copied it. Press Ctrl+V (Cmd+V on a Mac) under the last line of the message. Then write your question or suggestion at the top and send it.", "okLongStart": "A Gmail message to Prof. Sathya is opening in a new tab.", "noTab": "If no new tab opened:", "link": "Open the Gmail message to Prof. Sathya", "fail": "The page could not copy your work by itself. Select the text in the box below, copy it, and paste it under the last line of the Gmail message.", "subject": "{trail}: question or suggestion ({where})", "top": "Write your question or suggestion here:", "sep": "----------", "where": "Where I am: {at}. {kinds} finished: {done}.", "noneYet": "none yet", "workHead": "My work so far:", "nothing": "(nothing written yet)", "paste": "Paste your work under this line."};

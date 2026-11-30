@@ -12,7 +12,7 @@ CST286 · Learning trail
 
 At each level, predict what will happen, run the simulation to check, and then explain what you saw in your own words. We ask you to predict first because comparing what you expected with what happened shows you what you already understand and what you still need to learn. You can ask for feedback on an explanation, improve it, and ask again.
 
-When you are ready to submit, press Copy my work to submit. The button appears at the bottom of the screen once you are halfway through the learning trail.
+When you are ready to submit, press Copy my work to submit. The button appears at the top right of the page, beside About this trail, once you are halfway through the learning trail.
 
 (Page note: level map at the top: Start · 1 The walk · 2 The phone · 3 The sensor · 4 The signal · 5 Inside the simulation · Check what you can explain · Your side trail. Locked levels are greyed. With ?review=1 in the address every level is open and the page shows "Review mode: every level is open.")
 
@@ -702,7 +702,7 @@ You have been working on this trail for about 30 minutes. This is a good place t
 
 ## Copy my work to submit
 
-(Page note: button "Copy my work to submit" at the bottom right, on its own strip across the bottom of the screen. It is hidden until half of the eight stops on the level map are complete (4 of 8); with ?review=1 it always shows. Pressed before all eight stops are complete, it does not copy: it turns red and reads "You are not done yet. Click again to copy anyway." for 12 seconds, and a second press in that time copies.)
+(Page note: button "Copy my work to submit" at the top right, after About this trail and Email Prof. Sathya (moved there 29 Nov 2026; on a phone the three buttons sit under the title). It is hidden until half of the eight stops on the level map are complete (4 of 8); with ?review=1 it always shows. Pressed before all eight stops are complete, it does not copy: it turns red and reads "You are not done yet. Click again to copy anyway." for 12 seconds, and a second press in that time copies.)
 
 When copied: Your work is copied. Review the text and paste it where you were asked to submit it. Copying alone does not submit.
 

@@ -634,7 +634,7 @@ You have been working on this trail for about 30 minutes. This is a good place t
 
 ## Copy my work to submit
 
-(Page note: button "Copy my work to submit" at the bottom right, on its own strip across the bottom of the screen. It is hidden until four of the eight stops on the level map are complete; with ?review=1 it always shows. Pressed before all eight stops are complete, it does not copy: it turns red and reads "You are not done yet. Click again to copy anyway." for 12 seconds, and a second press in that time copies.)
+(Page note: button "Copy my work to submit" at the top right, after About this trail and Email Prof. Sathya (moved there 29 Nov 2026; on a phone the three buttons sit under the title). It is hidden until four of the eight stops on the level map are complete; with ?review=1 it always shows. Pressed before all eight stops are complete, it does not copy: it turns red and reads "You are not done yet. Click again to copy anyway." for 12 seconds, and a second press in that time copies.)
 
 When copied: Your work is copied. Review the text and paste it where you were asked to submit it. Copying alone does not submit.
 

@@ -694,7 +694,7 @@ You have been working on this trail for about 30 minutes. This is a good place t
 
 ## Submit (a section on the last page; the button is also at the bottom of the screen from the halfway point on)
 
-You can submit from the halfway point of the trail, and you can submit again after you have done more. Press **Copy my work to submit**, review the text, and paste it into the Canvas text box. The button stays at the bottom of the screen from the halfway point on.
+You can submit from the halfway point of the trail, and you can submit again after you have done more. Press **Copy my work to submit**, review the text, and paste it into the Canvas text box. The button appears at the top right of the page, beside About this trail, from the halfway point on.
 
 (Page note: the button at the bottom of the screen sits on its own strip. It is hidden until 5 of the 10 levels are complete; with ?unlock=1 it always shows. Pressed before all 10 levels are complete, it does not copy: it turns red and reads "You are not done yet. Click again to copy anyway." for 12 seconds, and a second press in that time copies.)
 
