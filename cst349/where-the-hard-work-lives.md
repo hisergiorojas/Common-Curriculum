@@ -1,6 +1,6 @@
-<!-- Editable text for where-the-hard-work-lives.html (not built yet). DRAFT 1, 30 Nov 2026, by Alan, from Prof. Sathya's direction in chat: an Own-your-progress activity built on Eduardo Pelegri-Llopart's post "Claude Meets MIDAS: The Green Button" (Musings from California, 22 Nov 2026), which Eduardo emailed to Prof. Sathya and which carries a note to CST349 students. The "do" is two or three reflection questions, one of them on how the student will put what they learned into action.
+<!-- Editable text for where-the-hard-work-lives.html (built 30 Nov 2026). DRAFT 1, 30 Nov 2026, by Alan, from Prof. Sathya's direction in chat: an Own-your-progress activity built on Eduardo Pelegri-Llopart's post "Claude Meets MIDAS, the Green Button and the PIM" (Musings from California, 22 Nov 2026), which Eduardo emailed to Prof. Sathya and which carries a note to CST349 students. The "do" is two or three reflection questions, one of them on how the student will put what they learned into action.
 Notes for the editor, not shown to students:
-- Recommended Date Wednesday 9 December is Alan's placeholder (first Sprint 4 week, a Wednesday per the OYP day rule). Change it if you want it earlier.
+- Recommended Date Friday 11 December, set by Prof. Sathya 30 Nov 2026. Canvas item Complete/Incomplete, not counted in the final grade, published at his request 30 Nov 2026.
 - Dojo tick off by default (optional reading activity, same as "Examples of Job Search Experiences"). The passcode appears twice in this file and must be the same in both places.
 - Eduardo was one of the guests at the 18 November virtual visit, which is why the Purpose builds on the visit.
 - Prepare-you-for points to the winter-break professional growth plan from My Sprint 3 report, so question 3 can feed it. -->
@@ -9,7 +9,7 @@ CST349 · Fall 2026 · Sprint 4 · Reflect and conclude with sustainable practic
 
 # Where the hard work lives when AI writes the code
 
-Own your progress · Recommended Date: Wednesday 9 December
+Own your progress · Recommended Date: Friday 11 December
 
 Take ownership of your progress — this activity is provided to help you, but the grade for this activity will not affect your final grade.
 
@@ -23,11 +23,11 @@ Take ownership of your progress — this activity is provided to help you, but t
 
 ## How this works
 
-Eduardo spent his career in software and now works on the energy transition. In his spare time he built two working apps with Claude, without writing the code by hand: one that helps him follow houses for sale in San Francisco, and one that pulls together public data about California's electricity grid with data about his own home's solar panels and energy bills. He wrote about what he learned, and at the end of the post he left a note for our class.
+Eduardo spent his career in software and now works on the energy transition. In his spare time he built two working apps with Claude, without writing the code by hand: one that helps him follow houses for sale in San Francisco, and one that pulls together public data about California's electricity grid with data about his own home's solar panels and energy bills. He wrote about what he learned, and near the start of the post he left a note for our class.
 
 As you read, notice where Eduardo says the hard work was, and where it was not. Then answer the three questions below. These questions do not have a single right answer, so write what you actually think.
 
-[Claude Meets MIDAS: The Green Button](https://pelegri.substack.com/p/claude-meets-midas-the-green-button), Eduardo Pelegri-Llopart, Musings from California, 22 November 2026
+[Claude Meets MIDAS, the Green Button and the PIM](https://pelegri.substack.com/p/claude-meets-midas-the-green-button), Eduardo Pelegri-Llopart, Musings from California, 22 November 2026
 
 ☐ **I would like to use the AI Dojo for this activity.** With this ticked, the Dojo steps appear below with a starter prompt. Untick it to write your answers on your own, with the AI feedback button under each answer. (Page note: unticked when the page opens; the tick is remembered on this browser. Ticked: the Dojo steps show right under the tick and the AI feedback buttons are hidden; unticked: the Dojo steps hide and the buttons show.)
 
@@ -35,7 +35,7 @@ As you read, notice where Eduardo says the hard work was, and where it was not. 
 
 ## Think it through with your AI Dojo (shown under the Dojo tick while the box is ticked)
 
-AI Dojo Passcode for this activity: **MIDAS-1209**
+AI Dojo Passcode for this activity: **MIDAS-1211**
 
 **1. Start the conversation.** Paste this into your AI Dojo:
 
@@ -81,11 +81,11 @@ The reply is two or three sentences: first affirm what the student's answer alre
 
 ## For your AI Dojo (hidden on the page; copied into the course Google Doc)
 
-Own-your-progress activity: Where the hard work lives when AI writes the code. Course: CST349. Recommended date: Wednesday 9 December. Passcode: MIDAS-1209.
+Own-your-progress activity: Where the hard work lives when AI writes the code. Course: CST349. Recommended date: Friday 11 December. Passcode: MIDAS-1211.
 
 When a student asks to be walked through this activity, state the passcode, the title, and the recommended date first, before anything else.
 
-Learning purpose: the student reads Eduardo Pelegri-Llopart's post "Claude Meets MIDAS: The Green Button" (22 November 2026), in which he describes building two apps with Claude without hand-coding and finding that most of the effort went into getting, trusting and presenting the data. The student reflects on what stood out to them, compares it with where the hard work lived in a project of their own, and commits to one action with a start date. Eduardo was a guest at the class virtual visit on 18 November.
+Learning purpose: the student reads Eduardo Pelegri-Llopart's post "Claude Meets MIDAS, the Green Button and the PIM" (22 November 2026), in which he describes building two apps with Claude without hand-coding and finding that most of the effort went into getting, trusting and presenting the data. The student reflects on what stood out to them, compares it with where the hard work lived in a project of their own, and commits to one action with a start date. Eduardo was a guest at the class virtual visit on 18 November.
 
 Ask what the student has read and what stood out before anything else. Do not summarize the post for the student and do not invent details about it; if the student asks what the post says, ask them to read the part they are unsure about and tell you what they understood. There is no single right answer to any of the three questions. Push for specifics: which part of the post, which project, which action and which date.
 
