@@ -494,13 +494,12 @@ function show(id){
   const draft=s.approved?"":`<span class="draftnote" title="${esc(s.first)} has not approved this page yet.">Draft</span>`;
   const top=pg===0||p.who?`${bars}<div class="bar"><span class="id eyebrow">${esc(where)}</span>${draft}</div>`
     :`${bars}<div class="bar"><span class="av" aria-hidden="true">${esc(ini(s))}</span><span class="id">${esc(s.name)}<small>${esc(place(s)||area(s))}</small></span>${draft}</div>`;
-  const after=P[pg+1], nextLabel=!after?"Next":after.who?"Next: who "+esc(s.first)+" is":after.q?"Next: what it shows":after.top?"Next: stamp your visit":"Next";
   document.body.classList.add("pg");
   view.innerHTML=`<div class="pager"><article class="sheet">
     <div class="top">${top}</div>
     <div class="slide">${p.pre||""}<div class="one${p.top?" fromtop":""}">${p.h}</div></div>
     <div class="nav"><button class="back" type="button" data-turn="-1"${pg===0?" hidden":""}>Back</button>
-      ${last?(nx?`<button type="button" data-go="${nx.id}">Next: ${esc(nx.first)}</button>`:""):`<button type="button" data-turn="1">${nextLabel}</button>`}</div>
+      ${last?(nx?`<button type="button" data-go="${nx.id}" aria-label="Next: ${esc(nx.first)}">Next</button>`:""):`<button type="button" data-turn="1">Next</button>`}</div>
     ${tabs("route")}
   </article></div>`;
   justStamped=null;
