@@ -235,6 +235,10 @@ img.photo{object-fit:cover}
 .panel{background:var(--white);border:1.5px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px}
 .check{display:flex;gap:10px;align-items:flex-start}
 .check input{width:20px;height:20px;margin-top:2px;accent-color:var(--bay);flex:none}
+.check b{display:block;font:600 16px/1.4 var(--display)}
+.check small{display:block;font-size:15px;color:var(--muted)}
+.sub{margin-left:30px;width:calc(100% - 30px)}
+.panel label.muted b{font:600 16px/1.4 var(--display);color:var(--ink)}
 textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--white);color:var(--ink)}
 .out{white-space:pre-wrap;font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--mist);border-radius:12px;padding:14px;margin:0}
 /* ---------- the tab bar: Route, Students, Passport, on every screen ---------- */
@@ -505,21 +509,24 @@ function my(){
     ${groups.map(g=>`<h2 class="room">${esc(g.title)}</h2><div class="grid">${g.list.map(s=>`<button class="slot" type="button" data-go="${s.id}" aria-label="${esc(s.name)}${s.table!=null?", table "+s.table:""}${st.stamps[s.id]?", stamped":""}">
       <span class="ring${st.stamps[s.id]?" done":""}">${st.stamps[s.id]?stamp(s.id,true,false):(s.table!=null?"Table "+s.table:esc(ini(s)))}</span><em>${esc(s.first)}</em></button>`).join("")}</div>`).join("")}
     <div class="panel"><h2 class="label" style="margin:0">Share my visit with the organizers</h2>
-      <label class="check" for="c-did"><input type="checkbox" id="c-did" checked><span>What I did: who I am here as, and which students I visited</span></label>
-      <label class="check" for="c-name"><input type="checkbox" id="c-name"><span>My name</span></label>
-      <input class="search" id="v-name" type="text" placeholder="Your name" hidden aria-label="Your name">
-      <label for="v-note" class="muted">One thing you will remember from today (optional)</label>
+      <p class="muted">Tick what to send. The two boxes at the end go only if you write in them.</p>
+      <label class="check" for="c-stamps"><input type="checkbox" id="c-stamps" checked><span><b>${n===0?"My stamps":n===1?"My 1 stamp":`My ${n} stamps`}</b><small>${stamped.length?esc(stamped.map(s=>s.name).join(", ")):"None yet"}</small></span></label>
+      <label class="check" for="c-role"><input type="checkbox" id="c-role" checked><span><b>Who I am here as</b></span></label>
+      <select class="search sub" id="v-role" aria-label="I am here as"><option value="">Choose one</option>${Object.keys(ROLES).map(k=>`<option value="${k}"${st.role===k?" selected":""}>${esc(ROLES[k].label)}</option>`).join("")}</select>
+      <label for="v-name" class="muted"><b>My name</b> (optional)</label>
+      <input class="search" id="v-name" type="text" placeholder="Leave blank to stay anonymous" autocomplete="name">
+      <label for="v-note" class="muted"><b>One thing you will remember from today</b> (optional)</label>
       <textarea id="v-note"></textarea>
       <button class="btn" type="button" id="share">${SHARE_URL?"Share with the organizers":"Show what would be shared"}</button>
       <pre class="out" id="out" hidden></pre></div>
     <p class="foot"><button class="link" type="button" id="reset">Clear my answers and start over</button></p></div>${tabs("my",true)}`;
   const $=id=>document.getElementById(id);
-  $("c-name").addEventListener("change",e=>{$("v-name").hidden=!e.target.checked;});
+  $("c-role").addEventListener("change",e=>{$("v-role").disabled=!e.target.checked;});
   $("share").addEventListener("click",async()=>{ const L=[], d={page:PAGE_ID};
-    if($("c-did").checked){ d.visitor=st.role?ROLES[st.role].label:"not given"; d.visited=stamped.map(s=>s.name).join(", "); d.count=stamped.length;
-      L.push("Visitor: "+d.visitor); L.push("Students visited (stamps): "+(d.visited||"none yet")); }
+    if($("c-role").checked){ const rk=$("v-role").value; d.visitor=rk?ROLES[rk].label:"not given"; L.push("Here as: "+d.visitor); }
+    if($("c-stamps").checked){ d.visited=stamped.map(s=>s.name).join(", "); d.count=stamped.length; L.push("Students visited (stamps): "+(d.visited||"none yet")); }
     const nm=$("v-name").value.trim(), note=$("v-note").value.trim();
-    if($("c-name").checked&&nm){ d.name=nm; L.push("Name: "+nm); }
+    if(nm){ d.name=nm; L.push("Name: "+nm); }
     if(note){ d.note=note; L.push("Comment: "+note); }
     const out=$("out"), btn=$("share"); out.hidden=false;
     if(!L.length){ out.textContent="Nothing is selected, so there is nothing to share."; return; }
