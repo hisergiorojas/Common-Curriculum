@@ -246,7 +246,7 @@ img.photo{object-fit:cover}
 .panel label.muted b{font:600 16px/1.4 var(--display);color:var(--ink)}
 textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--white);color:var(--ink)}
 .out{white-space:pre-wrap;font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--mist);border-radius:12px;padding:14px;margin:0}
-/* ---------- the tab bar: Route, Students, Passport, on every screen ---------- */
+/* ---------- the tab bar: Tour, Students, Passport, on every screen ---------- */
 .tabs{background:var(--white);border-top:1px solid var(--line);padding:6px 8px calc(10px + env(safe-area-inset-bottom))}
 .tabs .in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr)}
 .tabs a{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 4px;min-height:52px;text-decoration:none;color:var(--muted);font:600 12px/1.2 var(--display)}
@@ -386,7 +386,7 @@ const ICONS={
 function tabs(active,fixed){
   const n=stampCount();
   const t=(k,label)=>`<a href="#${k}"${active===k?' aria-current="page"':""}>${ICONS[k]}${label}${k==="my"&&n?`<span class="n" aria-label="${n} stamps">${n}</span>`:""}</a>`;
-  return `<nav class="tabs${fixed?" fixed":""}" aria-label="Sections"><div class="in">${t("route","Route")}${t("all","Students")}${t("my","Passport")}</div></nav>`;
+  return `<nav class="tabs${fixed?" fixed":""}" aria-label="Sections"><div class="in">${t("route","Tour")}${t("all","Students")}${t("my","Passport")}</div></nav>`;
 }
 
 /* ---------- front door ---------- */
@@ -460,7 +460,7 @@ function pages(s){
   const P=[];
   if(st.role==="admin"&&s.id===st.route[0]) P.push({h:`<p class="k">About this capstone <span class="draft">Draft wording</span></p>
     <p class="t">Each student in this capstone built an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.</p>
-    <p class="t">Students present at their own laptops. Each table on your route shows a different area of work.</p>`});
+    <p class="t">Students present at their own laptops. Each table on your tour shows a different area of work.</p>`});
   /* 1. who the student is, and what they did */
   P.push({who:1,pre:`<header class="hero">${LOGO_WHITE}${photo(s,f)}
       <div><p class="k">${mine?"You are here for":esc(area(s))}</p><h1 class="name${s.name.length>18?" long":""}">${esc(s.name)}</h1>
@@ -489,7 +489,7 @@ function show(id){
   const p=P[pg], last=pg===P.length-1, nx=last?nextTwo(id)[0]:null;
   const bars=`<div class="prog" role="img" aria-label="Screen ${pg+1} of ${P.length}">${P.map((_,i)=>`<i class="${i<=pg?"on":""}"></i>`).join("")}</div>`;
   const at=st.route.indexOf(id);
-  const where=at>=0?`Your route · ${at+1} of ${st.route.length}`:(area(s)||"All students");
+  const where=at>=0?`Your tour · ${at+1} of ${st.route.length}`:(area(s)||"All students");
   const draft=s.approved?"":`<span class="draftnote" title="${esc(s.first)} has not approved this page yet.">Draft</span>`;
   const top=pg===0||p.who?`${bars}<div class="bar"><span class="id eyebrow">${esc(where)}</span>${draft}</div>`
     :`${bars}<div class="bar"><span class="av" aria-hidden="true">${esc(ini(s))}</span><span class="id">${esc(s.name)}<small>${esc(place(s)||area(s))}</small></span>${draft}</div>`;
