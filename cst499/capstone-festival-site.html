@@ -221,11 +221,11 @@ img.photo{object-fit:cover}
 }
 
 /* ---------- my visit / my passport ---------- */
-.cover{background:var(--bay);color:var(--white);border-radius:16px;border-left:10px solid var(--bay-deep);padding:18px 20px;display:flex;align-items:center;gap:16px}
-.cover .otter{width:84px;flex:none;color:var(--white)}
-.cover b{display:block;font:800 22px/1 var(--display);letter-spacing:.28em;margin-right:-.28em}
-.cover span{display:block;margin-top:8px;font:600 14px/1.4 var(--display);opacity:.9}
-.cover small{display:block;font-size:13.5px;opacity:.85}
+.cover{background:var(--bay);color:var(--white);border-radius:16px;border-left:10px solid var(--bay-deep);padding:26px 20px 22px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.cover .otter{width:150px;color:var(--white);margin:6px 0 10px}
+.cover b{font:800 26px/1 var(--display);letter-spacing:.3em;margin-right:-.3em}
+.cover span{font:600 14px/1.4 var(--display);opacity:.9}
+.cover small{font-size:14px;opacity:.8}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 10px}
 .slot{background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;text-align:center}
 .slot .ring{width:100%;max-width:104px;aspect-ratio:1;border-radius:50%;border:2px dashed var(--ocean);display:grid;place-items:center;font:600 12.5px/1.2 var(--display);color:var(--muted)}
@@ -504,8 +504,9 @@ function my(){
   const groups=hasRooms?[...new Set(S.map(s=>s.room))].map(r=>({title:r!=null?"Room "+r:"Room to come",list:S.filter(s=>s.room===r)}))
     :[...new Set(S.map(s=>s.cat))].map(c=>({title:CATS[c]||"Students",list:S.filter(s=>s.cat===c)}));
   view.innerHTML=`<div class="wrap"><h1 class="h-q">My passport</h1>
-    <p class="muted">Kept on your phone only. Nothing is shared unless you press the button below. Tap a circle to open that student.</p>
-    <div class="cover"><span class="otter" role="img" aria-label="Otter mark"></span><div><b>PASSPORT</b><span>${n} of ${S.length} stamps</span><small>${st.role?esc(ROLES[st.role].label):"Visitor"} · December 2026</small></div></div>
+    <p class="muted">This is kept on your phone only. Nothing is shared unless you press the button below.</p>
+    <div class="cover"><span class="otter" role="img" aria-label="Otter mark"></span><b>PASSPORT</b><span>Capstone Festival · December 2026</span><small>${st.role?esc(ROLES[st.role].label):"Visitor"}</small></div>
+    <p><b>${n} of ${S.length} stamps.</b> <span class="muted">Tap a circle to open that student.</span></p>
     ${groups.map(g=>`<h2 class="room">${esc(g.title)}</h2><div class="grid">${g.list.map(s=>`<button class="slot" type="button" data-go="${s.id}" aria-label="${esc(s.name)}${s.table!=null?", table "+s.table:""}${st.stamps[s.id]?", stamped":""}">
       <span class="ring${st.stamps[s.id]?" done":""}">${st.stamps[s.id]?stamp(s.id,true,false):(s.table!=null?"Table "+s.table:esc(ini(s)))}</span><em>${esc(s.first)}</em></button>`).join("")}</div>`).join("")}
     <div class="panel"><h2 class="label" style="margin:0">Share my visit with the organizers</h2>
