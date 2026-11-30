@@ -234,6 +234,9 @@ img.photo{object-fit:cover}
 .room{font:700 13px/1.3 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--bay);border-bottom:1px solid var(--line);padding-bottom:6px}
 /* the who-I-am card at the end of each stop and of the question screen */
 .whocard{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;background:var(--white);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:6px}
+.sheet .whocard{flex:none;margin:0 16px;border-radius:12px;background:var(--paper)}
+.sheet .whocard>span{flex:1 1 150px;font-size:13.5px}
+.sheet .whocard button{padding:8px 10px;font-size:13px}
 .whocard>span{flex:1 1 200px;min-width:0;font-size:14.5px;line-height:1.4;color:var(--muted)}
 .whocard b{display:block;font:600 15px/1.3 var(--display);color:var(--ink)}
 .whocard button{flex:none;margin-left:auto;border-radius:10px;padding:9px 12px;font:600 13.5px/1.2 var(--display);color:var(--bay);background:none;border:1.5px solid var(--line);cursor:pointer}
@@ -478,8 +481,7 @@ function pages(s){
     <div class="stampzone"><button class="target${ts?" done":""}" type="button" data-stamp="${s.id}" aria-pressed="${!!ts}">${ts?stamp(s.id,false,justStamped===s.id):"Tap to stamp your visit"}</button>
       <p>${ts?`<b>Stamped ${new Date(ts).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b>Tap the stamp to undo.`:`${place(s)?`<b>${place(s)}</b>`:""}Stamp your passport when you have visited ${f}.`}</p></div>
     ${s.poster||s.linkedin?`<div class="two${s.poster&&s.linkedin?"":" solo"}">${s.poster?`<a class="btn" href="${esc(s.poster)}" target="_blank" rel="noopener" aria-label="${f}'s Interactive Poster">Interactive Poster</a>`:""}${s.linkedin?`<a class="btn ghost" href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="${f} on LinkedIn">LinkedIn</a>`:""}</div>`:""}
-    ${nx.length?`<p class="k" style="margin-top:4px">Visit next</p><ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}
-    ${whoCard()}`});
+    ${nx.length?`<p class="k" style="margin-top:4px">Visit next</p><ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}`});
   return P;
 }
 function show(id){
@@ -497,6 +499,7 @@ function show(id){
   view.innerHTML=`<div class="pager"><article class="sheet">
     <div class="top">${top}</div>
     <div class="slide">${p.pre||""}<div class="one${p.top?" fromtop":""}">${p.h}</div></div>
+    ${last?whoCard():""}
     <div class="nav"><button class="back" type="button" data-turn="-1"${pg===0?" hidden":""}>Back</button>
       ${last?(nx?`<button type="button" data-go="${nx.id}" aria-label="Next: ${esc(nx.first)}">Next</button>`:""):`<button type="button" data-turn="1">Next</button>`}</div>
     ${tabs("route")}
