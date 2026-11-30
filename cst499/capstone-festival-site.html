@@ -36,7 +36,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--ocean);outline-offset:2px}
 #view{min-height:100%}
-.wrap{max-width:560px;margin:0 auto;padding:28px 18px 40px;display:flex;flex-direction:column;gap:20px}
+.wrap{max-width:560px;margin:0 auto;padding:28px 18px 104px;display:flex;flex-direction:column;gap:20px}
 .eyebrow{font:700 12px/1.3 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .h-big{font:800 40px/1.05 var(--display);letter-spacing:-.01em;color:var(--bay);text-wrap:balance}
 .h-q{font:700 26px/1.2 var(--display);color:var(--bay);text-wrap:balance}
@@ -221,11 +221,11 @@ img.photo{object-fit:cover}
 }
 
 /* ---------- my visit / my passport ---------- */
-.cover{background:var(--bay);color:var(--white);border-radius:16px;border-left:10px solid var(--bay-deep);padding:26px 20px 22px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
-.cover .otter{width:150px;color:var(--white);margin:6px 0 10px}
-.cover b{font:800 26px/1 var(--display);letter-spacing:.3em;margin-right:-.3em}
-.cover span{font:600 14px/1.4 var(--display);opacity:.9}
-.cover small{font-size:14px;opacity:.8}
+.cover{background:var(--bay);color:var(--white);border-radius:16px;border-left:10px solid var(--bay-deep);padding:18px 20px;display:flex;align-items:center;gap:16px}
+.cover .otter{width:84px;flex:none;color:var(--white)}
+.cover b{display:block;font:800 22px/1 var(--display);letter-spacing:.28em;margin-right:-.28em}
+.cover span{display:block;margin-top:8px;font:600 14px/1.4 var(--display);opacity:.9}
+.cover small{display:block;font-size:13.5px;opacity:.85}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 10px}
 .slot{background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;text-align:center}
 .slot .ring{width:100%;max-width:104px;aspect-ratio:1;border-radius:50%;border:2px dashed var(--ocean);display:grid;place-items:center;font:600 12.5px/1.2 var(--display);color:var(--muted)}
@@ -237,6 +237,20 @@ img.photo{object-fit:cover}
 .check input{width:20px;height:20px;margin-top:2px;accent-color:var(--bay);flex:none}
 textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--white);color:var(--ink)}
 .out{white-space:pre-wrap;font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--mist);border-radius:12px;padding:14px;margin:0}
+/* ---------- the tab bar: Route, Students, Passport, on every screen ---------- */
+.tabs{background:var(--white);border-top:1px solid var(--line);padding:6px 8px calc(10px + env(safe-area-inset-bottom))}
+.tabs .in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr)}
+.tabs a{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 4px;min-height:52px;text-decoration:none;color:var(--muted);font:600 12px/1.2 var(--display)}
+.tabs a svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tabs a[aria-current]{color:var(--bay);font-weight:700}
+.tabs .n{position:absolute;top:2px;left:calc(50% + 8px);min-width:18px;height:18px;border-radius:9px;padding:0 5px;background:var(--bay);color:var(--white);font:700 11px/18px var(--display);text-align:center}
+.tabs.fixed{position:fixed;left:0;right:0;bottom:0;z-index:5}
+.sheet .nav{padding-bottom:10px}
+/* the front door: how many stamps there are to collect */
+.count{display:flex;align-items:center;gap:14px;background:var(--mist);border-radius:14px;padding:14px 16px}
+.count .mini{width:56px;flex:none;color:var(--bay)}
+.count p{font-size:15px;line-height:1.4;color:var(--muted)}
+.count b{display:block;font:700 15px/1.3 var(--display);color:var(--bay)}
 [hidden]{display:none !important}
 </style>
 </head>
@@ -349,14 +363,21 @@ function render(){
   if(h==="my") return my();
   if(h.startsWith("student-")&&byId(h)) return show(h);
   if(h==="route"&&(st.cur||st.route.length)) return go(st.cur||st.route[0]);
+  if(h==="route"&&st.role) return ask();
   return start();
 }
 
 const stampCount=()=>S.filter(s=>st.stamps[s.id]).length;
-function footLinks(){
-  return `<p class="foot"><button class="link" type="button" data-go="my">My passport${stampCount()?" ("+stampCount()+")":""}</button>
-    <button class="link" type="button" data-go="all">All students</button>
-    <button class="link" type="button" data-go="start" data-reset="1">Start over</button></p>`;
+/* The tab bar sits at the bottom of every screen. On the student sheet it is part of the sheet; elsewhere it is fixed to the window. */
+const ICONS={
+  route:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19c4-9 12-9 16 0"/><circle cx="4" cy="19" r="1.5"/><circle cx="20" cy="19" r="1.5"/><circle cx="12" cy="12.3" r="1.5"/></svg>`,
+  all:`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c.5-.1 1-.2 1.5-.2 2.5 0 4 1.8 4 4"/></svg>`,
+  my:`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg>`
+};
+function tabs(active,fixed){
+  const n=stampCount();
+  const t=(k,label)=>`<a href="#${k}"${active===k?' aria-current="page"':""}>${ICONS[k]}${label}${k==="my"&&n?`<span class="n" aria-label="${n} stamps">${n}</span>`:""}</a>`;
+  return `<nav class="tabs${fixed?" fixed":""}" aria-label="Sections"><div class="in">${t("route","Route")}${t("all","Students")}${t("my","Passport")}</div></nav>`;
 }
 
 /* ---------- front door ---------- */
@@ -367,9 +388,10 @@ function start(){
       <p class="muted">December 2026 · ${S.length} students. Collect a stamp for each student you visit.</p></header>
     <section class="who"><h2 class="label">I am a</h2>
       <ul class="choices">${Object.entries(ROLES).map(([k,v])=>`<li><button class="choice" type="button" data-role="${k}"><b>${esc(v.label)}</b><i aria-hidden="true">›</i></button></li>`).join("")}</ul></section>
-    <div class="tail"><p class="foot"><button class="link" type="button" data-go="all">See all ${S.length} students</button>${stampCount()?`<button class="link" type="button" data-go="my">My passport (${stampCount()})</button>`:""}</p>
+    <div class="tail"><div class="count"><span class="mini" aria-hidden="true">${stamp("front",true,false)}</span>
+        <p><b>${stampCount()?`${stampCount()} of ${S.length} stamps so far`:`${S.length} stamps to collect`}</b>Your passport lives on this phone. No sign-in.</p></div>
       <p class="proto">${DATA.sample?"Prototype. The students and projects on this page are made up, and the links on each page are samples.":S.length?"Each student's pages were drafted by AI from their Interactive Poster. A page marked Draft has not been approved by the student yet.":"The student pages are being prepared."}</p></div>
-  </div>`;
+  </div>${tabs("route",true)}`;
 }
 
 function ask(){
@@ -384,7 +406,7 @@ function ask(){
     <div class="chips">${Object.entries(CATS).map(([k,v])=>`<button class="chip" type="button" data-sub="${k}">${esc(v)}</button>`).join("")}
     <button class="chip" type="button" data-sub="any">${r==="employer"?"Any of these":"Show me a mix"}</button></div>`;
   view.innerHTML=`<div class="wrap"><p class="eyebrow">${esc(ROLES[r].label)}</p>${body}
-    <p class="foot"><button class="link" type="button" data-go="start" data-reset="1">Change who I am</button></p></div>`;
+    <p class="foot"><button class="link" type="button" data-go="start" data-reset="1">Change who I am</button></p></div>${tabs("route",true)}`;
   if(r==="family"){ const inp=document.getElementById("who"); const draw=()=>{ const t=norm(inp.value.trim());
       document.getElementById("names").innerHTML=S.filter(s=>norm(s.name).includes(t)).map(s=>`<li><button class="row" type="button" data-sub="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span><br><span class="pj">${esc(s.project)}</span></span><span></span></button></li>`).join("")||`<li class="muted">No student matches that name yet. Try fewer letters.</li>`; };
     inp.addEventListener("input",draw); draw(); }
@@ -428,7 +450,7 @@ function pages(s){
     <p class="made">Drafted by AI from ${f}'s Interactive Poster. ${s.approved?`Read and approved by ${f}.`:`${f} has not approved this page yet.`}</p>
     ${st.stamps[s.id]?`<span class="visited" role="img" aria-label="You stamped your visit to ${f}">${stamp(s.id,false,false)}</span>`:""}`});
   /* 2. what it shows, and what to ask */
-  P.push({h:`${s.claim?`<section class="claimbox"><p class="k">${fam?"What this shows about "+f:f+"'s claim"}</p><p class="claim">${esc(s.claim)}</p></section>`:""}
+  P.push({q:1,h:`${s.claim?`<section class="claimbox"><p class="k">${fam?"What this shows about "+f:f+"'s claim"}</p><p class="claim">${esc(s.claim)}</p></section>`:""}
     <p class="k">${q.length>1?"Questions you can ask "+f:"A question to ask "+f}</p><ul class="asks">${q.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`});
   /* 3. stamp, then who to visit next */
   const ts=st.stamps[s.id], nx=nextTwo(s.id);
@@ -436,8 +458,7 @@ function pages(s){
     <div class="stampzone"><button class="target${ts?" done":""}" type="button" data-stamp="${s.id}" aria-pressed="${!!ts}">${ts?stamp(s.id,false,justStamped===s.id):"Tap to stamp your visit"}</button>
       <p>${ts?`<b>Stamped ${new Date(ts).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b>Tap the stamp to undo.`:`${place(s)?`<b>${place(s)}</b>`:""}Stamp your passport when you have visited ${f}.`}</p></div>
     ${s.poster||s.linkedin?`<div class="two${s.poster&&s.linkedin?"":" solo"}">${s.poster?`<a class="btn" href="${esc(s.poster)}" target="_blank" rel="noopener" aria-label="${f}'s Interactive Poster">Interactive Poster</a>`:""}${s.linkedin?`<a class="btn ghost" href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="${f} on LinkedIn">LinkedIn</a>`:""}</div>`:""}
-    ${nx.length?`<p class="k" style="margin-top:4px">Visit next</p><ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}
-    ${footLinks()}`});
+    ${nx.length?`<p class="k" style="margin-top:4px">Visit next</p><ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}`});
   return P;
 }
 function show(id){
@@ -446,16 +467,19 @@ function show(id){
   const P=pages(s); pg=Math.max(0,Math.min(pg,P.length-1));
   const p=P[pg], last=pg===P.length-1, nx=last?nextTwo(id)[0]:null;
   const bars=`<div class="prog" role="img" aria-label="Screen ${pg+1} of ${P.length}">${P.map((_,i)=>`<i class="${i<=pg?"on":""}"></i>`).join("")}</div>`;
-  const x=`<button class="x" type="button" data-go="all" aria-label="Close and see all students">×</button>`;
-  const draft=s.approved?"":`<span class="draftnote">Draft. ${esc(s.first)} has not approved this page yet.</span>`;
-  const top=pg===0||p.who?`${bars}<div class="bar"><span class="id">${draft}</span>${x}</div>`
-    :`${bars}<div class="bar"><span class="av" aria-hidden="true">${esc(ini(s))}</span><span class="id">${esc(s.name)}<small>${esc(place(s)||area(s))}</small></span>${x}</div>`;
+  const at=st.route.indexOf(id);
+  const where=at>=0?`Your route · ${at+1} of ${st.route.length}`:(area(s)||"All students");
+  const draft=s.approved?"":`<span class="draftnote" title="${esc(s.first)} has not approved this page yet.">Draft</span>`;
+  const top=pg===0||p.who?`${bars}<div class="bar"><span class="id eyebrow">${esc(where)}</span>${draft}</div>`
+    :`${bars}<div class="bar"><span class="av" aria-hidden="true">${esc(ini(s))}</span><span class="id">${esc(s.name)}<small>${esc(place(s)||area(s))}</small></span>${draft}</div>`;
+  const after=P[pg+1], nextLabel=!after?"Next":after.who?"Next: who "+esc(s.first)+" is":after.q?"Next: what it shows":after.top?"Next: stamp your visit":"Next";
   document.body.classList.add("pg");
   view.innerHTML=`<div class="pager"><article class="sheet">
     <div class="top">${top}</div>
     <div class="slide">${p.pre||""}<div class="one${p.top?" fromtop":""}">${p.h}</div></div>
     <div class="nav"><button class="back" type="button" data-turn="-1"${pg===0?" hidden":""}>Back</button>
-      ${last?(nx?`<button type="button" data-go="${nx.id}">Next: ${esc(nx.first)}</button>`:""):`<button type="button" data-turn="1">Next</button>`}</div>
+      ${last?(nx?`<button type="button" data-go="${nx.id}">Next: ${esc(nx.first)}</button>`:""):`<button type="button" data-turn="1">${nextLabel}</button>`}</div>
+    ${tabs("route")}
   </article></div>`;
   justStamped=null;
 }
@@ -464,7 +488,7 @@ function show(id){
 function all(){
   view.innerHTML=`<div class="wrap"><h1 class="h-q">All ${S.length} students</h1>
     <input class="search" id="q" type="search" placeholder="Name or project" autocomplete="off" aria-label="Search students">
-    <ul class="rows" id="allrows"></ul>${footLinks()}</div>`;
+    <ul class="rows" id="allrows"></ul></div>${tabs("all",true)}`;
   const inp=document.getElementById("q"); const draw=()=>{ const t=norm(inp.value.trim());
     document.getElementById("allrows").innerHTML=S.filter(s=>norm(s.name+" "+s.project+" "+area(s)).includes(t)).map(s=>`<li><button class="row" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:""}<br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")||`<li class="muted">No one matches that yet. Try part of a name.</li>`; };
   inp.addEventListener("input",draw); draw();
@@ -476,9 +500,8 @@ function my(){
   const groups=hasRooms?[...new Set(S.map(s=>s.room))].map(r=>({title:r!=null?"Room "+r:"Room to come",list:S.filter(s=>s.room===r)}))
     :[...new Set(S.map(s=>s.cat))].map(c=>({title:CATS[c]||"Students",list:S.filter(s=>s.cat===c)}));
   view.innerHTML=`<div class="wrap"><h1 class="h-q">My passport</h1>
-    <p class="muted">This is kept on your phone only. Nothing is shared unless you press the button below.</p>
-    <div class="cover"><span class="otter" role="img" aria-label="Otter mark"></span><b>PASSPORT</b><span>Capstone Festival · December 2026</span><small>${st.role?esc(ROLES[st.role].label):"Visitor"}</small></div>
-    <p><b>${n} of ${S.length} stamps.</b> <span class="muted">Tap a circle to open that student.</span></p>
+    <p class="muted">Kept on your phone only. Nothing is shared unless you press the button below. Tap a circle to open that student.</p>
+    <div class="cover"><span class="otter" role="img" aria-label="Otter mark"></span><div><b>PASSPORT</b><span>${n} of ${S.length} stamps</span><small>${st.role?esc(ROLES[st.role].label):"Visitor"} · December 2026</small></div></div>
     ${groups.map(g=>`<h2 class="room">${esc(g.title)}</h2><div class="grid">${g.list.map(s=>`<button class="slot" type="button" data-go="${s.id}" aria-label="${esc(s.name)}${s.table!=null?", table "+s.table:""}${st.stamps[s.id]?", stamped":""}">
       <span class="ring${st.stamps[s.id]?" done":""}">${st.stamps[s.id]?stamp(s.id,true,false):(s.table!=null?"Table "+s.table:esc(ini(s)))}</span><em>${esc(s.first)}</em></button>`).join("")}</div>`).join("")}
     <div class="panel"><h2 class="label" style="margin:0">Share my visit with the organizers</h2>
@@ -489,9 +512,7 @@ function my(){
       <textarea id="v-note"></textarea>
       <button class="btn" type="button" id="share">${SHARE_URL?"Share with the organizers":"Show what would be shared"}</button>
       <pre class="out" id="out" hidden></pre></div>
-    <p class="foot"><button class="link" type="button" data-go="route">Back</button>
-      <button class="link" type="button" data-go="all">All students</button>
-      <button class="link" type="button" id="reset">Clear my answers and start over</button></p></div>`;
+    <p class="foot"><button class="link" type="button" id="reset">Clear my answers and start over</button></p></div>${tabs("my",true)}`;
   const $=id=>document.getElementById(id);
   $("c-name").addEventListener("change",e=>{$("v-name").hidden=!e.target.checked;});
   $("share").addEventListener("click",async()=>{ const L=[], d={page:PAGE_ID};
