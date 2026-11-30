@@ -413,8 +413,10 @@ function subLabel(){ const r=st.role, k=st.sub; if(!k) return "";
   if(k==="any") return r==="employer"?"Any field":"A mix";
   return CATS[k]||"";
 }
-function whoCard(){ if(!st.role) return "";
-  const n=stampCount(), line=[subLabel(), n===1?"1 stamp":n+" stamps"].filter(Boolean).join(" · ");
+function whoCard(){
+  const n=stampCount(), stamps=n===1?"1 stamp":n+" stamps";
+  if(!st.role) return `<div class="whocard"><span><b>Here as a visitor</b>${stamps} · Say who you are to get a tour</span><button type="button" data-go="start">Choose who I am</button></div>`;
+  const line=[subLabel(), stamps].filter(Boolean).join(" · ");
   return `<div class="whocard"><span><b>Here as a ${esc(ROLES[st.role].label.toLowerCase())}</b>${esc(line)}</span><button type="button" data-go="start" data-change="1">Change who I am</button></div>`;
 }
 function ask(){
