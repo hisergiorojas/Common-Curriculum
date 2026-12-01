@@ -127,6 +127,9 @@ img.photo{object-fit:cover}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .two .btn{padding:10px 10px;font-size:14.5px}
 .made{font-size:13px;line-height:1.4;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:12px 0 10px;padding:0}
+.tags li{font:600 12.5px/1.25 var(--display);padding:5px 10px;border-radius:999px;background:var(--bay);color:var(--white)}
+.tags li.how{background:transparent;color:var(--bay);box-shadow:inset 0 0 0 1.5px var(--bay)}
 .draft{display:inline-block;font:700 10.5px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;border-radius:4px;padding:3px 5px;margin-left:6px;vertical-align:middle}
 .nav{display:flex;gap:10px;padding:10px 16px 16px}
 .nav button{flex:1;border-radius:12px;padding:13px 12px;font:700 16px/1.2 var(--display);border:1.5px solid var(--bay);background:var(--bay);color:var(--white)}
@@ -278,6 +281,10 @@ textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px 
    This page holds the design and the wording only. The data format is described in capstone-festival-site.md. */
 const DATA=window.FESTIVAL_DATA||{areas:{},students:[]};
 const CATS=DATA.areas||{};
+/* Two kinds of tag on each student: what the work is (work) and how the work was done (how).
+   A tag becomes a menu option when three or more students carry it. Without tags, the menus fall back to the areas and the three lenses. */
+const TAGS=DATA.tags||{}, WORK=TAGS.work||{}, HOW=TAGS.how||{};
+const MENU_MIN=3;
 const LENS={
   d:{label:"How students made decisions",line:"What they chose, what else they considered, and what the choice cost."},
   x:{label:"How students worked across domains",line:"Where a second field of knowledge changed the work."},
@@ -292,11 +299,20 @@ const ROLES={
 };
 const UNIVERSAL="What was the hardest decision you made, and what did you give up by making it?";
 const S=(DATA.students||[]).filter(r=>r&&r.id&&r.name).map(r=>Object.assign({first:String(r.name).split(" ")[0],project:"",cat:"",desc:"",plain:"",claim:"",pro:"",room:null,table:null},r,
-  {fam:Array.isArray(r.fam)?r.fam:[],lens:r.lens||{},approved:!!(DATA.allApproved||r.approved)}));
+  {fam:Array.isArray(r.fam)?r.fam:[],lens:r.lens||{},work:Array.isArray(r.work)?r.work:[],how:Array.isArray(r.how)?r.how:[],approved:!!(DATA.allApproved||r.approved)}));
 const hasRooms=S.some(s=>s.room!=null);
 // Shown on a student's first screen until the data file gives that student a room. Set to null to show nothing.
 const PLACE_HOLDER={room:"X",table:"Y"};
 const area=s=>CATS[s.cat]||"";
+const has=(s,kind,k)=>kind==="work"?(s.work.length?s.work.includes(k):s.cat===k):(s.how.length?s.how.includes(k):!!s.lens[k]);
+function menu(kind){
+  const labels=kind==="work"?WORK:HOW;
+  if(!Object.keys(labels).length) return kind==="work"?Object.entries(CATS):Object.entries(LENS).map(([k,v])=>[k,v.label]);
+  const n={}; S.forEach(s=>s[kind].forEach(k=>n[k]=(n[k]||0)+1));
+  return Object.keys(labels).filter(k=>(n[k]||0)>=MENU_MIN).sort((a,b)=>n[b]-n[a]).map(k=>[k,labels[k]]);
+}
+/* The faculty question that fits a how tag: AI tags get the AI question, another field gets the across-domains question, the rest get the decision question. */
+const LENS_FOR={ai:"a",field:"x"};
 const place=s=>s.room!=null?`Room ${s.room}`+(s.table!=null?` · Table ${s.table}`:""):"";
 
 
@@ -350,17 +366,17 @@ function buildRoute(){
     const same=T.filter(s=>s.room===me.room&&s.id!==me.id), other=T.filter(s=>s.room!==me.room);
     const second=pick(same,1)[0], third=pick(other.length?other:same.filter(s=>s!==second),1)[0];
     list=[me,second,third].filter(Boolean); st.route=list.map(s=>s.id); save(); return; }
-  const lensed=T.filter(s=>s.lens[sub]), inCat=T.filter(s=>s.cat===sub);
-  if(r==="faculty") list=onePerRoom(lensed.length?lensed:T,4);
+  const lensed=T.filter(s=>has(s,"how",sub)), inCat=T.filter(s=>has(s,"work",sub));
+  if(r==="faculty") list=onePerRoom(sub!=="any"&&lensed.length?lensed:T,4);
   else if(r==="admin") list=onePerRoom(T,5);
   else if(sub==="any") list=onePerRoom(T,r==="student"?5:4);
-  else if(inCat.length){ st.route=inCat.slice(0,3).concat(pick(T.filter(s=>s.cat!==sub),1)).map(s=>s.id); save(); return; }
+  else if(inCat.length){ st.route=inCat.slice(0,3).concat(pick(T.filter(s=>!has(s,"work",sub)),1)).map(s=>s.id); save(); return; }
   else list=onePerRoom(T,4);
   st.route=order(list.map(s=>s.id)); save();
 }
 function nextTwo(cur){
   const me=byId(cur), seen=new Set(st.seen.concat([cur]));
-  const fits=s=>st.role==="faculty"?!!s.lens[st.sub]:(st.role==="employer"||st.role==="student")&&st.sub!=="any"?s.cat===st.sub:false;
+  const fits=s=>st.sub==="any"?false:st.role==="faculty"?has(s,"how",st.sub):(st.role==="employer"||st.role==="student")?has(s,"work",st.sub):false;
   const planned=st.route.filter(id=>!seen.has(id)&&!st.stamps[id]).map(byId).filter(Boolean);
   const others=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id))
     .sort((x,y)=>(fits(y)-fits(x))||(Math.abs((x.room||0)-(me.room||0))-Math.abs((y.room||0)-(me.room||0)))||((x.table||0)-(y.table||0)));
@@ -409,9 +425,9 @@ function start(){
 /* Who the visitor said they are, with a way to change it. Changing keeps the stamps; only the role and route go. */
 function subLabel(){ const r=st.role, k=st.sub; if(!k) return "";
   if(r==="family"){ const s=byId(k); return s?"Here for "+s.first:""; }
-  if(r==="faculty") return LENS[k]?LENS[k].label:"";
   if(k==="any") return r==="employer"?"Any field":"A mix";
-  return CATS[k]||"";
+  if(r==="faculty") return HOW[k]||(LENS[k]?LENS[k].label:"");
+  return WORK[k]||CATS[k]||"";
 }
 function whoCard(){
   const n=stampCount(), stamps=n===1?"1 stamp":n+" stamps";
@@ -425,10 +441,11 @@ function ask(){
     <input class="search" id="who" type="search" placeholder="Type a first or last name" autocomplete="off" aria-label="Student name">
     <ul class="rows" id="names"></ul>`;
   else if(r==="faculty") body=`<h1 class="h-q">What would you like to see today?</h1>
-    <ul class="choices">${Object.entries(LENS).map(([k,v])=>`<li><button class="choice" type="button" data-sub="${k}"><span><b>${esc(v.label)}</b><span>${esc(v.line)}</span></span><i aria-hidden="true">›</i></button></li>`).join("")}</ul>`;
+    <div class="chips">${menu("how").map(([k,v])=>`<button class="chip" type="button" data-sub="${k}">${esc(v)}</button>`).join("")}
+    <button class="chip" type="button" data-sub="any">Show me a mix</button></div>`;
   else if(r==="admin"){ buildRoute(); st.seen=[]; return go(st.route[0]); }
   else body=`<h1 class="h-q">${r==="employer"?"What kind of work do you hire for?":"What are you curious about?"}</h1>
-    <div class="chips">${Object.entries(CATS).map(([k,v])=>`<button class="chip" type="button" data-sub="${k}">${esc(v)}</button>`).join("")}
+    <div class="chips">${menu("work").map(([k,v])=>`<button class="chip" type="button" data-sub="${k}">${esc(v)}</button>`).join("")}
     <button class="chip" type="button" data-sub="any">${r==="employer"?"Any of these":"Show me a mix"}</button></div>`;
   view.innerHTML=`<div class="wrap"><p class="eyebrow">${esc(ROLES[r].label)}</p>${body}
     ${whoCard()}</div>${tabs("route",true)}`;
@@ -459,9 +476,14 @@ function nextRows(nx){
       <span><span class="nm">${esc(n.name)}</span><br><span class="pj">${esc(n.project)}</span></span>
       ${whereCell(n)}</button></li>`).join("");
 }
+function tagRow(s){
+  const w=s.work.filter(k=>WORK[k]).map(k=>`<li>${esc(WORK[k])}</li>`), h=s.how.filter(k=>HOW[k]).map(k=>`<li class="how">${esc(HOW[k])}</li>`);
+  return w.length||h.length?`<ul class="tags" aria-label="Tags">${w.join("")}${h.join("")}</ul>`:"";
+}
 function pages(s){
   const fam=st.role==="family", mine=fam&&s.id===st.sub, f=esc(s.first);
-  const q=(fam?s.fam.concat([UNIVERSAL]):[st.role==="faculty"&&s.lens[st.sub]?s.lens[st.sub]:(s.pro||UNIVERSAL)]).filter(Boolean);
+  const lk=st.role==="faculty"?(LENS_FOR[st.sub]||(LENS[st.sub]?st.sub:"d")):null, fq=lk&&(s.lens[lk]||s.lens.d);
+  const q=(fam?s.fam.concat([UNIVERSAL]):[fq||s.pro||UNIVERSAL]).filter(Boolean);
   const P=[];
   if(st.role==="admin"&&s.id===st.route[0]) P.push({h:`<p class="k">About this capstone <span class="draft">Draft wording</span></p>
     <p class="t">Each student in this capstone built an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.</p>
@@ -471,7 +493,7 @@ function pages(s){
       <div><p class="k">${mine?"You are here for":esc(area(s))}</p><h1 class="name${s.name.length>18?" long":""}">${esc(s.name)}</h1>
         ${s.room!=null?`<div class="pills"><span class="pill">Room ${esc(s.room)}</span>${s.table!=null?`<span class="pill o">Table ${esc(s.table)}</span>`:""}</div>`
           :PLACE_HOLDER?`<div class="pills"><span class="pill">Room ${PLACE_HOLDER.room}</span><span class="pill o">Table ${PLACE_HOLDER.table}</span></div>`:""}</div></header>`,
-    h:`<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>
+    h:`<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>${tagRow(s)}
     <p class="made">Drafted by AI from ${f}'s Interactive Poster. ${s.approved?`Read and approved by ${f}.`:`${f} has not approved this page yet.`}</p>
     ${st.stamps[s.id]?`<span class="visited" role="img" aria-label="You stamped your visit to ${f}">${stamp(s.id,false,false)}</span>`:""}`});
   /* 2. what it shows, and what to ask */

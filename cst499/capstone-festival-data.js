@@ -2,18 +2,47 @@ window.FESTIVAL_DATA = {
   "sample": false,
   "allApproved": false,
   "areas": {
-    "software": "Open source and software",
-    "security": "Security and certificates",
-    "data": "Data and AI",
-    "web": "Web and mobile apps",
-    "games": "Games and interactive"
+    "games": "Game development",
+    "security": "Cybersecurity and networking",
+    "ml": "Machine learning and AI",
+    "data": "Data pipelines and dashboards",
+    "web": "Web apps and APIs",
+    "cloud": "Cloud",
+    "mobile": "Mobile apps",
+    "sim": "Simulation and robotics"
+  },
+  "tags": {
+    "work": {
+      "games": "Game development",
+      "security": "Cybersecurity and networking",
+      "ml": "Machine learning and AI",
+      "data": "Data pipelines and dashboards",
+      "web": "Web apps and APIs",
+      "cloud": "Cloud",
+      "mobile": "Mobile apps",
+      "sim": "Simulation and robotics"
+    },
+    "how": {
+      "team": "Worked on a team or a shared codebase",
+      "evidence": "Gathered evidence before deciding",
+      "ai": "Directed AI and checked its work",
+      "pivot": "Changed direction when the plan broke",
+      "field": "Brought in another field",
+      "partner": "Built for a real partner or project"
+    }
   },
   "students": [
     {
       "id": "student-ryan-hopper",
       "name": "Ryan Hopper",
       "project": "Capstone: Grading with AI",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [
+        "pivot"
+      ],
       "room": null,
       "table": null,
       "plain": "Ryan built a program that uses artificial intelligence to grade work and is testing whether its marks are similar to a teacher's. He set aside a tool for evaluating grades until the grader could produce results.",
@@ -37,6 +66,10 @@ window.FESTIVAL_DATA = {
       "name": "Rigoberto Rayon",
       "project": "Showing how households could reduce resource use",
       "cat": "data",
+      "work": [
+        "data"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Rigoberto made an app or interactive presentation with graphs about how households could use fewer resources. He plans to add more precise findings before claiming what the change would save.",
@@ -58,6 +91,10 @@ window.FESTIVAL_DATA = {
       "name": "Achsah Jojo",
       "project": "Verifiable facts for graduate application drafts",
       "cat": "data",
+      "work": [
+        "data"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Achsah gathered facts from university pages for a tool that helps students draft application essays. She saved the source and exact quote for each fact, then made a check that rejects facts whose quotes are missing from the saved page.",
@@ -81,6 +118,10 @@ window.FESTIVAL_DATA = {
       "name": "Joshua Lum",
       "project": "Homelab supplementing Security+ certification",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Joshua built a practice network with a firewall, a gate that controls which computers can talk. He separated three test computers from his home network and confirmed that they can connect. The full firewall rules and attack tests are still ahead.",
@@ -104,6 +145,10 @@ window.FESTIVAL_DATA = {
       "name": "Jack Maldonado",
       "project": "Gun-N-Run movement shooter",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Jack built the movement and basic combat for a fast shooting game. He put gameplay before visual design because of the time available, then changed parts of the game that slowed it down.",
@@ -127,6 +172,10 @@ window.FESTIVAL_DATA = {
       "name": "Abdalla Mohamed Ali",
       "project": "Virtualized Homelab",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Abdalla built a virtual office-like computer environment. He chose to study network logs, records of computer traffic, instead of practicing support tickets. The environment is ready; logging and a written runbook are next.",
@@ -149,7 +198,11 @@ window.FESTIVAL_DATA = {
       "id": "student-kyan-lee",
       "name": "Kyan Lee",
       "project": "Wub and Bass: Lineup Predictor",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Kyan gathered music festival data and built an early model that tries to predict which artists will appear at an electronic dance music festival. He limited the music type so he could focus on improving the model.",
@@ -172,7 +225,14 @@ window.FESTIVAL_DATA = {
       "id": "student-lucas-tan",
       "name": "Lucas Tan",
       "project": "Fixing packet reassembly in Zeek",
-      "cat": "software",
+      "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [
+        "team",
+        "partner"
+      ],
       "room": null,
       "table": null,
       "plain": "Lucas worked on a bug in Zeek, a tool that watches network traffic. It was putting pieces of data back together incorrectly. He set up a Linux computer inside his Windows machine to test the fix and is still working on an IPv6 test.",
@@ -195,7 +255,14 @@ window.FESTIVAL_DATA = {
       "id": "student-rene-reyes",
       "name": "Rene Reyes",
       "project": "Influ: connecting shops with local influencers",
-      "cat": "web",
+      "cat": "mobile",
+      "work": [
+        "mobile"
+      ],
+      "how": [
+        "evidence",
+        "ai"
+      ],
       "room": null,
       "table": null,
       "plain": "Rene built parts of an iPhone app where local shops can find social media promoters and propose exchanges. It has profiles, search filters, and requests. He chose iPhone after observing shop owners use theirs, but still needs to test the app with both groups.",
@@ -220,6 +287,12 @@ window.FESTIVAL_DATA = {
       "name": "Eric Rubio Salazar",
       "project": "Connecting cybersecurity findings with organizational risk",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [
+        "field"
+      ],
       "room": null,
       "table": null,
       "plain": "Eric described a way to rank security risks by their possible effect on an organization. His poster plans a lab recording and a chart; the test results are still to be shown.",
@@ -243,7 +316,12 @@ window.FESTIVAL_DATA = {
       "id": "student-carlos-cupa",
       "name": "Carlos Eduardo Cupa",
       "project": "PacketPath troubleshooting website",
-      "cat": "web",
+      "cat": "security",
+      "work": [
+        "security",
+        "web"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Carlos built a website that helps new computer support workers work through a user's connection problem. It starts with a library of problems, then shows checks, likely causes, and fixes. One internet scenario works so far.",
@@ -266,7 +344,13 @@ window.FESTIVAL_DATA = {
       "id": "student-lucy-blanco",
       "name": "Lucy Blanco",
       "project": "Multilingual PDF and image reader",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [
+        "ai"
+      ],
       "room": null,
       "table": null,
       "plain": "Lucy made a tool that reads words from uploaded documents and pictures in several languages. It can process English, Spanish, and French. She fixed setup problems in the text reading tools; translation is still planned.",
@@ -292,6 +376,13 @@ window.FESTIVAL_DATA = {
       "name": "Jasmeen Hothi",
       "project": "College Corps Data Tracker",
       "cat": "web",
+      "work": [
+        "web",
+        "data"
+      ],
+      "how": [
+        "partner"
+      ],
       "room": null,
       "table": null,
       "plain": "Jasmeen built a website for College Corps fellows to record where they served. Staff can use the entries for reports. She let fellows add a one-time service site instead of counting all work under their regular site; testing with pod leaders is still planned.",
@@ -315,6 +406,13 @@ window.FESTIVAL_DATA = {
       "name": "Augustin Morales",
       "project": "Air-quality data dashboard",
       "cat": "data",
+      "work": [
+        "data",
+        "web"
+      ],
+      "how": [
+        "field"
+      ],
       "room": null,
       "table": null,
       "plain": "Augustin built a process that collects air-quality readings, cleans them, and shows them on a dashboard, a screen of charts. When a reading came back blank, he treated it as not delivered yet and used a later overlapping run to recover it.",
@@ -339,6 +437,12 @@ window.FESTIVAL_DATA = {
       "name": "Aliyah McDowell",
       "project": "Security+ certificate preparation",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [
+        "evidence"
+      ],
       "room": null,
       "table": null,
       "plain": "Aliyah studied the broad basics of computer security for the Security+ certificate. She chose it after finding it in several job listings, then reviewed the questions she missed on practice tests before trying them again.",
@@ -362,6 +466,13 @@ window.FESTIVAL_DATA = {
       "name": "Andres Naranjo",
       "project": "Game development portfolio across three projects",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [
+        "team",
+        "ai"
+      ],
       "room": null,
       "table": null,
       "plain": "Andres chose three games to show his own development work, his role on a team, and his work leading a team. He has built the basic enemy behavior for a stealth game and still needs to document his part in the two team projects.",
@@ -385,7 +496,11 @@ window.FESTIVAL_DATA = {
       "id": "student-fernando-alvarado",
       "name": "Fernando Alvarado",
       "project": "",
-      "cat": "software",
+      "cat": "web",
+      "work": [
+        "web"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "",
@@ -407,6 +522,10 @@ window.FESTIVAL_DATA = {
       "name": "Robyn Felton",
       "project": "Bevy wheel-spinning game",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Robyn built a spinning wheel game in Rust and Bevy, a game engine. The wheel and basic upgrades work. She chose a new engine over ones she knew and is still planning features that reset progress or spin automatically.",
@@ -430,7 +549,14 @@ window.FESTIVAL_DATA = {
       "id": "student-ethan-stucky",
       "name": "Ethan Stucky",
       "project": "Autonomous vehicle sensor simulation for Aprentech",
-      "cat": "software",
+      "cat": "sim",
+      "work": [
+        "sim"
+      ],
+      "how": [
+        "pivot",
+        "partner"
+      ],
       "room": null,
       "table": null,
       "plain": "Ethan built a simulation of sensors for a slow-moving vehicle after the physical vehicle was unavailable. It shows what a distance sensor sees around the vehicle and what a depth camera sees ahead.",
@@ -455,7 +581,14 @@ window.FESTIVAL_DATA = {
       "id": "student-alejandro-quezada",
       "name": "Alejandro Quezada",
       "project": "Music Information Retrieval",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [
+        "pivot",
+        "evidence"
+      ],
       "room": null,
       "table": null,
       "plain": "Alejandro made a tool that builds a playlist from songs that sound like a chosen song. A listener can change how similar the songs must be. He used a smaller existing audio model and saved its results so new searches run faster.",
@@ -480,6 +613,13 @@ window.FESTIVAL_DATA = {
       "name": "Justin Andreoli",
       "project": "DisceRNA: a game about RNA shapes",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [
+        "field",
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Justin worked on a game where players compare shapes from RNA, a molecule in living cells. He used a research tool to find which parts should line up and changed the game so it highlights and scores those parts.",
@@ -504,7 +644,14 @@ window.FESTIVAL_DATA = {
       "id": "student-timothy-felde",
       "name": "Timothy Felde",
       "project": "Sound similarity metrics for automatic sound design",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [
+        "evidence",
+        "field"
+      ],
       "room": null,
       "table": null,
       "plain": "Timothy tested ways to measure whether two sounds seem alike. He compared the measurements with what people said in a listening test and found that sounds judged alike and different can receive overlapping scores.",
@@ -528,7 +675,12 @@ window.FESTIVAL_DATA = {
       "id": "student-gael-romero",
       "name": "Gael Martinez Romero",
       "project": "Limited access to shared cloud files",
-      "cat": "security",
+      "cat": "cloud",
+      "work": [
+        "cloud",
+        "security"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Gael planned an online file-storage setup that lets a teammate open files without uploading or deleting them. He chose a read-only role for one storage bucket and still needs to test whether another role grants extra access.",
@@ -551,7 +703,15 @@ window.FESTIVAL_DATA = {
       "id": "student-jacob-banducci",
       "name": "Jacob Banducci",
       "project": "Scoring AI estimates with accuracy and confidence",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml",
+        "data"
+      ],
+      "how": [
+        "evidence",
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Jacob and his research partner compared two ways to score AI answers to estimation questions. The scores gave different rankings of the same models. Jacob is working on combining them into one score and testing whether it improves on either alone.",
@@ -575,7 +735,11 @@ window.FESTIVAL_DATA = {
       "id": "student-tanner-butler",
       "name": "Tanner Butler",
       "project": "AWS Solutions Architect certification preparation",
-      "cat": "security",
+      "cat": "cloud",
+      "work": [
+        "cloud"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Tanner studied how cloud services work together to run an application. He is preparing for the AWS Solutions Architect exam and plans to show an architecture diagram that weighs speed, cost, security, and growth.",
@@ -599,6 +763,12 @@ window.FESTIVAL_DATA = {
       "name": "Neil Cabanilla",
       "project": "DisceRNA achievement and certificate feature",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Neil changed a game screen so players can see achievements they have earned and ones still locked. Printable certificates work, but the achievements and certificate name are still fixed in the code. He plans to connect them to each player's progress.",
@@ -619,7 +789,15 @@ window.FESTIVAL_DATA = {
       "id": "student-daniel-everman",
       "name": "Daniel Everman",
       "project": "DisceRNA world and level selection",
-      "cat": "web",
+      "cat": "games",
+      "work": [
+        "games",
+        "web"
+      ],
+      "how": [
+        "ai",
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Daniel built the screens where players choose a world and level in DisceRNA, a game about RNA shapes. He made the demo world load through the same path as future saved data and added a check between the changing backend and the screen.",
@@ -644,7 +822,15 @@ window.FESTIVAL_DATA = {
       "id": "student-shannyn-cabi",
       "name": "Shannyn Cabi",
       "project": "Scoring AI estimates with accuracy and confidence",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml",
+        "data"
+      ],
+      "how": [
+        "evidence",
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Shannyn and her research partner compared two scores for AI estimates. One measures how close an answer is; the other checks whether its stated range contains the answer. Their results showed that the scores tell different stories about the same models.",
@@ -668,7 +854,14 @@ window.FESTIVAL_DATA = {
       "id": "student-ethan-ayaay",
       "name": "Ethan Ayaay",
       "project": "DisceRNA tutorial system",
-      "cat": "web",
+      "cat": "games",
+      "work": [
+        "games",
+        "web"
+      ],
+      "how": [
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Ethan worked on a tutorial for DisceRNA, a game that asks players to compare RNA shapes. He designed reusable instructions and highlights so different levels can teach different actions without rebuilding the tutorial each time.",
@@ -692,7 +885,11 @@ window.FESTIVAL_DATA = {
       "id": "student-yadhira-bernal-morales",
       "name": "Yadhira Bernal-Morales",
       "project": "AWS Developer certificate and application",
-      "cat": "web",
+      "cat": "cloud",
+      "work": [
+        "cloud"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Yadhira studied AWS cloud tools and plans to build an application that uses them. She chose to show development and security practice along with certification preparation. The working application is still a next step.",
@@ -715,7 +912,14 @@ window.FESTIVAL_DATA = {
       "id": "student-nikolii-proud",
       "name": "Nikolii Proud",
       "project": "Campus Compass navigation app",
-      "cat": "web",
+      "cat": "mobile",
+      "work": [
+        "mobile"
+      ],
+      "how": [
+        "ai",
+        "pivot"
+      ],
       "room": null,
       "table": null,
       "plain": "Nikolii made an early Android app to help students find campus resources. It runs in an Android emulator. He chose a tool he knew and used AI to help build it, while steering the code into smaller parts.",
@@ -739,7 +943,13 @@ window.FESTIVAL_DATA = {
       "id": "student-ruben-rivers",
       "name": "Ruben Rivers",
       "project": "AWS Developer certificate and small application",
-      "cat": "web",
+      "cat": "cloud",
+      "work": [
+        "cloud"
+      ],
+      "how": [
+        "ai"
+      ],
       "room": null,
       "table": null,
       "plain": "Ruben finished an AWS certification course and is studying for the exam. He plans to build a small cloud application with basic security after that. The application has not been built or deployed yet.",
@@ -763,6 +973,12 @@ window.FESTIVAL_DATA = {
       "name": "Julius Sumagang",
       "project": "FileShield for website owners",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [
+        "evidence"
+      ],
       "room": null,
       "table": null,
       "plain": "Julius made a command-line tool that remembers a website's files and alerts the owner when a file is added, removed, or changed. He is testing how to tell normal updates from suspicious changes before building a dashboard.",
@@ -786,6 +1002,12 @@ window.FESTIVAL_DATA = {
       "name": "Raphael Berjaoui",
       "project": "Doodle Arsenal: draw your own weapons",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [
+        "pivot"
+      ],
       "room": null,
       "table": null,
       "plain": "Raphael built a game where drawing a weapon chooses what the player uses. When similar drawings confused the game, he added distinguishing shapes, a teaching mode, and an unsure response. He also gave each weapon different strengths and drawbacks.",
@@ -809,7 +1031,11 @@ window.FESTIVAL_DATA = {
       "id": "student-liam-smith",
       "name": "Liam Smith",
       "project": "Control your Mac from your iPhone",
-      "cat": "web",
+      "cat": "mobile",
+      "work": [
+        "mobile"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Liam built a phone app that sends movement and clicks to a Mac over Bluetooth, a short-range wireless link. The connection dropped after idle time, so he added a signal every ten seconds. Keyboard shortcuts and a polished device menu are still planned.",
@@ -833,6 +1059,10 @@ window.FESTIVAL_DATA = {
       "name": "Bhavishya Dash",
       "project": "Psychological horror game demo",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Bhavishya planned a small horror game demo with four houses, a creature that follows the player, and ways to hide or escape. The poster says the claim and evidence are still unsettled.",
