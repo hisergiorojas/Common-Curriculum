@@ -360,6 +360,13 @@
   #s38panel .s38box .hero h1{font-size:revert !important; white-space:normal !important}
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
+  /* 1 Dec: parts of a level, and the task box right above the work */
+  .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
+  #stop h2 + .lvpart, .step > .lvpart:first-child{border-top:0; padding-top:0; margin-top:6px}
+  .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
+  .task{border:2px solid var(--tc); border-radius:10px; padding:8px 16px 6px; margin:18px 0 14px; background:var(--paper)}
+  .task .lbl{font-weight:700; color:var(--tc); font-size:.95rem; letter-spacing:0; text-transform:none; font-family:inherit}
+  .task ol.steps{margin:6px 0 4px}
 </style>
 </head>
 <body>
@@ -426,6 +433,8 @@ a sound plan names one real piece of work, three checks that are things the stud
 </script>
 <script>
 const COPY = {
+ "parts": {"l1": ["The situation", "Predict, then read the update once", "What one read found", "Explain your thinking"], "l2": ["Why a list", "Write your list", "Predict, then check the update against your list", "What the list found", "Explain your thinking"]},
+ "tasks": {"l1": {"head": "Your task: read Casey's update once", "steps": ["Read Casey's update below once, the way you read your own work before you send it. Look at Alex's request and the team's numbers as much as you normally would, and no more.", "When a sentence has something wrong with it, click the sentence and write in a few words what is wrong.", "When you have finished your read, answer the question under the update."]}, "l2": {"head": "Your task: check the update against your list", "steps": ["Take the items on your list one at a time, starting with item 1.", "For each item, find the sentence in Casey's update that answers it. If that sentence falls short of the item, click it and write in a few words what is missing or wrong.", "When you have gone through every item, press \"I have checked against my list\" under the update."]}},
  "eyebrow": "CST349 · Learning trail",
  "title": "Practice checking the quality of your own work before someone else sees it",
  "intro": [
@@ -1483,6 +1492,8 @@ const COPY = {
     if (fid){ const f = document.getElementById(fid); if (f){ f.focus(); try { if (fpos != null) f.setSelectionRange(fpos, fpos); } catch (e) {} } }
   }
   const numBox = (id, label, max, val) => '<div class="prow"><label>' + esc(label) + '<input class="num-in" id="' + id + '" type="text" inputmode="numeric" autocomplete="off" value="' + esc(val || '') + '" aria-label="' + esc(label) + ' (0 to ' + max + ')"></label></div>';
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3"><span class="pn">' + n + '</span>' + esc(t) + '</div>';
+  const taskHTML = t => '<div class="task"><div class="lbl">' + esc(t.head) + '</div><ol class="steps">' + t.steps.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
   const why = (id, txt) => '<p class="muted gline" id="' + id + '" role="status">' + esc(txt || '') + '</p>';
   // a choice of one answer, kept; no answer is marked right
   function choiceHTML(id, opts, sel){ return '<div class="opts" role="radiogroup" id="' + id + '">' + opts.map((o, i) => '<button type="button" class="opt' + (sel === i ? ' on' : '') + '" role="radio" aria-checked="' + (sel === i ? 'true' : 'false') + '" data-i="' + i + '">' + (o.k ? '<span class="k">' + esc(o.k) + '</span>' : '') + '<span>' + esc(o.t || o) + '</span></button>').join('') + '</div>'; }
@@ -1530,9 +1541,9 @@ const COPY = {
 
   VIEW.read = function(l){
     const L1 = C.l1;
-    main.innerHTML = head(l) + '<p>' + esc(C.work.lead) + '</p>' +
+    main.innerHTML = head(l) + part(1, C.parts.l1[0]) + '<p>' + esc(C.work.lead) + '</p>' + part(2, C.parts.l1[1]) +
       '<div class="q" id="pred-l1"><div class="lbl">Predict</div><p class="ask">' + esc(L1.pred.t) + '</p>' + choiceHTML('l1opts', L1.opts, S.l1.choice) + '</div>' +
-      '<p>' + bt(L1.read) + '</p>' + workHTML('casey') +
+      taskHTML(C.tasks.l1) + workHTML('casey') +
       '<p>' + esc(L1.after) + '</p><p class="ask">' + esc(L1.leftQ) + '</p>' + numBox('l1left', L1.leftQ, 12, S.l1.left) +
       '<div class="row"><button type="button" class="btn" id="l1done">' + esc(L1.btn) + '</button></div>' + why('l1why') +
       '<div id="l1res"></div>' + foot(l);
@@ -1545,7 +1556,7 @@ const COPY = {
       const r = $('#l1res');
       if (shown(S.l1.done) && !r.firstChild){
         const none = S.l1.done && readHits() === 6, q = none ? L1.exNone : L1.ex.t;
-        r.innerHTML = (S.l1.done ? '<div class="msg info" id="l1count">' + esc(l1Result()) + '</div>' : '') + '<p>' + esc(L1.notYet) + '</p>' + exHTML('ex1', q) + wonderHTML(L1.w1) + wonderHTML(L1.w2);
+        r.innerHTML = part(3, C.parts.l1[2]) + (S.l1.done ? '<div class="msg info" id="l1count">' + esc(l1Result()) + '</div>' : '') + '<p>' + esc(L1.notYet) + '</p>' + part(4, C.parts.l1[3]) + exHTML('ex1', q) + wonderHTML(L1.w1) + wonderHTML(L1.w2);
         bindEx('ex1', q);
       }
       paintWork('casey');
@@ -1558,10 +1569,10 @@ const COPY = {
 
   VIEW.list = function(l){
     const L2 = C.l2;
-    main.innerHTML = head(l) + blocks([L2.lead, L2.p, L2.write]) +
+    main.innerHTML = head(l) + part(1, C.parts.l2[0]) + blocks([L2.lead, L2.p]) + part(2, C.parts.l2[1]) + blocks([L2.write]) +
       '<ol class="steps mylist"><li>' + esc(L2.item1) + '</li></ol><div id="items"></div><div class="row"><button type="button" class="btn ghost" id="additem">' + esc(L2.add) + '</button></div>' +
-      '<div class="q"><div class="lbl">Predict</div><p class="ask">' + esc(L2.pred.t) + '</p>' + numBox('l2more', L2.pred.t, 12, S.l2.more) + '</div>' +
-      '<p>' + bt(L2.check) + '</p>' + workHTML('casey') +
+      part(3, C.parts.l2[2]) + '<div class="q"><div class="lbl">Predict</div><p class="ask">' + esc(L2.pred.t) + '</p>' + numBox('l2more', L2.pred.t, 12, S.l2.more) + '</div>' +
+      taskHTML(C.tasks.l2) + workHTML('casey') +
       '<div class="row"><button type="button" class="btn" id="l2done">' + esc(L2.btn) + '</button></div>' + why('l2why') + '<div id="l2res"></div>' + foot(l);
     const items = $('#items'), b = $('#l2done'), more = $('#l2more');
     const drawItems = () => {
@@ -1574,10 +1585,10 @@ const COPY = {
       $('#l2why').textContent = S.l2.done ? '' : !own ? L2.gateBtn[0] : !okN ? L2.gateBtn[1] : '';
       const r = $('#l2res');
       if (shown(S.l2.done) && !r.firstChild){
-        r.innerHTML = '<div class="step"><p>' + bt(L2.found) + '</p><ul class="faults">' + faultHTML(L2.f8, endLine2(8)) + faultHTML(L2.f11, endLine2(11)) + '</ul>' +
+        r.innerHTML = '<div class="step">' + part(4, C.parts.l2[3]) + '<p>' + bt(L2.found) + '</p><ul class="faults">' + faultHTML(L2.f8, endLine2(8)) + faultHTML(L2.f11, endLine2(11)) + '</ul>' +
           '<p id="two"><b class="pop">' + esc(L2.two.match(/^\*\*(.+?)\*\*/)[1]) + '</b> ' + esc(twoNumbers()) + '</p>' +
           '<p>' + esc(L2.pageList) + '</p><ol class="steps">' + L2.items.map(t => '<li>' + esc(t) + '</li>').join('') + '</ol>' +
-          '<p>' + bt(L2.notFind) + '</p>' + exHTML('ex2', L2.ex.t) + wonderHTML(L2.w1) + wonderHTML(L2.w2) + '</div>';
+          '<p>' + bt(L2.notFind) + '</p>' + part(5, C.parts.l2[4]) + exHTML('ex2', L2.ex.t) + wonderHTML(L2.w1) + wonderHTML(L2.w2) + '</div>';
         bindEx('ex2', L2.ex.t);
       }
       paintWork('casey');

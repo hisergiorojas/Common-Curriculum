@@ -73,6 +73,8 @@ Casey is on a four-person student team that built a sign-up page for the campus 
 
 ## Level 1: Reading it once
 
+(Page note: Level 1 is in four parts, each starting with a numbered band across the page: "1 The situation" (the paragraph on Casey), "2 Predict, then read the update once" (the prediction, the task box, the work, the question and the button), "3 What one read found" and "4 Explain your thinking". Parts 3 and 4 appear after "I have finished my read".)
+
 (Page note: the paragraph on Casey above is shown at the top of Level 1; the work itself sits under the prediction.)
 
 **Predict.** When you read your own work once before you send it, how much of what is wrong with it do you think you catch?
@@ -84,7 +86,13 @@ Casey is on a four-person student team that built a sign-up page for the campus 
 
 (Page note: one choice, no right answer, kept for the scoreboard at Level 3.)
 
-**Now read Casey's update once, the way you read your own work before you send it.** Look at the request and the table as much as you normally would, and no more. Click any sentence that has something wrong with it, and write in a few words what is wrong.
+(Page note: a task box with a colored border, right above the work, so that it sits between the prediction and the request and cannot be read past.)
+
+**Your task: read Casey's update once**
+
+1. Read Casey's update below once, the way you read your own work before you send it. Look at Alex's request and the team's numbers as much as you normally would, and no more.
+2. When a sentence has something wrong with it, click the sentence and write in a few words what is wrong.
+3. When you have finished your read, answer the question under the update.
 
 When you have finished your read, answer one question.
 
@@ -125,6 +133,8 @@ It is more than a careful update has. They are packed into one page so that one 
 
 ## Level 2: Checking against a list
 
+(Page note: Level 2 is in five parts, each starting with a numbered band: "1 Why a list", "2 Write your list", "3 Predict, then check the update against your list" (the prediction, the task box, the work and the button), "4 What the list found" and "5 Explain your thinking". Parts 4 and 5 appear after "I have checked against my list".)
+
 **A read checks the update against whatever you happen to remember of the request. A list checks it against the request.**
 
 When you read something you wrote, you already know what you meant. So where a part is missing, you fill it in without noticing, and your eyes move on. Psychologists call this the curse of knowledge. In a 1990 Stanford study, people who tapped out a well-known song guessed that half of their listeners would name it, and the listeners named 3 of 120, because only the tapper could hear the tune. A list written from the request does not know what you meant. It asks one small question at a time, and each question has to be answered from the page in front of you.
@@ -139,7 +149,13 @@ When you read something you wrote, you already know what you meant. So where a p
 
 (Page note: a number box, 0 to 12.)
 
-**Check the update against your list, one item at a time.** For each item, find the sentence that answers it. Mark what you find.
+(Page note: a task box with a colored border, right above the work, as at Level 1.)
+
+**Your task: check the update against your list**
+
+1. Take the items on your list one at a time, starting with item 1.
+2. For each item, find the sentence in Casey's update that answers it. If that sentence falls short of the item, click it and write in a few words what is missing or wrong.
+3. When you have gone through every item, press "I have checked against my list" under the update.
 
 (Page note: the work, as above. Button "I have checked against my list". Closed until one own item is written and the number is entered. Lines: "Write at least one item of your own first." / "Enter how many more you expect first.")
 
