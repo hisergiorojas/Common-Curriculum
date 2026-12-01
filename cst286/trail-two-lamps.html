@@ -397,6 +397,10 @@
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
 .pzhow{color:var(--ink); font-weight:600; margin:6px 0 4px}
+  /* 1 Dec: parts of a level */
+  .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
+  #stop h2 + .lvpart, .step > .lvpart:first-child{border-top:0; padding-top:0; margin-top:6px}
+  .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
 </style>
 </head>
 <body>
@@ -494,6 +498,7 @@ var CIRC = (function () {
 /*MODEL-END*/
 
 const COPY = {
+ "parts": {"l1": ["Predict the two wirings", "Ride both wirings", "Explain your thinking"], "l2": ["Predict what the open switch does", "Open the switch, then move the sliders", "Practice", "Explain your thinking"], "l3": ["Predict the current after the rear lamp", "Read the currents and the voltages", "Practice", "Explain your thinking"], "l4": ["Predict the current from the pack", "Watch the lamps side by side", "Power and energy", "Your ride home", "Work out the power and the resistance", "Ride your design", "Try one after the other", "Explain your thinking"], "l5": [[], ["Read the setup lines", "Practice"], ["Read the four lines", "Predict the current", "Put the lines in order"], ["Read the two lines", "Predict one pass of the loop", "Practice"], ["Read the loop", "Predict how many passes", "Put the lines in order"], ["Predict, then run it", "Explain your thinking"]]},
  "eyebrow": "CST286 · Learning trail",
  "title": "Two lamps, one battery",
  "intro": [
@@ -1629,6 +1634,7 @@ const COPY = {
       '<div class="row"><button type="button" class="btn askfb"></button></div><div class="msg st" role="status"></div><div class="fbwrap"></div></div>';
   }
   const fmt = t => esc(t).replace(/\n/g, '<br>');
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn">' + n + '</span>' : '') + esc(t) + '</div>';
   function fbBlock(E){ const r = E.rounds[E.rounds.length - 1]; return r ? '<div class="fb"><h4 class="sub">' + (E === S.ex.plan ? 'Feedback on your plan' : C.explainUI.fbTitle) + '</h4><p>' + fmt(r.fb) + '</p></div>' : ''; }
   // one feedback request: keeps every round
   function requestFeedback(E, question, notes, text, ui){
@@ -1881,16 +1887,16 @@ const COPY = {
 
   VIEW.ride = function(l){
     const L1 = C.l1;
-    main.innerHTML = head(l) + blocks([L1.lead]) + predHTML('p1a') + predHTML('p1b') +
-      gated(1, simHTML(1) + blocks([L1.try]) + '<div id="ridetab"></div><div id="l1after" hidden>' + blocks([L1.after]) + '</div>' + exHTML('ex1', C.explain.ex1) + L1.w.map(w => wonderHTML(w)).join('')) + foot(l);
+    main.innerHTML = head(l) + part(1, C.parts.l1[0]) + blocks([L1.lead]) + predHTML('p1a') + predHTML('p1b') +
+      gated(1, part(2, C.parts.l1[1]) + simHTML(1) + blocks([L1.try]) + '<div id="ridetab"></div><div id="l1after" hidden>' + blocks([L1.after]) + '</div>' + part(3, C.parts.l1[2]) + exHTML('ex1', C.explain.ex1) + L1.w.map(w => wonderHTML(w)).join('')) + foot(l);
     bindPred('p1a'); bindPred('p1b'); bindEx('ex1', C.explain.ex1);
     paintRides(); levelCommon(1, l);
   };
   VIEW.lamp = function(l){
     const L2 = C.l2;
-    main.innerHTML = head(l) + blocks([L2.lead]) + predHTML('p2') +
-      gated(2, simHTML(2) + blocks(L2.p1) + '<div class="formula"><div class="f">' + esc(L2.eq) + '</div><div class="live" id="live2"></div></div>' +
-        prHTML('prI') + prHTML('prR') + exHTML('ex2', C.explain.ex2) + L2.w.map(w => wonderHTML(w)).join('')) + foot(l);
+    main.innerHTML = head(l) + part(1, C.parts.l2[0]) + blocks([L2.lead]) + predHTML('p2') +
+      gated(2, part(2, C.parts.l2[1]) + simHTML(2) + blocks(L2.p1) + '<div class="formula"><div class="f">' + esc(L2.eq) + '</div><div class="live" id="live2"></div></div>' +
+        part(3, C.parts.l2[2]) + prHTML('prI') + prHTML('prR') + part(4, C.parts.l2[3]) + exHTML('ex2', C.explain.ex2) + L2.w.map(w => wonderHTML(w)).join('')) + foot(l);
     bindPred('p2'); bindPr('prI'); bindPr('prR'); bindEx('ex2', C.explain.ex2);
     levelCommon(2, l);
     const live = () => { const s = S.sim.l2, r = solveL(2), e = $('#live2'); if (!e) return; const t = s.on ? tx(L2.live, {v:F.V(s.v), r:F.R(s.r), a:F.A(r.I)}) : L2.liveOpen; if (e.textContent !== t) e.textContent = t; };
@@ -1899,19 +1905,19 @@ const COPY = {
   };
   VIEW.series = function(l){
     const L3 = C.l3;
-    main.innerHTML = head(l) + blocks([L3.lead]) + predHTML('p3') +
-      gated(3, simHTML(3) + blocks(L3.p1) + blocks([L3.try]) + prHTML('prS1') + prHTML('prS2') + exHTML('ex3', C.explain.ex3) + L3.w.map(w => wonderHTML(w)).join('')) + foot(l);
+    main.innerHTML = head(l) + part(1, C.parts.l3[0]) + blocks([L3.lead]) + predHTML('p3') +
+      gated(3, part(2, C.parts.l3[1]) + simHTML(3) + blocks(L3.p1) + blocks([L3.try]) + part(3, C.parts.l3[2]) + prHTML('prS1') + prHTML('prS2') + part(4, C.parts.l3[3]) + exHTML('ex3', C.explain.ex3) + L3.w.map(w => wonderHTML(w)).join('')) + foot(l);
     bindPred('p3'); bindPr('prS1'); bindPr('prS2'); bindEx('ex3', C.explain.ex3);
     levelCommon(3, l);
   };
   VIEW.parallel = function(l){
     const L4 = C.l4;
-    main.innerHTML = head(l) + blocks([L4.lead]) + predHTML('p4') +
-      gated(4, simHTML(4) + blocks(L4.p1) +
-        '<h4 class="sub">' + esc(L4.t1) + '</h4>' + prHTML('prW') + prHTML('prR2') +
-        blocks([L4.t2]) + '<div id="myride" role="status"></div>' +
-        blocks([L4.t3]) + '<label class="sr" for="t3box">' + esc(plain(L4.t3)) + '</label><textarea id="t3box" class="editor" rows="3" maxlength="1500"></textarea>' +
-        exHTML('ex4', C.explain.ex4) + L4.w.map(w => wonderHTML(w)).join('') + '<div class="msg info" id="l4stop">' + blocks([L4.stop]) + '</div>') + foot(l);
+    main.innerHTML = head(l) + part('', C.parts.l4[0]) + blocks([L4.lead]) + predHTML('p4') +
+      gated(4, part('', C.parts.l4[1]) + simHTML(4) + blocks(L4.p1.slice(0, 2)) + part('', C.parts.l4[2]) + blocks(L4.p1.slice(2, -1)) + part('', C.parts.l4[3]) + blocks(L4.p1.slice(-1)) +
+        '<h4 class="sub">' + esc(L4.t1) + '</h4>' + part('', C.parts.l4[4]) + prHTML('prW') + prHTML('prR2') +
+        part('', C.parts.l4[5]) + blocks([L4.t2]) + '<div id="myride" role="status"></div>' +
+        part('', C.parts.l4[6]) + blocks([L4.t3]) + '<label class="sr" for="t3box">' + esc(plain(L4.t3)) + '</label><textarea id="t3box" class="editor" rows="3" maxlength="1500"></textarea>' +
+        part('', C.parts.l4[7]) + exHTML('ex4', C.explain.ex4) + L4.w.map(w => wonderHTML(w)).join('') + '<div class="msg info" id="l4stop">' + blocks([L4.stop]) + '</div>') + foot(l);
     bindPred('p4'); bindPr('prW'); bindPr('prR2'); bindEx('ex4', C.explain.ex4);
     const t3 = $('#t3box'); t3.value = S.l4.t3 || ''; t3.oninput = () => { S.l4.t3 = t3.value; save(); };
     paintRides(); levelCommon(4, l);
@@ -2038,22 +2044,23 @@ const COPY = {
     const runner = () => '<p class="muted narrowonly">' + esc(L5.runnerNarrow) + '</p><div class="runner"><iframe id="gsframe" title="' + esc(L5.runnerTitle) + '" src="glowscript/sim.html?sim=' + SIM + '"></iframe></div><p class="muted">' + esc(L5.runnerNote) + '</p>';
     const nextBtn = () => '<div class="row"><button type="button" class="btn" id="pnext">' + esc(L5.zoom[P]) + ' &rarr;</button></div><div class="muted" id="pwhy" role="status"></div>';
     const partHead = () => '<div class="step"><div class="eyebrow">' + esc(P === 5 ? L5.partAll : L5.partOf.replace('{n}', P)) + '</div><h3 class="parth">' + esc(L5.parts[P]) + '</h3>';
+    const band = k => part('', C.parts.l5[P][k]);
     let h = head(l);
     if (P === 0){
       h += blocks([L5.lead, L5.first]) + runner() + blocks([L5.resultLead]) + '<p class="mono result">' + esc(L5.result) + '</p>' +
         '<h3 class="parth">' + esc(L5.progHead) + '</h3>' + codeBlock(L5.listing) + blocks([L5.more, L5.partsLead]) + pmapHTML() + nextBtn();
     } else if (P === 1){
-      h += pmapHTML() + partHead() + blocks(L5.p1.text) + prHTML('prE') + wonderHTML(L5.p1.w) + nextBtn() + '</div>';
+      h += pmapHTML() + partHead() + band(0) + blocks(L5.p1.text) + band(1) + prHTML('prE') + wonderHTML(L5.p1.w) + nextBtn() + '</div>';
     } else if (P === 2){
-      h += pmapHTML() + partHead() + codeBlock(L5.p2.code) + blocks(L5.p2.text) + predHTML('p5a') + pzHTML('pz2') + nextBtn() + '</div>';
+      h += pmapHTML() + partHead() + band(0) + codeBlock(L5.p2.code) + blocks(L5.p2.text) + band(1) + predHTML('p5a') + band(2) + pzHTML('pz2') + nextBtn() + '</div>';
     } else if (P === 3){
-      h += pmapHTML() + partHead() + codeBlock(L5.p3.code) + blocks(L5.p3.text) + predHTML('p5b') + prHTML('prLeft') + nextBtn() + '</div>';
+      h += pmapHTML() + partHead() + band(0) + codeBlock(L5.p3.code) + blocks(L5.p3.text) + band(1) + predHTML('p5b') + band(2) + prHTML('prLeft') + nextBtn() + '</div>';
     } else if (P === 4){
-      h += pmapHTML() + partHead() + codeBlock(L5.p4.code) + blocks(L5.p4.text) + predHTML('p5c') + pzHTML('pz4') + wonderHTML(L5.p4.w) + nextBtn() + '</div>';
+      h += pmapHTML() + partHead() + band(0) + codeBlock(L5.p4.code) + blocks(L5.p4.text) + band(1) + predHTML('p5c') + band(2) + pzHTML('pz4') + wonderHTML(L5.p4.w) + nextBtn() + '</div>';
     } else {
-      h += pmapHTML() + partHead() + blocks([T5.pred]) +
+      h += pmapHTML() + partHead() + band(0) + blocks([T5.pred]) +
         '<div class="prow"><label>' + C.practiceUI.answer + '<input class="num-in" id="tgnum" type="text" inputmode="decimal" autocomplete="off"></label><span class="tgunit">' + esc(T5.unit) + '</span></div>' +
-        '<div id="tgrun"' + (shown(tgNumber() !== null) ? '' : ' hidden') + '>' + runner() + '<div class="msg info" id="tgline" role="status"></div>' + exHTML('exProg', C.explain.exProg) + '</div></div>';
+        '<div id="tgrun"' + (shown(tgNumber() !== null) ? '' : ' hidden') + '>' + runner() + '<div class="msg info" id="tgline" role="status"></div>' + band(1) + exHTML('exProg', C.explain.exProg) + '</div></div>';
     }
     main.innerHTML = h + foot(l);
     const setPart = i => { if (!partOpen(i)) return; K.part = i; save(); render(); if (main.scrollIntoView) main.scrollIntoView({block:'start'}); };

@@ -346,6 +346,10 @@
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
 .pzhow{color:var(--ink); font-weight:600; margin:6px 0 4px}
+  /* 1 Dec: parts of a level */
+  .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
+  #stop h2 + .lvpart, .step > .lvpart:first-child{border-top:0; padding-top:0; margin-top:6px}
+  .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
 </style>
 </head>
 <body>
@@ -552,6 +556,7 @@ var MODEL = (function () {
 /*MODEL-END*/
 
 const COPY = {
+ "parts": {"l1": ["Watch the walk", "Predict when the pocket pushes hardest", "Explain your thinking"], "l2": ["Watch the two forces", "Predict, then check it", "Use Newton's second law", "Explain your thinking"], "l3": ["Watch the spring", "Practice with the reading", "Explain your thinking", "Predict the stroll"], "l4": ["Test your prediction on the stroll", "The highest reading", "Your three tasks", "Explain your thinking"]},
  "eyebrow": "CST286 · Learning trail",
  "title": "How your phone counts your steps",
  "intro": [
@@ -1492,6 +1497,7 @@ const COPY = {
   const escc = t => esc(t).replace(/`([^`]+)`/g, '<code>$1</code>');   // `words` in the copy are shown as code
   const blocks = a => a.map(x => typeof x === 'string' ? '<p>' + escc(x) + '</p>' : x.b ? '<p><b class="pop">' + esc(x.b) + '</b>' + (x.t ? ' ' + escc(x.t) : '') + '</p>' : x.i ? '<p><i>' + escc(x.i) + '</i></p>' : x.f ? '<div class="formula"><div class="f">' + esc(x.f) + '</div></div>' :
     '<' + (x.ol ? 'ol' : 'ul') + ' class="steps">' + (x.ol || x.ul).map(t => '<li>' + escc(t) + '</li>').join('') + '</' + (x.ol ? 'ol' : 'ul') + '>').join('');
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn">' + n + '</span>' : '') + esc(t) + '</div>';
   const ptxt = id => { const e = document.getElementById(id); return e ? e.textContent.trim() : ''; };
   const PROMPT = {explain:ptxt('ai-system'), notes:{ex1:ptxt('ai-notes-1'), ex2:ptxt('ai-notes-2'), ex3:ptxt('ai-notes-3'), ex4:ptxt('ai-notes-4'), exProg:ptxt('ai-notes-5')}, planQ:ptxt('ai-plan-question'), planNotes:ptxt('ai-plan-notes')};
   const tx = (s, o) => String(s).replace(/\{(\w+)\}/g, (m, k) => o[k]);
@@ -2171,7 +2177,7 @@ const COPY = {
 
   VIEW.walk = function(l){
     const L1 = C.l1;
-    main.innerHTML = head(l) + scHTML(1, L1.canvas) + blocks(L1.p) + predHTML('p1') + wonderHTML(L1.w1) + wonderIf(L1.w2, false) + exHTML('ex1', C.explain.ex1) + foot(l);
+    main.innerHTML = head(l) + part(1, C.parts.l1[0]) + scHTML(1, L1.canvas) + blocks(L1.p) + part(2, C.parts.l1[1]) + predHTML('p1') + wonderHTML(L1.w1) + wonderIf(L1.w2, false) + part(3, C.parts.l1[2]) + exHTML('ex1', C.explain.ex1) + foot(l);
     const c = walkView(1, drawL1, 480, 340);
     bindPred('p1'); bindEx('ex1', C.explain.ex1);
     // the second question is offered after a first choice of A or C
@@ -2182,9 +2188,9 @@ const COPY = {
 
   VIEW.phone = function(l){
     const L2 = C.l2;
-    main.innerHTML = head(l) + scHTML(2, L2.canvas) + blocks(L2.p1) + predHTML('p2') + blocks(L2.p2) +
+    main.innerHTML = head(l) + part(1, C.parts.l2[0]) + scHTML(2, L2.canvas) + blocks(L2.p1) + part(2, C.parts.l2[1]) + predHTML('p2') + part(3, C.parts.l2[2]) + blocks(L2.p2) +
       '<div class="formula"><div class="f">' + esc(L2.eq) + '</div><div class="live" id="eq2"></div></div>' +
-      prHTML('pr1') + wonderHTML(L2.w1) + wonderHTML(L2.w2) + exHTML('ex2', C.explain.ex2) + foot(l);
+      prHTML('pr1') + wonderHTML(L2.w1) + wonderHTML(L2.w2) + part(4, C.parts.l2[3]) + exHTML('ex2', C.explain.ex2) + foot(l);
     walkView(2, drawL2, 520, 400);
     bindPred('p2'); bindPr('pr1'); bindEx('ex2', C.explain.ex2);
     bindFoot(l, () => $('#sim2 .scwrap'), () => ACTIVE.zoomAt());
@@ -2192,9 +2198,9 @@ const COPY = {
 
   VIEW.sensor = function(l){
     const L3 = C.l3;
-    main.innerHTML = head(l) + blocks(L3.p1) + scHTML(3, L3.canvas) + blocks(L3.p2) + wonderHTML(L3.w1) + wonderHTML(L3.w2) +
-      '<div class="formula"><div class="f">' + esc(L3.formula) + '</div><div class="live" id="eq3"></div></div>' +
-      prHTML('pr2') + exHTML('ex3', C.explain.ex3) + wonderIf(L3.w3, false) + predHTML('p3') + foot(l);
+    main.innerHTML = head(l) + part(1, C.parts.l3[0]) + blocks(L3.p1) + scHTML(3, L3.canvas) + blocks(L3.p2) + wonderHTML(L3.w1) + wonderHTML(L3.w2) +
+      part(2, C.parts.l3[1]) + '<div class="formula"><div class="f">' + esc(L3.formula) + '</div><div class="live" id="eq3"></div></div>' +
+      prHTML('pr2') + part(3, C.parts.l3[2]) + exHTML('ex3', C.explain.ex3) + wonderIf(L3.w3, false) + part(4, C.parts.l3[3]) + predHTML('p3') + foot(l);
     walkView(3, drawL3, 540, 460);
     bindPr('pr2'); bindEx('ex3', C.explain.ex3); bindPred('p3');
     // offered once the explain box has something in it, or after a missed practice problem: the explain box asks this question
@@ -2221,21 +2227,21 @@ const COPY = {
   VIEW.signal = function(l){
     const L4 = C.l4, s4 = S.l4;
     const box = (id, lbl, rows) => '<div class="field"><label for="' + id + '"' + (lbl ? '' : ' class="sr"') + '>' + esc(lbl || rows) + '</label><textarea id="' + id + '" class="editor" rows="' + 3 + '" maxlength="1500"></textarea></div>';
-    main.innerHTML = head(l) + blocks(L4.p) +
+    main.innerHTML = head(l) + part('', C.parts.l4[0]) + blocks(L4.p) +
       '<div class="row"><button type="button" class="btn" id="testStroll">' + esc(L4.test) + '</button></div>' +
       '<div class="sim scsim" id="sim4"><div id="l4note" role="status"></div><div class="counters"><span class="counter feet" id="feetCounter"></span><span class="counter phone" id="phoneCounter"></span><button type="button" class="btn ghost" id="resetCounts">' + esc(L4.reset) + '</button></div>' +
       '<div class="scwrap"><canvas id="c4" role="img" aria-label="' + esc(L4.canvas) + '"></canvas></div>' +
       '<div class="hsl"><label for="thresh" id="threshLabel"></label><input type="range" id="thresh" min="9.8" max="16" step="0.1"><output id="thresh-o" hidden></output></div>' +
       '<div class="hsl"><label for="noise" id="noiseLabel"></label><input type="range" id="noise" min="0" max="2" step="0.1"><output id="noise-o" hidden></output></div></div>' +
-      '<div class="formula"><div class="lbl">' + esc(L4.fLabel) + '</div><div class="f">' + esc(L4.formula) + '</div><div class="live" id="f4a"></div><div class="live" id="f4b"></div><div class="live" id="f4c"></div></div>' +
+      part('', C.parts.l4[1]) + '<div class="formula"><div class="lbl">' + esc(L4.fLabel) + '</div><div class="f">' + esc(L4.formula) + '</div><div class="live" id="f4a"></div><div class="live" id="f4b"></div><div class="live" id="f4c"></div></div>' +
       wonderHTML(L4.w1) + wonderHTML(L4.w2) +
-      '<div class="q eng" id="eng"><div class="lbl">' + esc(L4.engHead) + '</div><p>' + esc(L4.engLead) + '</p>' +
+      part('', C.parts.l4[2]) + '<div class="q eng" id="eng"><div class="lbl">' + esc(L4.engHead) + '</div><p>' + esc(L4.engLead) + '</p>' +
         '<h4 class="sub">' + esc(L4.t1) + '</h4>' + prHTML('t1a') +
         '<div class="q" id="t1b"><div class="lbl">Task 1b</div><p class="ask">' + esc(L4.t1b) + '</p><div class="prow"><label>' + C.practiceUI.answer + '<input class="num-in" id="nb-in" type="text" inputmode="decimal" autocomplete="off"></label><button type="button" class="btn" id="nb-chk">' + C.practiceUI.check + '</button></div><div class="msg" id="nb-msg" role="status"></div>' +
           '<div class="row"><button type="button" class="btn" id="run-t1b-b">' + esc(L4.run20) + '</button></div><div id="run-t1b"></div></div>' +
         '<h4 class="sub">' + esc(L4.t2) + '</h4>' + blocks(L4.t2p) + '<div class="row"><button type="button" class="btn" id="run-t2-b">' + esc(L4.run20) + '</button></div><div id="run-t2"></div>' + box('t2box', L4.t2box) +
         '<h4 class="sub">' + esc(L4.t3) + '</h4>' + blocks(L4.t3p) + '<div class="row"><button type="button" class="btn" id="run-stroll-b">' + esc(L4.runStroll) + '</button><button type="button" class="btn" id="run-brisk-b">' + esc(L4.runBrisk) + '</button></div><div id="run-stroll"></div><div id="run-brisk"></div>' + box('t3box', '', L4.t3p[1]) +
-      '</div>' + exHTML('ex4', C.explain.ex4) +
+      '</div>' + part('', C.parts.l4[3]) + exHTML('ex4', C.explain.ex4) +
       '<details class="limits"><summary>' + esc(L4.limitsSummary) + '</summary>' + blocks(L4.limits) + '</details>' +
       '<div class="msg info" id="l4stop">' + blocks([L4.stop]) + '</div>' + foot(l);
     walkView(4, drawL4, 560, 340);

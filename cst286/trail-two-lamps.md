@@ -53,6 +53,8 @@ Expect to spend about 100 minutes in two sittings. You can take a break after Le
 
 ## Level 1: The ride
 
+(Page note: Level 1 is in 3 parts, each starting with a numbered band across the page: "1 Predict the two wirings", "2 Ride both wirings", "3 Explain your thinking". Parts 2 and 3 appear once both predictions are chosen. The paragraph that shows once both rows are in the table sits in part 2.)
+
 **Here is the whole thing: one battery pack, a front lamp and a rear lamp.** The pack is 6 volts and full. The two lamps are the same.
 
 **Predict.** You can wire the two lamps one after the other, so that everything that flows goes through the front lamp and then through the rear lamp. Or you can wire them side by side, each with its own pair of wires to the pack. In which wiring are the lamps brighter?
@@ -103,6 +105,8 @@ A real LED lamp has a small circuit inside that keeps its brightness steady, so 
 Exit button: Next: one lamp
 
 ## Level 2: One lamp
+
+(Page note: Level 2 is in 4 parts, each starting with a numbered band across the page: "1 Predict what the open switch does", "2 Open the switch, then move the sliders", "3 Practice", "4 Explain your thinking". Parts 2 to 4 appear once the prediction is chosen.)
 
 **Take the rear lamp away. One pack, one switch, one lamp, and a wire that goes all the way around.** Everything about the two rides follows from what happens in this one loop.
 
@@ -170,6 +174,8 @@ Exit button: Next: one after the other
 
 ## Level 3: One after the other
 
+(Page note: Level 3 is in 4 parts, each starting with a numbered band across the page: "1 Predict the current after the rear lamp", "2 Read the currents and the voltages", "3 Practice", "4 Explain your thinking". Parts 2 to 4 appear once the prediction is chosen.)
+
 **Put the rear lamp back, on the same path as the front lamp.** There is one way around: out of the pack, through the front lamp, through the rear lamp, and back.
 
 **Predict.** A meter before the front lamp reads 0.25 A. What does a meter after the rear lamp read, where the wire returns to the pack?
@@ -227,6 +233,8 @@ Each bit of charge leaves the pack carrying energy and gives it up in the lamps 
 Exit button: Next: side by side
 
 ## Level 4: Side by side
+
+(Page note: Level 4 is in 8 parts, each starting with a band across the page. The level has two steps, so the bands carry no number: the step row numbers the steps. Step 1, "Side by side": "Predict the current from the pack", "Watch the lamps side by side", "Power and energy", "Your ride home". Step 2, "Task 1. Work it out first.": "Work out the power and the resistance", "Ride your design", "Try one after the other", "Explain your thinking". Everything after the first band appears once the prediction is chosen.)
 
 **Now give each lamp its own pair of wires to the pack.** There are two ways around: one through the front lamp, one through the rear lamp.
 
@@ -314,6 +322,8 @@ It is the same unit. A phone battery holds about 10 to 20 Wh. A charger marked 2
 Exit button: Next: inside the simulation
 
 ## Level 5: Inside the simulation
+
+(Page note: the first two steps of Level 5, before the program map, have one part each and no band. Each part of the program after that is a step page in two or three parts, each starting with a band across the page without a number: Set up the circuit: "Read the setup lines", "Practice". The current: "Read the four lines", "Predict the current", "Put the lines in order". The power, and one minute of energy: "Read the two lines", "Predict one pass of the loop", "Practice". The loop, and the answer: "Read the loop", "Predict how many passes", "Put the lines in order". Put it together: "Predict, then run it", "Explain your thinking"; the second appears with the runner, once a number is entered.)
 
 **Every ride on this page was worked out by a short program.** At this level you open it. It has no line that says "8 hours". It knows the relationships you have just used, and it applies them one minute at a time until the pack is empty.
 

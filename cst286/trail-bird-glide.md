@@ -37,6 +37,8 @@ What made you choose this learning trail, and what do you want to be able to exp
 
 ## Level 1: Fly it
 
+(Page note: the step "Your last five flights" of Level 1 is in three parts: the table under the step heading, then two parts, each starting with a band across the page without a number: "What to do with the nose", "Explain your thinking". The two banded parts appear after the third flight lands, or once a flight has passed the buoy.)
+
 **Start by flying.** The bird leaves a cliff 30 m above the sea, already moving at 10 m/s. It does not flap.
 
 Your only control is where its nose points: a little up, level, or down. Use the slider or the up and down arrow keys.
@@ -85,6 +87,8 @@ When a flight passes the buoy: You passed the buoy.
 (Page note: exit button "Zoom in: the forces on the bird" opens once the prediction has been answered, with any option, and something is written in the explain box. Until then: "The next level opens when you have answered the prediction and written your explanation." Before the prediction is on the page, the line reads: "Fly first. The prediction and the explain box appear after your third flight, or when you pass the buoy." A level finished before 26 Nov 2026 stays finished.)
 
 ## Level 2: The forces on the bird
+
+(Page note: Level 2 is in 5 parts, each starting with a numbered band across the page: "1 Watch the three forces", "2 Predict, then add the forces", "3 The glide ratio", "4 Practice", "5 Explain your thinking".)
 
 **If you drew an arrow for each force on a gliding bird, you would draw three, and none of them would point in the direction the bird is moving:**
 
@@ -159,6 +163,8 @@ Offered after the first correct check on the practice, closed until the student 
 (Page note: practice problems: a number box labelled "Your answer", a unit list labelled "Unit" (choose a unit, N, kg, m, m/s, m/s², no unit) and a Check button. Number and unit are checked separately, and the page counts the checks ("Checks made: N"). When Check is pressed with no unit chosen, the page shows "Choose a unit for your answer, then press Check again." and does not count that press as a check or a miss. A right number with a wrong unit gets its "Right number, wrong unit" line and is not counted as a miss. After 2 misses the page shows the "Other" line and a button "Show me the first step" that reveals the first-step line.)
 
 ## Level 3: Where lift comes from
+
+(Page note: Level 3 is in 6 parts, each starting with a numbered band across the page: "1 Watch the wing turn the air", "2 Predict the lift", "3 The relationship for lift", "4 Practice", "5 The slowest speed for a steady glide", "6 Explain your thinking". Parts 3 to 5 appear after the first choice on the prediction.)
 
 **A wing makes lift by pushing air down.** Look at the air leaving the back of the wing: it is heading downward, although it arrived level.
 
@@ -269,6 +275,8 @@ Offered after the first correct check on the practice above, closed until the st
 
 ## Level 4: Why one speed goes farthest
 
+(Page note: Level 4 is in 3 parts, each starting with a numbered band across the page: "1 Find the lowest point of the curve", "2 Predict for a heavier bird", "3 Explain your thinking". Part 2 appears once the student has found the best speed or let go of the speed slider three times; part 3 appears after the prediction is answered.)
+
 **At Level 2 you found that distance comes from the glide ratio, lift ÷ drag.** In a steady glide the lift stays very nearly equal to the weight, so the only way to make lift ÷ drag larger is to make the drag smaller.
 
 That is why the bird goes farthest at the speed where drag is smallest. The graph shows the total drag at every glide speed. Move the speed slider and find the lowest point of the curve.
@@ -325,6 +333,8 @@ A place to start: think about what this model held fixed. The air was still, the
 (Page note: every "Explain your thinking" card: a text box (up to 1500 characters) and a button "Get AI feedback", which becomes "Get feedback again". With the box empty: Write your explanation first. While waiting: Reading your explanation… If the helper fails after one automatic retry: The feedback helper is not answering right now. Your explanation is still saved here. You can try again in a moment, or copy your explanation and ask your own AI for feedback. A reply that used up its whole allowance, or that stops in the middle of a sentence, is asked for once more and is never shown; if the second one is cut off too, the student sees the message for a helper that is not answering. The answer shows under "Feedback on your explanation". Every round (what was sent and the feedback) is kept, up to 12 per card.)
 
 ## Level 5: Inside the simulation
+
+(Page note: in Put it together, the step "Further changes you could try" is in two parts: the list of changes under the step heading, then a band across the page without a number, "Explain your thinking", above the explain box.)
 
 *This is where the second sitting begins.*
 

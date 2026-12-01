@@ -40,6 +40,8 @@ How do you think a phone knows that you took a step? Or write what you wonder ab
 
 ## Level 1: The walk
 
+(Page note: Level 1 is in three parts, each starting with a numbered band across the page: "1 Watch the walk" (the simulation and the two paragraphs), "2 Predict when the pocket pushes hardest" (the prediction and the two wondering questions) and "3 Explain your thinking".)
+
 (Page note: canvas. Side view of a person walking in place. A blue phone in the hip pocket rides a small wave, down as each foot lands and up as the body passes over the leg. A dotted trail shows the wave. A badge shows how many steps the phone has counted.)
 
 Watch the phone as the person walks. It does not travel in a straight line. Each step lowers the hip a little as the foot lands, then lifts it again as the body passes over the leg. So the phone rides a small wave, down and up once for every step. That wave is the only clue the phone has.
@@ -74,6 +76,8 @@ The phone cannot see where it is, so the only thing it can feel is how hard it i
 Exit button: Zoom in: the phone
 
 ## Level 2: The forces on the phone
+
+(Page note: Level 2 is in four parts, each starting with a numbered band across the page: "1 Watch the two forces" (the simulation and the first paragraph), "2 Predict, then check it" (the prediction), "3 Use Newton's second law" (the paragraph on Newton's second law, the relationship, the practice problem and the two wondering questions) and "4 Explain your thinking".)
 
 (Page note: canvas. The phone, drawn large, sitting in a pocket and bobbing up and down. A purple arrow shows its constant weight pulling down. A teal arrow shows the pocket pushing up, growing and shrinking with each step. A separate amber arrow on the right shows the net force and the acceleration.)
 
@@ -127,6 +131,8 @@ The amber arrow is what is left when you take the weight away from the pocket's 
 Exit button: Zoom in: the sensor
 
 ## Level 3: Inside the sensor
+
+(Page note: Level 3 is in four parts, each starting with a numbered band across the page: "1 Watch the spring" (the two opening paragraphs, the simulation, the paragraph under it and two wondering questions), "2 Practice with the reading" (the relationship and the practice problem), "3 Explain your thinking" (the explain box and the wondering question offered after it) and "4 Predict the stroll".)
 
 **The phone cannot feel the pocket's push directly, so it carries a sensor called an accelerometer that turns a push into a number.** Inside it, a tiny mass hangs on a spring from a frame, and the frame is fixed to the phone.
 
@@ -186,6 +192,8 @@ The person slows down to a stroll of 60 steps per minute. The bounce stays at 5 
 Exit button: Zoom in: the signal
 
 ## Level 4: From the signal to a step count
+
+(Page note: Level 4 is split into steps, so its bands carry no number. The step "The signal" is in three parts, each starting with a band across the page: "Test your prediction on the stroll" (the two paragraphs, the test button and the graph), "The highest reading" (the relationship and the two wondering questions) and "Your three tasks" (the box "Now you are the engineer"). The step "Task 3. Choose your count line." ends with the band "Explain your thinking" above the explain box. The steps for Tasks 1 and 2 have no band.)
 
 This is what the phone actually has to work with: one number from the sensor, changing over time. Each step makes one hill in the signal, so the phone counts a step each time the signal climbs above a count line.
 
