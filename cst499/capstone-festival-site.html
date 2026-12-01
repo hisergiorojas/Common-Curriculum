@@ -129,6 +129,7 @@ img.photo{object-fit:cover}
 .made{font-size:13px;line-height:1.4;color:var(--muted)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:12px 0 10px;padding:0}
 .tags li{font:600 12.5px/1.25 var(--display);padding:5px 10px;border-radius:999px;background:var(--bay);color:var(--white)}
+.tags.top{margin:0 0 14px}
 .tags li.how{background:transparent;color:var(--bay);box-shadow:inset 0 0 0 1.5px var(--bay)}
 .draft{display:inline-block;font:700 10.5px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;border-radius:4px;padding:3px 5px;margin-left:6px;vertical-align:middle}
 .nav{display:flex;gap:10px;padding:10px 16px 16px}
@@ -476,9 +477,11 @@ function nextRows(nx){
       <span><span class="nm">${esc(n.name)}</span><br><span class="pj">${esc(n.project)}</span></span>
       ${whereCell(n)}</button></li>`).join("");
 }
-function tagRow(s){
-  const w=s.work.filter(k=>WORK[k]).map(k=>`<li>${esc(WORK[k])}</li>`), h=s.how.filter(k=>HOW[k]).map(k=>`<li class="how">${esc(HOW[k])}</li>`);
-  return w.length||h.length?`<ul class="tags" aria-label="Tags">${w.join("")}${h.join("")}</ul>`:"";
+/* First screen: only the work tags beyond the one already shown above the name. Second screen: the how tags. */
+function tagRow(s,kind){
+  const li=kind==="how"?s.how.filter(k=>HOW[k]).map(k=>`<li class="how">${esc(HOW[k])}</li>`)
+    :s.work.filter(k=>WORK[k]&&k!==s.cat).map(k=>`<li>${esc(WORK[k])}</li>`);
+  return li.length?`<ul class="tags${kind==="how"?" top":""}" aria-label="${kind==="how"?"How the work was done":"Also"}">${li.join("")}</ul>`:"";
 }
 function pages(s){
   const fam=st.role==="family", mine=fam&&s.id===st.sub, f=esc(s.first);
@@ -493,11 +496,11 @@ function pages(s){
       <div><p class="k">${mine?"You are here for":esc(area(s))}</p><h1 class="name${s.name.length>18?" long":""}">${esc(s.name)}</h1>
         ${s.room!=null?`<div class="pills"><span class="pill">Room ${esc(s.room)}</span>${s.table!=null?`<span class="pill o">Table ${esc(s.table)}</span>`:""}</div>`
           :PLACE_HOLDER?`<div class="pills"><span class="pill">Room ${PLACE_HOLDER.room}</span><span class="pill o">Table ${PLACE_HOLDER.table}</span></div>`:""}</div></header>`,
-    h:`<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>${tagRow(s)}
+    h:`<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>${tagRow(s,"work")}
     <p class="made">Drafted by AI from ${f}'s Interactive Poster. ${s.approved?`Read and approved by ${f}.`:`${f} has not approved this page yet.`}</p>
     ${st.stamps[s.id]?`<span class="visited" role="img" aria-label="You stamped your visit to ${f}">${stamp(s.id,false,false)}</span>`:""}`});
   /* 2. what it shows, and what to ask */
-  P.push({q:1,h:`${s.claim?`<section class="claimbox"><p class="k">${fam?"What this shows about "+f:f+"'s claim"}</p><p class="claim">${esc(s.claim)}</p></section>`:""}
+  P.push({q:1,h:`${tagRow(s,"how")}${s.claim?`<section class="claimbox"><p class="k">${fam?"What this shows about "+f:f+"'s claim"}</p><p class="claim">${esc(s.claim)}</p></section>`:""}
     <p class="k">${q.length>1?"Questions you can ask "+f:"A question to ask "+f}</p><ul class="asks">${q.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`});
   /* 3. stamp, then who to visit next */
   const ts=st.stamps[s.id], nx=nextTwo(s.id);

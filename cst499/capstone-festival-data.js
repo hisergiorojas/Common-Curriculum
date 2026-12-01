@@ -40,9 +40,7 @@ window.FESTIVAL_DATA = {
       "work": [
         "ml"
       ],
-      "how": [
-        "pivot"
-      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Ryan built a program that uses artificial intelligence to grade work and is testing whether its marks are similar to a teacher's. He set aside a tool for evaluating grades until the grader could produce results.",
