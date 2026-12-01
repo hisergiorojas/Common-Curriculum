@@ -382,6 +382,7 @@
   #s38panel .s38box .hero h1{font-size:revert !important; white-space:normal !important}
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
+.pzhow{color:var(--ink); font-weight:600; margin:6px 0 4px}
 </style>
 </head>
 <body>
@@ -1103,7 +1104,7 @@ const COPY = {
  "puzzleUI": {
   "label": "Put the lines in order",
   "check": "Check the order",
-  "how": "Use the arrow buttons, or drag a line, to move it.",
+  "how": "Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.",
   "up": "Move this line up",
   "down": "Move this line down",
   "checks": "Checks made: ",
@@ -1274,7 +1275,7 @@ const COPY = {
   function badNeed(order, k, fin){ const i = order.indexOf(k); return (EIGHT[k].needs.find(n => !(fin && fin[n]) && order.indexOf(n) > i) || ''); }
   const orderOK = (order, fin) => order.every(k => !badNeed(order, k, fin));
   const sameAs = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
-  function orderHTML(id){ return '<div class="q ordbox" id="' + id + '"><div class="lbl">' + esc(X.puzLabel) + '</div><p class="muted">' + esc(C.puzzleUI.how) + '</p><ol class="pzl"></ol></div>'; }
+  function orderHTML(id){ return '<div class="q ordbox" id="' + id + '"><div class="lbl">' + esc(X.puzLabel) + '</div><p class="pzhow">' + esc(C.puzzleUI.how) + '</p><ol class="pzl"></ol></div>'; }
   function bindOrder(id, arr, fin, onChange){
     const box = $('#' + id); if (!box) return;
     const list = $('.pzl', box), U = C.puzzleUI;

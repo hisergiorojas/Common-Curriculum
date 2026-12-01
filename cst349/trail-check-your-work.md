@@ -323,8 +323,11 @@ You have used a list, three other ways of reading and a second checker on someon
 Think of the kind of work you do most in your path: code, a lab write-up, an analysis, a game build, a resume. If the piece of work you wrote about at Start fits, use that one. Write three checks that you could run in about ten minutes before you send or submit it. Make each one something you do, with a result you can see.
 
 1. A check against what was asked:
+   At Level 2 you turned the request into a short list and ticked each item against the update. What would that list be for your work, and where would it come from: a ticket, a rubric, a lab sheet, a job posting?
 2. A check that reads it or runs it in another way:
+   At Level 3 you read the update as the person who receives it and followed its steps exactly as written. Who receives your work, and how could you read it or run it the way they will?
 3. A check of one number or one case:
+   At Level 3 you also tried the update's numbers against the table and found 81 where the table says 71. Which one number, result or input in your work could you work out again from its source?
 
 (Page note: three boxes. Something in each is needed. When all three have text, a closed section appears under them: "See how these could look in four paths")
 

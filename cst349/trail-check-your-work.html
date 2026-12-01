@@ -947,6 +947,11 @@ const COPY = {
    "A check that reads it or runs it in another way:",
    "A check of one number or one case:"
   ],
+  "checkHints": [
+   "At Level 2 you turned the request into a short list and ticked each item against the update. What would that list be for your work, and where would it come from: a ticket, a rubric, a lab sheet, a job posting?",
+   "At Level 3 you read the update as the person who receives it and followed its steps exactly as written. Who receives your work, and how could you read it or run it the way they will?",
+   "At Level 3 you also tried the update's numbers against the table and found 81 where the table says 71. Which one number, result or input in your work could you work out again from its source?"
+  ],
   "paths": "See how these could look in four paths",
   "pathItems": [
    {
@@ -1650,7 +1655,7 @@ const COPY = {
       if (shown(s4.shown) && !bwrap.firstChild){
         bwrap.innerHTML = '<div class="step"><p>' + bt(L4.second) + '</p>' + exHTML('ex4', L4.ex.t) + wonderHTML(L4.w1) +
           '<h4 class="sub">' + esc(L4.checksHead) + '</h4>' + L4.checksP.map(p => '<p>' + esc(p) + '</p>').join('') +
-          L4.checks.map((t, i) => '<div class="field"><label for="chk' + i + '">' + (i + 1) + '. ' + esc(t) + '</label><textarea id="chk' + i + '" class="editor" rows="2" maxlength="600"></textarea></div>').join('') +
+          L4.checks.map((t, i) => '<div class="field"><label for="chk' + i + '">' + (i + 1) + '. ' + esc(t) + '</label><p class="muted">' + esc(L4.checkHints[i]) + '</p><textarea id="chk' + i + '" class="editor" rows="2" maxlength="600"></textarea></div>').join('') +
           '<div id="pathsw"></div></div>';
         bindEx('ex4', L4.ex.t);
         [0, 1, 2].forEach(i => { const ta = $('#chk' + i); ta.value = s4.checks[i] || ''; ta.oninput = () => { s4.checks[i] = ta.value; save(); paths(); refresh0(); }; });

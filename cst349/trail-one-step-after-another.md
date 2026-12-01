@@ -225,7 +225,7 @@ Four finished steps is better than none. Still, the tracker has been running sin
 
 (Page note: a line-ordering puzzle with the eight steps, by dragging or by arrow buttons, starting in Quinn's order. When a step sits above one it needs, the page marks it and says, for example: "f needs b first." The button "Run my order" is closed until the order has no such mark and differs from Quinn's order. Lines: "A step is above one it needs. Move it down, or move the other one up." / "Change the order first: this is still Quinn's.")
 
-(Page note: the puzzle box is headed "Your order of the steps" and reads "Use the arrow buttons, or drag a line, to move it."; the arrow buttons are named "Move this line up: ..." and "Move this line down: ...", as on the bird glide. A step with a need below it is marked in yellow and with the sign &#9888; before its message, so the mark does not rely on color. "Run my order" also waits for the prediction under it: "Choose an answer to the prediction first.".)
+(Page note: the puzzle box is headed "Your order of the steps" and reads "Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line."; the arrow buttons are named "Move this line up: ..." and "Move this line down: ...", as on the bird glide. A step with a need below it is marked in yellow and with the sign &#9888; before its message, so the mark does not rely on color. "Run my order" also waits for the prediction under it: "Choose an answer to the prediction first.".)
 
 **Predict, for your order.** In which week will the treasurer first try the tracker?
 

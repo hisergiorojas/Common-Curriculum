@@ -345,6 +345,7 @@
   #s38panel .s38box .hero h1{font-size:revert !important; white-space:normal !important}
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
+.pzhow{color:var(--ink); font-weight:600; margin:6px 0 4px}
 </style>
 </head>
 <body>
@@ -1309,7 +1310,7 @@ const COPY = {
  "puzzleUI": {
   "label": "Put the lines in order",
   "check": "Check the order",
-  "how": "Use the arrow buttons, or drag a line, to move it.",
+  "how": "Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.",
   "up": "Move this line up",
   "down": "Move this line down",
   "checks": "Checks made: ",
@@ -2353,7 +2354,7 @@ const COPY = {
   /* ---------- "put the lines in order": the lines of one part, to arrange ---------- */
   function pzHTML(k){
     const P = C.puzzles[k], U = C.puzzleUI;
-    return '<div class="q" id="pz-' + k + '"><div class="lbl">' + U.label + '</div><p class="ask">' + esc(P.q) + '</p><p class="muted">' + esc(U.how) + '</p><ol class="pzl"></ol>' +
+    return '<div class="q" id="pz-' + k + '"><div class="lbl">' + U.label + '</div><p class="ask">' + esc(P.q) + '</p><p class="pzhow">' + esc(U.how) + '</p><ol class="pzl"></ol>' +
       '<div class="row"><button type="button" class="btn chk">' + U.check + '</button></div><div class="msg" role="status"></div><p class="muted cnt"></p><p class="muted moveon"></p></div>';
   }
   function bindPz(k){

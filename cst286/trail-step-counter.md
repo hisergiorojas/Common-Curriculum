@@ -732,7 +732,7 @@ Helping is welcome. On this page the student learns by predicting, running the s
 - Page code (COPY.l5.count.canvas): A short stretch of the reading at 110 steps per minute with the count line at 11.0. One reading is highlighted, with the reading before it.
 - Practice questions and puzzles: You can move on and come back to this problem.
 - Practice questions and puzzles: Checks made:
-- Practice questions and puzzles: Use the arrow buttons, or drag a line, to move it.
+- Practice questions and puzzles: Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.
 - Practice questions and puzzles: Move this line up
 - Practice questions and puzzles: Move this line down
 - Practice questions and puzzles: You can move on and come back to this puzzle.

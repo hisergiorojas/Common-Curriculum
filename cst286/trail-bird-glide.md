@@ -486,7 +486,7 @@ The wing tilt keeps growing although the nose has not moved. When it passes 15°
 
 **Put the lines in order:** These are the five lines that find the lift. Put them in an order that works.
 
-*(Use the arrow buttons, or drag a line, to move it.)*
+*(Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.)*
 
 The lines, in the order the page first shows them:
 
@@ -580,7 +580,7 @@ In GlowScript, vector(x, y, 0) writes an arrow as how far right and how far up i
 
 **Put the lines in order:** These are the five lines that find the drag and add the forces. Put them in an order that works.
 
-*(Use the arrow buttons, or drag a line, to move it.)*
+*(Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.)*
 
 The lines, in the order the page first shows them:
 
@@ -662,7 +662,7 @@ When the bird reaches the water: The bird reached the water {x} m from the cliff
 
 **Put the lines in order:** These are the four lines of one time step. Put them in an order that works.
 
-*(Use the arrow buttons, or drag a line, to move it.)*
+*(Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.)*
 
 The lines, in the order the page first shows them:
 

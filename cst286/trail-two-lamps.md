@@ -659,7 +659,7 @@ Helping is welcome. On this page the student learns by predicting, running the s
 - Page code (COPY.l5.runnerTitle): The GlowScript program that works out the ride: the code is on the left and the graph of the energy left is on the right
 - Page code (COPY.l5.mapLabel): Map of the program
 - Practice questions and puzzles: Checks made:
-- Practice questions and puzzles: Use the arrow buttons, or drag a line, to move it.
+- Practice questions and puzzles: Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.
 - Practice questions and puzzles: Move this line up
 - Practice questions and puzzles: Move this line down
 - Practice questions and puzzles: You can move on and come back to this puzzle.
