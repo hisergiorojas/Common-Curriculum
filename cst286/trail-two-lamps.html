@@ -401,6 +401,10 @@
   .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
   #stop h2 + .lvpart, .step > .lvpart:first-child{border-top:0; padding-top:0; margin-top:6px}
   .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
+  /* 1 Dec: band numbers count only the bands on screen, so they never skip */
+  #stop{counter-reset:lvp}
+  .lvpart .pn{counter-increment:lvp}
+  .lvpart .pn::before{content:counter(lvp)}
 </style>
 </head>
 <body>
@@ -1634,7 +1638,7 @@ const COPY = {
       '<div class="row"><button type="button" class="btn askfb"></button></div><div class="msg st" role="status"></div><div class="fbwrap"></div></div>';
   }
   const fmt = t => esc(t).replace(/\n/g, '<br>');
-  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn">' + n + '</span>' : '') + esc(t) + '</div>';
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn"></span>' : '') + esc(t) + '</div>';
   function fbBlock(E){ const r = E.rounds[E.rounds.length - 1]; return r ? '<div class="fb"><h4 class="sub">' + (E === S.ex.plan ? 'Feedback on your plan' : C.explainUI.fbTitle) + '</h4><p>' + fmt(r.fb) + '</p></div>' : ''; }
   // one feedback request: keeps every round
   function requestFeedback(E, question, notes, text, ui){

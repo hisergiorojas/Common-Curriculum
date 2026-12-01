@@ -61,6 +61,8 @@ You now know when the machine goes wrong. Before you look inside, write what you
 
 ## Level 2 - Inside the adder: numbers on wires (Add4)
 
+(Page note: in Step 3, "Wire the columns", a band across the page, "Wire all four columns", sits between the warm-up and "Column 0 is written for you", so the full build starts as its own part. The band has no number, because the step row already numbers the steps. The other steps of this trail have no bands: where a step page holds more than one part, each part already opens with its own heading.)
+
 **After this level you can**
 - Read and write 4-bit binary numbers, and add two of them by hand with carries.
 - Build a 4-bit adder by chaining one small adder for each column.

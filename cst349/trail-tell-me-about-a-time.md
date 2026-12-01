@@ -33,6 +33,8 @@ Before you start, write two things.
 
 ## Level 1: Interviewer's view
 
+(Page note: Level 1 is split into steps, so its bands carry no number. The step "Avery" is one part and has no band. The step "Devon" is in two parts, each starting with a band across the page: "Read Devon's answer" (under the heading Devon) and "Predict, then write what it told you" (the prediction and the box). The step "What each answer gives an interviewer to go on" is in two parts: "Compare the two answers" (under the heading: the table and the two paragraphs) and "Explain your thinking" (the explain box and the wondering questions). That step appears after Compare the two answers.)
+
 **You are hiring a student assistant for a campus lab. You have two candidates and time for a few questions each.** You ask both of them the same one:
 
 > Tell me about a time you disagreed with a teammate.
@@ -89,6 +91,8 @@ Avery's answer takes about a minute to say and Devon's about half that. Length d
 (Page note: Level 2 opens when the prediction is chosen, the two answers are compared and something is written in the explain box. Lines: "Choose an answer to the prediction first." / "Write one thing the answer told you, and press Compare the two answers." / "Write something in the explain box. Your first thoughts are enough.")
 
 ## Level 2: Parts of an answer
+
+(Page note: Level 2 is split into steps, so its bands carry no number. The first step (the puzzle) is one part and has no band. The step "The four parts of Kai's answer" is in two parts, each starting with a band across the page: "Where Kai's words go" (Kai's answer by part, the list, the bar and the paragraph under it) and "Predict how much of Avery's answer is action". The step "Avery" is in three parts: "Where Avery's words go" (Avery's answer by part and its bar), "Sort Devon's sentences" (the five sentences, Show me and the two paragraphs after it) and "Explain your thinking" (the explain box and the wondering questions). The first two parts appear after the first check, the next two after the prediction, and "Explain your thinking" after Show me.)
 
 **An answer like Avery's has four parts, and they come in an order.** Before the names, try the order yourself.
 
@@ -157,6 +161,8 @@ Something still came of it: what you fixed, what you learned and did differently
 (Page note: Level 3 opens when the order has been checked once, the prediction is chosen, the five sentences are tagged and shown, and something is written in the explain box. Lines: "Check your order once first. It does not have to be right." / "Choose an answer to the prediction first." / "Choose a part for each of Devon's five sentences and press Show me." / "Write something in the explain box. Your first thoughts are enough.")
 
 ## Level 3: Asking follow-up questions
+
+(Page note: Level 3 is in three parts, each starting with a numbered band across the page: "1 Ask Devon a follow-up question" (the opening paragraph, the box and Devon's three questions), "2 Predict, then ask Avery a follow-up question" and "3 Explain your thinking" (the paragraph on follow-ups, the explain box, the wondering question and the break note). Part 2 appears after one question to Devon, part 3 after one question to Avery.)
 
 **You have time for one more question to each candidate. A follow-up question is how an interviewer settles the one thing an answer left unclear.**
 
@@ -241,6 +247,8 @@ You cannot know the exact question. You can know the kinds: What exactly happene
 (Page note: Level 4 opens when something is written about what Devon's answer left unclear, one follow-up has been asked of each candidate, the prediction is chosen and something is written in the explain box. Lines: "Write what Devon's answer left unclear, and ask Devon one question." / "Choose an answer to the prediction, and ask Avery one question." / "Write something in the explain box. Your first thoughts are enough.")
 
 ## Level 4: Prepare your own answer
+
+(Page note: Level 4 is split into steps, so its bands carry no number. The first step is in four parts, each starting with a band across the page: "Choose your question", "Write your answer" (the box and Which part is thin?), "Write it again" and "Looking back". The step "The same story for a second question" is in two parts: "Write a new first and last sentence" (under the heading: the paragraphs, the second question, the two boxes and Avery's example) and "Explain your thinking" (the explain box and the wondering question). "Write your answer" appears once a question is chosen, "Write it again" once the answer has text, and "Looking back" with the second step once the second version differs from the first.)
 
 **Now the chairs turn. You are the candidate.**
 

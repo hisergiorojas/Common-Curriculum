@@ -134,6 +134,8 @@ Because the question here is what a plan does when hours are lost, and in a real
 
 ## Level 2: Wording the goal
 
+(Page note: Level 2 is in two steps, and the bands on these step pages carry no number, because the step row already numbers the steps. The first step is in two parts, each starting with a band across the page: "Avery's month and three wordings" (Avery's sprint, the paragraph below it and the three wordings) and "Predict which wording a stranger could check". The second step, "The same four weeks, judged by each wording", appears after the prediction is chosen. It opens with the three judgments under its own heading, then has two more parts, each starting with a band: "Choose the goal for the rest of this trail" (the choice and, for your own wording, its three questions) and "Explain your thinking".)
+
 **At the end of week 4, was Avery's goal done? With Avery's wording, nobody can say.** "Make good progress" has no test. Avery can always answer yes, and so the goal never tells Avery that something has to change.
 
 Here are three ways Avery could word the goal.
@@ -285,6 +287,8 @@ Step f shows a finished small thing: a tracker that takes an expense and gives a
 ---
 
 ## Level 4: Adapting when a week changes
+
+(Page note: Level 4 is in two steps, and the bands carry no number, because the step row already numbers the steps. The first step is in four parts, each starting with a band across the page: "Avery's month, one week at a time" (Avery's sprint and the two paragraphs below it), "Predict, then play the four weeks", "What happened" and "Explain your thinking". Part 3 appears when week 4 has run, and part 4 after the first play of the four weeks is finished. The second step, "Your own Sprint 1 goal", is one part and has no band.)
 
 **So far the page told you in advance which hours would be lost. A real sprint does not.** This time you play the four weeks one at a time. After each week you see what happened, and you may change the order of what is left before the next week starts.
 

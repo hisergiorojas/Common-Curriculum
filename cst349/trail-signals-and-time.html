@@ -354,6 +354,14 @@
   #s38panel .s38box .hero h1{font-size:revert !important; white-space:normal !important}
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
+  /* 1 Dec: parts of a level */
+  .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
+  #stop h2 + .lvpart, .step > .lvpart:first-child, .step > h3 + .lvpart{border-top:0; padding-top:0; margin-top:6px}
+  .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
+  /* 1 Dec: band numbers count only the bands on screen, so they never skip */
+  #stop{counter-reset:lvp}
+  .lvpart .pn{counter-increment:lvp}
+  .lvpart .pn::before{content:counter(lvp)}
 </style>
 </head>
 <body>
@@ -588,6 +596,8 @@
   S.unlockedAll = REVIEWER;
   const UI = { busy: false, err: '', draft: '', fbFail: false };
   /* ---------- Box 2: the student sits in the hiring manager's place (words okayed 26 Nov 2026) ---------- */
+  // 1 Dec: the parts of a step page, one band each (Box 2, 3 and 4, step 2)
+  const PARTS = {"l2": ["Ask your three questions", "Choose your finalist"], "l3": ["Make a quick guess", "Read the finding"], "l4": ["Make a quick guess", "Read the finding"]};
   const HMW = {
     title: `Now sit on the other side of the table`,
     intro: `<p><b>For the next few minutes you are the hiring manager.</b> Your team looks after the sign-up page that a campus club uses for its events. You have two finalists, Morgan and Jamie, and one job.</p><p>Last week you sent both of them the same piece of work. An AI tool had written a waiting list for events that are full, and you asked each finalist to get it ready for members to use. Each of them starts by telling you what they did.</p>`,
@@ -761,6 +771,7 @@
   const $ = (sel, root) => (root || document).querySelector(sel);
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
   const esc = s => String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn"></span>' : '') + esc(t) + '</div>';
   function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e) {} }
   function clearIdleOpener(){ if (S.chat && (!S.chat.msgs || !S.chat.msgs.length)) S.chat.opener = ''; }
 
@@ -1092,14 +1103,14 @@
 
     if (S.l2Open){
       const HM = S.hm, full = HM.asked.length >= 3, studyOpen = S.l2Q !== null, who = k => '<b>' + HMW.names[k] + ':</b> ';
-      h += '<div class="step"><h3><span class="stepn">2</span>' + HMW.title + '</h3>' + HMW.intro +
+      h += '<div class="step"><h3><span class="stepn">2</span>' + HMW.title + '</h3>' + part('', PARTS.l2[0]) + HMW.intro +
         '<div class="hm-claims"><p>' + who('m') + esc(HMW.claim.m) + '</p><p>' + who('j') + esc(HMW.claim.j) + '</p></div>' +
         '<p>' + HMW.ask + '</p>' +
         HMW.qs.map((q, i) => { const on = HM.asked.includes(i);
           return '<div class="hm-q"><button type="button" class="cbtn' + (on ? ' picked' : '') + '" data-hmq="' + i + '" aria-pressed="' + (on ? 'true' : 'false') + '"' + (!on && full ? ' disabled' : '') + '>' + (i + 1) + '. ' + esc(q.q) + '</button>' +
             (on ? '<div class="hm-ans"><p>' + who('m') + esc(q.m) + '</p><p>' + who('j') + esc(q.j) + '</p></div>' : '') + '</div>'; }).join('');
       if (full || HM.pick){
-        h += '<h4 class="hm-offer">' + HMW.offer + '</h4><p><b>' + HMW.which + '</b></p><div class="choices">' +
+        h += part('', PARTS.l2[1]) + '<h4 class="hm-offer">' + HMW.offer + '</h4><p><b>' + HMW.which + '</b></p><div class="choices">' +
           ['m', 'j'].map(k => '<button type="button" class="cbtn' + (HM.pick === k ? ' picked' : '') + '" data-hmp="' + k + '" aria-pressed="' + (HM.pick === k ? 'true' : 'false') + '">' + HMW.names[k] + '</button>').join('') + '</div>';
         if (HM.pick){
           h += '<p><label for="hm-a1">1. ' + HMW.p1 + '</label></p><textarea id="hm-a1" class="note-in" rows="2">' + esc(HM.a1) + '</textarea>' +
@@ -1202,7 +1213,7 @@
 
     if (S.l3Open){
       const right = S.l3Q === '47';
-      h += '<div class="step"><h3><span class="stepn">2</span>See what a recent study found</h3>' +
+      h += '<div class="step"><h3><span class="stepn">2</span>See what a recent study found</h3>' + part('', PARTS.l3[0]) +
         '<div class="probe">' +
           '<div class="probe-q">Make a quick guess first. A 2026 study of 65 million career histories found that about 70% of students at selective public universities did an internship. What do you think the share was at less-selective public universities?</div>' +
           '<div class="choices">' +
@@ -1215,7 +1226,7 @@
         '</div>';
 
       if (S.l3Q !== null){
-        h += '<div class="evcard">' +
+        h += part('', PARTS.l3[1]) + '<div class="evcard">' +
           '<span class="lbl">What the study found</span>' +
           '<h4>An internship helps, and when a formal internship is hard to get, you can build credible experience in other ways:</h4>' +
           '<ul><li>contribute to an open-source project,</li><li>do a project for a client or a community organization, or</li><li>take a short micro-internship.</li></ul>' +
@@ -1303,7 +1314,7 @@
 
     if (S.l4Open){
       const right = S.l4Q === 'codified' || S.l4Q === 'tacit';
-      h += '<div class="step"><h3><span class="stepn">2</span>See what a recent study found</h3>' +
+      h += '<div class="step"><h3><span class="stepn">2</span>See what a recent study found</h3>' + part('', PARTS.l4[0]) +
         '<div class="probe">' +
           '<div class="probe-q">Make a quick guess first. A Stanford study of payroll records found that companies have been hiring fewer 22 to 25 year-olds in the jobs most exposed to AI. Which kind of work was affected most?</div>' +
           '<div class="choices">' +
@@ -1320,7 +1331,7 @@
         '</div>';
 
       if (S.l4Q !== null){
-        h += '<div class="evcard">' +
+        h += part('', PARTS.l4[1]) + '<div class="evcard">' +
           '<span class="lbl">What the study found</span>' +
           '<h4>In the study, jobs built on judgment learned through practice kept growing for experienced workers.</h4>' +
           '<p>You build that kind of judgment by working on real problems and getting feedback from other people, so it is worth starting now.</p>' +

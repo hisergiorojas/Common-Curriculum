@@ -415,6 +415,14 @@
   #s38panel .s38box .hero h1{font-size:revert !important; white-space:normal !important}
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
+  /* 1 Dec: parts of a level */
+  .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
+  #stop h2 + .lvpart, .step > .lvpart:first-child{border-top:0; padding-top:0; margin-top:6px}
+  .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
+  /* 1 Dec: band numbers count only the bands on screen, so they never skip */
+  #stop{counter-reset:lvp}
+  .lvpart .pn{counter-increment:lvp}
+  .lvpart .pn::before{content:counter(lvp)}
 </style>
 </head>
 <body>
@@ -1041,6 +1049,8 @@ const LOOK_QUESTIONS = [
 ];
 
 /* Short lines the page shows around the activities (the same at every level unless noted). */
+// 1 Dec: titles of the parts of a step page that holds more than one part
+const LVPARTS = {"l2": ["Wire all four columns"]};
 const UI = {
   partsFirst:'Each part you type is drawn on the right, and the drawing comes alive as soon as the chip has no errors. These are the parts you can use here. Press Try it to flip a part\'s inputs and see what it gives before you use it. Click a part\'s line to insert it:',
   parts:'Parts you can use here. Press Try it to see what a part does, or click its line to insert it:',
@@ -1218,6 +1228,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = {LEVELS, L
   }
   function refreshNext(l){ const nx = LEVELS[LEVELS.indexOf(l) + 1], b = $('#next'); if (b && nx && unlocked(nx)){ b.disabled = false; b.classList.remove('ghost'); } const y = $('#navwhy'); if (y){ y.innerHTML = whyHTML(l); bindWhy(); } }
   const afterHTML = l => '<div class="after"><div class="lbl">What you just showed</div><p>' + esc(l.after) + '</p>' + (l.chip === 'Add4' && (S.guess || '').trim() ? '<p id="guessback">' + esc(UI.guessBack.replace('[guess]', S.guess.trim())) + '</p>' : '') + '</div>';
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn"></span>' : '') + esc(t) + '</div>';
   const stepHTML = (n, title, body) => '<section class="step"><h3><span class="stepn">' + n + '</span> ' + title + '</h3>' + body + '</section>';
   const videoHTML = l => l.video ? '<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(l.video) + '" title="' + esc(l.title) + '" allow="fullscreen" loading="lazy"></iframe></div>' : '';
 
@@ -1538,7 +1549,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = {LEVELS, L
     h += stepHTML(nstep + 1, T3 ? 'Wire the columns' : 'Build it',
       (T3 || hasAct ? '<div class="msg info" id="buildlock">' + (T3 ? T3.lock : esc(l.act.lock)) + '</div><div id="buildwrap">' : '') +
       '<div class="idea">' + l.build + '</div>' + (l.build.indexOf('hardware description language') < 0 ? '<details class="help"><summary>How to write a part in HDL</summary>' + HDL_HELP + '</details>' : '') +
-      (l.warm ? '<div class="game" id="warm"></div><div class="idea">' + l.build2 + '</div>' : '') +
+      (l.warm ? '<div class="game" id="warm"></div>' + part('', LVPARTS.l2[0]) + '<div class="idea">' + l.build2 + '</div>' : '') +
       '<p>' + (first ? UI.partsFirst : UI.parts) + '</p>' +
       '<div class="tablewrap"><table class="parts"><tbody>' + shownParts(chip).map(a => '<tr><td><button type="button" class="chipbtn" data-c="' + a + '" title="Insert ' + a + '">' + esc(template(a)) + '</button></td><td>' + esc(CHIP_SAYS[a]) + '</td><td><button type="button" class="trybtn" data-c="' + a + '" aria-expanded="false">Try it</button></td></tr><tr class="tryrow" data-c="' + a + '" hidden><td colspan="3"></td></tr>').join('') + '</tbody></table></div>' +
       '<div class="bench"><div><label class="sr" for="ed">HDL for ' + chip + '</label><textarea id="ed" class="editor" wrap="soft" spellcheck="false" autocapitalize="off" autocomplete="off" rows="' + (chip === 'Add4' ? 15 : 13) + '"></textarea></div><div><div id="stage" class="stage"></div><div id="stagestat" class="stagestat" role="status"></div></div></div>' +

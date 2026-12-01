@@ -401,12 +401,16 @@
   .brow2.fin .blab{color:var(--ok)}
   /* a part of a level: a numbered band that starts each part */
   .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:"Fraunces",Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
-  #stop h2 + .lvpart{border-top:0; padding-top:0; margin-top:6px}
+  #stop h2 + .lvpart, .step > .lvpart:first-child{border-top:0; padding-top:0; margin-top:6px}
   .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
   @media (max-width:640px){
     .bwks{grid-template-columns:repeat(2, minmax(0,1fr))}
     .brow2{grid-template-columns:1fr}
   }
+  /* 1 Dec: band numbers count only the bands on screen, so they never skip */
+  #stop{counter-reset:lvp}
+  .lvpart .pn{counter-increment:lvp}
+  .lvpart .pn::before{content:counter(lvp)}
 </style>
 </head>
 <body>
@@ -506,7 +510,7 @@ const MODEL = (function(){
 })();
 /*MODEL-END*/
 const COPY = {
- "parts": {"l1": ["Avery's goal, plan and month", "Predict, then run the four weeks", "What happened", "Explain your thinking"], "l3": ["The same month as before", "Cut the plan into steps of one sitting", "Run Avery's order", "Try your own order", "Compare the three plans", "Explain your thinking"]},
+ "parts": {"l1": ["Avery's goal, plan and month", "Predict, then run the four weeks", "What happened", "Explain your thinking"], "l2": ["Avery's month and three wordings", "Predict which wording a stranger could check", "Choose the goal for the rest of this trail", "Explain your thinking"], "l3": ["The same month as before", "Cut the plan into steps of one sitting", "Run Avery's order", "Try your own order", "Compare the three plans", "Explain your thinking"], "l4": ["Avery's month, one week at a time", "Predict, then play the four weeks", "What happened", "Explain your thinking"]},
  "eyebrow": "CST349 · Learning trail",
  "title": "Practice turning a goal into steps you can finish",
  "intro": [
@@ -1572,7 +1576,7 @@ const COPY = {
   }
 
 
-  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3"><span class="pn">' + n + '</span>' + esc(t) + '</div>';
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn"></span>' : '') + esc(t) + '</div>';
   const why = (id, txt) => '<p class="muted gline" id="' + id + '" role="status">' + esc(txt || '') + '</p>';
   function choiceHTML(id, opts, sel){ return '<div class="opts" role="radiogroup" id="' + id + '">' + opts.map((o, i) => '<button type="button" class="opt' + (sel === i ? ' on' : '') + '" role="radio" aria-checked="' + (sel === i ? 'true' : 'false') + '" data-i="' + i + '"><span>' + esc(o) + '</span></button>').join('') + '</div>'; }
   function bindChoice(id, onPick){ $$('#' + id + ' .opt').forEach(b => b.onclick = () => { $$('#' + id + ' .opt').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-checked', on ? 'true' : 'false'); }); onPick(+b.dataset.i); }); }
@@ -1626,14 +1630,14 @@ const COPY = {
 
   VIEW.goal = function(l){
     const L2 = C.l2;
-    main.innerHTML = head(l) + sprintHTML(false) + '<p>' + bt(L2.lead) + '</p><p>' + esc(L2.three) + '</p><ul class="steps wordings">' + L2.wordings.map(w => '<li>' + bt(w) + '</li>').join('') + '</ul>' +
-      predBox('pred-l2', L2.pred, L2.opts, S.l2.pred) + '<div id="l2a"></div>' + foot(l);
+    main.innerHTML = head(l) + part('', C.parts.l2[0]) + sprintHTML(false) + '<p>' + bt(L2.lead) + '</p><p>' + esc(L2.three) + '</p><ul class="steps wordings">' + L2.wordings.map(w => '<li>' + bt(w) + '</li>').join('') + '</ul>' +
+      part('', C.parts.l2[1]) + predBox('pred-l2', L2.pred, L2.opts, S.l2.pred) + '<div id="l2a"></div>' + foot(l);
     function paint(){
       const a = $('#l2a');
       if (shown(S.l2.pred !== null) && !a.firstChild){
         a.innerHTML = '<div class="step"><h4 class="sub">' + esc(L2.vHead) + '</h4><ul class="steps" id="verdicts">' + L2.verdicts.map(v => '<li>' + bt(v) + '</li>').join('') + '</ul><p>' + esc(L2.cDoes) + '</p><p>' + esc(L2.cHarder) + '</p>' +
-          '<p>' + bt(L2.choose) + '</p><div class="row" role="group" id="goalpick">' + [['C', L2.useC], ['own', L2.own]].map(c => '<button type="button" class="segbtn' + (S.l2.goal === c[0] ? ' on' : '') + '" data-g="' + c[0] + '" aria-pressed="' + (S.l2.goal === c[0] ? 'true' : 'false') + '">' + esc(c[1]) + '</button>').join('') + '</div>' +
-          '<div id="ownw"></div>' + exHTML('ex2', L2.ex.t) + L2.w.map(w => wonderHTML(w)).join('') + '</div>';
+          part('', C.parts.l2[2]) + '<p>' + bt(L2.choose) + '</p><div class="row" role="group" id="goalpick">' + [['C', L2.useC], ['own', L2.own]].map(c => '<button type="button" class="segbtn' + (S.l2.goal === c[0] ? ' on' : '') + '" data-g="' + c[0] + '" aria-pressed="' + (S.l2.goal === c[0] ? 'true' : 'false') + '">' + esc(c[1]) + '</button>').join('') + '</div>' +
+          '<div id="ownw"></div>' + part('', C.parts.l2[3]) + exHTML('ex2', L2.ex.t) + L2.w.map(w => wonderHTML(w)).join('') + '</div>';
         bindEx('ex2', L2.ex.t);
         $$('#goalpick .segbtn').forEach(b => b.onclick = () => { S.l2.goal = b.dataset.g; save(); $$('#goalpick .segbtn').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); }); own(); refresh0(); });
         own();
@@ -1702,8 +1706,8 @@ const COPY = {
 
   VIEW.week = function(l){
     const L4 = C.l4;
-    main.innerHTML = head(l) + sprintHTML(false) + '<p>' + bt(L4.lead) + '</p><p>' + esc(L4.begin) + '</p>' +
-      '<div class="q" id="pred-l4"><div class="lbl">Predict</div><p class="ask">' + esc(L4.pred.t) + '</p><div class="prow"><input class="num-in" id="l4n" type="text" inputmode="numeric" autocomplete="off" aria-label="' + esc(L4.pred.t) + ' (0 to 8)"></div></div>' +
+    main.innerHTML = head(l) + part('', C.parts.l4[0]) + sprintHTML(false) + '<p>' + bt(L4.lead) + '</p><p>' + esc(L4.begin) + '</p>' +
+      part('', C.parts.l4[1]) + '<div class="q" id="pred-l4"><div class="lbl">Predict</div><p class="ask">' + esc(L4.pred.t) + '</p><div class="prow"><input class="num-in" id="l4n" type="text" inputmode="numeric" autocomplete="off" aria-label="' + esc(L4.pred.t) + ' (0 to 8)"></div></div>' +
       '<div id="play"></div><div id="l4b"></div>' + foot(l);
     const inp = $('#l4n'); inp.value = S.l4.n;
     inp.oninput = () => { S.l4.n = inp.value.trim(); save(); play(); refresh0(); };
@@ -1723,7 +1727,7 @@ const COPY = {
         h += '<div class="row"><button type="button" class="btn" id="runw">' + esc(np ? tx(X.runWeek, {n:np + 1}) : L4.run1) + '</button></div>' + why('runwwhy');
       } else {
         const pr = playResult(p);
-        h += linesHTML(pr.L.concat([expectedLine(+p.n, pr.n)]), 'lines4') + (pr.r.react ? '<p id="worse">' + esc(L4.worse) + '</p>' : '<div class="msg info" id="never"><p>' + esc(L4.never) + '</p></div>') +
+        h += part('', C.parts.l4[2]) + linesHTML(pr.L.concat([expectedLine(+p.n, pr.n)]), 'lines4') + (pr.r.react ? '<p id="worse">' + esc(L4.worse) + '</p>' : '<div class="msg info" id="never"><p>' + esc(L4.never) + '</p></div>') +
           '<div class="row"><button type="button" class="btn ghost" id="again">' + esc(L4.again) + '</button></div>';
       }
       if (REVIEW && np < 4) h += '<p id="worse">' + esc(L4.worse) + '</p>';
@@ -1746,7 +1750,7 @@ const COPY = {
       if (on && !w.firstChild){
         const p = lastDone(), noReact = p && !playResult(p).r.react, q = noReact ? L4.exAlt : L4.ex.t;
         const lead = S.noGoal ? '<p id="ownlead">' + esc(L4.ownAlt) + '</p>' : '<p id="ownlead">' + esc(L4.ownLead) + '</p><blockquote class="mine" id="ownquote">' + esc(S.start[1].trim() || '-') + '</blockquote>';
-        w.innerHTML = '<div class="step">' + exHTML('ex4', q) + L4.w.map(x => wonderHTML(x)).join('') + '<h4 class="sub">' + esc(L4.ownHead) + '</h4>' + lead + '<p>' + esc(L4.ownDo) + '</p>' +
+        w.innerHTML = '<div class="step">' + part('', C.parts.l4[3]) + exHTML('ex4', q) + L4.w.map(x => wonderHTML(x)).join('') + '<h4 class="sub">' + esc(L4.ownHead) + '</h4>' + lead + '<p>' + esc(L4.ownDo) + '</p>' +
           (S.noGoal ? L4.ownQAlt : L4.ownQ).map((t, i) => '<div class="field"><label for="own' + i + '">' + (i + 1) + '. ' + esc(t) + '</label><textarea id="own' + i + '" class="editor" rows="2" maxlength="1500"></textarea></div>').join('') + '</div>';
         bindEx('ex4', q);
         [0, 1, 2, 3].forEach(i => { const ta = $('#own' + i); ta.value = S.own[i]; ta.oninput = () => { S.own[i] = ta.value; save(); refresh0(); }; });

@@ -201,6 +201,8 @@ Then the list comes from somewhere else: the assignment's rubric, the ticket, th
 
 ## Level 3: Reading it as the next person
 
+(Page note: Level 3 is in two steps, and the bands carry no number, because the step row already numbers the steps. The first step is in two parts, each starting with a band across the page: "Why three more ways" and "Predict, then check in three ways" (the prediction, the work and the three ways). The second step, "Your scoreboard", appears after the third way. It opens with the scoreboard under its own heading, then a band "Explain your thinking" before the explain box.)
+
 **The four faults that are left are inside sentences that are there, so a list that asks only whether each part is there walks past them.** To find them you have to stop reading as the person who wrote the update. Here are three ways to do that. Take them one at a time.
 
 **Predict.** Four faults are left, and you are about to check in three more ways. By the time the page shows each one, how many of the four do you think you will have marked?
@@ -272,6 +274,8 @@ On this page the three ways took a few minutes for twelve sentences. On your own
 (Page note: Level 4 opens when the number of the prediction is entered, the three ways are done and something is written in the explain box. Lines: "Enter how many of the four you expect to have marked first." / "Finish the three ways first: Alex, the steps, the numbers." / "Write something in the explain box. Your first thoughts are enough.")
 
 ## Level 4: Asking for a second check
+
+(Page note: Level 4 is in three steps, and the bands carry no number, because the step row already numbers the steps. The first step (the prediction) and the third step ("Your three checks") are one part each and have no band. The second step appears after the prediction is chosen. It opens with the two replies under their own headings, then has two more parts, each starting with a band across the page: "Check the checker" (the three points, "Show me" and the answers) and "Explain your thinking". The band "Explain your thinking" and the explain box appear after "Show me", below the paragraph on what a second checker finds.)
 
 **Casey fixed the six faults. Before sending, Casey wants one more check and asks an AI assistant. How Casey asks decides what comes back.**
 

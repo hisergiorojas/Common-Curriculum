@@ -84,6 +84,8 @@ Shown while the box holds an example that has not been changed (Box 2 stays clos
 
 ## Box 2 - What convinced the hiring manager to pick you over other finalists?
 
+(Page note: Box 2 is split into steps, so its bands carry no number. Step 2, "Now sit on the other side of the table", is in two parts, each starting with a band across the page: "Ask your three questions" (under the step heading: the scene, the two claims and the five questions) and "Choose your finalist" (above "Make the offer", with the questions under it and the study button). "Choose your finalist" appears after three questions are asked. Steps 1, 3 and 4 are one part each and have no band.)
+
 You are looking back from Day 1. Answer as the person who got there. (Page note: the same line is at the top of Boxes 3 and 4.)
 
 **1. Write your first answer.** Go back to the week the hiring team chose you over the other candidates. What do you think mattered most to them?
@@ -170,6 +172,8 @@ Under the first answer in step 1, once the next step is open: Your first answer 
 
 ## Box 3 - Before you could impress that hiring manager, how did a human actually see your work?
 
+(Page note: Box 3 is split into steps, so its bands carry no number. Step 2, "See what a recent study found", is in two parts, each starting with a band across the page: "Make a quick guess" (under the step heading: the guess and its answer) and "Read the finding" (the study card). "Read the finding" appears after the guess. Steps 1 and 3 are one part each and have no band.)
+
 **1. Write your first answer: how did you get the interview?**
 - Applying online through job boards
 - An internship at that organization that turned into a job
@@ -197,6 +201,8 @@ Describe in a line or two how your name and your work reached a person who makes
 ---
 
 ## Box 4 - How did you actually build that portfolio, and what help & resources did you use?
+
+(Page note: Box 4 is split into steps, so its bands carry no number. Step 2, "See what a recent study found", is in two parts, each starting with a band across the page: "Make a quick guess" (under the step heading: the guess and its answer) and "Read the finding" (the study card). "Read the finding" appears after the guess. Steps 1 and 3 are one part each and have no band.)
 
 **1. Write your first answer: what went into your work?** Select every way you picture building that body of work:
 - Solo projects I started from scratch

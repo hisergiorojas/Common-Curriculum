@@ -367,6 +367,10 @@
   .task{border:2px solid var(--tc); border-radius:10px; padding:8px 16px 6px; margin:18px 0 14px; background:var(--paper)}
   .task .lbl{font-weight:700; color:var(--tc); font-size:.95rem; letter-spacing:0; text-transform:none; font-family:inherit}
   .task ol.steps{margin:6px 0 4px}
+  /* 1 Dec: band numbers count only the bands on screen, so they never skip */
+  #stop{counter-reset:lvp}
+  .lvpart .pn{counter-increment:lvp}
+  .lvpart .pn::before{content:counter(lvp)}
 </style>
 </head>
 <body>
@@ -433,7 +437,7 @@ a sound plan names one real piece of work, three checks that are things the stud
 </script>
 <script>
 const COPY = {
- "parts": {"l1": ["The situation", "Predict, then read the update once", "What one read found", "Explain your thinking"], "l2": ["Why a list", "Write your list", "Predict, then check the update against your list", "What the list found", "Explain your thinking"]},
+ "parts": {"l1": ["The situation", "Predict, then read the update once", "What one read found", "Explain your thinking"], "l2": ["Why a list", "Write your list", "Predict, then check the update against your list", "What the list found", "Explain your thinking"], "l3": ["Why three more ways", "Predict, then check in three ways", "Explain your thinking"], "l4": ["Check the checker", "Explain your thinking"]},
  "tasks": {"l1": {"head": "Your task: read Casey's update once", "steps": ["Read Casey's update below once, the way you read your own work before you send it. Look at Alex's request and the team's numbers as much as you normally would, and no more.", "When a sentence has something wrong with it, click the sentence and write in a few words what is wrong.", "When you have finished your read, answer the question under the update."]}, "l2": {"head": "Your task: check the update against your list", "steps": ["Take the items on your list one at a time, starting with item 1.", "For each item, find the sentence in Casey's update that answers it. If that sentence falls short of the item, click it and write in a few words what is missing or wrong.", "When you have gone through every item, press \"I have checked against my list\" under the update."]}},
  "eyebrow": "CST349 · Learning trail",
  "title": "Practice checking the quality of your own work before someone else sees it",
@@ -1492,7 +1496,7 @@ const COPY = {
     if (fid){ const f = document.getElementById(fid); if (f){ f.focus(); try { if (fpos != null) f.setSelectionRange(fpos, fpos); } catch (e) {} } }
   }
   const numBox = (id, label, max, val) => '<div class="prow"><label>' + esc(label) + '<input class="num-in" id="' + id + '" type="text" inputmode="numeric" autocomplete="off" value="' + esc(val || '') + '" aria-label="' + esc(label) + ' (0 to ' + max + ')"></label></div>';
-  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3"><span class="pn">' + n + '</span>' + esc(t) + '</div>';
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn"></span>' : '') + esc(t) + '</div>';
   const taskHTML = t => '<div class="task"><div class="lbl">' + esc(t.head) + '</div><ol class="steps">' + t.steps.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
   const why = (id, txt) => '<p class="muted gline" id="' + id + '" role="status">' + esc(txt || '') + '</p>';
   // a choice of one answer, kept; no answer is marked right
@@ -1602,8 +1606,8 @@ const COPY = {
 
   VIEW.ways = function(l){
     const L3 = C.l3;
-    main.innerHTML = head(l) + '<p>' + bt(L3.lead) + '</p>' +
-      '<div class="q"><div class="lbl">Predict</div><p class="ask">' + esc(L3.pred.t) + '</p>' + numBox('l3n', L3.pred.t, 4, S.l3.n) + why('l3nwhy') + '</div>' +
+    main.innerHTML = head(l) + part('', C.parts.l3[0]) + '<p>' + bt(L3.lead) + '</p>' +
+      part('', C.parts.l3[1]) + '<div class="q"><div class="lbl">Predict</div><p class="ask">' + esc(L3.pred.t) + '</p>' + numBox('l3n', L3.pred.t, 4, S.l3.n) + why('l3nwhy') + '</div>' +
       workHTML('casey') + '<div id="waysw"></div><div id="l3end"></div>' + foot(l);
     const n = $('#l3n');
     const paint = () => {
@@ -1628,7 +1632,7 @@ const COPY = {
         e.innerHTML = '<div class="step">' + (fa.length ? '<div id="fa"><p>' + bt(L3.fa) + '</p><ul class="steps">' + fa.map(k => '<li><b>' + k + '.</b> ' + esc(C.work.sent[k - 1]) + '<br><span class="muted">' + esc(X.yourWords) + ' ' + esc(S.marks[k].w.trim() || X.noWords) + ' (' + esc(STAGE_L[S.marks[k].st]) + ')</span></li>').join('') + '</ul></div>' : '') +
           '<h4 class="sub">' + esc(L3.sbHead) + '</h4><div class="tablewrap"><table class="flt score" id="score"><thead><tr>' + R[0].map(c => '<th scope="col">' + (c ? esc(c) : '<span class="sr">-</span>') + '</th>').join('') + '</tr></thead><tbody>' +
           rows.map(r => '<tr><th scope="row">' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>').join('') + '</tbody></table></div>' +
-          '<p>' + bt(L3.sure) + '</p>' + exHTML('ex3', L3.ex.t) + wonderHTML(L3.w1) + wonderHTML(L3.w2) + '<div class="msg info" id="l3stop"><p>' + bt(L3.stop) + '</p></div></div>';
+          '<p>' + bt(L3.sure) + '</p>' + part('', C.parts.l3[2]) + exHTML('ex3', L3.ex.t) + wonderHTML(L3.w1) + wonderHTML(L3.w2) + '<div class="msg info" id="l3stop"><p>' + bt(L3.stop) + '</p></div></div>';
         bindEx('ex3', L3.ex.t);
       }
       paintWork('casey');
@@ -1649,7 +1653,7 @@ const COPY = {
         a.innerHTML = '<div class="step"><div class="work" id="work-l4">' + src + '<div class="wright"><h4 class="sub">' + bt(L4.draftHead) + '</h4><ol class="sents draft">' + L4.draft.map((t, i) => '<li class="sl"><div class="sent ro"><span class="sn">' + (i + 1) + '</span><span class="stx">' + esc(t) + (L4.changed[i] ? ' <i class="chg">' + esc(L4.changedTag) + '</i>' : '') + '</span></div></li>').join('') + '</ol></div></div>' +
           '<h4 class="sub">' + esc(L4.replyA) + '</h4><p class="exlbl">' + esc(L4.example) + '</p><blockquote class="reply">' + esc(L4.aText) + '</blockquote>' +
           '<h4 class="sub">' + esc(L4.replyB) + '</h4><p class="exlbl">' + esc(L4.example) + '</p><blockquote class="reply"><ol>' + L4.bPoints.map(t => '<li>' + esc(t) + '</li>').join('') + '</ol></blockquote>' +
-          '<p>' + esc(L4.inA) + '</p><p>' + esc(L4.examples) + '</p><p>' + bt(L4.checkHead) + '</p><div id="pts"></div>' +
+          '<p>' + esc(L4.inA) + '</p><p>' + esc(L4.examples) + '</p>' + part('', C.parts.l4[0]) + '<p>' + bt(L4.checkHead) + '</p><div id="pts"></div>' +
           '<div class="row"><button type="button" class="btn" id="showme">' + esc(L4.show) + '</button></div>' + why('ptswhy') + '<div id="ptsres"></div></div>';
         $('#showme').onclick = () => { if (!s4.pts.every(p => p) || s4.shown) return; s4.shown = true; save(); paint(); refresh(); };
       }
@@ -1664,7 +1668,7 @@ const COPY = {
       }
       const bwrap = $('#l4b');
       if (shown(s4.shown) && !bwrap.firstChild){
-        bwrap.innerHTML = '<div class="step"><p>' + bt(L4.second) + '</p>' + exHTML('ex4', L4.ex.t) + wonderHTML(L4.w1) +
+        bwrap.innerHTML = '<div class="step"><p>' + bt(L4.second) + '</p>' + part('', C.parts.l4[1]) + exHTML('ex4', L4.ex.t) + wonderHTML(L4.w1) +
           '<h4 class="sub">' + esc(L4.checksHead) + '</h4>' + L4.checksP.map(p => '<p>' + esc(p) + '</p>').join('') +
           L4.checks.map((t, i) => '<div class="field"><label for="chk' + i + '">' + (i + 1) + '. ' + esc(t) + '</label><p class="muted">' + esc(L4.checkHints[i]) + '</p><textarea id="chk' + i + '" class="editor" rows="2" maxlength="600"></textarea></div>').join('') +
           '<div id="pathsw"></div></div>';

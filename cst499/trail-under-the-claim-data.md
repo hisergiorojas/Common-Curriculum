@@ -37,6 +37,8 @@ Before you start, write two things.
 
 ## Level 1: Hiring manager's view
 
+(Page note: Level 1 is in 4 parts, each starting with a numbered band across the page: "1 Read the first screen", "2 Make your first call", "3 What this level stands for", "4 Explain your thinking". Parts 3 and 4 appear after "I have made my call".)
+
 **You lead an analytics team, and you are hiring one junior data analyst. You have five minutes with this student's poster before you talk to them.**
 
 Taylor is graduating in December. This is the first screen of Taylor's Interactive Poster.
@@ -75,6 +77,8 @@ Taylor is graduating in December. This is the first screen of Taylor's Interacti
 *A good place to take a break. Your work is saved.*
 
 ## Level 2: Adapting to feedback
+
+(Page note: Level 2 is in four steps. Its first two steps are each in parts, each part starting with a band across the page; the bands have no number, because the step row already numbers the steps. Step 1: "Read the case and predict", "Pick a version and say why". Step 2: "See where each version led", "Look again at your pick", "Think about the trend". "Pick a version and say why" appears after "Show the three versions", step 2 after "Show what each version led to", and "Think about the trend" after the student has answered "Look again at your pick". The steps "Teach it back" and "Your own work" are one part each and have no band.)
 
 **When a hiring manager opens Taylor's cards, they can see how Taylor answered the reviewer's reply and what Taylor changed because of it, and that tells them how Taylor would handle feedback on their team.**
 
@@ -163,6 +167,8 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 ## Level 3: Crossing domains
 
+(Page note: Level 3 is in four steps. Its first two steps are each in parts, each part starting with a band across the page; the bands have no number, because the step row already numbers the steps. Step 1: "Read the case and predict", "Pick a version and say why". Step 2: "See where each version led", "What a hiring manager can check", "Think about the trend". "Pick a version and say why" appears after "Show the three versions", step 2 after "Show what each version led to", and "Think about the trend" after the student has answered "What a hiring manager can check". The steps "Teach it back" and "Your own work" are one part each and have no band.)
+
 **Taylor's chart took an afternoon to make. Deciding what question the chart should answer took longer than making it.**
 
 Go back to September, before Taylor had written any analysis. Taylor had the records: two years of sign-ins, each with the time a student arrived, the time a tutor started with them, and usually a course. The next question was what the director needed to find out from them. The director had said only, "Tell me what the data shows."
@@ -248,6 +254,8 @@ If your work stays in one domain:
 
 ## Level 4: Directing your own learning
 
+(Page note: Level 4 is in four steps. Its first two steps are each in parts, each part starting with a band across the page; the bands have no number, because the step row already numbers the steps. Step 1: "Read the case and predict", "Pick a version and say why". Step 2: "See where each version led", "Look at your December evidence again", "Think about the trend". "Pick a version and say why" appears after "Show the three versions", step 2 after "Show what each version led to", and "Think about the trend" after the student has answered "Look at your December evidence again". The steps "Teach it back" and "Your own work" are one part each and have no band.)
+
 **Which part of Taylor's August explains the project you saw in December?**
 
 In August Taylor saved 12 postings for junior data analyst roles and read them side by side. 9 of the 12 asked for experience with an analysis that someone used to make a decision. Taylor had finished four class projects. Each one started from a clean dataset that the instructor supplied, and each ended with a grade. Nobody had ever decided anything from Taylor's analysis.
@@ -331,6 +339,8 @@ If you did not set a learning goal, or cannot recall it, choose one now:
 *A good place to take a break. Your work is saved.*
 
 ## Level 5: Reflect on your own work
+
+(Page note: Level 5 is in 4 parts, each starting with a numbered band across the page: "1 Sit in the hiring manager's seat", "2 Write your claim", "3 Tie your claim to the job market", "4 One step, with a date".)
 
 **Now you are back on your own side of the table. A hiring manager sits down at your laptop and reads your first screen.**
 

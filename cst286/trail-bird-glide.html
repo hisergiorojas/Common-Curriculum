@@ -320,6 +320,10 @@
   .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
   #stop h2 + .lvpart, .step > .lvpart:first-child{border-top:0; padding-top:0; margin-top:6px}
   .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
+  /* 1 Dec: band numbers count only the bands on screen, so they never skip */
+  #stop{counter-reset:lvp}
+  .lvpart .pn{counter-increment:lvp}
+  .lvpart .pn::before{content:counter(lvp)}
 </style>
 </head>
 <body>
@@ -1508,7 +1512,7 @@ const COPY = {
   const escc = t => esc(t).replace(/`([^`]+)`/g, '<code>$1</code>');   // `words` in the copy are shown as code
   const blocks = a => a.map(x => typeof x === 'string' ? '<p>' + esc(x) + '</p>' : x.b ? '<p><b class="pop">' + esc(x.b) + '</b>' + (x.t ? ' ' + esc(x.t) : '') + '</p>' : x.f ? '<div class="formula"><div class="f">' + esc(x.f) + '</div></div>' :
     '<' + (x.ol ? 'ol' : 'ul') + ' class="steps">' + (x.ol || x.ul).map(t => '<li>' + escc(t) + '</li>').join('') + '</' + (x.ol ? 'ol' : 'ul') + '>').join('');
-  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn">' + n + '</span>' : '') + esc(t) + '</div>';
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn"></span>' : '') + esc(t) + '</div>';
   const ptxt = id => { const e = document.getElementById(id); return e ? e.textContent.trim() : ''; };
   const PROMPT = {explain:ptxt('p-explain-system'), notes:{ex1:ptxt('p-notes-1'), ex2:ptxt('p-notes-2'), ex3:ptxt('p-notes-3'), ex4:ptxt('p-notes-4'), exProg:ptxt('p-notes-5')}, planQ:ptxt('p-plan-question'), planNotes:ptxt('p-plan-notes'), classmate:ptxt('p-classmate-system'), fb:ptxt('p-feedback-system')};
 
