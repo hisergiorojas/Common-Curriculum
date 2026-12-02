@@ -113,10 +113,15 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 .sched tr.cur th,.sched tr.cur:not(.evt) td{background:#F6F7F8}
 .sched tr.wk.cur th{box-shadow:inset 3px 0 0 var(--blue)}
 .sched tr.wk.cur th::after{content:"this week";display:block;margin-top:2px;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--blue)}
+/* Missed-class notice above the tabs (2 Dec 2026) */
+.missed{border:1px solid var(--border);border-left:4px solid var(--blue);background:#EEF4F8;border-radius:6px;padding:10px 14px;margin:0 0 14px;font-size:15px;line-height:1.5}
+.missed a{color:var(--blue-dark);font-weight:700}
 </style>
 </head>
 <body>
 <div class="page">
+
+<div class="missed"><b>Missed class on Wed Dec 2?</b> Watch the <a href="https://csumb.zoom.us/rec/share/7uUmqMApLX-HJGxR8kK4Fs-YmRWzWSVv4_R3fseVyIB0-_FMMg70qUqJnxrTRwn2.UiVYw_L0mCSlfFaG" target="_blank" rel="noopener">class recording</a>, open the <a href="https://docs.google.com/presentation/d/1OFo2CubiGtWz29K--6Ld_dIE8Y_cU0avutwnuNeNU80/edit?usp=sharing" target="_blank" rel="noopener">slides</a>, and sign up for your final interview with <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> or <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a>.</div>
 
 <div class="viewtabs" id="viewtabs" role="tablist" aria-label="Home page views"><button type="button" role="tab" id="tab-sprint" aria-controls="sprint-view" aria-selected="true">Sprint 3</button><button type="button" role="tab" id="tab-schedule" aria-controls="schedule-view" aria-selected="false">Class Schedule</button><button type="button" role="tab" id="tab-extra" aria-controls="extra-view" aria-selected="false">Extra Credit</button><button type="button" role="tab" id="tab-jobs" aria-controls="jobs-view" aria-selected="false">Own Your Job Search</button><button type="button" role="tab" id="tab-semester" aria-controls="semester-view" aria-selected="false">Semester Plan</button></div>
 
@@ -194,7 +199,7 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <tr class="evt"><td class="day">Wed Nov 18</td><td><span class="tm">4:00 – 5:50 pm</span> <b>On Zoom</b> · Virtual visit with alumni and industry professionals<ol class="zl"><li>Join on the <a href="https://csumb.zoom.us/j/85088147703" target="_blank" rel="noopener">event Zoom</a></li><li>Who is coming: industry professionals page to come (TBD)</li></ol></td></tr>
 <tr><td class="day">Fri Nov 20</td><td>Check-ins with Prof. Sathya on <a href="https://csumb.zoom.us/my/profsathya" target="_blank" rel="noopener">Zoom</a></td></tr>
 <tr class="wk"><th scope="row">Week 14<span>Nov 23</span></th><td colspan="2" class="brk">Fall break · Nov 23 – 27</td></tr>
-<tr class="wk cur"><th scope="row" rowspan="2">Week 15<span>Nov 30</span></th><td class="day">Wed Dec 2</td><td><b>In class · 12:00 to 2:00</b> · rehearsal in your group · professional headshots · final interview sign-up · <a href="https://docs.google.com/presentation/d/1OFo2CubiGtWz29K--6Ld_dIE8Y_cU0avutwnuNeNU80/edit?usp=sharing" target="_blank" rel="noopener">slides</a></td></tr>
+<tr class="wk cur"><th scope="row" rowspan="2">Week 15<span>Nov 30</span></th><td class="day">Wed Dec 2</td><td><b>In class · 12:00 to 2:00</b> · rehearsal in your group · professional headshots · final interview sign-up · <a href="https://docs.google.com/presentation/d/1OFo2CubiGtWz29K--6Ld_dIE8Y_cU0avutwnuNeNU80/edit?usp=sharing" target="_blank" rel="noopener">slides</a> · <a href="https://csumb.zoom.us/rec/share/7uUmqMApLX-HJGxR8kK4Fs-YmRWzWSVv4_R3fseVyIB0-_FMMg70qUqJnxrTRwn2.UiVYw_L0mCSlfFaG" target="_blank" rel="noopener">recording</a></td></tr>
 <tr class="cur"><td class="day">Fri Dec 4</td><td><b>Class</b> · festival preparation</td></tr>
 <tr class="wk"><th scope="row" rowspan="2">Week 16<span>Dec 7</span></th><td class="day">Wed Dec 9</td><td><b>In person</b> · final interviews with Prof. Paige or Prof. Sathya · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a></td></tr>
 <tr><td class="day">Fri Dec 11</td><td><b>In person</b> · final interviews with Prof. Paige · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a></td></tr>
