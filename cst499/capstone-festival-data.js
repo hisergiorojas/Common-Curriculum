@@ -11,6 +11,7 @@ window.FESTIVAL_DATA = {
   "students": [
     {
       "id": "student-ryan-hopper",
+      "tags": ["ai", "grading", "education", "evaluation"],
       "name": "Ryan Hopper",
       "project": "Capstone: Grading with AI",
       "cat": "data",
@@ -34,6 +35,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-rigoberto-rayon",
+      "tags": ["data", "dashboard", "sustainability", "visualization"],
       "name": "Rigoberto Rayon",
       "project": "Showing how households could reduce resource use",
       "cat": "data",
@@ -55,6 +57,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-achsah-jojo",
+      "tags": ["ai", "text", "fact-checking", "education"],
       "name": "Achsah Jojo",
       "project": "Verifiable facts for graduate application drafts",
       "cat": "data",
@@ -78,6 +81,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-joshua-lum",
+      "tags": ["homelab", "networking", "security-plus", "certification"],
       "name": "Joshua Lum",
       "project": "Homelab supplementing Security+ certification",
       "cat": "security",
@@ -101,6 +105,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-jack-maldonado",
+      "tags": ["game", "shooter", "performance"],
       "name": "Jack Maldonado",
       "project": "Gun-N-Run movement shooter",
       "cat": "games",
@@ -124,6 +129,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-abdalla-ali",
+      "tags": ["homelab", "networking", "zeek", "logging"],
       "name": "Abdalla Mohamed Ali",
       "project": "Virtualized Homelab",
       "cat": "security",
@@ -147,6 +153,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-kyan-lee",
+      "tags": ["data", "music", "prediction", "machine-learning"],
       "name": "Kyan Lee",
       "project": "Wub and Bass: Lineup Predictor",
       "cat": "data",
@@ -170,6 +177,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-lucas-tan",
+      "tags": ["zeek", "open-source", "networking", "packets"],
       "name": "Lucas Tan",
       "project": "Fixing packet reassembly in Zeek",
       "cat": "software",
@@ -193,6 +201,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-rene-reyes",
+      "tags": ["ios", "mobile", "marketplace", "web"],
       "name": "Rene Reyes",
       "project": "Influ: connecting shops with local influencers",
       "cat": "web",
@@ -217,6 +226,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-eric-salazar",
+      "tags": ["cybersecurity", "risk", "lab"],
       "name": "Eric Rubio Salazar",
       "project": "Connecting cybersecurity findings with organizational risk",
       "cat": "security",
@@ -241,6 +251,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-carlos-cupa",
+      "tags": ["networking", "troubleshooting", "web", "education"],
       "name": "Carlos Eduardo Cupa",
       "project": "PacketPath troubleshooting website",
       "cat": "web",
@@ -264,6 +275,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-lucy-blanco",
+      "tags": ["ocr", "text", "language", "ai"],
       "name": "Lucy Blanco",
       "project": "Multilingual PDF and image reader",
       "cat": "data",
@@ -289,6 +301,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-jasmeen-hothi",
+      "tags": ["web", "reporting", "data", "community"],
       "name": "Jasmeen Hothi",
       "project": "College Corps Data Tracker",
       "cat": "web",
@@ -312,6 +325,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-augustin-morales",
+      "tags": ["data", "dashboard", "pipeline", "environment"],
       "name": "Augustin Morales",
       "project": "Air-quality data dashboard",
       "cat": "data",
@@ -336,6 +350,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-aliyah-mcdowell",
+      "tags": ["security-plus", "certification", "study"],
       "name": "Aliyah McDowell",
       "project": "Security+ certificate preparation",
       "cat": "security",
@@ -359,6 +374,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-andres-naranjo",
+      "tags": ["game", "portfolio", "ai-behavior", "stealth"],
       "name": "Andres Naranjo",
       "project": "Game development portfolio across three projects",
       "cat": "games",
@@ -383,6 +399,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-fernando-alvarado",
+      "tags": [],
       "name": "Fernando Alvarado",
       "project": "",
       "cat": "software",
@@ -404,6 +421,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-robyn-felton",
+      "tags": ["game", "rust", "idle"],
       "name": "Robyn Felton",
       "project": "Bevy wheel-spinning game",
       "cat": "games",
@@ -428,6 +446,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-ethan-stucky",
+      "tags": ["simulation", "vehicle", "sensors", "robotics"],
       "name": "Ethan Stucky",
       "project": "Autonomous vehicle sensor simulation for Aprentech",
       "cat": "software",
@@ -453,6 +472,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-alejandro-quezada",
+      "tags": ["music", "audio", "similarity", "machine-learning"],
       "name": "Alejandro Quezada",
       "project": "Music Information Retrieval",
       "cat": "data",
@@ -477,6 +497,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-justin-andreoli",
+      "tags": ["disce-rna", "game", "biology", "education"],
       "name": "Justin Andreoli",
       "project": "DisceRNA: a game about RNA shapes",
       "cat": "games",
@@ -502,6 +523,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-timothy-felde",
+      "tags": ["audio", "similarity", "evaluation", "sound-design"],
       "name": "Timothy Felde",
       "project": "Sound similarity metrics for automatic sound design",
       "cat": "data",
@@ -526,6 +548,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-gael-romero",
+      "tags": ["cloud", "permissions", "security", "google-cloud"],
       "name": "Gael Martinez Romero",
       "project": "Limited access to shared cloud files",
       "cat": "security",
@@ -549,6 +572,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-jacob-banducci",
+      "tags": ["ai", "evaluation", "scoring", "confidence"],
       "name": "Jacob Banducci",
       "project": "Scoring AI estimates with accuracy and confidence",
       "cat": "data",
@@ -573,6 +597,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-tanner-butler",
+      "tags": ["aws", "certification", "cloud", "architecture"],
       "name": "Tanner Butler",
       "project": "AWS Solutions Architect certification preparation",
       "cat": "security",
@@ -596,6 +621,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-neil-cabanilla",
+      "tags": ["disce-rna", "game", "achievements", "education"],
       "name": "Neil Cabanilla",
       "project": "DisceRNA achievement and certificate feature",
       "cat": "games",
@@ -617,6 +643,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-daniel-everman",
+      "tags": ["disce-rna", "game", "web", "levels"],
       "name": "Daniel Everman",
       "project": "DisceRNA world and level selection",
       "cat": "web",
@@ -642,6 +669,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-shannyn-cabi",
+      "tags": ["ai", "evaluation", "scoring", "confidence"],
       "name": "Shannyn Cabi",
       "project": "Scoring AI estimates with accuracy and confidence",
       "cat": "data",
@@ -666,6 +694,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-ethan-ayaay",
+      "tags": ["disce-rna", "tutorial", "web", "education"],
       "name": "Ethan Ayaay",
       "project": "DisceRNA tutorial system",
       "cat": "web",
@@ -690,6 +719,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-yadhira-bernal-morales",
+      "tags": ["aws", "certification", "cloud", "web"],
       "name": "Yadhira Bernal-Morales",
       "project": "AWS Developer certificate and application",
       "cat": "web",
@@ -713,6 +743,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-nikolii-proud",
+      "tags": ["android", "mobile", "navigation", "campus"],
       "name": "Nikolii Proud",
       "project": "Campus Compass navigation app",
       "cat": "web",
@@ -737,6 +768,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-ruben-rivers",
+      "tags": ["aws", "certification", "cloud", "web"],
       "name": "Ruben Rivers",
       "project": "AWS Developer certificate and small application",
       "cat": "web",
@@ -760,6 +792,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-julius-sumagang",
+      "tags": ["security", "files", "hashing", "monitoring"],
       "name": "Julius Sumagang",
       "project": "FileShield for website owners",
       "cat": "security",
@@ -783,6 +816,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-raphael-berjaoui",
+      "tags": ["game", "drawing", "recognition", "machine-learning"],
       "name": "Raphael Berjaoui",
       "project": "Doodle Arsenal: draw your own weapons",
       "cat": "games",
@@ -807,6 +841,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-liam-smith",
+      "tags": ["ios", "mobile", "bluetooth", "mac"],
       "name": "Liam Smith",
       "project": "Control your Mac from your iPhone",
       "cat": "web",
@@ -830,6 +865,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-bhavishya-dash",
+      "tags": ["game", "horror", "demo"],
       "name": "Bhavishya Dash",
       "project": "Psychological horror game demo",
       "cat": "games",

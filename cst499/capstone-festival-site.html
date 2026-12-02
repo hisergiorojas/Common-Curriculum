@@ -312,7 +312,7 @@ const ROLES={
 };
 const UNIVERSAL="What was the hardest decision you made, and what did you give up by making it?";
 const S=(DATA.students||[]).filter(r=>r&&r.id&&r.name).map(r=>Object.assign({first:String(r.name).split(" ")[0],project:"",cat:"",desc:"",plain:"",claim:"",pro:"",room:null,table:null},r,
-  {fam:Array.isArray(r.fam)?r.fam:[],lens:r.lens||{},approved:!!(DATA.allApproved||r.approved)}));
+  {fam:Array.isArray(r.fam)?r.fam:[],tags:Array.isArray(r.tags)?r.tags:[],lens:r.lens||{},approved:!!(DATA.allApproved||r.approved)}));
 const hasRooms=S.some(s=>s.room!=null);
 // Shown on a student's first screen until the data file gives that student a room. Set to null to show nothing.
 const PLACE_HOLDER={room:"X",table:"Y"};
@@ -363,13 +363,21 @@ function onePerRoom(list,n){ const seen=new Set(),out=[]; const rot=list.map((_,
   for(const s of rot){ if(!seen.has(s.room)){seen.add(s.room);out.push(s);} if(out.length===n) return out; }
   for(const s of rot){ if(!out.includes(s)) out.push(s); if(out.length===n) break; } return out; }
 
+/* How alike two students' work is, for the family tour: same area counts most, then shared topic tags, then shared lens questions, then the same room. */
+function alike(a,b){ if(!a||!b||a.id===b.id) return -1; let n=0;
+  if(a.cat&&a.cat===b.cat) n+=3;
+  for(const t of b.tags) if(a.tags.includes(t)) n+=2;
+  for(const k of Object.keys(a.lens)) if(b.lens[k]) n+=0.5;
+  if(a.room!=null&&a.room===b.room) n+=1;
+  return n; }
+function mostAlike(me,list){ return list.map((s,i)=>({s,i,n:alike(me,s)})).sort((x,y)=>(y.n-x.n)||(x.i-y.i)).map(x=>x.s); }
+
 function buildRoute(){
   const r=st.role, sub=st.sub; let list=[];
   const unstamped=S.filter(s=>!st.stamps[s.id]), T=unstamped.length?unstamped:S;
   if(r==="family"){ const me=byId(sub);
-    const same=T.filter(s=>s.room===me.room&&s.id!==me.id), other=T.filter(s=>s.room!==me.room);
-    const second=pick(same,1)[0], third=pick(other.length?other:same.filter(s=>s!==second),1)[0];
-    list=[me,second,third].filter(Boolean); st.route=list.map(s=>s.id); save(); return; }
+    const rest=mostAlike(me,T.filter(s=>s.id!==me.id));
+    list=[me,rest[0],rest[1]].filter(Boolean); st.route=list.map(s=>s.id); save(); return; }
   const lensed=T.filter(s=>s.lens[sub]), inCat=T.filter(s=>s.cat===sub);
   if(r==="faculty") list=onePerRoom(lensed.length?lensed:T,4);
   else if(r==="admin") list=onePerRoom(T,5);
@@ -383,7 +391,7 @@ function nextTwo(cur){
   const fits=s=>st.role==="faculty"?!!s.lens[st.sub]:(st.role==="employer"||st.role==="student")&&st.sub!=="any"?s.cat===st.sub:false;
   const planned=st.route.filter(id=>!seen.has(id)&&!st.stamps[id]).map(byId).filter(Boolean);
   const others=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id))
-    .sort((x,y)=>(fits(y)-fits(x))||(Math.abs((x.room||0)-(me.room||0))-Math.abs((y.room||0)-(me.room||0)))||((x.table||0)-(y.table||0)));
+    .sort((x,y)=>(st.role==="family"?alike(me,y)-alike(me,x):0)||(fits(y)-fits(x))||(Math.abs((x.room||0)-(me.room||0))-Math.abs((y.room||0)-(me.room||0)))||((x.table||0)-(y.table||0)));
   return planned.concat(others).slice(0,2);
 }
 
