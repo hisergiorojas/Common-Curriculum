@@ -2,6 +2,8 @@
      Written 23 November 2026 at Prof. Sathya's ask, from the exam he edited on 22 November (record: cowork/fall-2026-courses/cst349-sprint3-exam-words-2026-11-18.md).
      The questions are the exam paper's. The opening paragraph and the first two examples are from the look forward he edited in that record.
      Lines marked [for Sathya's read] are Alan's wording he has not yet read; the marker is not shown on the page.
+     1 Dec 2026 (Alan), at Prof. Sathya's ask: Grade your partners is dropped. The opening line, Prepare you for, the partner half,
+     a laptop line in How to prepare and the Dojo text changed to match; After the exam was removed. Sathya grades My Sprint 3 report himself.
      Not on this page, because it is not decided: whether your exam partner may be your quality assurance partner. -->
 
 CST349 · Fall 2026 · Sprint 3
@@ -10,7 +12,7 @@ CST349 · Fall 2026 · Sprint 3
 
 Wednesday 9 December · In class · 200 points · Closed-book written exam and partner conversation
 
-The Sprint 3 Exam asks you to evaluate your own report before your quality assurance partner does. Evaluating the quality of your own work is a skill that will remain valuable and be noticed throughout your career.
+The Sprint 3 Exam asks you to evaluate your own report, and then to see whether a classmate can use your line on it. [for Sathya's read] Evaluating the quality of your own work is a skill that will remain valuable and be noticed throughout your career.
 
 The exam has two halves of 100 points each. First you write your answers to two questions on paper, without your report in front of you. Then you and an exam partner, a classmate you pair up with in class that day, read each other's answers and ask each other questions about them. [for Sathya's read]
 
@@ -20,7 +22,7 @@ The exam has two halves of 100 points each. First you write your answers to two 
 
 **This Learning Experience.** Evaluate your own report with one line of your quality assurance plan, and check that your quality assurance partner can answer that line from your report. [for Sathya's read]
 
-**Prepare you for.** After the exam, your quality assurance partner gives you feedback on your report using the same plan, in the next graded item, [Grade your partners](grade-your-partners.html).
+**Prepare you for.** Judging your own work against a plan you wrote, before anyone else judges it, in Sprint 4 and in your work after this course. [for Sathya's read]
 
 ## What the written half asks
 
@@ -43,6 +45,7 @@ Both questions are about one line of your updated quality assurance plan: one of
 - Choose the line you will take into the exam, and find what your quality assurance partner will look at in your report to answer it. If you cannot find it, revise the line in task 3 or add to your report before you submit. If you have already submitted your report, you can rewrite the line in question 1 on the exam.
 - Reread your submitted report before the exam. You will not have it in front of you, so know your line, its follow-up question and what your quality assurance partner will look at.
 - Practice on paper without your report: write the line, give your own answer (yes, partly or not yet) with your reason, and answer your follow-up question.
+- Bring a laptop to the exam. In the partner half you will open My Sprint 3 report in Canvas and show your exam partner the part you named in 1b. [for Sathya's read]
 
 *The + reads:* Examples
 
@@ -68,15 +71,11 @@ Question 2 · My own answer to one of my lines: [for Sathya's read]
 
 ## The partner half [for Sathya's read]
 
-After you write, you and an exam partner exchange papers. You type your partner's answers, ask at least two follow-up questions about what they wrote, and write a summary of what you learned from the conversation. A follow-up question teaches you more when it points at one specific thing in your partner's answer.
-
-## After the exam [for Sathya's read]
-
-- By Monday 14 December, give feedback on the report of each classmate who chose you as their quality assurance partner, in [Grade your partners](grade-your-partners.html). Your quality assurance partner does the same for your report.
+After you write, you and an exam partner exchange papers and type each other's answers. Then you open My Sprint 3 report in Canvas and show your partner the part you named in 1b. Your partner reads it and answers your line: yes, partly or not yet, with a reason. You do the same for your partner's line. Each of you then asks at least one more follow-up question about what the other wrote, and writes a summary of what you learned from the conversation. A follow-up question teaches you more when it points at one specific thing in your partner's answer.
 
 ## For your AI Dojo (hidden on the page)
 
-The Sprint 3 Exam is on Wednesday 9 December, in class: a closed-book handwritten half (100 points) and a partner conversation half (100 points). Both written questions are about one line of the student's updated quality assurance plan, which is one of the "Do you think" questions, with its follow-up question, that they wrote for their quality assurance partner in task 3 of My Sprint 3 report. The student chooses the line. Written question 1 (40 points) is about the line: write the line as closely as they remember it; describe what their quality assurance partner will look at in the report to answer it, such as a task, a sentence or a piece of evidence; explain whether the partner can answer it from the report alone, and if something is missing or not clear in the line, identify it and rewrite the line. Written question 2 (60 points) is about the report: apply their own "Do you think" question to their own report (yes, partly or not yet); give the reason, referring to what is in the report from memory; answer their follow-up question themselves and describe one thing they will do because of their answers. Help the student prepare by asking which line they will take and what in their report a classmate would look at to answer it; when they say "my whole report" or "task 2", ask which sentence or piece of evidence. Then ask for their own answer and the reason, and follow a reason such as "I think it is good" with a question about what in the report shows it. Do not choose the line for them, do not write exam answers for them to memorize, do not tell them whether their report is good, and do not claim to know more about the exam than this page says. In the partner half the student types an exam partner's answers, asks at least two follow-up questions that point at specific parts of those answers, and writes a summary of what they learned.
+The Sprint 3 Exam is on Wednesday 9 December, in class: a closed-book handwritten half (100 points) and a partner conversation half (100 points). Both written questions are about one line of the student's updated quality assurance plan, which is one of the "Do you think" questions, with its follow-up question, that they wrote for their quality assurance partner in task 3 of My Sprint 3 report. The student chooses the line. Written question 1 (40 points) is about the line: write the line as closely as they remember it; describe what their quality assurance partner will look at in the report to answer it, such as a task, a sentence or a piece of evidence; explain whether the partner can answer it from the report alone, and if something is missing or not clear in the line, identify it and rewrite the line. Written question 2 (60 points) is about the report: apply their own "Do you think" question to their own report (yes, partly or not yet); give the reason, referring to what is in the report from memory; answer their follow-up question themselves and describe one thing they will do because of their answers. Help the student prepare by asking which line they will take and what in their report a classmate would look at to answer it; when they say "my whole report" or "task 2", ask which sentence or piece of evidence. Then ask for their own answer and the reason, and follow a reason such as "I think it is good" with a question about what in the report shows it. Do not choose the line for them, do not write exam answers for them to memorize, do not tell them whether their report is good, and do not claim to know more about the exam than this page says. In the partner half the student types an exam partner's answers, then shows the partner the part of their submitted My Sprint 3 report named in 1b, on their own laptop, and the partner answers the student's line from it (and the student does the same for the partner). Each then asks at least one more follow-up question that points at a specific part of the other's answers, and writes a summary of what they learned.
 
 ## Where this page comes from
 
