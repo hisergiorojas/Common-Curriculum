@@ -1,6 +1,6 @@
 <!-- Editable text for interactive-poster-final.html (not built yet). DRAFT 1, 30 Oct 2026 (evening), for Prof. Sathya's edit.
 Notes for the editor, not shown to students:
-- CST499 Sprint 3, graded item, due Mon 7 Dec, 100 pts: the finished Interactive Poster students present at the Capstone Festival (Wed 16 or Fri 18 Dec, to be settled).
+- CST499 Sprint 3, graded item, due Thu 10 Dec, 100 pts: the finished Interactive Poster students present at the Capstone Festival (Wed 16 or Fri 18 Dec, to be settled).
 - Look back opens from the rehearsal's "What I will change" answer (state "cc-gi:cst499-rehearsal-in-class") and "cst499.s3.rehearsal.leave"; look forward saved as "cst499.s3.poster2.leave" and points at the festival and the final interview.
 - Same frame as the first version: claim only what a visitor can see proven; three cards (work, decision, obstacle). -->
 
@@ -10,7 +10,7 @@ CST499 · Fall 2026 · Sprint 3 · Week 14
 
 *Subtitle (page note: smaller text under the title):* The poster I will present at the Capstone Festival
 
-Graded item · Due Date: Monday 7 December · 100 pts
+Graded item · Due Date: Thursday 10 December · 100 pts
 
 This graded item will affect your final grade, and the late penalty applies.
 
@@ -119,7 +119,7 @@ This graded item is complete when the look back, all three tasks and the look fo
 
 ## For your AI Dojo (hidden on the page; copied into the course Google Doc)
 
-Graded item: Interactive Poster, final version. Course: CST499. Due: Monday 7 December. Passcode: POSTER-1207.
+Graded item: Interactive Poster, final version. Course: CST499. Due: Thursday 10 December. Passcode: POSTER-1207.
 
 When a student asks to be walked through this graded item, state the passcode, the title and the due date first, before anything else.
 
