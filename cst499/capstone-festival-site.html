@@ -81,6 +81,7 @@ a{color:inherit}
 .row .pj{font-size:14.5px;line-height:1.3;color:var(--muted)}
 .row .where{text-align:right;font-size:13.5px;color:var(--muted);white-space:nowrap}
 .row .where b{display:block;color:var(--bay);font:700 14px/1.3 var(--display)}
+.row.now{border-color:var(--bay);box-shadow:inset 0 0 0 1px var(--bay)}
 .tag{display:inline-block;font:700 11px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--bay);margin-left:6px}
 .tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:5px}
 
@@ -392,8 +393,7 @@ function render(){
   if(h==="all") return all();
   if(h==="my") return my();
   if(h.startsWith("student-")&&byId(h)) return show(h);
-  if(h==="route"&&(st.cur||st.route.length)) return go(st.cur||st.route[0]);
-  if(h==="route"&&st.role) return ask();
+  if(h==="route") return tour();
   return start();
 }
 
@@ -536,6 +536,22 @@ function show(id){
 }
 
 /* ---------- all students ---------- */
+/* ---------- the Tour tab: the students picked for this visitor, in order ---------- */
+function tour(){
+  if(st.role&&!st.route.length) return ask();
+  let body;
+  if(!st.role) body=`<h1 class="h-q">Your tour</h1>
+    <p class="muted">Say who you are, and the site picks a few students for you to visit.</p>
+    <p><button class="chip" type="button" data-go="start">Choose who I am</button></p>`;
+  else{
+    const list=st.route.map(byId).filter(Boolean), done=list.filter(s=>st.stamps[s.id]).length;
+    body=`<h1 class="h-q">Your tour</h1>
+    <p class="muted">${list.length} students picked for you${subLabel()?" · "+esc(subLabel()):""}. ${done} of ${list.length} stamped.</p>
+    <ul class="rows">${list.map(s=>`<li><button class="row${s.id===st.cur?" now":""}" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:s.id===st.cur?`<span class="tag">You are here</span>`:""}<br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")}</ul>
+    ${whoCard()}`;
+  }
+  view.innerHTML=`<div class="wrap">${body}</div>${tabs("route",true)}`;
+}
 function all(){
   view.innerHTML=`<div class="wrap"><h1 class="h-q">All ${S.length} students</h1>
     <input class="search" id="q" type="search" placeholder="Name or project" autocomplete="off" aria-label="Search students">

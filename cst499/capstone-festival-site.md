@@ -39,6 +39,11 @@ All students and projects are made up (the same fifteen as before).
 - University administrator: one table per area, with a short program story above the first card (draft wording below).
 - When the planned students run out, the next two are the nearest tables the visitor has not opened.
 
+## The Tour tab (added 1 Dec)
+- Opens "Your tour": the students the site picked for this visitor, in order, as rows like the Students list (name, project, room and table). It says how many were picked, for what (for example "Machine learning and AI"), and how many are stamped. A stamped student is marked Stamped; the student the visitor is on now is outlined and marked "You are here". Tapping a row opens that student. The who-I-am card sits under the list.
+- Before the visitor says who they are: "Say who you are, and the site picks a few students for you to visit." with a "Choose who I am" button.
+- If the visitor chose a role but has not answered the second question yet, Tour opens that question.
+
 ## One student, three screens
 Three bars at the top fill in. Next and Back are at the bottom. A tap on the screen also moves on; a tap on the left third goes back.
 1. Who and what: a Monterey Bay Blue band with the white (reversed) Cal State Monterey Bay logo at its top right, then photo space (initials until a photo is added), name, Room and Table (until the data file gives a student a room, this shows the placeholder "Room X" and "Table Y", added 24 Nov). Family see "You are here for"; everyone else sees the area of work. Below it: "What [first name] did" in plain words for family; "The project" (title and description) for everyone else. Under the description: any further "what the work is" tags as small filled labels; the first one is already the area shown above the name, so it is not repeated (1 Dec). Foot line: "Drafted by AI from [first name]'s Interactive Poster. Read and approved by [first name] before it was published."
