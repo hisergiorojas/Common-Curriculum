@@ -175,11 +175,11 @@ Tick each line your submission meets. Your ticks are copied with your answers.
 
 **What makes it strong.** The entire activity is useful to you, you revised it to meet your situation and you feel inspired to continually improve your professional readiness.
 
-(Page note, not on the page: **Grading.** OPEN — Prof. Sathya is deciding how this report is graded. Known so far: after the Sprint 3 Exam, the quality assurance partner evaluates the report against the task 3 lines in Grade your partners, and gets credit for completing that evaluation. Nothing on this line is shown to students until he decides.)
+(Page note, not on the page: **Grading.** Decided 1 Dec 2026: Grade your partners is dropped, and Prof. Sathya grades this report himself.)
 
 ## Look forward
 
-Next, on Wednesday 9 December, the Sprint 3 Exam asks you to reflect on this sprint, in writing and with a partner. After the exam, your quality assurance partner gives you feedback on your report using your updated quality assurance plan, in [Grade your partners](grade-your-partners.html). Do you think these two steps are valuable to you? If yes, how - if not, why not?
+Next, on Wednesday 9 December, the Sprint 3 Exam asks you to reflect on this sprint, in writing and with a partner. In the partner half of the exam, a classmate reads the part of your report you named and answers your line. [for Sathya's read] Do you think these two steps are valuable to you? If yes, how - if not, why not?
 
 (Page note: no options on this look forward.)
 

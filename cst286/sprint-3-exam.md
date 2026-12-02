@@ -2,7 +2,8 @@
      Rewritten 22 November 2026 at Prof. Sathya's ask, to match the exam he edited that day (record: cowork/fall-2026-courses/cst286-sprint3-exam-words-2026-11-18.md).
      It replaces the 4 November blueprint, which described three kinds of reasoning, a handwritten exam only and a reviewer meeting before the exam.
      Lines marked [for Sathya's read] are Alan's wording he has not yet read; the marker is not shown on the page.
-     Not on this page, because it is not decided: how exam partners are chosen for Sprint 3. -->
+     Not on this page, because it is not decided: how exam partners are chosen for Sprint 3.      1 Dec 2026 (Alan), at Prof. Sathya's ask: My Sprint 3 experience and Review a classmate's work are dropped; Prepare you for now points to the learning trail, and After the exam is removed.
+-->
 
 CST286 · Fall 2026 · Sprint 3
 
@@ -18,7 +19,7 @@ The exam has two halves of 100 points each. First you write your answers to two 
 
 **This Learning Experience.** Show that you can use what you learned in a new situation, tell where it stops applying, and explain how you changed your approach to learning. [for Sathya's read]
 
-**Prepare you for.** After the exam, [My Sprint 3 experience](my-sprint-3-experience.html) asks you to decide what you can now use and what you want to practice further.
+**Prepare you for.** After the exam, the learning trail [From one gate to a machine that adds](trail-nand-to-adder.html), which you explain to classmates in the Final Exam Conversations on Wednesday 16 December. [for Sathya's read]
 
 ## What the written half asks
 
@@ -43,11 +44,6 @@ The exam has two halves of 100 points each. First you write your answers to two 
 ## The partner half [for Sathya's read]
 
 After you write, you and a partner exchange papers. You type your partner's answers, ask at least two follow-up questions about what they wrote, and write a summary of what you learned from the conversation. A follow-up question teaches you more when it points at one specific thing in your partner's answer.
-
-## After the exam
-
-- Submit [My Sprint 3 experience](my-sprint-3-experience.html) by Monday 14 December.
-- Review one classmate's relationship and scenarios in [Review a classmate's Sprint 3 work](grade-my-two-partners-sprint-3.html) by Wednesday 9 December.
 
 ## For your AI Dojo (hidden on the page)
 
