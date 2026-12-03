@@ -8,6 +8,8 @@ Editable companion to `trail-signals-and-time.html`. Edit the student-facing wor
 
 Shape (v2 backward chain, 16 Nov 2026; revised 18 Nov 2026 from Nancy's review): six boxes that run backward from a role the student wants to the next 30 days and the next 7 days, then a short check-in interview that walks the chain forward. In Boxes 2 to 4 the student writes a first answer, makes one quick guess, sees one finding from a recent study, and updates the answer. The numbers and sources sit behind a "See the numbers and where they come from" expander. Reviewer shortcut: press **Open all boxes** at the top right, or add `?unlock=1` to the URL.
 
+What changed on 3 Dec 2026: Box 1 and the 7-day step in Box 5 each point the student to their My Sprint 3 report (winter break goal, first step before 18 December), which they can keep, revise or replace.
+
 What changed on 26 Nov 2026: in Box 2 the quick guess is replaced by a short scenario in which the student is the hiring manager choosing between two finalists, Morgan and Jamie. The Veracode numbers moved behind a wondering question. Boxes 3 and 4 keep their quick guess.
 
 Also changed on 26 Nov 2026 (words in `cowork/fall-2026-courses/learning-trails/trails/work-back-from-the-role/step4-words-draft1.md`):
@@ -38,7 +40,7 @@ We want what you do this week to connect to the role you want after graduation. 
 
 ## Box 1 - Imagine Day 1 in a role you genuinely want
 
-If you have not settled on a role, choose one to explore today. You can come back and change it. If you set a goal in an earlier CST349 assignment, bring it here.
+If you have not settled on a role, choose one to explore today. You can come back and change it. You have set goals in this course before, most recently the winter break goal in My Sprint 3 report. You can open that submission on Canvas and build on it here, or start from a different role.
 
 **How each box works:** you start at the day you are aiming for and work backward to this week. In Boxes 2 to 4 you do the same three things:
 - Write your first answer.
@@ -265,7 +267,7 @@ Expander, "See one example of dividing 10 hours": A student who is about a year 
 
 Your split follows your own three answers, so it may look different.
 
-**2. Identify one step you will finish in the next 7 days.** Write one step that you will finish in the next 7 days. Say what will exist that does not exist today, and who could check it. Choose a step that is in your own hands: sending a message to a specific person is in your hands, and getting a reply is not.
+**2. Identify one step you will finish in the next 7 days.** In My Sprint 3 report you identified a first step to take before 18 December. Now that you have worked back from Day 1, you can keep that step, revise it, or write a new one. Write one step that you will finish in the next 7 days. Say what will exist that does not exist today, and who could check it. Choose a step that is in your own hands: sending a message to a specific person is in your hands, and getting a reply is not.
 
 For example: a list of the problems you found in a specific repository or dataset, the first page of your decision notes, a message sent to a specific person, or notes from testing your project with one real user.
 
