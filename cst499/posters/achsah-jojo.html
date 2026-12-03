@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achsah Jojo · Interactive Poster Draft</title><style>
+:root{--blue:#31456b;--ocean:#6b92b6;--ink:#14283c;--muted:#536377;--line:#d5dce5;--pale:#eef2f8;--amber:#a96c00}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#e9edf1;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.48}
+a{color:var(--blue);text-underline-offset:3px}
+.poster{max-width:1180px;margin:22px auto 40px;background:#fff;border:12px solid #1d2733;border-radius:16px;box-shadow:0 12px 28px #14283c1a;overflow:hidden}
+.mast{padding:24px 34px 22px;border-bottom:1px solid var(--line)}
+.mast-top{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.eyebrow{margin:0;color:var(--muted);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.draft{margin:0;border:1px solid var(--blue);border-radius:999px;padding:4px 10px;color:var(--blue);font-size:12px;font-weight:700}
+h1{font-size:clamp(22px,2.5vw,32px);line-height:1.15;margin:14px 0 3px}
+.project{font-size:16px;color:var(--muted);margin:0}
+.claim{background:var(--blue);color:#fff;padding:30px 34px 34px}
+.label{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.claim h2{max-width:33ch;font-size:clamp(23px,3vw,38px);line-height:1.18;margin:0;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:26px 34px}
+.card{min-width:0;border:2px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:12px;overflow-wrap:anywhere}
+.card:first-child{border-color:var(--blue)}
+.card:last-child{border-style:dashed;border-color:var(--amber)}
+.card .step{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--blue)}
+.card:last-child .step{color:var(--amber)}
+.card h3{font-size:19px;line-height:1.25;margin:0}
+.card p{margin:0;font-size:15px}
+.evidence{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
+.evidence strong{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.evidence p{margin:5px 0 0}
+.evidence a{display:inline-block;margin-top:9px;font-weight:700}
+.status{border-top:1px solid var(--line);background:var(--pale);padding:18px 34px}
+.status h2{font-size:14px;margin:0 0 5px}
+.status p{margin:0;font-size:15px}
+.source-note{padding:15px 34px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+@media(max-width:760px){
+ body{background:#fff}
+ .poster{border:0;border-radius:0;box-shadow:none;margin:0}
+ .mast{padding:20px}
+ .claim{padding:24px 20px}
+ .claim h2{font-size:clamp(22px,6vw,29px)}
+ .cards{grid-template-columns:1fr;padding:20px;gap:12px}
+ .card{padding:18px}
+ .status{padding:18px 20px}
+ .source-note{padding:16px 20px}
+}
+</style></head><body>
+<main class="poster">
+<header class="mast"><div class="mast-top"><p class="eyebrow">CST499 · Capstone Festival</p><p class="draft">AI-assembled draft · Student review pending</p></div><h1>Achsah Jojo</h1><p class="project">Verifiable facts for graduate application drafts</p></header>
+<section class="claim" aria-label="Working claim"><p class="label">Claim in the first-version submission</p><h2>I can turn messy public pages into structured facts that can be checked back against their original sources.</h2></section>
+<section class="cards" aria-label="The work, decision, and obstacle"><article class="card"><span class="step">The work</span><h3>Facts that point back to their source</h3><p>Achsah built a GradQuest fact layer for program requirements, courses, faculty, and deadlines. Each fact keeps a source URL and exact quote; a checker rejects it when the quote is absent from the saved page.</p><div class="evidence"><strong>Reported evidence</strong><p>She reports 281 new facts in a second batch, with every quote checked. The source rows and code are described but not linked in this submission.</p></div></article><article class="card"><span class="step">Decision</span><h3>Current sources over the first result</h3><p>She chose current catalogs and hand checks. When an SDSU catalog and department page disagreed about the GRE requirement, she recorded the department rule and rejected the conflicting fact.</p><div class="evidence"><strong>Reported evidence</strong><p>The submission describes the two pages and a decision log; it does not provide a direct link to that comparison.</p></div></article><article class="card"><span class="step">Obstacle</span><h3>A filter removed real words</h3><p>On 10 November, the name filter also removed words from course titles. She changed the filter and match cutoff; Gate G1 passed on 13 November. The filter can still split a real professor name.</p><div class="evidence"><strong>Partly resolved</strong><p>The failure and passing run are described. A before-and-after artifact and final fix are still to be added.</p></div></article></section>
+<section class="status"><h2>Where it stands</h2><p>The fact layer and quote check are described as built. A live demo, direct evidence links, and the remaining name-filter fix are still pending.</p></section>
+<footer class="source-note">Assembled from the student's first-version Canvas text submission. This is a visitor-view draft, not an HTML poster submitted by the student. The student has not approved it.</footer>
+</main></body></html>

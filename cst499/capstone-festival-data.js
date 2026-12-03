@@ -79,7 +79,7 @@ window.FESTIVAL_DATA = {
       ],
       "pro": "What evidence would support the savings shown in your graphs?",
       "lens": {},
-      "poster": "",
+      "poster": "posters/rigoberto-rayon.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -106,7 +106,7 @@ window.FESTIVAL_DATA = {
       "lens": {
         "d": "Why did you choose current catalogs and manual verification over the first available page?"
       },
-      "poster": "",
+      "poster": "posters/achsah-jojo.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -244,7 +244,7 @@ window.FESTIVAL_DATA = {
       "lens": {
         "d": "Why use a Linux VM instead of the Windows build, and what did that choice change?"
       },
-      "poster": "",
+      "poster": "posters/lucas-tan.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -305,7 +305,7 @@ window.FESTIVAL_DATA = {
         "d": "Why rank risks by impact instead of treating every alert equally?",
         "x": "How did organizational goals change the way you interpreted technical security findings?"
       },
-      "poster": "",
+      "poster": "posters/eric-rubio-salazar.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -425,7 +425,7 @@ window.FESTIVAL_DATA = {
         "d": "Why treat a blank reading as not delivered rather than missing, and how did that change the rejected-data count?",
         "x": "How did the behavior of air-quality readings change your data pipeline?"
       },
-      "poster": "",
+      "poster": "posters/augustin-morales.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -751,7 +751,7 @@ window.FESTIVAL_DATA = {
       "lens": {
         "d": "How will you compare performance, cost, security, and scalability instead of choosing familiar services?"
       },
-      "poster": "",
+      "poster": "posters/tanner-butler.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -1065,7 +1065,7 @@ window.FESTIVAL_DATA = {
       "table": null,
       "plain": "Bhavishya planned a small horror game demo with four houses, a creature that follows the player, and ways to hide or escape. The poster says the claim and evidence are still unsettled.",
       "desc": "Planned a four-house pre-alpha horror demo with an entity, hiding, escape, and basic gameplay; evidence remains unsettled.",
-      "claim": "I can turn Project Suburbia’s design into a playable single-player psychological horror slice, where a player investigates an abandoned suburb",
+      "claim": "Claim still being decided for Poster Version 1.",
       "fam": [
         "How will the creature find the player?",
         "What can a player do to hide or escape?"
@@ -1074,7 +1074,7 @@ window.FESTIVAL_DATA = {
       "lens": {
         "d": "Why should the entity remember behavior for one match only, and what would persistently learning do to later players?"
       },
-      "poster": "",
+      "poster": "posters/bhavishya-dash.html",
       "linkedin": "",
       "photo": "",
       "approved": false
