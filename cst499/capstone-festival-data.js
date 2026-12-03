@@ -724,7 +724,7 @@ window.FESTIVAL_DATA = {
         "d": "Why use the Winkler interval score instead of a right-or-wrong calibration measure?",
         "x": "How did the nature of estimation questions change the scoring method?"
       },
-      "poster": "",
+      "poster": "posters/shannyn-cabi.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -800,7 +800,7 @@ window.FESTIVAL_DATA = {
       "table": null,
       "plain": "Daniel built the screens where players choose a world and level in DisceRNA, a game about RNA shapes. He made the demo world load through the same path as future saved data and added a check between the changing backend and the screen.",
       "desc": "Built DisceRNA world and level select screens, routing demo and backend data through one loader and a validating parser.",
-      "claim": "I can design how a feature is structured to fit its requirements, then direct AI coding tools to build it.",
+      "claim": "I can design how a feature is structured to fit its requirements, then direct AI coding tools to build it faster without losing control of the design.",
       "fam": [
         "What does a player see when choosing a level?",
         "What does using the same loading path reveal about the demo world?"
@@ -811,7 +811,7 @@ window.FESTIVAL_DATA = {
         "x": "How did the earlier Communication Design work shape the world and level screens?",
         "a": "How did you direct AI coding tools while keeping control of the feature structure?"
       },
-      "poster": "",
+      "poster": "posters/daniel-everman.html",
       "linkedin": "",
       "photo": "",
       "approved": false
