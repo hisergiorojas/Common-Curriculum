@@ -672,7 +672,7 @@ window.FESTIVAL_DATA = {
     {
       "id": "student-gael-romero",
       "name": "Gael Martinez Romero",
-      "project": "Limited access to shared cloud files",
+      "project": "Cloud security certificate",
       "cat": "cloud",
       "work": [
         "cloud",
@@ -681,18 +681,18 @@ window.FESTIVAL_DATA = {
       "how": [],
       "room": null,
       "table": null,
-      "plain": "Gael planned an online file-storage setup that lets a teammate open files without uploading or deleting them. He chose a read-only role for one storage bucket and still needs to test whether another role grants extra access.",
-      "desc": "Planned a Google Cloud bucket-level read-only role and tests for unintended project-level permissions; the lab results remain pending.",
-      "claim": "By Monday, December 7, I can build and test state-based interaction systems that respond to user input and prevent conflicting actions.",
+      "plain": "Gael is working through a Google Cloud cybersecurity certificate and studying how cloud access controls protect systems and data. He has described the security questions he is exploring, but has not yet shown a tested setup or lab evidence in the poster.",
+      "desc": "Studying Google Cloud access controls; lab evidence is still pending.",
+      "claim": "I can identify potential security risks in cloud environments and apply cybersecurity principles to protect systems, sensitive data, and user access.",
       "fam": [
-        "What should the test account be able to do?",
-        "How will you check for extra permissions?"
+        "What security risk are you investigating in the cloud labs?",
+        "What have you tried so far to protect access?"
       ],
-      "pro": "What access tests will confirm the account can read files but cannot upload or delete them?",
+      "pro": "Which completed lab or access test will demonstrate the protection described in your claim?",
       "lens": {
-        "d": "Why grant access at the bucket level instead of the project level, and what extra access are you checking for?"
+        "d": "Why focus on the certificate instead of a separate project, and how will you show what you can do with the skills?"
       },
-      "poster": "",
+      "poster": "posters/gael-martinez-romero.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -1075,6 +1075,64 @@ window.FESTIVAL_DATA = {
         "d": "Why should the entity remember behavior for one match only, and what would persistently learning do to later players?"
       },
       "poster": "",
+      "linkedin": "",
+      "photo": "",
+      "approved": false
+    },
+    {
+      "id": "student-brandon-algarra",
+      "name": "Brandon Algarra",
+      "project": "DisceRNA frontend hub",
+      "cat": "games",
+      "work": [
+        "games",
+        "web"
+      ],
+      "how": [
+        "team"
+      ],
+      "room": null,
+      "table": null,
+      "plain": "Brandon built a frontend hub for DisceRNA, a public science game about RNA structures. It brings level navigation, saved progress, achievements, settings, tutorials, and a lab page together. He still needs to test how consistently those features work with the existing gameplay.",
+      "desc": "Built the frontend hub for an RNA analysis game; integration with existing gameplay still needs testing.",
+      "claim": "I can design, build, test, and document a full-stack public science game that helps users analyze and compare RNA structures.",
+      "fam": [
+        "What can players do from the new hub?",
+        "Which hub features have you tested with the existing game?"
+      ],
+      "pro": "What tests show that navigation, saved progress, and achievements work consistently with the gameplay?",
+      "lens": {
+        "d": "Why organize the game through a central hub, and what testing time did that decision use?"
+      },
+      "poster": "posters/brandon-algarra.html",
+      "linkedin": "",
+      "photo": "",
+      "approved": false
+    },
+    {
+      "id": "student-jiaheng-xu",
+      "name": "Jiaheng Xu",
+      "project": "Gaze-Based Interactive Game",
+      "cat": "games",
+      "work": [
+        "games",
+        "mobile"
+      ],
+      "how": [],
+      "room": null,
+      "table": null,
+      "plain": "Jiaheng connected tracking data from external devices to a computer and converted it into values a game can use. He added iPhone ARKit so players would not need a VR headset. He is testing whether the tracking makes gameplay reliable and intuitive.",
+      "desc": "Implemented a tracking connection and parameter conversion for a gaze-based game; gameplay reliability and usability remain under test.",
+      "claim": "I can integrate real-time tracking data from external devices into software and turn it into meaningful user interactions.",
+      "fam": [
+        "What changes in the game when your gaze moves?",
+        "Why add a phone-based tracking option?"
+      ],
+      "pro": "What real-device tests show that gaze tracking produces reliable, usable game interactions?",
+      "lens": {
+        "d": "Why add iPhone ARKit alongside VR headsets, and what extra testing does that require?"
+      },
+      "poster": "posters/jiaheng-xu.html",
       "linkedin": "",
       "photo": "",
       "approved": false
