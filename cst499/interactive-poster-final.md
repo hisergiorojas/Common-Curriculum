@@ -69,7 +69,7 @@ Which of the milestones you set in your first version are done, and which are no
 
 ### Task 2 · My final poster
 
-Upload your final Interactive Poster. *(Submit the HTML file of your poster itself in Canvas, the same kind of file you downloaded from the template. Screenshots and links are not accepted. The HTML file is your Interactive Poster.)*
+Upload your final Interactive Poster. *(Submit the HTML file of your poster itself in Canvas, the same kind of file you downloaded from the template. We will take your HTML file and update it on the Capstone website. The HTML file is your Interactive Poster.)*
 
    **Your answer to task 2.** The name of the HTML file you will submit in Canvas.
 
