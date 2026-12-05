@@ -420,7 +420,7 @@ function start(){
       <ul class="choices">${Object.entries(ROLES).map(([k,v])=>`<li><button class="choice" type="button" data-role="${k}"><b>${esc(v.label)}</b><i aria-hidden="true">›</i></button></li>`).join("")}</ul></section>
     <div class="tail"><div class="count"><span class="mini" aria-hidden="true">${stamp("front",true,false)}</span>
         <p><b>${stampCount()?`${stampCount()} of ${S.length} stamps so far`:`${S.length} stamps to collect`}</b>Your passport lives on this phone. No sign-in.</p></div>
-      <p class="proto">${DATA.sample?"Prototype. The students and projects on this page are made up, and the links on each page are samples.":S.length?"Each student's pages were drafted by AI from their Interactive Poster. A page marked Draft has not been approved by the student yet.":"The student pages are being prepared."}</p></div>
+      <p class="proto">${DATA.sample?"Prototype. The students and projects on this page are made up, and the links on each page are samples.":S.length?"Each student's pages were drafted by AI from their course submissions. A page marked Draft has not been approved by the student yet.":"The student pages are being prepared."}</p></div>
   </div>${tabs("route",true)}`;
 }
 
@@ -490,7 +490,7 @@ function pages(s){
   const q=(fam?s.fam.concat([UNIVERSAL]):[fq||s.pro||UNIVERSAL]).filter(Boolean);
   const P=[];
   if(st.role==="admin"&&s.id===st.route[0]) P.push({h:`<p class="k">About this capstone <span class="draft">Draft wording</span></p>
-    <p class="t">Each student in this capstone built an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.</p>
+    <p class="t">Each student in this capstone is preparing an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.</p>
     <p class="t">Students present at their own laptops. Each table on your tour shows a different area of work.</p>`});
   /* 1. who the student is, and what they did */
   P.push({who:1,pre:`<header class="hero">${LOGO_WHITE}${photo(s,f)}
@@ -498,7 +498,7 @@ function pages(s){
         ${s.room!=null?`<div class="pills"><span class="pill">Room ${esc(s.room)}</span>${s.table!=null?`<span class="pill o">Table ${esc(s.table)}</span>`:""}</div>`
           :PLACE_HOLDER?`<div class="pills"><span class="pill">Room ${PLACE_HOLDER.room}</span><span class="pill o">Table ${PLACE_HOLDER.table}</span></div>`:""}</div></header>`,
     h:`<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>${tagRow(s,"work")}
-    <p class="made">Drafted by AI from ${f}'s Interactive Poster. ${s.approved?`Read and approved by ${f}.`:`${f} has not approved this page yet.`}</p>
+    <p class="made">Drafted by AI from ${f}'s course submissions. ${s.approved?`Read and approved by ${f}.`:`${f} has not approved this page yet.`}</p>
     ${st.stamps[s.id]?`<span class="visited" role="img" aria-label="You stamped your visit to ${f}">${stamp(s.id,false,false)}</span>`:""}`});
   /* 2. what it shows, and what to ask */
   P.push({q:1,h:`${s.claim?`<section class="claimbox"><p class="k">${fam?"What this shows about "+f:f+"'s claim"}</p><p class="claim">${esc(s.claim)}</p></section>`:""}${tagRow(s,"how")}

@@ -70,11 +70,11 @@ window.FESTIVAL_DATA = {
       "how": [],
       "room": null,
       "table": null,
-      "plain": "Rigoberto made an app or interactive presentation with graphs about how households could use fewer resources. He plans to add more precise findings before claiming what the change would save.",
-      "desc": "Built an app or interactive presentation with graphs about household resource use; more precise findings are planned.",
+      "plain": "Rigoberto is exploring how households could use less water and electricity. He reports asking people about their utility habits and plans to add real numbers to his app or presentation.",
+      "desc": "Explored household resource use through reported interviews; an app or presentation, measured usage, and savings evidence remain to be shown.",
       "claim": "I can help reduce overconsumption of resources to help households save money.",
       "fam": [
-        "What household use do your graphs show?",
+        "What did people tell you about their water or electricity use?",
         "How will you make the findings more precise?"
       ],
       "pro": "What evidence would support the savings shown in your graphs?",
@@ -293,14 +293,14 @@ window.FESTIVAL_DATA = {
       ],
       "room": null,
       "table": null,
-      "plain": "Eric described a way to rank security risks by their possible effect on an organization. His poster plans a lab recording and a chart; the test results are still to be shown.",
-      "desc": "Planned to connect cybersecurity lab work to organizational risk, with a chart, recording, and troubleshooting evidence still to be made.",
+      "plain": "Eric reports setting a computer's firewall to block incoming connections and checking its log after a test from his Mac. He still needs to show the settings and log on the poster.",
+      "desc": "Reported configuring a Kali Linux firewall and observing a blocked test connection; screenshots and broader organizational risk analysis remain to be shown.",
       "claim": "I can apply technical cybersecurity skills while prioritizing the risks and information that matter most to an organization.",
       "fam": [
-        "How would your risk chart show what to fix first?",
-        "What part of the security lab will your recording show?"
+        "What did your firewall block in the test?",
+        "How will you show the firewall settings and log?"
       ],
-      "pro": "What evidence would let an organization check your risk ranking against its goals and resources?",
+      "pro": "What do the firewall status and matching log entry prove, and what more would support your organizational risk claim?",
       "lens": {
         "d": "Why rank risks by impact instead of treating every alert equally?",
         "x": "How did organizational goals change the way you interpreted technical security findings?"
@@ -493,7 +493,7 @@ window.FESTIVAL_DATA = {
     {
       "id": "student-fernando-alvarado",
       "name": "Fernando Alvarado",
-      "project": "",
+      "project": "Fixing bad-input errors in the OpenAQ API",
       "cat": "web",
       "work": [
         "web"
@@ -501,16 +501,18 @@ window.FESTIVAL_DATA = {
       "how": [],
       "room": null,
       "table": null,
-      "plain": "",
-      "desc": "",
+      "plain": "Fernando tested what happens when people ask an air-quality data service for information incorrectly. He reports finding one cause of misleading error messages and testing a fix across 39 kinds of requests.",
+      "desc": "Reported testing 485 bad-input requests across 39 OpenAQ API endpoints; a shared validation change reduced 30 crashes to zero in his tests.",
       "claim": "When the API fails on bad inputs I can trace the failure to its root cause, and ship a tested fix",
       "fam": [
-        "What project will replace the blank title on your poster?",
-        "How will you fill in the work card on your poster?"
+        "What happened when you sent an incorrect request?",
+        "How did your change help people understand the error?"
       ],
-      "pro": "What project evidence will replace the template prompts before visitors review your work?",
-      "lens": {},
-      "poster": "",
+      "pro": "Can you show the test script and before-and-after results across 39 endpoints, and link any contribution submitted to OpenAQ maintainers?",
+      "lens": {
+        "d": "Why fix the shared validation path rather than only the bounding-box case, and what did that choice reveal?"
+      },
+      "poster": "posters/fernando-alvarado.html",
       "linkedin": "",
       "photo": "",
       "approved": false
