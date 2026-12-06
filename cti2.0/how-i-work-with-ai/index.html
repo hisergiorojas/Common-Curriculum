@@ -28,23 +28,23 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-syste
 h1{font-size:clamp(26px,2.6vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0;font-weight:700}
 h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.01em;margin:0 0 8px;font-weight:700}
 button{font:inherit;color:inherit}
-.hdr{padding-top:10px;padding-bottom:0}
+.hdr{padding-top:6px;padding-bottom:0}
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 @media(min-width:900px){.hgrid{grid-template-columns:minmax(0,1fr) minmax(0,365px);gap:20px;align-items:center}}
 .trow{display:flex;align-items:baseline;gap:2px 16px;flex-wrap:wrap;margin-bottom:2px}
 .by{color:var(--soft);margin:0;font-size:15px}
-.lead{font-size:16px;line-height:1.45;margin:0}
-.meet{display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:7px 12px 7px 8px}
+.lead{font-size:16px;line-height:1.45;margin:0}.lead+.lead{margin-top:4px}
+.meet{display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:5px 12px 5px 8px}
 .meet svg{width:44px;height:48px;flex:none}
 .meet h2{font-size:15px;line-height:1.25;margin:0;letter-spacing:0}
 .meet p{margin:0;font-size:14px;line-height:1.35}
 .rdot{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--red);vertical-align:-1px;margin-right:6px;flex:none}
 .tabs-band{padding-block:0}
 .trowtabs{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--line)}
-@media(min-width:900px){.trowtabs{flex-direction:row-reverse;align-items:flex-end;justify-content:space-between;gap:24px}.meet{max-width:760px;margin:6px 0 5px}}
+@media(min-width:900px){.trowtabs{gap:4px}.meet{margin:6px 0 0}.meet h2{display:inline;margin-right:6px}.meet p{display:inline}}
 .tablist[hidden]{display:none}
 .tablist{display:flex;gap:2px;flex-wrap:wrap;flex:none}
-.tab{background:none;border:0;border-bottom:3px solid transparent;padding:8px 16px;font-size:17px;font-weight:600;color:var(--soft);cursor:pointer;margin-bottom:-1px}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:6px 14px;font-size:17px;font-weight:600;color:var(--soft);cursor:pointer;margin-bottom:-1px}
 @media(max-width:600px){.tab{padding:8px 9px;font-size:16px}}
 .tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
 .tab:focus-visible{outline:3px solid var(--sel);outline-offset:-3px;border-radius:6px 6px 0 0}
@@ -76,25 +76,27 @@ button{font:inherit;color:inherit}
 <header class="band hdr"><div class="wrap">
 <div>
 <div class="trow"><h1>How I work with AI</h1><p class="by">Sathya Narayanan · December 2026</p></div>
-<p class="lead">I work with one executive assistant, Alan. Alan is defined by a shared context, and I run that same context on Claude, ChatGPT and Gemini. Start with a day, then look at examples and skills, then at the setup. Red dots mark where things broke.</p>
+<p class="lead">I have tried organizing how I work with AI through different prisms/dimensions in each of the tabs below. At a high level, I am approaching my work with AI as an artificial colleague with some really impressive skills, very jagged in terms of what it can do.</p>
+<p class="lead">I work with one executive assistant, Alan. Alan is defined by a shared context, and I run that same context on Claude, ChatGPT and Gemini. Red dots mark where things broke.</p>
 </div>
 
 </div></header>
 
 <div class="band tabs-band"><div class="trowtabs">
-<aside class="meet" aria-labelledby="meet-h"><svg aria-hidden="true"><use href="#alanhead"/></svg><div><h2 id="meet-h">Alan, my executive assistant</h2><p>Alan is quirky, hard working and well informed. He can stay with a long task from start to finish, and he learns a new skill when I give him guidance. He is capable of making multiple copies of himself that I can work with in parallel.</p></div></aside>
+<aside class="meet" aria-labelledby="meet-h"><svg aria-hidden="true"><use href="#alanhead"/></svg><div><h2 id="meet-h">Alan, my executive assistant</h2><p>Alan is quirky, hard working and well informed. He can stay with a long task from start to finish, and he more or less learns a new skill when I give him guidance. He is capable of making multiple copies of himself that I can work with in parallel.</p></div></aside>
 <div class="tablist" id="tablist" role="tablist" aria-label="Views" hidden>
 <button class="tab" role="tab" id="tab-day" data-tab="day" aria-controls="panel-day" aria-selected="true">A day</button>
 <button class="tab" role="tab" id="tab-examples" data-tab="examples" aria-controls="panel-examples" aria-selected="false" tabindex="-1">Examples</button>
 <button class="tab" role="tab" id="tab-skills" data-tab="skills" aria-controls="panel-skills" aria-selected="false" tabindex="-1">Skills</button>
 <button class="tab" role="tab" id="tab-setup" data-tab="setup" aria-controls="panel-setup" aria-selected="false" tabindex="-1">The setup</button>
+<button class="tab" role="tab" id="tab-framework" data-tab="framework" aria-controls="panel-framework" aria-selected="false" tabindex="-1">CTI's Framework in Action</button>
 </div>
 </div></div>
 
 <style>
-#panel-day{padding-top:6px;padding-bottom:16px}
-#skit{max-width:max(820px,calc((100svh - var(--chrome,346px))*2));margin:0 auto}
-.shead{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin:0 0 6px}
+#panel-day{padding-top:4px;padding-bottom:16px}
+#skit{max-width:max(640px,calc((100svh - var(--chrome,462px))*2));margin:0 auto}
+.shead{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin:0 0 4px}
 .shead .time{font-size:14px;font-weight:700;color:var(--soft);white-space:nowrap}
 .shead h3{margin:0;font-size:clamp(19px,1.9vw,23px);line-height:1.2}
 .dramatize{color:var(--soft);margin:0 0 0 auto;font-size:14px}
@@ -242,7 +244,7 @@ button{font:inherit;color:inherit}
 .idc .stamp{display:block;font-size:13px;color:var(--ok);visibility:hidden}
 .idc.st .stamp{visibility:visible}
 #cast{display:none}
-.below{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.below{display:flex;flex-direction:column;gap:2px;margin-top:4px}
 #slot{min-height:46px;display:flex;align-items:center}
 #cap{margin:0;font-size:16px;line-height:1.45;max-width:100ch}
 #cap a{color:var(--ink);font-size:15px;margin-left:8px;text-underline-offset:3px;white-space:nowrap}
@@ -282,10 +284,16 @@ button{font:inherit;color:inherit}
 #ids{max-width:340px}
 .dramatize{margin-left:0}
 .sdots{flex:1 1 100%;order:-1}
-.stoggle{margin-left:auto}
+.stoggle{margin-left:auto}.stoggle+.stoggle{margin-left:0}
 }
 </style>
+<style>
+.purpose{margin:0 0 12px;padding:8px 14px;border-left:4px solid var(--c1);background:color-mix(in srgb,var(--c1) 12%,var(--bg));border-radius:0 8px 8px 0;font-size:15px;line-height:1.4}
+.purpose b{margin-right:6px}
+#panel-day .purpose{max-width:max(640px,calc((100svh - var(--chrome,462px))*2));margin:0 auto 6px}
+</style>
 <section class="band" id="panel-day" role="tabpanel" aria-labelledby="tab-day"><div class="wrap">
+<p class="purpose"><b>Purpose</b> To show what working with Alan looks like across one day, before the abstract picture of the setup.</p>
 <div id="skit" hidden>
 <div class="shead"><span class="time" id="s-time">Morning</span><h3 id="s-title">Arriving</h3><p class="dramatize">A dramatization. The requests are real, from the last two weeks.</p></div>
 <div class="stage" id="stage">
@@ -423,9 +431,9 @@ button{font:inherit;color:inherit}
 <div class="ov wl" id="wl2" hidden></div>
 <div class="ov" id="pcard" data-s="none"><small>Why this matters</small><p id="pq"></p><svg id="pen" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34 l4 -12 l20 -20 l8 8 l-20 20z" fill="#466d9a"/><path d="M6 34 l4 -12 l8 8z" fill="#f2d3a0"/></svg></div>
 <div class="ov" id="ids" data-s="none">
-<button class="idc" type="button" data-i="0" disabled>ID 4K7<span class="stamp">Reviewed</span></button>
-<button class="idc" type="button" data-i="1" disabled>ID 9QT<span class="stamp">Reviewed</span></button>
-<button class="idc" type="button" data-i="2" disabled>ID 2MB<span class="stamp">Reviewed</span></button>
+<button class="idc" type="button" data-i="0" disabled>Group A<span class="stamp">Reviewed</span></button>
+<button class="idc" type="button" data-i="1" disabled>Group B<span class="stamp">Reviewed</span></button>
+<button class="idc" type="button" data-i="2" disabled>Group C<span class="stamp">Reviewed</span></button>
 </div>
 <div class="ov" id="board" aria-label="The board">
 <div class="col today" id="col-today"><h4>Today</h4>
@@ -442,6 +450,7 @@ button{font:inherit;color:inherit}
 <div class="nav">
 <button class="btn" type="button" id="back">Back</button>
 <div class="sdots" id="sdots" aria-label="Scenes"></div>
+<button class="stoggle" type="button" id="auto" hidden>Pause</button>
 <button class="stoggle" type="button" id="stoggle" aria-expanded="false" aria-controls="script">Read as a script</button>
 <button class="btn primary" type="button" id="next">Next</button>
 </div>
@@ -483,21 +492,21 @@ button{font:inherit;color:inherit}
 <p class="act">Sathya rewrites it. The line now reads: "Clearly identifying the current quality of a project and ways to improve it is a skill that will remain valuable."</p>
 <p><b>Alan:</b> That is better. I will add it to our writing notes.</p>
 <p class="note"><span class="rdot" aria-hidden="true"></span><span>Where it broke: drafts lost my tone. I still edit the words students read.</span></p>
-<h3>Scene 6. Midday. My OK is the signal.</h3>
+<h3>Scene 6. Midday. The poster page goes out.</h3>
 <p class="act">One copy of Alan raises its note with a tick.</p>
 <p><b>Alan:</b> The poster page is updated. I opened it the way a student would.</p>
 <p><b>Sathya:</b> OK.</p>
 <p><b>Alan:</b> Your OK is my signal. Publishing to Canvas.</p>
 <p class="act">The page flies to Canvas. The "CST499 poster assignment" card gets a tick.</p>
 <h3>Scene 7. Afternoon. Grading.</h3>
-<p class="act">The second copy of Alan lays out a stack of small cards, each labelled only with an ID such as "ID 4K7", "ID 9QT", "ID 2MB".</p>
+<p class="act">The second copy of Alan lays out three stacks of small cards, "Group A", "Group B" and "Group C". Each card inside carries only an ID.</p>
 <p><b>Alan:</b> Grading is ready. The submissions are sorted into groups, with a draft comment for each student.</p>
-<p><b>Sathya:</b> Who is this one?</p>
+<p><b>Sathya:</b> Who is in this group?</p>
 <p><b>Alan:</b> I do not know. I only see IDs. Astra can see the names.</p>
 <p class="act">Astra rolls in.</p>
-<p><b>Astra:</b> I run on ChatGPT, which the university agreement covers. I enter the grades after you review them.</p>
-<p class="act">Each card is stamped "Reviewed". Astra carries the stack to Canvas, and the "Grade CST349" card gets a tick.</p>
-<p class="note"><span class="rdot" aria-hidden="true"></span><span>Where it broke: I decided student names next to grades should be seen only by the tool the university agreement covers. Nothing is entered before my review.</span></p>
+<p><b>Astra:</b> I run on ChatGPT, which the university agreement covers. I enter the grades after you have looked at each group.</p>
+<p class="act">Sathya looks through each group and stamps it "Reviewed". Astra carries the stack to Canvas, and the "Grade CST349" card gets a tick.</p>
+<p class="note"><span class="rdot" aria-hidden="true"></span><span>Where it broke: I decided student names next to grades should be seen only by the tool the university agreement covers. I look at each group carefully before anything is entered. I do not read every comment.</span></p>
 <h3>Scene 8. Afternoon. Paper and pen.</h3>
 <p><b>Alan:</b> You have been switching between three things. Time for paper and pen.</p>
 <p class="act">Sathya sits with a notebook. The robots go quiet. The window light moves.</p>
@@ -553,7 +562,8 @@ button{font:inherit;color:inherit}
 </style>
 <section class="band" id="panel-examples" role="tabpanel" aria-labelledby="tab-examples"><div class="wrap">
 <h2>Examples, from operational to strategic</h2>
-<p class="intro">The same assistant works at three levels. At the operational level Alan does almost all of it and I check the result. At the strategic level I do the thinking and Alan asks the questions.</p>
+<p class="purpose"><b>Purpose</b> To show the range of work I do with Alan, from routine updates to strategy, and how my part changes at each level.</p>
+<p class="intro">The same assistant works at three levels. At the operational level Alan does almost all of it, and I rely on him or on a skill I wrote for him. At the strategic level I do the thinking and Alan asks the questions.</p>
 <div class="ex" id="ex">
 <div>
 <div class="stairs" role="group" aria-label="Levels">
@@ -567,7 +577,7 @@ button{font:inherit;color:inherit}
 <article class="lvl on" data-l="1">
 <p class="n">Level 1</p><h3>Operational</h3>
 <p class="desc">Day-to-day tasks that are done the same way each time.</p>
-<p class="mine"><b>My part:</b> I say what to change, or I set it up once, and I check the result.</p>
+<p class="mine"><b>My part:</b> I say what to change, or I set it up once as a skill. I do not look at every result.</p>
 <div class="split" style="--a:80%" aria-hidden="true"><span class="sa">Alan</span><span class="sm">Me</span></div>
 <h4 class="grp">Click and update</h4>
 <ul>
@@ -585,11 +595,11 @@ button{font:inherit;color:inherit}
 <article class="lvl" data-l="2">
 <p class="n">Level 2</p><h3>Tactical</h3>
 <p class="desc">Turning a goal into work: drafts, analysis, and things built and tried out with students.</p>
-<p class="mine"><b>My part:</b> I review every item, I rewrite what goes out in my name, and I decide what each thing is for.</p>
+<p class="mine"><b>My part:</b> I decide what each thing is for, and I am closely involved in the words that go out in my name. For the rest I look at each category, not at every item.</p>
 <div class="split" style="--a:50%" aria-hidden="true"><span class="sa">Alan</span><span class="sm">Me</span></div>
 <h4 class="grp">Draft and analyze</h4>
 <ul>
-<li><p><b>Grading.</b> Alan sorts the submissions into groups and drafts a comment for each student, using anonymous IDs. I review each one before Astra enters it.</p></li>
+<li><p><b>Grading.</b> Alan sorts the submissions into groups and drafts a comment for each student, using anonymous IDs. I do not read every grade and comment. I sort them into categories and look at each category carefully before Astra enters them.</p></li>
 <li><p><b>Nudges to students.</b> Alan prepares the list and the message, and I send it.</p></li>
 <li><p><b>Survey results.</b> Alan turns the course survey responses into one visual screen I can take in.</p></li>
 </ul>
@@ -642,6 +652,7 @@ button{font:inherit;color:inherit}
 </style>
 <section class="band" id="panel-skills" role="tabpanel" aria-labelledby="tab-skills"><div class="wrap">
 <h2>Skills, what Alan has been taught</h2>
+<p class="purpose"><b>Purpose</b> To show how I teach Alan a way of working once, as a file, so that he can use it again and other people can read it.</p>
 <p class="intro">A skill is a short page of instructions that Alan reads before a kind of task. Each one is a one-screen checklist, with the full rules and their history kept in a second file. Most lines in a skill come from a correction I made to Alan's work.</p>
 <p class="lnote">Links open on GitHub. Three skills live in a private repo, so the link opens a copy made on 5 December 2026.</p>
 <h3 class="sgrp">Writing in my voice</h3>
@@ -708,6 +719,7 @@ button{font:inherit;color:inherit}
 </style>
 <section class="band" id="panel-setup" role="tabpanel" aria-labelledby="tab-setup" style="padding-top:16px"><div class="wrap">
 <h2>The setup</h2>
+<p class="purpose"><b>Purpose</b> To show the parts behind the day, how they fit together, and where things broke.</p>
 <p class="hint">Click a ring or a red dot.</p>
 <div class="setup">
 <div>
@@ -749,6 +761,152 @@ button{font:inherit;color:inherit}
 </div>
 </div></section>
 
+
+<style>
+#panel-framework{padding-top:16px}
+#panel-framework .intro{max-width:76ch;margin:0 0 14px}
+.fw-note{max-width:76ch;margin:0 0 26px;padding:12px 16px;border-left:4px solid var(--c1);background:color-mix(in srgb,var(--c1) 14%,var(--bg));border-radius:0 8px 8px 0;font-weight:600}
+.fw-h{font-size:21px;margin:26px 0 10px}
+.fw-stack{display:flex;flex-direction:column-reverse;gap:6px;max-width:860px}
+.layer{display:grid;grid-template-columns:3em minmax(0,13em) minmax(0,1fr);gap:4px 14px;align-items:baseline;padding:10px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface)}
+.layer .num{font-weight:700;color:var(--soft);font-variant-numeric:tabular-nums}
+.layer b{font-size:16px}
+.layer p{margin:0;font-size:15px}
+.l1{border-left:5px solid var(--c5)}.l2{border-left:5px solid var(--c2)}.l3{border-left:5px solid var(--c3)}.l4{border-left:5px solid var(--c1)}
+@media(max-width:640px){.layer{grid-template-columns:2.4em minmax(0,1fr)}.layer p{grid-column:2}}
+.fw-cap{color:var(--soft);font-size:14px;margin:8px 0 4px}
+.fw-link{font-weight:600;color:var(--ink);text-underline-offset:3px}
+.cards3{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.cards3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cards2{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.cards2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fcard{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--tc,var(--line));border-radius:10px;padding:14px 18px;display:flex;flex-direction:column;gap:8px}
+.fcard h4{margin:0;font-size:18px;line-height:1.3}
+.fcard .qt{font-style:italic;color:var(--soft)}
+.fcard p{margin:0;font-size:15px}
+.fcard .btn{align-self:flex-start;margin-top:auto;font-size:15px;min-height:40px;padding:6px 14px}
+.c-sdl{--tc:var(--tsdl)}.c-is{--tc:var(--tis)}.c-ab{--tc:var(--tab)}
+:root{--tsdl:light-dark(#2f6fb3,#7fb6f0);--tis:light-dark(#2e8a7b,#74cdbd);--tab:light-dark(#7a55b8,#b9a0ea);--tsym:light-dark(#b0661d,#f0b06a);--thv:light-dark(#4f8a2e,#9fd27a);--tchk:light-dark(#5b6470,#aab3bd)}
+.checks{display:grid;gap:10px 22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:800px){.checks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.checks p{margin:0;font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 8px}
+.tg{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 9px;border:1.5px solid var(--c);background:color-mix(in srgb,var(--c) 16%,var(--bg));white-space:nowrap}
+.t-sdl{--c:var(--tsdl)}.t-is{--c:var(--tis)}.t-ab{--c:var(--tab)}.t-sym{--c:var(--tsym)}.t-hv{--c:var(--thv)}.t-chk{--c:var(--tchk)}
+.chat{list-style:none;margin:10px 0 0;padding:0;max-width:860px;display:flex;flex-direction:column;gap:14px}
+.ce{scroll-margin-top:20px}
+.ce .who{display:block;font-size:13px;font-weight:700;color:var(--soft);margin-bottom:2px}
+.ce p{margin:0 0 8px}
+.ce p:last-child{margin-bottom:0}
+.ce.s{display:flex;flex-direction:column;align-items:flex-end}
+.bub{max-width:min(88%,640px);background:color-mix(in srgb,var(--c3) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--c3) 40%,var(--bg));border-radius:14px 14px 4px 14px;padding:10px 14px;overflow-wrap:anywhere}
+.mk{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;justify-content:flex-end;margin:0 0 4px;max-width:min(88%,640px)}
+.mks{font-size:13px;color:var(--soft)}
+.abub{background:var(--surface);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 14px;overflow-wrap:anywhere;max-width:min(96%,760px)}
+.abub ul,.abub ol{margin:0 0 8px;padding-left:22px}
+.abub li{margin:2px 0}
+.abub code,.chat code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:color-mix(in srgb,var(--ink) 8%,var(--bg));border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
+.url{overflow-wrap:anywhere;word-break:break-all}
+.pn{font-style:italic;color:var(--soft)}
+details summary{cursor:pointer;font-weight:600;font-size:15px;color:var(--ink);list-style:none;margin:2px 0 6px;display:inline-flex;align-items:center;gap:6px}
+details summary::-webkit-details-marker{display:none}
+details .plus{display:inline-grid;place-items:center;width:22px;height:22px;border:1.5px solid var(--ink);border-radius:50%;font-weight:700;line-height:1}
+details[open] .plus{transform:rotate(45deg)}
+details summary:focus-visible{outline:3px solid var(--sel);outline-offset:2px;border-radius:4px}
+.ce.flash .bub,.ce.flash .abub{box-shadow:0 0 0 3px var(--fc,var(--sel));transition:box-shadow .3s}
+.ce.flash[data-tag=sdl]{--fc:var(--tsdl)}.ce.flash[data-tag=is]{--fc:var(--tis)}.ce.flash[data-tag=ab]{--fc:var(--tab)}
+.smallnote{color:var(--soft);font-size:14px;margin:6px 0}
+</style>
+<section class="band" id="panel-framework" role="tabpanel" aria-labelledby="tab-framework"><div class="wrap">
+<h2>CTI Human Value Framework</h2>
+<p class="purpose"><b>Purpose</b> We need to practice this so that we can refine it, understand how to implement this in our own life before we can "teach" students how to do this.</p>
+<p class="intro">This whole page was made in one chat with Alan, over a weekend. The chat is below, as it happened. I use it here as an example of symbiotic thinking, and of the three capabilities the framework names.</p>
+
+<h3 class="fw-h">The framework in one screen</h3>
+<div class="fw-stack">
+<div class="layer l1"><span class="num">01</span><b>The science</b><p>Self-Determination Theory. People develop most durably when three needs are met: autonomy, connectedness and competence.</p></div>
+<div class="layer l2"><span class="num">02</span><b>Symbiotic Thinking</b><p>"A human-led practice of pursuing wisdom in partnership with other intelligences, human or artificial." Its two everyday practices are daily habits (Slow Down, Know Yourself, Take the Lead) and conversations (listening, talking, reading, writing).</p></div>
+<div class="layer l3"><span class="num">03</span><b>Durable capabilities</b><p>Self-Directed Learner, Integrative Solver, Adaptive Builder.</p></div>
+<div class="layer l4"><span class="num">04</span><b>Outcomes</b><p>Superagency and Human Value.</p></div>
+</div>
+<p class="fw-cap">The Human Value Framework, for human work in an AI-augmented workforce.</p>
+<p><a class="fw-link" href="https://computingtalentinitiative.org/framework/">Read the framework</a></p>
+<h3 class="fw-h">Three capabilities in this chat</h3>
+<div class="cards3">
+<article class="fcard c-sdl"><span class="tg t-sdl" style="align-self:flex-start">SDL</span><h4>An example of the Self-Directed Learner</h4><p class="qt">"Metacognitive awareness for just-in-time learning."</p><p>Partway through, I asked whether the levels in the Examples tab should follow an established framework. I did not know the business literature on this. Alan offered three frameworks and I chose one. Then I asked for the reference, and for evidence of how widely it is accepted. Alan also told me where it does not fit: it was written about organizations, and I am applying it to one person.</p><button class="btn showm" type="button" data-tag="sdl">Show these moments in the chat</button></article>
+<article class="fcard c-is"><span class="tg t-is" style="align-self:flex-start">IS</span><h4>An example of the Integrative Solver</h4><p class="qt">"Ability to connect different domains and perspectives in pursuing a solution."</p><p>The page was shaped by asking how different people would read it. The team needed to see a day before an abstract picture. A colleague's document could not be quoted in a public folder. Students appear only as IDs. A reader on GitHub cannot open a private file, so three skills became labelled copies.</p><button class="btn showm" type="button" data-tag="is">Show these moments in the chat</button></article>
+<article class="fcard c-ab"><span class="tg t-ab" style="align-self:flex-start">AB</span><h4>An example of the Adaptive Builder</h4><p class="qt">"Executing through cycles of build, test, and adapt."</p><p>The first version was a spreadsheet. I asked Alan to check it for repetition, and the repetition showed that the format was wrong. After that came a sketch of three layouts, the circles, the skit, the examples and the skills. Each version was built, looked at, and changed.</p><button class="btn showm" type="button" data-tag="ab">Show these moments in the chat</button></article>
+</div>
+<h3 class="fw-h">The two outcome questions</h3>
+<div class="cards2">
+<article class="fcard"><h4>Superagency</h4><p class="qt">"What problems are now within my reach that I would not have attempted before?"</p><p>This page is one answer. It is an interactive skit with four other tabs, made in one chat.</p></article>
+<article class="fcard"><h4>Human Value</h4><p class="qt">"What would be worse about my solutions if the problem was simply handed over to AI?"</p><p>The first draft Alan made on his own was a table that repeated itself. The change of approach, the skit, the words "my executive assistant", the answers in the Impact ring and the decision about what is public came from me.</p></article>
+</div>
+<h3 class="fw-h">What I checked and what I relied on</h3>
+<p class="fw-cap">From the chat record. I am still working out this balance: where I can rely on Alan, where I should write a skill and let Alan use it, and where I need to be heavily involved.</p>
+<div class="checks">
+<p><b>I checked:</b> the word "AI" in place of "Claude". The sentence about ChatGPT and student names. The choice of the three levels. The decision to publish the page.</p>
+<p><b>I wrote myself:</b> the description of Alan. The answers in the Impact ring. The idea of the skit, and of full copies of Alan.</p>
+<p><b>I relied on Alan for:</b> reading the team's folder. Drafting every tab. Checking the first sheet for repetition. Finding the reference. Checking each build in a test browser.</p>
+<p><b>Not confirmed by me in the chat:</b> the lines Alan and I speak in the skit. Two example lines, on nudges and on survey results. How the animations move.</p>
+</div>
+<h3 class="fw-h" id="chat-h">The chat</h3>
+<div class="legend" aria-label="Marker tags"><span class="tg t-sdl">SDL</span><span class="tg t-is">IS</span><span class="tg t-ab">AB</span><span class="tg t-sym">Symbiotic thinking</span><span class="tg t-hv">Human value</span><span class="tg t-chk">Checking and relying</span></div>
+<p class="smallnote">Colleagues' names are replaced with [a colleague]. A few sentences are left out and marked. Alan's tool use is not shown. Nothing else is changed.</p>
+<ol class="chat" id="chat" aria-labelledby="chat-h">
+<li class="ce s" data-tag=sym><div class="mk"><span class="tg t-sym">Symbiotic thinking</span><span class="mks">What I am doing: I bring a request from my team and ask Alan to think with me.</span></div><div class="bub"><span class="who">Sathya</span><p><span class="pn">[A colleague's message to the team is left out. It asked each person to analyze how they use AI before the next all-hands.]</span></p><p>Read through the links and help me think about this</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p><span class="pn">[Left out: Alan's summary of two colleagues' documents.]</span></p><p><strong>Where yours would differ.</strong> Your use is of a different kind: standing instructions, state kept in files, work handed to agents, review loops, a budget across models.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><p>You also have the failures on record: the scheduled tasks you stopped, becoming the bottleneck on detailed plans, the worry about losing your tone, and the Canvas data line you drew. A third inventory in their format would add little. An account of what you hand off, what you keep and where it broke would add the piece the other two don't have.</p><p><strong>The empty folder matters most.</strong> <span class="pn">[a colleague]</span>'s suggestion asks each person to name a workflow they want improved. That is the same conversation an AI Ambassador guide will need to have with a campus office.</p><p>I don't know what Tuesday's discussion set as the purpose. <span class="pn">[a colleague]</span>'s report frames it as informing curriculum for learners, and the folder name frames it as team problem solving. So the one question that decides the rest: do you see this exercise as preparation for the team to act as AI Ambassador guides, or as a separate get-to-know-our-habits activity?</p></details></div></li>
+<li class="ce s" data-tag=sym><div class="mk"><span class="tg t-sym">Symbiotic thinking</span><span class="mks">What I am doing: I give my own read of the purpose first, and then ask for a recommendation.</span></div><div class="bub"><span class="who">Sathya</span><p>Probably a separate get-to-know-out-habits activity to start with but naturally grow into preparation for the team to act as AI Ambassador guides.</p><p>What would you recommend I submit as my contribution</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>I'd submit a short spreadsheet in <span class="pn">[a colleague]</span>'s format, with two columns hers doesn't have: <strong>what I hand off and what I keep</strong>, and <strong>where it broke</strong>.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Same format, because the activity is get-to-know.</strong> Rows that sit beside <span class="pn">[a colleague]</span>'s are easy for the team to compare on Tuesday. A long report from the director would read as the standard to meet, and that would work against people sharing openly.</li><li><strong>The hand-off column is where your use differs.</strong> <span class="pn">[a colleague]</span> and <span class="pn">[a colleague]</span> both describe AI as something they think with. Your rows would show work that is delegated: grading feedback drafted for your review, code merged without you reading it, a daily board kept current across chats. The team has not seen that kind of use written down yet.</li><li><strong>The "where it broke" column is the part I'd push hardest for.</strong> <span class="pn">[one sentence left out]</span> You have several you have already put into words: the scheduled tasks you stopped, becoming the bottleneck on detailed plans, drafts that lost your tone, and the student data you decided AI should not see. If you list these, others are more likely to list theirs. They also show the team what a guide has to notice at a partner site.</li></ul><p>Five or six rows is enough: courses and grading, program design and proposals, running the day, coding, and one personal row if you want to match the others.</p><p>I'd leave the <span class="pn">[a colleague]</span> scheduling trial out of this sheet. It is a case of helping someone else change a workflow, so it belongs in the case studies folder once the dry run is done.</p><p>I can draft the rows from your repo files for you to edit, which would save you the two hours <span class="pn">[a colleague]</span> spent. Do you want that, in this format?</p></details></div></li>
+<li class="ce s" data-tag=chk><div class="mk"><span class="tg t-chk">Checking and relying</span><span class="mks">What I am doing: I let Alan draft from my files.</span></div><div class="bub"><span class="who">Sathya</span><p>Sure</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>The draft is in your Drive as How I Use AI - Sathya. I have not put it in <span class="pn">[a colleague]</span>'s folder, so nobody on the team sees it until you move it.</p><p>It has six work rows in <span class="pn">[a colleague]</span>'s columns, plus the two added ones:</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li>Course design and student pages</li><li>Grading and feedback</li><li>Checking AI work with other AI</li><li>CTI program design, proposals and outreach</li><li>Running my day</li><li>Coding and tools</li></ul><p>Three things to check when you edit:</p><ul><li><strong>There is no personal row.</strong> <span class="pn">[a colleague]</span> and <span class="pn">[a colleague]</span> both included personal use. I had nothing you have told me to draw on, so add one if you want yours to match.</li><li><strong>The "Where it broke" column is blunt.</strong> It includes the class where you had to improvise from a deck, the reminder email that went to a whole CST286 class, and the two automated jobs that failed for weeks. All of these come from your own notes, and the two automation items are from September, so confirm they are still how you would describe them.</li><li><strong>The coding row says you are not reviewing code.</strong> That is accurate, but the team may read it as a recommendation.</li></ul><p>Is there anything in that column you would not want the team to read?</p><p>Saved — the helper will sync it.</p></details></div></li>
+<li class="ce s" data-tag=chk><div class="mk"><span class="tg t-chk">Checking and relying</span><span class="mks">What I am doing: I correct a word so that the sheet is accurate.</span></div><div class="bub"><span class="who">Sathya</span><p>Lets not say Claude, instead say AI - beause some of the items, in particular for grading, I use ChatGPT as well</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Done. Every "Claude" in How I Use AI - Sathya now reads "AI", and the link is the same.</p><p>Two cells needed more than the swap, so please read them:</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Grading, "Where it broke".</strong> "AI should not see student names" would have been wrong, because ChatGPT does see them. It now says that student names next to grades are seen only by ChatGPT, which is covered by the CSU agreement, and the other tools work with anonymous IDs.</li><li><strong>Checking AI work with other AI, "Description".</strong> It now reads "Having a second and a third AI tool review what the first one produces before I see it."</li></ul><p>Is the ChatGPT sentence in the grading row how you want the team to read it?</p></details></div></li>
+<li class="ce s" data-tag=chk><div class="mk"><span class="tg t-chk">Checking and relying</span><span class="mks">What I am doing: I confirm one sentence, and then ask Alan to check his own work.</span></div><div class="bub"><span class="who">Sathya</span><p>Yes, that is fine.</p><p>Can you look at what you have written to see if there are redundancy?</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Yes, there is redundancy in four places. I have not changed anything yet.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>The same failure appears in four rows.</strong> "I had to rewrite it because it did not sound like me" is in the course row (rewrote the same things, guidance not followed), the grading row (lost my personal touch), the CTI row twice ("too AI-y", and the worry about losing your touch), and again under checking AI with other AI (the writing problem). This is the largest repeat. It is one finding, and it would be stronger said once in full, with a short pointer from the other rows.</li><li><strong>"What the work is like" and "What I hand off and what I keep" overlap in most rows.</strong> In grading, both say you review before anything goes into Canvas. In coding, both say you do not review the code. In the course row, both say AI builds the page from text you approved. The first column should describe how the work runs, and the second should carry who does what.</li><li><strong>"Outputs" repeats "What I worked on."</strong> Review pages, slide decks, the daily board and proposal drafts each appear in both columns of their row.</li><li><strong>The second-reviewer idea is in three rows.</strong> It has its own row, and it also shows up in grading ("Second set of eyes", reviews of student evaluations) and in coding ("A second tool reviews each change").</li></ul><p>Two small ones: each Description mostly restates its Area, and the last two bullets in the CTI "Where it broke" cell make the same point.</p><p>I would keep all of <span class="pn">[a colleague]</span>'s columns so the sheets still compare, and cut inside the cells instead. That would shorten the sheet by about a third. Should I make those cuts?</p></details></div></li>
+<li class="ce s" data-tag=ab><div class="mk"><span class="tg t-ab">AB</span><span class="mks">What I am doing: I step back and change the approach.</span></div><div class="bub"><span class="who">Sathya</span><p>I am actually wondering if we should take a different approach. Define Alan, cowork repos as context and Athena as refernce. I work with Alan as an assistant who is quirky, hard working, well informed, does good research and can click through and setup things on Canvas or email, Slack, zoom AI notes, work on file in Gdrive etc. Cowork is a large scratch pad for a lot of work products that allow me to switch between my two computers, switch between Claude, ChatGPT and Gemini, and also have more unstructured information compared to Alan.<br>Over time, Alan knows more about me, my work (has access to the common curriculum repo).</p><p>All of my workflows are through Alan, as an assistant, I start the day with different threads of conversations that include brainstorming design skills development for Alan, action items. Tracking of information updating files on g drive or on common curriculum with setup on canvas. Sending emails automating tasks (for example have dot by ChatGPT keeping track of reference requests from my students. And drafting one for each of them and then taking care of all the uploading as the students apply to various places).<br>This setup really allows me to do a lot thinking building testing, analyzing data, sending nudges to students, grading assignments, keeping track of my priority list etc etc</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>I think the new approach is the better one, and it explains the redundancy. The rows kept repeating because your use is not six separate activities. It is one working relationship with an assistant that carries context, and the sheet split that relationship into areas.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><p>What the new frame gives the team that the sheet did not:</p><ul><li><strong>The setup is the finding.</strong> <span class="pn">[a colleague]</span> and <span class="pn">[a colleague]</span> describe chats. You describe an assistant that knows your work over time, a scratch pad that lets you move between two computers and three AI tools, and a shared reference in Athena. The setup, more than any one task, is what makes your use different.</li><li><strong>A day is easier to follow than a table.</strong> "I start the day with several threads: brainstorming, action items, tracking, setup on Canvas, emails" tells the team how it feels to work this way.</li></ul><p>Two cautions:</p><ul><li><strong>As you wrote it, it is all upside.</strong> "This setup really allows me to do a lot" is true, but without the failures it reads as a pitch for your way of working. The failures were the part I thought would help the team most, and they now fit in one short section instead of six cells.</li><li><strong>"All of my workflows are through Alan" is not quite what you do.</strong> ChatGPT handles grading where names are involved, Dot tracks the reference requests, and Gemini reviews drafts. "One main assistant, plus other tools for specific jobs" is more accurate, and it is also more useful to a team that is mostly on ChatGPT.</li></ul><p>So I would replace the sheet with a one-page write-up in three parts: the setup, a day in it, and what has not worked.</p><p>Do you want the third part, what has not worked, kept in?</p></details></div></li>
+<li class="ce s" data-tag=sym><div class="mk"><span class="tg t-sym">Symbiotic thinking</span><span class="mks">What I am doing: I correct Alan&#x27;s picture of how the tools relate, and ask for something visual.</span></div><div class="bub"><span class="who">Sathya</span><p>Yes, I agree. We should highlight the failures. On your second point, even when I am working with charge PT or Gemini, they are technically. Alan instantiated under those llms, because they have the same context. We just tend to use Alan as a name for when Claude is doing those works and refer to Astra or carbon etc to separate out the instantiations. </p><p>I agree that we should present at least a day in my life that is based on a composite of let's say the last 2 weeks to show the variety of different things I do with examples of the chat. </p><p>I think we should build this visually, maybe as a stack or concentrix circles. Or I'm sure you can probably think of a few more ways to make this very intuitively obvious to the readers in terms of what I am doing</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>What each one does:</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>A. Circles.</strong> You are at the center, the context sits around you, the AI tools around that, and the apps where the work lands on the outside. It shows that the context stays the same while the AI tool changes, which is the point you just made. It cannot show time.</li><li><strong>B. Stack.</strong> It holds the same four layers and is easier to label, but it reads like a technical architecture diagram.</li><li><strong>C. A day.</strong> It shows the threads you run in a composite day, with a real chat example on each. This is the one the team will recognize from their own work. It cannot show the setup.</li></ul><p>I would use A and C together on one page, with the circles on top and the day underneath. The failures then get marked where they happened. For example, losing your tone sits between the context and the AI tool, and the reminder that emailed a whole class sits at the outer ring. That placement shows the team where to watch, which a list cannot do.</p><p>For the day, I would pull the last two weeks from your inbox notes and past chats, and you would approve which chat examples appear before anything is built.</p><p>Circles plus a day: is that the picture you want?</p></details></div></li>
+<li class="ce s" data-tag=hv><div class="mk"><span class="tg t-hv">Human value</span><span class="mks">What I am doing: I add what the work is for.</span></div><div class="bub"><span class="who">Sathya</span><p>Sure. Maybe there is a circle at the end which is impact or something like that. And each of the circles should be clickable and show details for example, context showing Alan co-work and then Athena the common curriculum and even the commons repo.</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>The page is being built now by an Opus agent, from text I wrote. It has five clickable rings (Me, Context, AI tools, Apps, Impact), red dots on the boundaries where things broke, and the day underneath. It stays private to you until you share it.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><p>While it builds, here are the seven stops I chose for the day. Each uses what you typed in a chat from the last two weeks, lightly trimmed, or the name of a status note.</p><ol><li><strong>Start the day.</strong> Your reMarkable journal message, and the board update that follows.</li><li><strong>Plan something new.</strong> "Can we plan the video together?" for the capstone festival.</li><li><strong>Change an assignment.</strong> The CST499 final poster update: remove Task 1, simplify the self-check, move the due date.</li><li><strong>Grade an assignment.</strong> The CST349 Sprint 3 goal and quality assurance plan, with Alan drafting, you reviewing and Astra entering the grades.</li><li><strong>Write to the Leadership Council.</strong> Your request for a concise message about CTI's work.</li><li><strong>Fix a student problem.</strong> The two students locked out of The Commons chats, with their names removed.</li><li><strong>Teach Alan something.</strong> The development process for learning trails, written down as a skill.</li></ol><p><span class="pn">[one sentence left out]</span></p><p>I also added one line you did not say, in the Impact ring: "An open question for me: how do we know this is better for students, and not only faster for me?" Remove it if it is not your question.</p><p>Are these seven the right stops, or would you swap any?</p></details></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan, after a copy finished a build</span><p>The page is ready: How I work with AI <span class="pn">[private draft link]</span>. Only you can see it until you share it.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>The setup.</strong> Five rings you can click: Me, Context, AI tools, Apps and Impact. The Context ring lists Alan, cowork, Athena, Common-Curriculum and The Commons.</li><li><strong>Where it broke.</strong> Eleven red dots sit on the boundaries between rings. Each opens a card with what happened and, where your notes say, what you changed.</li><li><strong>A day.</strong> The seven stops I listed, each with your message or the status note it came from. Clicking a stop lights up the rings it touched.</li></ul><p>It was checked in a headless browser at laptop and phone widths, in light and dark. I have not clicked through it myself, so the first real read is yours.</p><p>Three things to look at as you click through:</p><ul><li>The seven stops, which I chose without your answer.</li><li>The open question I added in the Impact ring.</li><li>Three of the red dots have no "what I changed" line, because I do not know what you did after the quiet job failures and the whole-class reminder. Tell me and I will add it.</li></ul><p>The Google Sheet from earlier is still in your Drive, and this page replaces it.</p><p>Saved — the helper will sync it.</p></details></div></li>
+<li class="ce s" data-tag=is><div class="mk"><span class="tg t-is">IS</span><span class="mks">What I am doing: I think about what my team will understand first.</span></div><div class="bub"><span class="who">Sathya</span><p>We should start with a day in my work life. Use a visual human for me and a robot/ai for Alan, almost play it out like a skit, with me coming to office and saying hello, Alan telling me about my priorities or me telling him about my priorities and him saying sounds good, just remember this something else is due. I give him instructions to get a few of the work started, he creates prompts and launches agents to work on them etc. use your imagination to make it an interestive interesting imaginative Interactive skit. And then let's do the abstract understanding of the setup using the concentric circles in a second tab</p></div></li>
+<li class="ce s" data-tag=chk><div class="mk"><span class="tg t-chk">Checking and relying</span><span class="mks">What I am doing: I check on Alan when the chat goes quiet.</span></div><div class="bub"><span class="who">Sathya</span><p>Are you ok?</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Yes, I'm fine. The rebuild is still running, and I should have told you that before going quiet.</p><p>An Opus agent is reworking the page from a script I wrote for it:</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Tab 1, "A day".</strong> A skit on a small office stage with you and Alan as a robot. It has nine scenes, from "Good morning, Alan" to closing the day. In some scenes the viewer acts as you: picking two pieces of work to start, saying "too much" to a long plan, rewriting a line for students, and stamping graded cards as reviewed before Astra enters them.</li><li><strong>Tab 2, "The setup".</strong> The concentric circles and red dots, as they are now.</li></ul><p>Three of the failures are played out inside the skit, each with a link to its red dot in the setup tab.</p><p>The link you have still shows the earlier version. I will publish the new one to the same link when the agent hands it back and I have looked at it, and I will tell you then.</p></details></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan, after a copy finished a build</span><p>The new version is live at the same link: How I work with AI <span class="pn">[private draft link]</span>. It is still private to you.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><p><strong>Tab 1, "A day".</strong> A nine-scene skit on an office stage, with you, Alan as a small blue robot, and a board on the wall. You move through it with Next or the arrow keys. The viewer acts as you in four scenes:</p><ul><li><strong>Two at a time.</strong> You pick two of the four cards, and Alan refuses a third.</li><li><strong>One question at a time.</strong> Alan unrolls a long plan, you say "Too much", and he asks one question.</li><li><strong>The words students read.</strong> You rewrite a line that a student could read as a scolding.</li><li><strong>Grading.</strong> Alan only sees IDs. You stamp each card as reviewed, and Astra enters the grades.</li></ul><p>It ends with Alan saying "Tomorrow's chat will not remember today. The notes will", and a button to the setup.</p><p><strong>Tab 2, "The setup".</strong> The circles and the eleven red dots, as before. Three failures are played inside the skit, and each links to its dot.</p><p>What I checked and what I did not:</p><ul><li>The agent stepped through every scene at laptop and phone widths, in light and dark. I looked at two scenes myself and they read clearly.</li><li>Nobody has watched the animations move, only still frames. Please tell me if anything looks odd in motion.</li><li>On a laptop you have to scroll once to bring the stage and the Next button into view under the header.</li></ul><p>The dialogue is dramatized, so please read your own lines closely. The line you rewrite in scene 5 and its replacement are your real words from October, and the rest I wrote.</p><p>Does Alan sound like the assistant you work with?</p><p>Saved — the helper will sync it.</p></details></div></li>
+<li class="ce s" data-tag=ab><div class="mk"><span class="tg t-ab">AB</span><span class="mks">What I am doing: I read the first version and say what is missing.</span></div><div class="bub"><span class="who">Sathya</span><p>It is probably a good starting point - you may want to name the robot Alan - and put Sathya on the human.<br>We should probably add a tab with examples and show a few examples of work I do with AI - at different levels - manual clicking and updating things all the way to design and strategic decision. Include some of the examples I added earlier</p><p>Have a tab on tools that AI is connected to.</p><p>Also the description of Alan as a quirty, hardworking, well-informed, ability to do long form tasks, learning new skills when provided guidance.</p><p>Also - on the impact - it shoudn't be the products, but the ability to try and build things that I would never have tried (Superagency) with examples</p></div></li>
+<li class="ce s" data-tag=ab><div class="mk"><span class="tg t-ab">AB</span><span class="mks">What I am doing: I remove a piece that is already covered.</span></div><div class="bub"><span class="who">Sathya</span><p>Hold, we don't need tab for AI tools, that is covered in the setup</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>The changes are being built now, and there is no tools tab. The link will show the new version once I have checked it, and I will tell you then.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Names.</strong> "Sathya" under the human and "Alan" under the robot, plus "Astra" when she comes in.</li><li><strong>Meet Alan.</strong> A small card near the top, in your words: quirky, hard working and well informed, able to stay with a long task, and learning a new skill when you give him guidance.</li><li><strong>Examples tab.</strong> A staircase of five levels, with a bar on each showing how much is Alan and how much is you:<ol><li><strong>Click and update.</strong> The CST499 poster change, exam papers, archiving email.</li><li><strong>Track and repeat.</strong> Dot and the reference letters, the job board, the daily board.</li><li><strong>Draft and analyze.</strong> Grading, nudges to students, survey results.</li><li><strong>Build and test.</strong> Learning trails, course videos, The Commons.</li><li><strong>Design and decide.</strong> The AI Ambassador design, the Leadership Council message, teaching Alan a skill.</li></ol></li><li><strong>Impact ring.</strong> It now says the impact is not the products, but that you try and build things you would never have tried, which you think of as superagency.</li></ul><p>For the Impact examples I chose five and wrote them in your voice: learning trails with simulations, course videos, The Commons and the AI Dojo, the festival website, and this page. Lines like "I would not have built an interactive simulation for one week of one course" are my guess at what you would say.</p><p>Which things would you really not have tried without Alan?</p></details></div></li>
+<li class="ce s" data-tag=is><div class="mk"><span class="tg t-is">IS</span><span class="mks">What I am doing: I make the picture match how I work.</span></div><div class="bub"><span class="who">Sathya</span><p>when the little agent going off to work, have them stay in the view working and possibly even I am workin with them</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Added to the build that is running. The two agents will stay on stage at their own small desks, each labelled with the work it took, and they keep working through the later scenes. Their staging then changes like this:</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Poster assignment.</strong> You walk over and work at that agent's desk, and you rewrite the line for students there with Alan beside you.</li><li><strong>Grading.</strong> You stamp the cards at the grading agent's desk, and Astra comes there to collect them for Canvas.</li><li><strong>End of day.</strong> The agents leave their desks to pin their notes on the board, then power down when Alan does.</li></ul><p>None of the dialogue changes. I will tell you when the new version is at the link.</p></details></div></li>
+<li class="ce s" data-tag=sym><div class="mk"><span class="tg t-sym">Symbiotic thinking</span><span class="mks">What I am doing: I name the relationship in my own words.</span></div><div class="bub"><span class="who">Sathya</span><p>Alan - My executive assistant</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Added to the build. The card near the top will be headed "Alan, my executive assistant", with your description under it, and the opening line will read "I work with one executive assistant, Alan."</p><p>I used a comma in place of the dash. The build is still running, and I will tell you when the new version is at the link.</p></div></li>
+<li class="ce s" data-tag=hv><div class="mk"><span class="tg t-hv">Human value</span><span class="mks">What I am doing: I answer Alan&#x27;s open question myself.</span></div><div class="bub"><span class="who">Sathya</span><p>The impact statement in response to 'An open question for me: how do we know this is better for students, and not only faster for me?'</p><p>I can't try things and make changes rapidly without this setup. For example, I redesigned the home.html look and feel in the middle of the semester. </p><p>I provide reflection and higher order questions opportunities throughout my courses, - and can create examples, learning trails etc. to guide them through this type of thinking they are not used to</p><p>I can send nudges and reminders - I can set reminders to go out - </p><p>I can capture entire conversations on zoom or on phone recorder and keep track of all of them even through I wrk work with 120-160 students</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Your four answers are going into the Impact ring in place of the examples I guessed. The ring will keep the question, and your answers sit under it:</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Rapid change.</strong> You can't try things and make changes rapidly without this setup, with the mid-semester redesign of the course home page as the example.</li><li><strong>Deeper thinking for students.</strong> Reflection and higher order questions throughout your courses, with examples and learning trails that guide students through a kind of thinking they are not used to.</li><li><strong>Nudges and reminders.</strong> You can send them, and set them to go out.</li><li><strong>Every conversation.</strong> You capture whole conversations on Zoom or a phone recorder and keep track of all of them, even with 120 to 160 students.</li></ul><p>I only tidied the wording. One thing to weigh before the team sees it: all four say what you can now do for students. None of them yet says that students are better off, which is what the question asks. Someone on the team may point that out.</p><p>Do you have a signal from students, such as the course survey, that you would add as a fifth answer?</p></details></div></li>
+<li class="ce s" data-tag=hv><div class="mk"><span class="tg t-hv">Human value</span><span class="mks">What I am doing: I add another answer in my own words.</span></div><div class="bub"><span class="who">Sathya</span><p>Giving students autonomy to chose their own goals within some categories and provide sufficient support to help them through those goals - encuraging the use of AI with sufficient guardrails.</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Added as a fifth answer in the Impact ring, under "Student autonomy":</p><p>"I can give students the autonomy to choose their own goals within some categories, and provide enough support to help them through those goals. I can encourage the use of AI with sufficient guardrails."</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><p>I changed "sufficient support" to "enough support" so the word "sufficient" is not used twice. The build is still running, and all of today's changes will arrive together at the same link.</p></details></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan, after a copy finished a build</span><p>The new version is live at the same link: How I work with AI <span class="pn">[private draft link]</span>. Reload the page if you still see the old one.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Names and Alan's card.</strong> "Sathya", "Alan" and "Astra" sit under the characters. A card at the top reads "Alan, my executive assistant", with your description.</li><li><strong>Agents stay on stage.</strong> Each mini agent has its own desk, labelled with the work it took. You stand at the poster agent's desk to rewrite the line, and at the grading desk when Astra comes in.</li><li><strong>Stage fits a laptop.</strong> The whole stage and the Next button now fit on a 1280 by 800 screen without scrolling.</li><li><strong>Examples tab.</strong> A staircase of five levels from "Click and update" to "Design and decide". Clicking a step shows three examples and a bar for how much is Alan and how much is you.</li><li><strong>Impact ring.</strong> It holds your five answers under the question, ending with student autonomy.</li></ul><p>I looked at the grading scene and the Examples tab myself and both read clearly. The agent checked every scene at laptop and phone widths. Nobody has watched the motion, so tell me if the agents typing or the walking looks wrong.</p><p>One placement differs from what I asked for: in the grading scene the ID cards sit on the wall above both desks, and you stand just to the right of the grading desk, because the board leaves no room in front of it.</p><p>Two example lines are my wording and need your check: "Alan prepares the list and the message, and I send it" for nudges, and "Alan turns the course survey responses into one visual screen I can take in."</p><p>Are those two lines true as written?</p><p>Saved — the helper will sync it.</p></details></div></li>
+<li class="ce s" data-tag=sdl><div class="mk"><span class="tg t-sdl">SDL</span><span class="mks">What I am doing: I decide what I need to learn next: is there an accepted framework for this?</span></div><div class="bub"><span class="who">Sathya</span><p>For the examples stages, is there a well established stages of work that business/economic/workforce literature already has, something that is pretty universally accepted we could use for them instead of coming up with our own</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Yes, there are established frameworks, though none is a five-step ladder like ours. Three are widely used, and each fits a different part of what the staircase shows. I am giving these from what I know, without looking them up today.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Operational, tactical, strategic.</strong> This comes from Robert Anthony's 1965 work on planning and control, and it is the standard hierarchy in management textbooks. Our five steps fold into it cleanly: "Click and update" and "Track and repeat" are operational, "Draft and analyze" and "Build and test" are tactical, and "Design and decide" is strategic.</li><li><strong>Routine and non-routine tasks.</strong> This is from Autor, Levy and Murnane (2003), and it is the standard lens in labor economics for what technology does to jobs. It sorts tasks into routine or non-routine, and cognitive or manual. It fits your audience's workforce interest, but it collapses our five steps into roughly two.</li><li><strong>Stages and levels of automation.</strong> Parasuraman, Sheridan and Wickens (2000) split any task into gathering information, analyzing it, deciding, and acting, and ask how much is automated at each stage. This is the framework behind the "Alan and me" bar, which shows who does how much. It does not describe the kind of work.</li></ul><p>I would use the first one. Everyone on the team already knows the three words, and a campus office will too when the team acts as guides. Our five would stay as groups of examples under the three levels, so nothing is lost.</p><p>One caution on the second framework if anyone raises it. Its original prediction was that computers take the routine tasks and leave the non-routine ones to people. Your examples show AI working at every level, including design, so your page is evidence against that prediction.</p><p>Should I relabel the staircase as three levels: operational, tactical and strategic?</p></details></div></li>
+<li class="ce s" data-tag=sdl><div class="mk"><span class="tg t-sdl">SDL</span><span class="mks">What I am doing: I ask for the source and for evidence, so that I can verify it.</span></div><div class="bub"><span class="who">Sathya</span><p>Yes , include the reference. Along with any evidence for how widely it is accepted</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>The staircase is being rebuilt as three levels now, with the reference on the page. The five groups of examples stay, as sub-sections under the three levels.</p><p><strong>The reference</strong></p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><p>Robert N. Anthony, <em>Planning and Control Systems: A Framework for Analysis</em>, Division of Research, Graduate School of Business Administration, Harvard University, 1965.</p><p>One correction to what I told you earlier. Anthony's own names were strategic planning, management control and operational control. The words "operational, tactical, strategic" are the later textbook form, and the page note says so.</p><p><strong>Evidence that it is widely accepted</strong></p><ul><li><strong>Information systems built on it.</strong> Gorry and Scott Morton introduced the model to that field with their 1971 framework paper for management information systems.</li><li><strong>It is still taught as the standard split.</strong> A current San José State business course presents strategy, tactics and operations as the three decision levels, credited to Anthony in 1965.</li><li><strong>The textbook lasted about 40 years.</strong> Anthony's <em>Management Control Systems</em> ran from a first edition in 1965 to a twelfth in 2007.</li></ul><p><strong>Two limits</strong></p><ul><li>I did not find a citation count or a survey that measures acceptance. The evidence is that later frameworks and textbooks rest on it, and "standard textbook material" is the fair claim.</li><li>Anthony wrote about levels of management in an organization. We are applying them to one person's work with an assistant, and the page note states that plainly.</li></ul><p>I will tell you when the new version is at the link.</p></details></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan, after a copy finished a build</span><p>The Examples tab is updated at the same link: How I work with AI <span class="pn">[private draft link]</span>. Reload if you still see five steps.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Three levels.</strong> The staircase is now Operational, Tactical and Strategic, and the bar on each shows how much is Alan and how much is you.</li><li><strong>Your examples are unchanged.</strong> All fifteen are still there word for word, grouped under the three levels:<ul><li>Operational holds "Click and update" and "Track and repeat".</li><li>Tactical holds "Draft and analyze" and "Build and test".</li><li>Strategic holds "Design and decide".</li></ul></li><li><strong>The reference is on the page.</strong> A note at the bottom of the tab, "Where the three levels come from", cites Anthony (1965) and Gorry and Scott Morton (1971). It says that Anthony's own names were operational control, management control and strategic planning, and that you are applying an organization's levels to one person's work.</li></ul><p>I looked at the Tactical level myself and it reads clearly. The other two tabs were not touched.</p><p>The nudges and survey-results lines under Tactical are still my wording, so check them when you read that level.</p><p>Saved — the helper will sync it.</p></details></div></li>
+<li class="ce s" data-tag=is><div class="mk"><span class="tg t-is">IS</span><span class="mks">What I am doing: I show the team what is underneath.</span></div><div class="bub"><span class="who">Sathya</span><p>Let's add a skills tab, listing key skills, their purpose and design and link to the MD file itself on the repo.</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>A Skills tab is being built now. It will sit between Examples and The setup.</p><p>I found about forty skill files across your repos and chose ten, in three groups. Each card gives the skill's purpose, its design, and a link to the file on GitHub.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Writing in my voice:</strong> <code>writing-for-the-reader</code>, <code>writing-to-teach</code>, <code>writing-assignments</code></li><li><strong>Teaching and grading:</strong> <code>assignment-review</code>, <code>slides</code>, <code>dojo-design</code>, <code>building-canvas-fall-2026</code></li><li><strong>Working together:</strong> <code>daily-orchestrator</code>, <code>astra-review-cycle</code>, <code>session-handoff</code></li></ul><p>The tab opens with what a skill is: a short page of instructions Alan reads before a kind of task, built as a one-screen checklist, where most lines come from a correction you made.</p><p>Three of the links will not open for the team. <code>daily-orchestrator</code> and <code>astra-review-cycle</code> are in the Alan repo, and <code>session-handoff</code> is in cowork, and I understand both repos are private to you. The cards carry a "Private repo" label so nobody is surprised by a dead link.</p><p>Should those three stay with the label, or should I leave them out and show only skills the team can open?</p></details></div></li>
+<li class="ce s" data-tag=chk><div class="mk"><span class="tg t-chk">Checking and relying</span><span class="mks">What I am doing: I decide what can be public and how it is labelled.</span></div><div class="bub"><span class="who">Sathya</span><p>If it is in a private repo (Alan or cowork), make a copy of the text, explicitly identify it as copy. We will publish this whi how work with I in cti2.0 folder in common curriculum. Make a new folder within it</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>The three copies are saved, and the Skills tab is being changed to point at them. The page itself goes into the folder when the build finishes.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>New folder.</strong> <code>cti2.0/how-i-work-with-ai/</code> in Common-Curriculum. The page will be <code>index.html</code> there, with the copies in a <code>skills</code> subfolder.</li><li><strong>Copies, marked as copies.</strong> <code>daily-orchestrator</code>, <code>astra-review-cycle</code> and <code>session-handoff</code> each open with a note saying the file is a copy of a private skill, made on 5 December 2026, that the original may have changed, and that its rules file is not copied.</li><li><strong>On the cards.</strong> Those three will carry a chip "Copy of a private skill", and the link will read "Open the copy".</li></ul><p>I left two lines out of the <code>daily-orchestrator</code> copy, because the folder is in a repo that syncs straight to GitHub. <span class="pn">[one sentence left out]</span> The copy's note says two lines about personal reminders were left out.</p><p>The same concern applies to the page. Once <code>index.html</code> is saved in Common-Curriculum, it is on GitHub with the "where it broke" dots, including the reminder that emailed a whole class and the line about ChatGPT and student names.</p><p>Are you comfortable with those red dots being in that repo, or should I hold the page back until you have read them once more?</p></details></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan, after a copy finished a build</span><p>The Skills tab is live at your private link: How I work with AI <span class="pn">[private draft link]</span>. Reload to see four tabs: A day, Examples, Skills and The setup.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Ten skills in three groups.</strong> Each card shows the skill name, the repo it lives in, its purpose, its design, and a link to the file on GitHub.</li><li><strong>The three private ones are marked.</strong> <code>daily-orchestrator</code>, <code>astra-review-cycle</code> and <code>session-handoff</code> carry a chip "Copy of a private skill", and their link reads "Open the copy".</li><li><strong>The copies are in place.</strong> They are in <code>cti2.0/how-i-work-with-ai/skills/</code> in Common-Curriculum, each opening with the note that it is a copy.</li></ul><p>I looked at the Skills tab myself and it reads clearly. I have not opened the GitHub links, so I can't confirm they resolve until the sync has pushed the copies.</p><p>The page itself is not in the Common-Curriculum folder yet. I am holding <code>index.html</code> until you answer the question from my last message, because saving it there puts the red dots on GitHub.</p><p>Should I save the page into <code>cti2.0/how-i-work-with-ai/</code> as it stands?</p><p>Saved — the helper will sync it.</p></details></div></li>
+<li class="ce s" data-tag=is><div class="mk"><span class="tg t-is">IS</span><span class="mks">What I am doing: I make the picture accurate for the reader.</span></div><div class="bub"><span class="who">Sathya</span><p>The sub agenta could be full copies of Alan so that it is clear that it is the same model.<br>In Alan's description, say 'is capable of making multiple copies that I can parallely work with'</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Both changes are being built now, and I will tell you when the new version is at the link.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>Full copies of Alan.</strong> The small agents become full-size copies, drawn exactly like Alan. In the "Two at a time" scene each one slides out of him and rolls to its own desk, with a name tag that reads "Alan (copy)". They still do everything the small agents did.</li><li><strong>Alan's card.</strong> It gains a sentence: "He is capable of making multiple copies of himself that I can work with in parallel."</li><li><strong>One caption follows.</strong> The note in that scene now says Alan "starts a copy of himself for each piece of work".</li></ul><p>I wrote "work with in parallel" where you wrote "parallely work with". Nothing in the dialogue changes.</p><p>The page is still not in the Common-Curriculum folder. Only the three skill copies are there.</p></details></div></li>
+<li class="ce s" data-tag=chk><div class="mk"><span class="tg t-chk">Checking and relying</span><span class="mks">What I am doing: I make the call after Alan raised a risk.</span></div><div class="bub"><span class="who">Sathya</span><p>Yes, put it in cti2.0, it is ok</p></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan</span><p>Understood. I will save the page into <code>cti2.0/how-i-work-with-ai/</code> as soon as the current build finishes.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><p>The agent is partway through editing the file for the full-size copies of Alan, so saving it this minute could put a half-changed page on GitHub. When it hands the file back, I will check it, update your private link, and save the same version into the folder in one step. I will then give you the address the team can open.</p></details></div></li>
+<li class="ce a"><div class="abub"><span class="who">Alan, after a copy finished a build</span><p>The page is saved in Common-Curriculum, and your private link shows the same version.</p><details><summary><span class="plus" aria-hidden="true">+</span> Read the whole reply</summary><ul><li><strong>In the repo.</strong> <code>cti2.0/how-i-work-with-ai/index.html</code>, with the three skill copies in the <code>skills</code> subfolder beside it. The saved file matches the one I checked, byte for byte.</li><li><strong>Team address.</strong> Once the sync has pushed it, the page should open at <span class="url">https://profsathya.github.io/Common-Curriculum/cti2.0/how-i-work-with-ai/</span>. I took that address from the pattern your guidebooks page uses, and I have not opened it to confirm the page is being served.</li><li><strong>Full copies of Alan.</strong> The two helpers are now the same size and drawing as Alan, with name tags "Alan (copy)". They split off from him in the "Two at a time" scene and work at their own desks. The stage is wider to fit them.</li><li><strong>Alan's card.</strong> It now ends with "He is capable of making multiple copies of himself that I can work with in parallel."</li></ul><p>I looked at the grading scene myself. All five figures, the board and the name tags fit without overlap on a laptop screen. Two things have not been checked:</p><ul><li>Nobody has watched the motion, including the copies splitting off from Alan.</li><li>On a phone the stage is now short, so the figures are small there. The text below the drawing still carries the scene.</li></ul><p>Nothing has been posted to the team. Sharing the address in <span class="pn">[a colleague]</span>'s folder or on Slack is yours to do.</p><p>Saved — the helper will sync it.</p></details></div></li>
+<li class="ce s" data-tag=sym><div class="mk"><span class="tg t-sym">Symbiotic thinking</span><span class="mks">What I am doing: I turn the chat itself into the example.</span></div><div class="bub"><span class="who">Sathya</span><p>Let's add a new tab called CTI Human Value Framework and use this entire chat as example to show the entire thing being symbiotic thinking, with SDL, a little, on the business literature, IS in thinking about the page from multiple pov, AB in how this was built.</p><p>Keep the chat accurate and your responses can show the top portion with + if they want to read the entire thing. Put marker around showing what I am doing when appropriate.</p><p>Both in existing and this new page, I am not checking everything, I am trying to find a balance between what should be checked by me and what is ok to rely on you.</p></div></li>
+</ol>
+<p class="smallnote">The chat continues. This tab was built from that last message.</p>
+</div></section>
+
 <style>
 footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -767,9 +925,10 @@ const RINGS={
 me:{name:"Me",sum:"What I keep.",color:"--c1",items:[
 ["The purpose","What each activity, page or program is for."],
 ["The decisions","Alan puts one decision in front of me at a time."],
-["The final words","What students, funders and the team read goes through my edit."],
-["The review","I look at every grade and comment before it is entered."],
-["The start","I start each piece of work myself, with a short prompt in a new chat."]]},
+["The final words","I stay close to the words that students, funders and the team read."],
+["The review","I sort grades and comments into categories and look at each category carefully. I do not read every one."],
+["The start","Work starts with a short prompt from me in a new chat."]],
+note:"I am still working out the balance: where I can rely on Alan, where I should write a skill and let Alan use it, and where I need to be heavily involved."},
 context:{name:"Context",sum:"What Alan knows.",color:"--c2",items:[
 ["Alan","Who I am, how I want to work, and the skills we have written down together, such as how to write for students, how to review an assignment, and how to plan my day."],
 ["cowork","A large scratch pad. It holds work in progress and a short status note from every chat. It lets me switch between my two computers, and between Claude, ChatGPT and Gemini."],
@@ -789,7 +948,7 @@ apps:{name:"Apps",sum:"Where the work lands.",color:"--c4",items:[
 ["Slack and Zoom AI notes","What the team said and decided."],
 ["GitHub","Course pages and the tools behind them."],
 ["Asana","Recurring reminders."]]},
-impact:{name:"Impact",sum:"What I can now try.",intro:"The impact is not the products. It is that I can try and build things I would never have tried on my own. I think of this as superagency.",q:"How do we know this is better for students, and not only faster for me?",color:"--c5",items:[
+impact:{name:"Impact",sum:"What I can now try.",intro:"The impact is not the products. It is that I can try and build things I would never have tried on my own. I think of this as superagency.",q:"How do we know this is better for students, and not only faster for me?",lead:"These are a few examples, not the full list.",color:"--c5",items:[
 ["Rapid change","I can't try things and make changes rapidly without this setup. For example, I redesigned the look and feel of the course home page in the middle of the semester."],
 ["Deeper thinking for students","I provide opportunities for reflection and higher order questions throughout my courses. I can create examples and learning trails to guide students through a type of thinking they are not used to."],
 ["Nudges and reminders","I can send nudges and reminders to students, and I can set reminders to go out."],
@@ -818,7 +977,7 @@ const r=ringEls.find(x=>x.dataset.ring===id);r.classList.add("on");r.setAttribut
 panel.classList.remove("fail");panel.replaceChildren();
 const h=el("h3"),sw=el("span",null,"sw");sw.style.background="var("+R.color+")";h.append(sw,el("span",R.name));
 panel.append(h,el("p",R.sum,"sum"));if(R.intro)panel.append(el("p",R.intro,"intro"));if(R.q)panel.append(el("p",R.q,"q"));
-const ul=el("ul");R.items.forEach(([b,t])=>{const li=el("li");li.append(el("b",b),document.createTextNode(t));ul.append(li)});
+if(R.lead)panel.append(el("p",R.lead,"sum"));const ul=el("ul");R.items.forEach(([b,t])=>{const li=el("li");li.append(el("b",b),document.createTextNode(t));ul.append(li)});
 panel.append(ul);if(R.note)panel.append(el("p",R.note,"note"))}
 function showDot(i){
 const d=DOTS[i];clearSel();dotEls[i].classList.add("on");dotEls[i].setAttribute("aria-pressed","true");
@@ -838,9 +997,14 @@ steps.forEach((s,i)=>{s.addEventListener("click",()=>pickLevel(s.dataset.l));
 s.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const o=steps[Math.min(steps.length-1,Math.max(0,i+(e.key==="ArrowRight"?1:-1)))];o.focus();pickLevel(o.dataset.l)}})});
 pickLevel(1);
 
+/* framework tab */
+document.querySelectorAll(".showm").forEach(b=>b.addEventListener("click",()=>{const tag=b.dataset.tag;const all=[...document.querySelectorAll('.ce[data-tag="'+tag+'"]')];if(!all.length)return;
+document.querySelectorAll(".ce.flash").forEach(x=>x.classList.remove("flash"));all.forEach(x=>x.classList.add("flash"));
+all[0].scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});setTimeout(()=>all.forEach(x=>x.classList.remove("flash")),3500)}));
+
 /* tabs and routing */
 const tabs=[...document.querySelectorAll("[role=tab]")];
-const panels={day:$("panel-day"),examples:$("panel-examples"),skills:$("panel-skills"),setup:$("panel-setup")};
+const panels={day:$("panel-day"),examples:$("panel-examples"),skills:$("panel-skills"),setup:$("panel-setup"),framework:$("panel-framework")};
 $("tablist").hidden=false;
 function applyTab(n){tabs.forEach(t=>{const on=t.dataset.tab===n;t.setAttribute("aria-selected",on?"true":"false");t.tabIndex=on?0:-1});for(const k in panels)panels[k].hidden=k!==n}
 function route(){const h=location.hash.slice(1);applyTab(panels[h]?h:"day")}
@@ -853,13 +1017,13 @@ if(j>=0){e.preventDefault();tabs[j].focus();goTab(tabs[j].dataset.tab)}})});
 route();
 
 /* the skit */
-const SC=[["Morning","Arriving"],["Morning","Priorities"],["Morning","Two at a time"],["Mid-morning","One question at a time"],["Mid-morning","The words students read"],["Midday","My OK is the signal"],["Afternoon","Grading"],["Afternoon","Paper and pen"],["Evening","Closing the day"]];
+const SC=[["Morning","Arriving"],["Morning","Priorities"],["Morning","Two at a time"],["Mid-morning","One question at a time"],["Mid-morning","The words students read"],["Midday","The poster page goes out"],["Afternoon","Grading"],["Afternoon","Paper and pen"],["Evening","Closing the day"]];
 const NOTES=[
 {t:"I start each day with a handwritten page. Alan reads it and sets up the board."},
 {t:"Alan writes the prompt and starts a copy of himself for each piece of work. I asked him to cap me at two."},
 {t:"Where it broke: detailed plans made me the bottleneck. Now \"too much\" means the next reply is one question.",dot:0},
 {t:"Where it broke: drafts lost my tone. I still edit the words students read.",dot:2},
-{t:"Where it broke: I decided student names next to grades should be seen only by the tool the university agreement covers. Nothing is entered before my review.",dot:5},
+{t:"Where it broke: I decided student names next to grades should be seen only by the tool the university agreement covers. I look at each group carefully before anything is entered. I do not read every comment.",dot:5},
 {t:"I asked Alan to remind me to step away and think on paper."}];
 const OLD="You can only raise your work after you have said plainly what is missing.";
 const NEW="Clearly identifying the current quality of a project and ways to improve it is a skill that will remain valuable.";
@@ -891,9 +1055,9 @@ const B=[
 {s:5,w:"S",t:"OK."},
 {s:5,w:"A",t:"Your OK is my signal. Publishing to Canvas.",fx:"fly",set:st=>{st.page="fly";st.ag1="ws";done(st,"poster")}},
 {s:6,w:"A",t:"Grading is ready. The submissions are sorted into groups, with a draft comment for each student.",set:st=>{st.time="afternoon";st.page=null;st.sx="ws2";st.ids="shown"}},
-{s:6,w:"S",t:"Who is this one?"},
+{s:6,w:"S",t:"Who is in this group?"},
 {s:6,w:"A",t:"I do not know. I only see IDs. Astra can see the names."},
-{s:6,w:"T",t:"I run on ChatGPT, which the university agreement covers. I enter the grades after you review them.",set:st=>{st.astra="in"}},
+{s:6,w:"T",t:"I run on ChatGPT, which the university agreement covers. I enter the grades after you have looked at each group.",set:st=>{st.astra="in"}},
 {s:6,mode:"stamp",ready:c=>c.st.length===3,dflt:c=>{c.st=[0,1,2]}},
 {s:6,n:4,set:st=>{st.astra="carry";st.ids="sent";done(st,"grade")}},
 {s:7,w:"A",t:"You have been switching between three things. Time for paper and pen.",set:st=>{st.astra="out";st.ids=null;st.sx="home"}},
@@ -964,12 +1128,12 @@ if(mode==="pick"){choices.append(el("span","Pick two cards on the board.","hint"
 else if(mode==="q"){if(ch.answer==="shot")choices.append(btn("No, the link",()=>{ch.answer="link";next()},true));
 else choices.append(btn("A link to the poster",()=>{ch.answer="link";next()}),btn("A screenshot",()=>{ch.answer="shot";refresh()}))}
 else if(mode==="rewrite")choices.append(btn("Rewrite it",()=>{ch.rew=true;next()},true));
-else if(mode==="stamp")choices.append(el("span","Click each card to mark it reviewed.","hint"));
-else if(mode==="end")choices.append(btn("See examples",()=>goTop("examples"),true),btn("See the skills",()=>goTop("skills"),true),btn("See how this is set up",()=>goTop("setup"),true),btn("Play again",()=>{ch={picked:[],answer:null,rew:false,st:[]};show(0,true)}))}
+else if(mode==="stamp")choices.append(el("span","Click each group to mark it reviewed.","hint"));
+else if(mode==="end")choices.append(btn("See examples",()=>goTop("examples"),true),btn("See the skills",()=>goTop("skills"),true),btn("See how this is set up",()=>goTop("setup"),true),btn("See the framework",()=>goTop("framework"),true),btn("Play again",()=>{ch={picked:[],answer:null,rew:false,st:[]};show(0,true)}))}
 function restart(e,c){e.classList.remove(c);void e.getBoundingClientRect();e.classList.add(c)}
 function clearFx(){$("journal").classList.remove("go");$("pcard").classList.remove("pen","fly","pop");$("ids").classList.remove("pop");bub.classList.remove("pop");ORDER.forEach(id=>{cardEls[id].classList.remove("drop");cardEls[id].style.animationDelay=""})}
 function show(k,anim){
-over=null;cur=k;clearFx();
+over=null;cur=k;clearFx();plan();
 const st=fold(k);
 if(anim){const prev=k>0?fold(k-1):init();stage.classList.add("instant");apply(prev,Math.max(k-1,0));void stage.getBoundingClientRect();stage.classList.remove("instant");apply(st,k);
 const b=B[k];let delay=0;
@@ -981,10 +1145,17 @@ if(st.page==="old"&&prev.page!=="old")restart($("pcard"),"pop");
 if(st.ids==="shown"&&!prev.ids)restart($("ids"),"pop");
 if(B[k].w)restart(bub,"pop")}
 else{stage.classList.add("instant");apply(st,k);void stage.getBoundingClientRect();stage.classList.remove("instant")}}
+let auto=false,timer=0;const autoBtn=$("auto");
+function readMs(){const b=B[cur];let n=0;if(b.w)n+=(bub.textContent||"").length;n+=($("cap").textContent||"").length;
+let ms=n?1400+n*45:2500;if(b.fx==="journal")ms+=1100;return Math.min(6000,Math.max(2000,ms))}
+function plan(){clearTimeout(timer);if(!auto)return;timer=setTimeout(tick,0)}
+function tick(){clearTimeout(timer);if(!auto)return;const b=B[cur];if(b.mode||cur>=B.length-1)return;
+timer=setTimeout(()=>{if(!auto)return;if(panels.day.hidden||document.hidden||!script.hidden){timer=setTimeout(tick,1000);return}next()},readMs())}
+function setAuto(v){auto=v;autoBtn.textContent=v?"Pause":"Play";autoBtn.setAttribute("aria-label",v?"Pause the skit":"Play the skit");if(v)plan();else clearTimeout(timer)}
 function refresh(){apply(fold(cur),cur)}
 function next(){const b=B[cur];if(b.ready&&!b.ready(ch))b.dflt(ch);if(cur<B.length-1)show(cur+1,true)}
-function back(){if(cur>0)show(cur-1,false)}
-function jump(k){for(let i=0;i<k;i++){const b=B[i];if(b.ready&&!b.ready(ch))b.dflt(ch)}show(k,false)}
+function back(){setAuto(false);if(cur>0)show(cur-1,false)}
+function jump(k){setAuto(false);for(let i=0;i<k;i++){const b=B[i];if(b.ready&&!b.ready(ch))b.dflt(ch)}show(k,false)}
 $("next").addEventListener("click",next);$("back").addEventListener("click",back);
 ORDER.forEach(id=>cardEls[id].addEventListener("click",()=>{if(B[cur].mode!=="pick")return;
 const p=ch.picked;if(p.includes(id)){ch.picked=p.filter(x=>x!==id);over=null}else if(p.length>=2){over="That is three. Pick two."}else{p.push(id);over=null}refresh()}));
@@ -995,6 +1166,8 @@ if(e.key==="ArrowRight"){e.preventDefault();next()}else if(e.key==="ArrowLeft"){
 const script=$("script"),tog=$("stoggle");
 $("skit").hidden=false;script.hidden=true;$("dram2").hidden=true;
 tog.addEventListener("click",()=>{const open=script.hidden;script.hidden=!open;tog.setAttribute("aria-expanded",open?"true":"false");tog.textContent=open?"Hide the script":"Read as a script"});
+autoBtn.hidden=false;autoBtn.addEventListener("click",()=>setAuto(!auto));
+setAuto(!matchMedia("(prefers-reduced-motion: reduce)").matches);
 show(0,true);
 }
 </script>
