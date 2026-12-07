@@ -84,6 +84,7 @@ a{color:inherit}
 /* ---------- lists ---------- */
 .search{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--white);color:var(--ink)}
 .rows{display:flex;flex-direction:column;gap:7px}
+.row .why{display:block;font-size:12.5px;line-height:1.3;color:var(--bay);margin-top:2px}
 .row{width:100%;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:12px;text-align:left;background:var(--white);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px}
 .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--mist);color:var(--bay);font:700 14px/1 var(--display)}
 .row .nm{font:600 16px/1.25 var(--display);color:var(--ink)}
@@ -383,6 +384,13 @@ function coverage(list,n,already){ const have=new Set((already||[]).flatMap(attr
     out.push(best); for(const a of attrs(best)) have.add(a); rest=rest.filter(s=>s!==best); }
   return out; }
 
+/* A student who picked an area: the area is the first signal. Every table they open adds its topics to the picture, the one on screen counting double and a stamped one counting extra.
+   Visit next is then one safe pick (same area, closest to the picture) and one stretch (another area, sharing a topic), each with a one-line reason. */
+function picture(){ const w={}, ids=st.seen.filter(byId); ids.forEach((id,i)=>{ const k=(i===ids.length-1?2:1)+(st.stamps[id]?1:0); for(const t of byId(id).tags) w[t]=(w[t]||0)+k; }); return w; }
+const liking=(s,w)=>s.tags.reduce((n,t)=>n+(w[t]||0),0);
+const shared=(s,w)=>s.tags.filter(t=>w[t]).sort((a,b)=>w[b]-w[a]);
+const WHY={};
+
 function buildRoute(){
   const r=st.role, sub=st.sub; let list=[];
   const unstamped=S.filter(s=>!st.stamps[s.id]), T=unstamped.length?unstamped:S;
@@ -393,7 +401,9 @@ function buildRoute(){
   if(r==="faculty") list=onePerRoom(lensed.length?lensed:T,4);
   else if(r==="admin") list=onePerRoom(T,5);
   else if(sub==="any") list=r==="student"?coverage(T,5):onePerRoom(T,4);
-  else if(inCat.length){ st.route=inCat.slice(0,3).concat(pick(T.filter(s=>s.cat!==sub),1)).map(s=>s.id); save(); return; }
+  else if(inCat.length){ const three=inCat.slice(0,3), out=T.filter(s=>s.cat!==sub); let fourth=pick(out,1);
+    if(r==="student"){ const w={}; three.forEach(s=>s.tags.forEach(t=>w[t]=(w[t]||0)+1)); const best=out.map((s,i)=>({s,i,n:liking(s,w)})).sort((a,b)=>b.n-a.n||a.i-b.i)[0]; if(best&&best.n>0) fourth=[best.s]; }
+    st.route=three.concat(fourth).map(s=>s.id); save(); return; }
   else list=onePerRoom(T,4);
   st.route=order(list.map(s=>s.id)); save();
 }
@@ -402,6 +412,14 @@ function nextTwo(cur){
   const fits=s=>st.role==="faculty"?!!s.lens[st.sub]:(st.role==="employer"||st.role==="student")&&st.sub!=="any"?s.cat===st.sub:false;
   const planned=st.route.filter(id=>!seen.has(id)&&!st.stamps[id]).map(byId).filter(Boolean);
   const pool=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id));
+  for(const k in WHY) delete WHY[k];
+  if(st.role==="student"&&st.sub!=="any"){ const w=picture(), rank=l=>l.slice().sort((x,y)=>liking(y,w)-liking(x,w)||(st.route.includes(y.id)-st.route.includes(x.id)));
+    const open=planned.concat(pool), inA=rank(open.filter(s=>s.cat===st.sub)), outA=rank(open.filter(s=>s.cat!==st.sub));
+    const safe=inA[0], stretch=outA.find(s=>liking(s,w)>0)||outA[0];
+    const nx=[safe,stretch].filter(Boolean); if(nx.length<2) for(const s of inA.concat(outA)) if(!nx.includes(s)&&nx.length<2) nx.push(s);
+    const plain=t=>!(t.startsWith(st.sub)||st.sub.startsWith(t)), say=l=>l.filter(plain).slice(0,2).join(", ");
+    for(const s of nx){ const sh=say(shared(s,w)); WHY[s.id]=s.cat===st.sub?(sh?"Same area · also "+sh:"Same area"):(area(s)||"Another area")+(sh?" · also "+sh:" · something different"); }
+    return nx; }
   if(st.role==="student"&&st.sub==="any"&&planned.length<2) return planned.concat(coverage(pool,2-planned.length,S.filter(s=>seen.has(s.id)||st.stamps[s.id]).concat(planned)));
   const others=pool
     .sort((x,y)=>(st.role==="family"?alike(me,y)-alike(me,x):0)||(fits(y)-fits(x))||(Math.abs((x.room||0)-(me.room||0))-Math.abs((y.room||0)-(me.room||0)))||((x.table||0)-(y.table||0)));
@@ -507,7 +525,7 @@ function photo(s,f){ return s.photo?`<img class="photo" src="${esc(s.photo)}" al
 function nextRows(nx){
   return nx.map(n=>`<li><button class="row" type="button" data-go="${n.id}">
       <span class="av" aria-hidden="true">${esc(ini(n))}</span>
-      <span><span class="nm">${esc(n.name)}</span><br><span class="pj">${esc(n.project)}</span></span>
+      <span><span class="nm">${esc(n.name)}</span><br><span class="pj">${esc(n.project)}</span>${WHY[n.id]?`<span class="why">${esc(WHY[n.id])}</span>`:""}</span>
       ${whereCell(n)}</button></li>`).join("");
 }
 function pages(s){
