@@ -291,6 +291,8 @@ textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px 
 /* The students and the areas of work come from capstone-festival-data.js (window.FESTIVAL_DATA).
    This page holds the design and the wording only. The data format is described in capstone-festival-site.md. */
 const DATA=window.FESTIVAL_DATA||{areas:{},students:[]};
+const TOURS=DATA.tours||{}; /* faculty tours: one ordered list per lens, each entry {id, why, ask}; drafted in capstone-festival-faculty-tours.md */
+const tour=k=>(TOURS[k]||[]).filter(e=>e&&byId(e.id));
 const CATS=DATA.areas||{};
 const LENS={
   d:{label:"How students made decisions",line:"What they chose, what else they considered, and what the choice cost."},
@@ -405,6 +407,7 @@ function buildRoute(){
     const rest=mostAlike(me,T.filter(s=>s.id!==me.id));
     list=[me,rest[0],rest[1]].filter(Boolean); st.route=list.map(s=>s.id); save(); return; }
   const lensed=T.filter(s=>s.lens[sub]), inCat=T.filter(s=>s.cat===sub);
+  if(r==="faculty"&&tour(sub).length){ st.route=tour(sub).map(e=>e.id); save(); return; }
   if(r==="faculty") list=onePerRoom(lensed.length?lensed:T,4);
   else if(r==="admin") list=onePerRoom(T,5);
   else if(sub==="any") list=r==="student"?coverage(T,5):onePerRoom(T,4);
@@ -420,6 +423,7 @@ function nextTwo(cur){
   const planned=st.route.filter(id=>!seen.has(id)&&!st.stamps[id]).map(byId).filter(Boolean);
   const pool=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id));
   for(const k in WHY) delete WHY[k];
+  if(st.role==="faculty"&&tour(st.sub).length){ const nx=tour(st.sub).filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]=e.why; return nx.map(e=>byId(e.id)); }
   if(st.role==="employer"&&st.list.length){ const stars=st.list.map(byId).filter(Boolean), like=s=>stars.reduce((n,x)=>n+Math.max(0,alike(x,s)),0);
     const nx=planned.concat(pool).filter(s=>!st.list.includes(s.id)).sort((x,y)=>like(y)-like(x)||(fits(y)-fits(x))||(st.route.includes(y.id)-st.route.includes(x.id))).slice(0,2);
     for(const s of nx){ const b=stars.map(x=>({x,n:alike(x,s)})).sort((a,c)=>c.n-a.n)[0]; const sh=s.tags.filter(t=>b.x.tags.includes(t)).slice(0,2).join(", ");
@@ -499,7 +503,7 @@ function ask(){
     <ul class="rows" id="names"></ul>`;
   else if(r==="faculty") body=`<h1 class="h-q">What would you like to see today?</h1>
     <div class="tiles">${Object.entries(LENS).map(([k,v])=>`<button class="tile wide" type="button" data-sub="${k}">${ICON[k]}<span><b>${esc(v.label)}</b><small>${esc(v.line)}</small></span></button>`).join("")}</div>
-    <p class="muted">Each tour is four tables, one per room, chosen for what you want to see.</p>`;
+    <p class="muted">Each question has its own tour, in an order chosen for it. Visit next follows the tour, and the Students tab shows the whole list.</p>`;
   else if(r==="admin"){ buildRoute(); st.seen=[]; return go(st.route[0]); }
   else body=`<h1 class="h-q">${r==="employer"?"What kind of work do you hire for?":"What are you curious about?"}</h1>
     <div class="tiles">${Object.entries(CATS).map(([k,v])=>{ const c=S.filter(s=>s.cat===k).length;
@@ -540,6 +544,13 @@ function nextRows(nx){
       <span><span class="nm">${esc(n.name)}</span><br><span class="pj">${esc(n.project)}</span>${WHY[n.id]?`<span class="why">${esc(WHY[n.id])}</span>`:""}</span>
       ${whereCell(n)}</button></li>`).join("");
 }
+/* Faculty tours: how far along the written answers are, and the switch when they are done */
+const tourSeen=e=>st.seen.includes(e.id)||!!st.stamps[e.id];
+function tourLeft(){ if(st.role!=="faculty") return ""; const w=tour(st.sub).filter(e=>!e.ask), left=w.filter(e=>!tourSeen(e)).length; return w.length&&left?` · ${left} left on this question`:""; }
+function tourDone(){ if(st.role!=="faculty") return ""; const w=tour(st.sub).filter(e=>!e.ask); if(!w.length||w.some(e=>!tourSeen(e))) return "";
+  return `<p class="muted" style="margin:0 0 8px">You have seen all ${w.length} students who wrote an answer to <b>${esc(LENS[st.sub].label)}</b>.</p>`; }
+function tourSwitch(nx){ if(st.role!=="faculty"||!tour(st.sub).length) return ""; const w=tour(st.sub).filter(e=>!e.ask); if(w.some(e=>!tourSeen(e))) return "";
+  return `<p class="k" style="margin-top:14px">Keep going with another question</p><div class="tiles">${Object.entries(LENS).filter(([k])=>k!==st.sub).map(([k,v])=>`<button class="tile wide" type="button" data-sub="${k}">${ICON[k]}<span><b>${esc(v.label)}</b><small>${tour(k).filter(e=>!e.ask).length} students wrote an answer</small></span></button>`).join("")}</div>`; }
 function pages(s){
   const fam=st.role==="family", mine=fam&&s.id===st.sub, f=esc(s.first);
   const q=(fam?s.fam.concat([UNIVERSAL]):[st.role==="faculty"&&s.lens[st.sub]?s.lens[st.sub]:(s.pro||UNIVERSAL)]).filter(Boolean);
@@ -565,7 +576,7 @@ function pages(s){
       <p>${ts?`<b>Stamped ${new Date(ts).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b>Tap the stamp to undo.`:`${place(s)?`<b>${place(s)}</b>`:""}Stamp your passport when you have visited ${f}.`}</p></div>
     ${st.role==="employer"?`<button class="follow${listed(s.id)?" on":""}" type="button" data-list="${s.id}" aria-pressed="${listed(s.id)}">${ICON.star}${listed(s.id)?"On my shortlist":"Worth a follow-up"}</button>`:""}
     ${s.poster||s.linkedin?`<div class="two${s.poster&&s.linkedin?"":" solo"}">${s.poster?`<a class="btn" href="${esc(s.poster)}" target="_blank" rel="noopener" aria-label="${f}'s Interactive Poster">Interactive Poster</a>`:""}${s.linkedin?`<a class="btn ghost" href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="${f} on LinkedIn">LinkedIn</a>`:""}</div>`:""}
-    ${nx.length?`<p class="k" style="margin-top:4px">${st.role==="employer"&&st.list.length?"Visit next · like your shortlist":"Visit next"}</p><ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}`});
+    ${nx.length?`<p class="k" style="margin-top:4px">${st.role==="employer"&&st.list.length?"Visit next · like your shortlist":"Visit next"+tourLeft()}</p>${tourDone()}<ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}${tourSwitch(nx)}`});
   return P;
 }
 function show(id){
@@ -597,7 +608,8 @@ function all(){
     <input class="search" id="q" type="search" placeholder="Name or project" autocomplete="off" aria-label="Search students">
     <ul class="rows" id="allrows"></ul></div>${tabs("all",true)}`;
   const inp=document.getElementById("q"); const draw=()=>{ const t=norm(inp.value.trim());
-    document.getElementById("allrows").innerHTML=S.filter(s=>norm(s.name+" "+s.project+" "+area(s)).includes(t)).map(s=>`<li><button class="row" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:""}<br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")||`<li class="muted">No one matches that yet. Try part of a name.</li>`; };
+    const tr=st.role==="faculty"&&!t?tour(st.sub):[];
+    document.getElementById("allrows").innerHTML=(tr.length?`<li><p class="k">Your tour · ${esc(LENS[st.sub].label)}</p></li>`+tr.map((e,i)=>{ const s=byId(e.id); return `<li><button class="row" type="button" data-go="${s.id}"><span class="av">${i+1}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:""}<br><span class="pj">${esc(s.project)}</span><span class="why">${esc(e.why)}</span></span>${whereCell(s)}</button></li>`; }).join("")+`<li><p class="k" style="margin-top:14px">All ${S.length} students</p></li>`:"")+S.filter(s=>norm(s.name+" "+s.project+" "+area(s)).includes(t)).map(s=>`<li><button class="row" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:""}<br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")||`<li class="muted">No one matches that yet. Try part of a name.</li>`; };
   inp.addEventListener("input",draw); draw();
 }
 
@@ -659,7 +671,7 @@ document.addEventListener("click",e=>{
     const r=sl.getBoundingClientRect(); return turn(e.clientX-r.left<r.width*.3?-1:1); }
   if(b.dataset.turn) return turn(Number(b.dataset.turn));
   if(b.dataset.role){ st.role=b.dataset.role; st.sub=null; st.route=[]; st.seen=[]; st.cur=null; shown=null; save(); return go("ask"); }
-  if(b.dataset.sub){ st.sub=b.dataset.sub; buildRoute(); st.seen=[]; shown=null; return go(st.route[0]); }
+  if(b.dataset.sub){ st.sub=b.dataset.sub; buildRoute(); st.seen=[]; shown=null; return go(st.route.find(id=>!st.stamps[id])||st.route[0]); }
   if(b.dataset.list){ const id=b.dataset.list, i=st.list.indexOf(id); if(i>=0) st.list.splice(i,1); else st.list.push(id); save(); return show(id); }
   if(b.dataset.stamp){ const id=b.dataset.stamp; if(st.stamps[id]) delete st.stamps[id]; else { st.stamps[id]=Date.now(); justStamped=id; } save(); return show(id); }
   if(b.dataset.go){ if(b.dataset.change){ st.role=null; st.sub=null; st.route=[]; st.cur=null; shown=null; save(); }

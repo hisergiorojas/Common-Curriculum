@@ -8,6 +8,271 @@ window.FESTIVAL_DATA = {
     "web": "Web and mobile apps",
     "games": "Games and interactive"
   },
+  "tours": {
+    "d": [
+      {
+        "id": "student-ethan-stucky",
+        "why": "Chose simulation when the real vehicle was unavailable, and can say what testing that gave up."
+      },
+      {
+        "id": "student-lucy-blanco",
+        "why": "Supports uploads instead of pasted text, and can say what setup work that added."
+      },
+      {
+        "id": "student-rene-reyes",
+        "why": "Chose iOS first, and can name who cannot use the app because of it."
+      },
+      {
+        "id": "student-abdalla-ali",
+        "why": "Chose network logging over ticket handling, and knows what practice that gave up."
+      },
+      {
+        "id": "student-robyn-felton",
+        "why": "Chose Bevy over Unity or Godot, and paid for it by learning Rust."
+      },
+      {
+        "id": "student-alejandro-quezada",
+        "why": "Moved from recommending songs to letting the listener organize them, with a smaller model."
+      },
+      {
+        "id": "student-julius-sumagang",
+        "why": "Tested detection at the command line before building the dashboard."
+      },
+      {
+        "id": "student-nikolii-proud",
+        "why": "Chose Android Studio over React Native, which limits who can run the app."
+      },
+      {
+        "id": "student-bhavishya-dash",
+        "why": "Lets the entity remember one match only, and can say what persistent learning would do to later players."
+      },
+      {
+        "id": "student-lucas-tan",
+        "why": "Worked in a Linux VM instead of the Windows build, and can say what that changed."
+      },
+      {
+        "id": "student-jacob-banducci",
+        "why": "Scores an estimate with an interval score instead of right or wrong."
+      },
+      {
+        "id": "student-joshua-lum",
+        "why": "Kept the lab off the home network instead of connecting it to the internet."
+      },
+      {
+        "id": "student-jasmeen-hothi",
+        "why": "Lets fellows add a one-time site instead of recording everything under their main site."
+      },
+      {
+        "id": "student-jack-maldonado",
+        "why": "Put gameplay before visual design, and can list the style work left out."
+      },
+      {
+        "id": "student-augustin-morales",
+        "why": "Treats a blank reading as not delivered rather than missing, which changed the rejected-data count."
+      },
+      {
+        "id": "student-eric-salazar",
+        "why": "Ranks risks by impact instead of treating every alert the same."
+      },
+      {
+        "id": "student-daniel-everman",
+        "why": "Routes demo data through the backend loading path instead of hardcoding it."
+      },
+      {
+        "id": "student-raphael-berjaoui",
+        "why": "Gave weapons different damage and range, and plans player tests to challenge the balance."
+      },
+      {
+        "id": "student-timothy-felde",
+        "why": "Compared several metrics with listeners instead of taking one from the literature."
+      },
+      {
+        "id": "student-gael-romero",
+        "why": "Grants access at the bucket level instead of the project level, and checks for extra access."
+      },
+      {
+        "id": "student-ethan-ayaay",
+        "why": "Built one reusable tutorial component instead of hardcoding instructions into each level."
+      },
+      {
+        "id": "student-andres-naranjo",
+        "why": "Presents three projects instead of one large game, and carries the extra documentation."
+      },
+      {
+        "id": "student-kyan-lee",
+        "why": "Limited the model to electronic dance music instead of a broader dataset."
+      },
+      {
+        "id": "student-aliyah-mcdowell",
+        "why": "Chose the broad Security+ certificate over a focused one, and can say what specialization that gave up."
+      },
+      {
+        "id": "student-carlos-cupa",
+        "why": "Opens on a library of problems instead of dropping the user into one case."
+      },
+      {
+        "id": "student-justin-andreoli",
+        "why": "Switched to alignment ranges from the earlier scoring ranges."
+      },
+      {
+        "id": "student-achsah-jojo",
+        "why": "Chose current catalogs and manual checking over the first page a search returns."
+      },
+      {
+        "id": "student-tanner-butler",
+        "why": "Plans to compare performance, cost, security and scalability instead of choosing familiar services."
+      },
+      {
+        "id": "student-yadhira-bernal-morales",
+        "why": "Paired an AWS application with exam preparation instead of the certificate alone."
+      },
+      {
+        "id": "student-shannyn-cabi",
+        "why": "The same scoring question as Jacob, worth a second account."
+      },
+      {
+        "id": "student-liam-smith",
+        "why": "Made the iPhone central and the Mac peripheral in the Bluetooth design."
+      },
+      {
+        "id": "student-ryan-hopper",
+        "why": "Finished the grader before the grade evaluator, and can say what that delayed."
+      },
+      {
+        "id": "student-ruben-rivers",
+        "why": "Kept the planned app small instead of exploring more AWS services."
+      },
+      {
+        "id": "student-rigoberto-rayon",
+        "why": "No written question yet, so ask the general one.",
+        "ask": true
+      },
+      {
+        "id": "student-neil-cabanilla",
+        "why": "No written question yet, so ask the general one.",
+        "ask": true
+      },
+      {
+        "id": "student-fernando-alvarado",
+        "why": "No written question yet, so ask the general one.",
+        "ask": true
+      }
+    ],
+    "x": [
+      {
+        "id": "student-justin-andreoli",
+        "why": "Brings in biology: RNA motif research decides which residues the game scores."
+      },
+      {
+        "id": "student-eric-salazar",
+        "why": "Brings in management: organizational goals changed how technical findings were read."
+      },
+      {
+        "id": "student-lucy-blanco",
+        "why": "Brings in language: differences between languages shaped the text analysis."
+      },
+      {
+        "id": "student-ethan-stucky",
+        "why": "Brings in robotics: the vehicle's sensors shaped the simulation."
+      },
+      {
+        "id": "student-alejandro-quezada",
+        "why": "Brings in music: listeners' different ideas of similarity changed the interface."
+      },
+      {
+        "id": "student-daniel-everman",
+        "why": "Brings in communication design: earlier design work shaped the world and level screens."
+      },
+      {
+        "id": "student-augustin-morales",
+        "why": "Brings in environmental science: how air-quality readings behave changed the pipeline."
+      },
+      {
+        "id": "student-raphael-berjaoui",
+        "why": "Brings in play: what players expect of each weapon shaped the drawing rules and damage."
+      },
+      {
+        "id": "student-jacob-banducci",
+        "why": "Brings in forecasting: the nature of estimation questions changed the scoring method."
+      },
+      {
+        "id": "student-ethan-ayaay",
+        "why": "Brings in teaching: what new players need shaped the tutorial flow."
+      },
+      {
+        "id": "student-timothy-felde",
+        "why": "Brings in perception: human judgments of sound changed how the metrics were evaluated."
+      },
+      {
+        "id": "student-shannyn-cabi",
+        "why": "Same second field as Jacob: uncertainty in estimation questions changed the scoring design."
+      },
+      {
+        "id": "student-neil-cabanilla",
+        "why": "Part of the DisceRNA biology game. No written answer, so ask in person.",
+        "ask": true
+      }
+    ],
+    "a": [
+      {
+        "id": "student-ethan-stucky",
+        "why": "Made the design choices while AI generated the details, then verified them."
+      },
+      {
+        "id": "student-lucy-blanco",
+        "why": "Found the errors in the first AI-assisted code, and let tests guide the fixes."
+      },
+      {
+        "id": "student-andres-naranjo",
+        "why": "Tested AI-assisted enemy behavior in Unity, and changed it."
+      },
+      {
+        "id": "student-nikolii-proud",
+        "why": "Directed AI to keep the app in small files, and checked its navigation ideas."
+      },
+      {
+        "id": "student-justin-andreoli",
+        "why": "Had AI build levels, and checked its output against the RNA analysis."
+      },
+      {
+        "id": "student-rene-reyes",
+        "why": "Found what the AI-assisted features were missing, and reset priorities."
+      },
+      {
+        "id": "student-robyn-felton",
+        "why": "Tested the AI-suggested math, and changed the game's upgrade pacing."
+      },
+      {
+        "id": "student-daniel-everman",
+        "why": "Directed AI coding tools while keeping control of the feature structure."
+      },
+      {
+        "id": "student-ryan-hopper",
+        "why": "The project is about AI rather than built with it. No written answer, so ask in person.",
+        "ask": true
+      },
+      {
+        "id": "student-jacob-banducci",
+        "why": "Scores AI estimates. No written answer, so ask in person.",
+        "ask": true
+      },
+      {
+        "id": "student-shannyn-cabi",
+        "why": "Scores AI estimates. No written answer, so ask in person.",
+        "ask": true
+      },
+      {
+        "id": "student-kyan-lee",
+        "why": "A machine-learning predictor from front to back. No written answer, so ask in person.",
+        "ask": true
+      },
+      {
+        "id": "student-alejandro-quezada",
+        "why": "Pretrained models that organize music. No written answer, so ask in person.",
+        "ask": true
+      }
+    ]
+  },
   "students": [
     {
       "id": "student-ryan-hopper",
