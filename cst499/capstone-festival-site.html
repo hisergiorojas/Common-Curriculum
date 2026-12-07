@@ -177,6 +177,10 @@ img.photo{object-fit:cover}
 .target.done{border-color:transparent;padding:0;background:transparent}
 .stampzone p{font-size:15.5px;line-height:1.4;color:var(--muted)}
 .stampzone p b{display:block;color:var(--bay);font:700 16px/1.3 var(--display)}
+.follow{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:12px;border-radius:12px;padding:11px 14px;font:600 15px/1.25 var(--display);background:var(--white);color:var(--bay);border:1.5px solid var(--bay)}
+.follow.on{background:var(--bay);color:var(--white)}
+.follow svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.follow.on svg{fill:currentColor}
 
 /* The stamp: the otter spirit mark alone in a ring, in Monterey Bay Blue */
 .stamp{position:relative;display:block;width:148px;aspect-ratio:1;color:var(--bay);transform:rotate(var(--r,-8deg));opacity:.92}
@@ -302,7 +306,8 @@ const ICON={
   mix:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 7h7"/><path d="M19 4l2 3-2 3M19 14l2 3-2 3"/></svg>',
   d:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6c0 3 3 4 6 5s6 2 6 5v2M6 9c0 3 3 4 6 5"/><circle cx="6" cy="3" r="1.5"/><circle cx="18" cy="21" r="1.5"/><circle cx="18" cy="3" r="1.5"/><path d="M18 3v4"/></svg>',
   x:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg>',
-  a:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>'
+  a:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>',
+  star:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>'
 };
 const ROLES={
   family:{label:"Family member or friend",sub:"I am here for a student"},
@@ -336,7 +341,7 @@ const order=ids=>ids.slice().sort((a,b)=>{const x=byId(a),y=byId(b);return (x.ro
 
 /* A visitor's answers stay on their own device. */
 const KEY="capstone-festival-passport-v2";
-const fresh=()=>({role:null,sub:null,route:[],seen:[],stamps:{},cur:null,seed:Math.floor(Math.random()*7)});
+const fresh=()=>({role:null,sub:null,route:[],seen:[],stamps:{},list:[],cur:null,seed:Math.floor(Math.random()*7)});
 let st=fresh();
 try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&typeof j==="object")st=Object.assign(st,j);}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}};
@@ -345,6 +350,7 @@ if(S.length){
   if(!st.stamps||typeof st.stamps!=="object") st.stamps={};
   const stale=Object.keys(st.stamps).filter(id=>!byId(id));
   if(!Array.isArray(st.route)) st.route=[]; if(!Array.isArray(st.seen)) st.seen=[];
+  if(!Array.isArray(st.list)) st.list=[]; st.list=st.list.filter(id=>byId(id)); /* the hiring manager's shortlist */
   const gone=stale.length||st.route.some(id=>!byId(id))||st.seen.some(id=>!byId(id))||(st.cur&&!byId(st.cur))||(st.role==="family"&&!byId(st.sub));
   if(gone){
     stale.forEach(id=>delete st.stamps[id]);
@@ -390,6 +396,7 @@ function picture(){ const w={}, ids=st.seen.filter(byId); ids.forEach((id,i)=>{ 
 const liking=(s,w)=>s.tags.reduce((n,t)=>n+(w[t]||0),0);
 const shared=(s,w)=>s.tags.filter(t=>w[t]).sort((a,b)=>w[b]-w[a]);
 const WHY={};
+const listed=id=>st.list.includes(id);
 
 function buildRoute(){
   const r=st.role, sub=st.sub; let list=[];
@@ -413,6 +420,11 @@ function nextTwo(cur){
   const planned=st.route.filter(id=>!seen.has(id)&&!st.stamps[id]).map(byId).filter(Boolean);
   const pool=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id));
   for(const k in WHY) delete WHY[k];
+  if(st.role==="employer"&&st.list.length){ const stars=st.list.map(byId).filter(Boolean), like=s=>stars.reduce((n,x)=>n+Math.max(0,alike(x,s)),0);
+    const nx=planned.concat(pool).filter(s=>!st.list.includes(s.id)).sort((x,y)=>like(y)-like(x)||(fits(y)-fits(x))||(st.route.includes(y.id)-st.route.includes(x.id))).slice(0,2);
+    for(const s of nx){ const b=stars.map(x=>({x,n:alike(x,s)})).sort((a,c)=>c.n-a.n)[0]; const sh=s.tags.filter(t=>b.x.tags.includes(t)).slice(0,2).join(", ");
+      WHY[s.id]="Like "+b.x.first+(sh?" · "+sh:s.cat===b.x.cat?" · same area":""); }
+    return nx; }
   if(st.role==="student"&&st.sub!=="any"){ const w=picture(), rank=l=>l.slice().sort((x,y)=>liking(y,w)-liking(x,w)||(st.route.includes(y.id)-st.route.includes(x.id)));
     const open=planned.concat(pool), inA=rank(open.filter(s=>s.cat===st.sub)), outA=rank(open.filter(s=>s.cat!==st.sub));
     const safe=inA[0], stretch=outA.find(s=>liking(s,w)>0)||outA[0];
@@ -551,8 +563,9 @@ function pages(s){
   P.push({top:1,h:`<p class="k">Stamp your visit</p>
     <div class="stampzone"><button class="target${ts?" done":""}" type="button" data-stamp="${s.id}" aria-pressed="${!!ts}">${ts?stamp(s.id,false,justStamped===s.id):"Tap to stamp your visit"}</button>
       <p>${ts?`<b>Stamped ${new Date(ts).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b>Tap the stamp to undo.`:`${place(s)?`<b>${place(s)}</b>`:""}Stamp your passport when you have visited ${f}.`}</p></div>
+    ${st.role==="employer"?`<button class="follow${listed(s.id)?" on":""}" type="button" data-list="${s.id}" aria-pressed="${listed(s.id)}">${ICON.star}${listed(s.id)?"On my shortlist":"Worth a follow-up"}</button>`:""}
     ${s.poster||s.linkedin?`<div class="two${s.poster&&s.linkedin?"":" solo"}">${s.poster?`<a class="btn" href="${esc(s.poster)}" target="_blank" rel="noopener" aria-label="${f}'s Interactive Poster">Interactive Poster</a>`:""}${s.linkedin?`<a class="btn ghost" href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="${f} on LinkedIn">LinkedIn</a>`:""}</div>`:""}
-    ${nx.length?`<p class="k" style="margin-top:4px">Visit next</p><ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}`});
+    ${nx.length?`<p class="k" style="margin-top:4px">${st.role==="employer"&&st.list.length?"Visit next · like your shortlist":"Visit next"}</p><ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}`});
   return P;
 }
 function show(id){
@@ -590,12 +603,14 @@ function all(){
 
 /* ---------- my passport ---------- */
 function my(){
-  const n=stampCount(), stamped=S.filter(s=>st.stamps[s.id]);
+  const n=stampCount(), stamped=S.filter(s=>st.stamps[s.id]), shortlist=st.list.map(byId).filter(Boolean);
   const groups=hasRooms?[...new Set(S.map(s=>s.room))].map(r=>({title:r!=null?"Room "+r:"Room to come",list:S.filter(s=>s.room===r)}))
     :[...new Set(S.map(s=>s.cat))].map(c=>({title:CATS[c]||"Students",list:S.filter(s=>s.cat===c)}));
   view.innerHTML=`<div class="wrap"><h1 class="h-q">My passport</h1>
     <p class="muted">This is kept on your phone only. Nothing is shared unless you press the button below.</p>
     <div class="cover"><span class="otter" role="img" aria-label="Otter mark"></span><b>PASSPORT</b><span>Capstone Festival · December 2026</span><small>${st.role?esc(ROLES[st.role].label):"Visitor"}</small></div>
+    ${st.role==="employer"?`<p class="k">My shortlist${shortlist.length?" · "+shortlist.length:""}</p>${shortlist.length?`<ul class="rows">${shortlist.map(s=>`<li><button class="row" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span><br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")}</ul>
+      <button class="btn ghost" type="button" id="copylist" style="margin-top:10px">Copy my list</button><p class="muted" style="margin-top:6px">Names, projects and LinkedIn links, ready to paste.</p><pre class="out" id="listout" hidden></pre>`:`<p class="muted">Tap “Worth a follow-up” on a student's page to add them here.</p>`}`:""}
     <p><b>${n} of ${S.length} stamps.</b> <span class="muted">Tap a circle to open that student.</span></p>
     ${groups.map(g=>`<h2 class="room">${esc(g.title)}</h2><div class="grid">${g.list.map(s=>`<button class="slot" type="button" data-go="${s.id}" aria-label="${esc(s.name)}${s.table!=null?", table "+s.table:""}${st.stamps[s.id]?", stamped":""}">
       <span class="ring${st.stamps[s.id]?" done":""}">${st.stamps[s.id]?stamp(s.id,true,false):(s.table!=null?"Table "+s.table:esc(ini(s)))}</span><em>${esc(s.first)}</em></button>`).join("")}</div>`).join("")}
@@ -612,10 +627,13 @@ function my(){
       <pre class="out" id="out" hidden></pre></div>
     <p class="foot"><button class="link" type="button" id="reset">Clear my answers and start over</button></p></div>${tabs("my",true)}`;
   const $=id=>document.getElementById(id);
+  const cp=$("copylist"); if(cp) cp.addEventListener("click",async()=>{ const txt=shortlist.map(s=>s.name+" · "+s.project+(s.linkedin?" · "+s.linkedin:"")).join("\n");
+    try{ await navigator.clipboard.writeText(txt); cp.textContent="Copied"; }catch(e){ const o=$("listout"); o.hidden=false; o.textContent="Copy this:\n"+txt; } });
   $("c-role").addEventListener("change",e=>{$("v-role").disabled=!e.target.checked;});
   $("share").addEventListener("click",async()=>{ const L=[], d={page:PAGE_ID};
     if($("c-role").checked){ const rk=$("v-role").value; d.visitor=rk?ROLES[rk].label:"not given"; L.push("Here as: "+d.visitor); }
-    if($("c-stamps").checked){ d.visited=stamped.map(s=>s.name).join(", "); d.count=stamped.length; L.push("Students visited (stamps): "+(d.visited||"none yet")); }
+    if($("c-stamps").checked){ d.visited=stamped.map(s=>s.name).join(", "); d.count=stamped.length; L.push("Students visited (stamps): "+(d.visited||"none yet"));
+      if(st.role==="employer"&&shortlist.length){ d.shortlist=shortlist.map(s=>s.name).join(", "); L.push("Shortlist: "+d.shortlist); } }
     const nm=$("v-name").value.trim(), note=$("v-note").value.trim();
     if(nm){ d.name=nm; L.push("Name: "+nm); }
     if(note){ d.note=note; L.push("Comment: "+note); }
@@ -642,6 +660,7 @@ document.addEventListener("click",e=>{
   if(b.dataset.turn) return turn(Number(b.dataset.turn));
   if(b.dataset.role){ st.role=b.dataset.role; st.sub=null; st.route=[]; st.seen=[]; st.cur=null; shown=null; save(); return go("ask"); }
   if(b.dataset.sub){ st.sub=b.dataset.sub; buildRoute(); st.seen=[]; shown=null; return go(st.route[0]); }
+  if(b.dataset.list){ const id=b.dataset.list, i=st.list.indexOf(id); if(i>=0) st.list.splice(i,1); else st.list.push(id); save(); return show(id); }
   if(b.dataset.stamp){ const id=b.dataset.stamp; if(st.stamps[id]) delete st.stamps[id]; else { st.stamps[id]=Date.now(); justStamped=id; } save(); return show(id); }
   if(b.dataset.go){ if(b.dataset.change){ st.role=null; st.sub=null; st.route=[]; st.cur=null; shown=null; save(); }
     if(b.dataset.reset){ st.role=null; st.sub=null; st.route=[]; st.seen=[]; st.cur=null; shown=null; save(); } return go(b.dataset.go); }
