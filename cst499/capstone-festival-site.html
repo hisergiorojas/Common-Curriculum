@@ -372,6 +372,17 @@ function alike(a,b){ if(!a||!b||a.id===b.id) return -1; let n=0;
   return n; }
 function mostAlike(me,list){ return list.map((s,i)=>({s,i,n:alike(me,s)})).sort((x,y)=>(y.n-x.n)||(x.i-y.i)).map(x=>x.s); }
 
+/* The coverage walk, for a student who asked for a mix: each next stop is the student who adds the most the visitor has not seen yet.
+   A new area counts most, then a new lens question, then new topic tags. The seed breaks ties so two visitors are not sent to the same table. */
+const attrs=s=>(s.cat?["cat:"+s.cat]:[]).concat(Object.keys(s.lens).map(k=>"lens:"+k),s.tags.map(t=>"tag:"+t));
+const gain=(s,have)=>attrs(s).reduce((n,a)=>have.has(a)?n:n+(a.startsWith("cat:")?3:a.startsWith("lens:")?1:0.5),0);
+function coverage(list,n,already){ const have=new Set((already||[]).flatMap(attrs)), out=[];
+  let rest=list.map((_,i)=>list[(i+st.seed)%list.length]);
+  while(out.length<n&&rest.length){ const top=Math.max(...rest.map(s=>gain(s,have)));
+    const best=have.size?rest.find(s=>gain(s,have)>=top-1):rest[0]; /* the seed picks the first stop outright, then anyone within a lens of the best, so tours spread out */
+    out.push(best); for(const a of attrs(best)) have.add(a); rest=rest.filter(s=>s!==best); }
+  return out; }
+
 function buildRoute(){
   const r=st.role, sub=st.sub; let list=[];
   const unstamped=S.filter(s=>!st.stamps[s.id]), T=unstamped.length?unstamped:S;
@@ -381,7 +392,7 @@ function buildRoute(){
   const lensed=T.filter(s=>s.lens[sub]), inCat=T.filter(s=>s.cat===sub);
   if(r==="faculty") list=onePerRoom(lensed.length?lensed:T,4);
   else if(r==="admin") list=onePerRoom(T,5);
-  else if(sub==="any") list=onePerRoom(T,r==="student"?5:4);
+  else if(sub==="any") list=r==="student"?coverage(T,5):onePerRoom(T,4);
   else if(inCat.length){ st.route=inCat.slice(0,3).concat(pick(T.filter(s=>s.cat!==sub),1)).map(s=>s.id); save(); return; }
   else list=onePerRoom(T,4);
   st.route=order(list.map(s=>s.id)); save();
@@ -390,7 +401,9 @@ function nextTwo(cur){
   const me=byId(cur), seen=new Set(st.seen.concat([cur]));
   const fits=s=>st.role==="faculty"?!!s.lens[st.sub]:(st.role==="employer"||st.role==="student")&&st.sub!=="any"?s.cat===st.sub:false;
   const planned=st.route.filter(id=>!seen.has(id)&&!st.stamps[id]).map(byId).filter(Boolean);
-  const others=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id))
+  const pool=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id));
+  if(st.role==="student"&&st.sub==="any"&&planned.length<2) return planned.concat(coverage(pool,2-planned.length,S.filter(s=>seen.has(s.id)||st.stamps[s.id]).concat(planned)));
+  const others=pool
     .sort((x,y)=>(st.role==="family"?alike(me,y)-alike(me,x):0)||(fits(y)-fits(x))||(Math.abs((x.room||0)-(me.room||0))-Math.abs((y.room||0)-(me.room||0)))||((x.table||0)-(y.table||0)));
   return planned.concat(others).slice(0,2);
 }
