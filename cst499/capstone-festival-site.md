@@ -18,6 +18,8 @@ All students and projects are made up (the same fifteen as before).
 
 7 Dec, night: faculty Visit next now follows a curated tour instead of a computed one. The data file has `tours`, one ordered list per lens, each entry a student id and a one-line reason drafted from the student's own lens question (`capstone-festival-faculty-tours.md` is the draft, ready for Sathya's check). The route is the whole list; Visit next shows the next two unseen with the reason under the name and a count of how many with a written answer are left. Entries marked `ask` come after the written answers, with "ask in person" reasons, and once every written answer is seen the page offers the other two questions as tiles, which open the first unstamped table of that tour. The Students tab lists the tour in order with every reason above the full list. Three computed designs were drawn first (https://claude.ai/artifact/AbiwPt2X7kSpruT7fNTfpn) and set aside; the built one is https://claude.ai/artifact/DPC6sm6Sv9NAMgqMUjQk6f. Change the tour by editing the draft and re-running the insert, or by editing `tours` in the data file directly.
 
+8 Dec: the bottom tab bar now marks the selected tab with a short blue bar on its top edge, under the bar's border, as well as the blue bold label it had before. Six options were drawn on https://claude.ai/artifact/WnyQJ1xuCf1szpx1dX5Qnt (top mark, icon pill, underline, filled icon, tinted cell, dot); the top mark was chosen, with the underline as the runner-up. It is the `.tabs a[aria-current]::before` rule in the site file.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
