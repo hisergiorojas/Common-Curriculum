@@ -577,14 +577,13 @@ function all(){
 function my(){
   const n=stampCount(), stamped=S.filter(s=>st.stamps[s.id]);
   const noted=stamped.filter(s=>(st.notes[s.id]||"").trim()), nn=noted.length;
-  const groups=hasRooms?[...new Set(S.map(s=>s.room))].map(r=>({title:r!=null?"Room "+r:"Room to come",list:S.filter(s=>s.room===r)}))
-    :[...new Set(S.map(s=>s.cat))].map(c=>({title:CATS[c]||"Students",list:S.filter(s=>s.cat===c)}));
+  const inOrder=stamped.slice().sort((a,b)=>st.stamps[a.id]-st.stamps[b.id]);
   view.innerHTML=`<div class="wrap"><h1 class="h-q">My passport</h1>
     <p class="muted">This is kept on your phone only. Nothing is shared unless you press the button below.</p>
     <div class="cover"><span class="otter" role="img" aria-label="Otter mark"></span><b>PASSPORT</b><span>Capstone Festival · December 2026</span><small>${st.role?esc(ROLES[st.role].label):"Visitor"}</small></div>
-    <p><b>${n} of ${S.length} stamps.</b> <span class="muted">Tap a circle to open that student.</span></p>
-    ${groups.map(g=>`<h2 class="room">${esc(g.title)}</h2><div class="grid">${g.list.map(s=>`<button class="slot" type="button" data-go="${s.id}" aria-label="${esc(s.name)}${s.table!=null?", table "+s.table:""}${st.stamps[s.id]?", stamped":""}">
-      <span class="ring${st.stamps[s.id]?" done":""}">${st.stamps[s.id]?stamp(s.id,true,false):(s.table!=null?"Table "+s.table:esc(ini(s)))}</span><em>${esc(s.first)}</em></button>`).join("")}</div>`).join("")}
+    <p><b>${n} of ${S.length} stamps.</b> <span class="muted">${n?"Tap a stamp to open that student.":"When you stamp a student, the stamp shows here."}</span></p>
+    ${n?`<div class="grid">${inOrder.map(s=>`<button class="slot" type="button" data-go="${s.id}" aria-label="${esc(s.name)}, stamped">
+      <span class="ring done">${stamp(s.id,true,false)}</span><em>${esc(s.first)}</em></button>`).join("")}</div>`:""}
     <div class="panel"><h2 class="label" style="margin:0">Share my visit with the organizers</h2>
       <p class="muted">Tick what to send. The two boxes at the end go only if you write in them.</p>
       <label class="check" for="c-stamps"><input type="checkbox" id="c-stamps" checked><span><b>${n===0?"My stamps":n===1?"My 1 stamp":`My ${n} stamps`}</b><small>${stamped.length?esc(stamped.map(s=>s.name).join(", ")):"None yet"}</small></span></label>
