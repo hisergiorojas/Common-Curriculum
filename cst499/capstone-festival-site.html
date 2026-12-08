@@ -183,6 +183,13 @@ img.photo{object-fit:cover}
 .stamp.in{animation:thump .42s cubic-bezier(.2,.9,.3,1.2) both}
 @keyframes thump{from{transform:rotate(var(--r,-8deg)) scale(1.8);opacity:0}60%{opacity:.92}to{transform:rotate(var(--r,-8deg)) scale(1);opacity:.92}}
 @media (prefers-reduced-motion:reduce){.stamp.in{animation:none}}
+/* the stamp screen, once stamped: the stamp gets smaller and a box for a sentence or two about this student sits beside it */
+.stampzone.noted{align-items:stretch;gap:12px}
+.one.fromtop .stampzone.noted .target,.one.fromtop .stampzone.noted .stamp{width:100px;height:100px}
+.stampzone.noted textarea{flex:1;min-width:0;min-height:0;height:100px;padding:9px 12px;font-size:16px;line-height:1.35;resize:none}
+.stampline{font-size:13.5px;line-height:1.35;color:var(--muted);margin-top:-6px}
+.stampline b{color:var(--bay);font-weight:700}
+@media (max-height:700px){.stampline .more{display:none}}
 /* the stamp screen: next students on one line each, so the screen never needs a scroll */
 .one.fromtop .row{padding:8px 12px}
 .one.fromtop .row>span:nth-child(2){min-width:0}
@@ -324,7 +331,7 @@ const LOGO_WHITE=`<img class="logo" alt="Cal State Monterey Bay" src="data:image
 /* Where "Share my visit" sends a visitor's summary: the web app address of the script attached to the festival spreadsheet.
    Empty means the button only shows what would be shared and sends nothing. */
 const SHARE_URL="https://script.google.com/macros/s/AKfycbymeB9ckvNwwMs-32yeGJGIcDkIL2kRruZTa4jp3t66yL_ekM9LJXuqhhVek_d-V7bp/exec";
-const PAGE_ID="capstone-festival-site 2026-11-23";
+const PAGE_ID="capstone-festival-site 2026-12-08";
 
 const byId=id=>S.find(s=>s.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -334,13 +341,15 @@ const order=ids=>ids.slice().sort((a,b)=>{const x=byId(a),y=byId(b);return (x.ro
 
 /* A visitor's answers stay on their own device. */
 const KEY="capstone-festival-passport-v2";
-const fresh=()=>({role:null,sub:null,route:[],seen:[],stamps:{},cur:null,seed:Math.floor(Math.random()*7)});
+const fresh=()=>({role:null,sub:null,route:[],seen:[],stamps:{},notes:{},cur:null,seed:Math.floor(Math.random()*7)});
 let st=fresh();
 try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&typeof j==="object")st=Object.assign(st,j);}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}};
 /* A phone can hold answers from an earlier list of students (the made-up ones, or a student since removed). Drop what no longer matches anyone, so the stamp count agrees with the circles. */
+if(!st.notes||typeof st.notes!=="object") st.notes={};
 if(S.length){
   if(!st.stamps||typeof st.stamps!=="object") st.stamps={};
+  Object.keys(st.notes).filter(id=>!byId(id)).forEach(id=>delete st.notes[id]);
   const stale=Object.keys(st.stamps).filter(id=>!byId(id));
   if(!Array.isArray(st.route)) st.route=[]; if(!Array.isArray(st.seen)) st.seen=[];
   const gone=stale.length||st.route.some(id=>!byId(id))||st.seen.some(id=>!byId(id))||(st.cur&&!byId(st.cur))||(st.role==="family"&&!byId(st.sub));
@@ -506,8 +515,11 @@ function pages(s){
   /* 3. stamp, then who to visit next */
   const ts=st.stamps[s.id], nx=nextTwo(s.id);
   P.push({top:1,h:`<p class="k">Stamp your visit</p>
-    <div class="stampzone"><button class="target${ts?" done":""}" type="button" data-stamp="${s.id}" aria-pressed="${!!ts}">${ts?stamp(s.id,false,justStamped===s.id):"Tap to stamp your visit"}</button>
-      <p>${ts?`<b>Stamped ${new Date(ts).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b>Tap the stamp to undo.`:`${place(s)?`<b>${place(s)}</b>`:""}Stamp your passport when you have visited ${f}.`}</p></div>
+    ${ts?`<div class="stampzone noted"><button class="target done" type="button" data-stamp="${s.id}" aria-pressed="true" aria-label="Stamped. Tap to undo.">${stamp(s.id,false,justStamped===s.id)}</button>
+      <textarea id="note-${s.id}" data-note="${s.id}" maxlength="300" aria-label="A sentence or two about ${f} (optional)" placeholder="A sentence or two about ${f} (optional)">${esc(st.notes[s.id]||"")}</textarea></div>
+    <p class="stampline"><b>Stamped ${new Date(ts).toLocaleDateString("en-US",{month:"short",day:"numeric"})}.</b> Tap the stamp to undo. <span class="more">Your note stays on this phone until you share your visit from Passport.</span></p>`
+    :`<div class="stampzone"><button class="target" type="button" data-stamp="${s.id}" aria-pressed="false">Tap to stamp your visit</button>
+      <p>${place(s)?`<b>${place(s)}</b>`:""}Stamp your passport when you have visited ${f}.</p></div>`}
     ${s.poster||s.linkedin?`<div class="two${s.poster&&s.linkedin?"":" solo"}">${s.poster?`<a class="btn" href="${esc(s.poster)}" target="_blank" rel="noopener" aria-label="${f}'s ${s.placeholder?"temporary poster":"Interactive Poster"}">${s.placeholder?"Temporary Poster":"Interactive Poster"}</a>`:""}${s.linkedin?`<a class="btn ghost" href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="${f} on LinkedIn">LinkedIn</a>`:""}</div>`:""}
     ${nx.length?`<p class="k" style="margin-top:4px">Visit next</p><ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}`});
   return P;
@@ -564,6 +576,7 @@ function all(){
 /* ---------- my passport ---------- */
 function my(){
   const n=stampCount(), stamped=S.filter(s=>st.stamps[s.id]);
+  const noted=stamped.filter(s=>(st.notes[s.id]||"").trim()), nn=noted.length;
   const groups=hasRooms?[...new Set(S.map(s=>s.room))].map(r=>({title:r!=null?"Room "+r:"Room to come",list:S.filter(s=>s.room===r)}))
     :[...new Set(S.map(s=>s.cat))].map(c=>({title:CATS[c]||"Students",list:S.filter(s=>s.cat===c)}));
   view.innerHTML=`<div class="wrap"><h1 class="h-q">My passport</h1>
@@ -575,6 +588,7 @@ function my(){
     <div class="panel"><h2 class="label" style="margin:0">Share my visit with the organizers</h2>
       <p class="muted">Tick what to send. The two boxes at the end go only if you write in them.</p>
       <label class="check" for="c-stamps"><input type="checkbox" id="c-stamps" checked><span><b>${n===0?"My stamps":n===1?"My 1 stamp":`My ${n} stamps`}</b><small>${stamped.length?esc(stamped.map(s=>s.name).join(", ")):"None yet"}</small></span></label>
+      <label class="check" for="c-notes"><input type="checkbox" id="c-notes" checked><span><b>${nn===0?"My notes about students":nn===1?"My 1 note about a student":`My ${nn} notes about students`}</b><small>${nn?esc(noted.map(s=>s.name).join(", ")):"None yet. After you stamp a student, you can write a sentence or two about them."}</small></span></label>
       <label class="check" for="c-role"><input type="checkbox" id="c-role" checked><span><b>Who I am here as</b></span></label>
       <select class="search sub" id="v-role" aria-label="I am here as"><option value="">Choose one</option>${Object.keys(ROLES).map(k=>`<option value="${k}"${st.role===k?" selected":""}>${esc(ROLES[k].label)}</option>`).join("")}</select>
       <label for="v-name" class="muted"><b>My name</b> (optional)</label>
@@ -589,6 +603,7 @@ function my(){
   $("share").addEventListener("click",async()=>{ const L=[], d={page:PAGE_ID};
     if($("c-role").checked){ const rk=$("v-role").value; d.visitor=rk?ROLES[rk].label:"not given"; L.push("Here as: "+d.visitor); }
     if($("c-stamps").checked){ d.visited=stamped.map(s=>s.name).join(", "); d.count=stamped.length; L.push("Students visited (stamps): "+(d.visited||"none yet")); }
+    if($("c-notes").checked&&nn){ d.notes=noted.map(s=>({student:s.name,note:st.notes[s.id].trim()})); L.push("Notes about students:"); d.notes.forEach(x=>L.push("  "+x.student+": "+x.note)); }
     const nm=$("v-name").value.trim(), note=$("v-note").value.trim();
     if(nm){ d.name=nm; L.push("Name: "+nm); }
     if(note){ d.note=note; L.push("Comment: "+note); }
@@ -618,6 +633,11 @@ document.addEventListener("click",e=>{
   if(b.dataset.stamp){ const id=b.dataset.stamp; if(st.stamps[id]) delete st.stamps[id]; else { st.stamps[id]=Date.now(); justStamped=id; } save(); return show(id); }
   if(b.dataset.go){ if(b.dataset.change){ st.role=null; st.sub=null; st.route=[]; st.cur=null; shown=null; save(); }
     if(b.dataset.reset){ st.role=null; st.sub=null; st.route=[]; st.seen=[]; st.cur=null; shown=null; save(); } return go(b.dataset.go); }
+});
+/* a note about a student is saved on the phone as it is typed */
+document.addEventListener("input",e=>{
+  const t=e.target.closest&&e.target.closest("textarea[data-note]"); if(!t) return;
+  if(t.value.trim()) st.notes[t.dataset.note]=t.value; else delete st.notes[t.dataset.note]; save();
 });
 document.addEventListener("keydown",e=>{
   if(e.target.closest("input,textarea")) return;
