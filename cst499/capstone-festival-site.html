@@ -246,6 +246,9 @@ img.photo{object-fit:cover}
 .slot em{font:600 14px/1.2 var(--display);font-style:normal;color:var(--ink)}
 .room{font:700 13px/1.3 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--bay);border-bottom:1px solid var(--line);padding-bottom:6px}
 /* the who-I-am card at the end of each stop and of the question screen */
+/* the Tour tab: who the visitor is, as a small button beside the heading */
+.headrow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px}
+.whobtn{flex:none;border-radius:999px;padding:7px 12px;font:600 13px/1.2 var(--display);color:var(--bay);background:var(--white);border:1.5px solid var(--line);cursor:pointer}
 .whocard{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;background:var(--white);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:6px}
 .sheet .whocard{flex:none;margin:0 16px;border-radius:12px;background:var(--paper)}
 .sheet .whocard>span{flex:1 1 150px;font-size:13.5px}
@@ -539,7 +542,6 @@ function show(id){
   view.innerHTML=`<div class="pager"><article class="sheet">
     <div class="top">${top}</div>
     <div class="slide">${p.pre||""}<div class="one${p.top?" fromtop":""}">${p.h}</div></div>
-    ${last?whoCard():""}
     <div class="nav"><button class="back" type="button" data-turn="-1"${pg===0?" hidden":""}>Back</button>
       ${last?(nx?`<button type="button" data-go="${nx.id}" aria-label="Next: ${esc(nx.first)}">Next</button>`:""):`<button type="button" data-turn="1">Next</button>`}</div>
     ${tabs("route")}
@@ -557,10 +559,9 @@ function tour(){
     <p><button class="chip" type="button" data-go="start">Choose who I am</button></p>`;
   else{
     const list=st.route.map(byId).filter(Boolean), done=list.filter(s=>st.stamps[s.id]).length;
-    body=`<h1 class="h-q">Your tour</h1>
+    body=`<div class="headrow"><h1 class="h-q">Your tour</h1><button class="whobtn" type="button" data-go="start" data-change="1" aria-label="Here as ${esc(ROLES[st.role].label)}. Change who I am.">${esc(ROLES[st.role].label)} · Change</button></div>
     <p class="muted">${list.length} students picked for you${subLabel()?" · "+esc(subLabel()):""}. ${done} of ${list.length} stamped.</p>
-    <ul class="rows">${list.map(s=>`<li><button class="row${s.id===st.cur?" now":""}" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:s.id===st.cur?`<span class="tag">You are here</span>`:""}<br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")}</ul>
-    ${whoCard()}`;
+    <ul class="rows">${list.map(s=>`<li><button class="row${s.id===st.cur?" now":""}" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:s.id===st.cur?`<span class="tag">You are here</span>`:""}<br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")}</ul>`;
   }
   view.innerHTML=`<div class="wrap">${body}</div>${tabs("route",true)}`;
 }
