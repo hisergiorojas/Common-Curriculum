@@ -546,15 +546,18 @@ function subOptions(){
 }
 function openRoles(view){
   closeRoles();
-  const r=st.role, opts=subOptions();
+  const r=st.role, opts=subOptions(), solo=/-solo$/.test(view||""); view=(view||"").replace(/-solo$/,"");
   if(!r) view="role"; else if(view!=="sub"||!opts) view="role";
   const qlabel={student:"Curious about",employer:"Hiring for",faculty:"Looking at",family:"Here for"}[r];
   const qvalue=r==="family"?((byId(st.sub)||{}).name||""):subLabel();
   const qicon=(opts&&(opts.find(o=>o.k===st.sub)||{}).icon)||ICON.mix||"";
   let cards="", label="", list="";
   if(r){
-    cards=`<button class="pick card${view==="role"?" on":""}" type="button" data-sheet="role" aria-pressed="${view==="role"}">${ROLE_ICON[r]}<span><small>You are here as a</small><b>${esc(ROLES[r].label)}</b></span></button>`;
-    if(qlabel) cards+=`<button class="pick card${view==="sub"?" on":""}" type="button" ${opts?`data-sheet="sub" aria-pressed="${view==="sub"}"`:'data-go="ask"'}>${qicon}<span><small>${qlabel}</small><b>${qvalue?esc(qvalue):"Not chosen yet"}</b></span>${opts?"":CHEV}</button>`;
+    const rolecard=solo?`<div class="pick card on">${ROLE_ICON[r]}<span><small>You are here as a</small><b>${esc(ROLES[r].label)}</b></span></div>`
+      :`<button class="pick card${view==="role"?" on":""}" type="button" data-sheet="role" aria-pressed="${view==="role"}">${ROLE_ICON[r]}<span><small>You are here as a</small><b>${esc(ROLES[r].label)}</b></span></button>`;
+    const subcard=!qlabel?"":solo?`<div class="pick card on">${qicon}<span><small>${qlabel}</small><b>${qvalue?esc(qvalue):"Not chosen yet"}</b></span></div>`
+      :`<button class="pick card${view==="sub"?" on":""}" type="button" ${opts?`data-sheet="sub" aria-pressed="${view==="sub"}"`:'data-go="ask"'}>${qicon}<span><small>${qlabel}</small><b>${qvalue?esc(qvalue):"Not chosen yet"}</b></span>${opts?"":CHEV}</button>`;
+    cards=solo?(view==="sub"?subcard:rolecard):rolecard+subcard;
   }
   if(view==="sub"){
     label=subQuestion();
@@ -738,9 +741,9 @@ function me(){
   const r=st.role, n=stampCount();
   const qlabel={student:"Curious about",employer:"Hiring for",faculty:"Looking at",family:"Here for"}[r];
   const qvalue=r==="family"?(byId(st.sub)||{}).name:subLabel();
-  const role=r?`<div class="mecard role">${ROLE_ICON[r]}<span><small>You are here as a</small><b>${esc(ROLES[r].label)}</b></span><button type="button" data-roles="1">Change</button></div>`
+  const role=r?`<div class="mecard role">${ROLE_ICON[r]}<span><small>You are here as a</small><b>${esc(ROLES[r].label)}</b></span><button type="button" data-sheet="role-solo">Change</button></div>`
     :`<div class="mecard role"><span><small>You are here as a</small><b>Visitor</b></span><button type="button" data-go="start">Choose</button></div>`;
-  const q=r&&qlabel?`<div class="mecard"><span><small>${qlabel}</small><b>${qvalue?esc(qvalue):"Not chosen yet"}</b></span><button type="button" ${subOptions()?'data-sheet="sub"':'data-go="ask"'}>${qvalue?"Change":"Choose"}</button></div>`:"";
+  const q=r&&qlabel?`<div class="mecard"><span><small>${qlabel}</small><b>${qvalue?esc(qvalue):"Not chosen yet"}</b></span><button type="button" ${subOptions()?'data-sheet="sub-solo"':'data-go="ask"'}>${qvalue?"Change":"Choose"}</button></div>`:"";
   view.innerHTML=`<div class="wrap"><h1 class="h-q">Me</h1>${role}${q}
     <p class="muted" style="margin:14px 0 0"><b style="color:var(--ink)">${n} of ${S.length} stamps.</b> Your passport has the full list.</p>
     <button class="btn ghost" type="button" id="startover" style="margin-top:20px">Start over</button>
