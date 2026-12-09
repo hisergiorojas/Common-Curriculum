@@ -24,6 +24,8 @@ All students and projects are made up (the same fifteen as before).
 
 8 Dec, night: a fourth tab, Me, with a person icon. Its page shows "You are here as a Student" with Change (opens the switch-to sheet), the question the visitor chose ("Curious about · Data and AI", "Hiring for", "Looking at", "Here for" by role) with Change (opens the question page), the stamp count, and a Start over button that asks before clearing stamps and role. With that, the "Here as a student · Change who I am" card left the student's last screen, and "Clear my answers and start over" left the Passport. The role chip stays on the question page. Five placements were drawn on https://claude.ai/artifact/5VNwhHtNavGvZ9fuA9EnH8; the fourth tab was chosen. Code: `me()`, the `#me` route, `ICONS.me`, and the `.mecard` styles.
 
+9 Dec: on the question page the role chip became a plain eyebrow on the left and a round button with the role's icon on the right, which opens the switch-to sheet. Six tops were drawn on https://claude.ai/artifact/VFUxeRxDLZ8fq4x4LA1VKP; the round button was chosen. Code: `roleHead`, `.rolehead`, `.rolebtn`.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
