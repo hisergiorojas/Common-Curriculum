@@ -137,6 +137,8 @@
 
   /* simulations */
   .sim{background:var(--stage); border:1px solid var(--line); border-radius:10px; padding:10px; margin:14px 0}
+  #oneline .olc code{font-family:"IBM Plex Mono",monospace; font-size:1.05rem; color:var(--ink); background:var(--code); border:1px solid var(--line); border-radius:6px; padding:3px 8px}
+  #oneline .olc #ol-n{font-weight:700}
   .simrow{display:flex; gap:10px; align-items:stretch}
   .canwrap{position:relative; flex:1; min-width:0}
   .canwrap canvas{display:block; width:100%; border-radius:8px; touch-action:pan-y}
@@ -542,7 +544,7 @@ const COPY = {
    },
    "Your only control is where its nose points: a little up, level, or down. Use the slider or the up and down arrow keys.",
    "Your goal is distance. A buoy floats 370 m from the cliff. Try to glide past it before the bird reaches the water.",
-   "Fly as many times as you like. The page keeps your last five flights in a table so that you can compare them."
+   "Fly as many times as you like. Your first flight can be a practice one: move the nose up and down while the bird is in the air, and watch how the bird answers. The page keeps your last five flights in a table so that you can compare them."
   ],
   "stall": "Stall: the wing is tilted too far and has lost most of its lift, so the bird is dropping.",
   "hint": "Look at your table. Which flight went the longest distance, and what was its average nose angle? For your next two flights, choose one nose angle for each and hold it for the whole flight.",
@@ -601,6 +603,7 @@ const COPY = {
   ],
   "relLead": "The relationship is:",
   "lock": "The rest of this level appears when you have chosen an answer above.",
+  "wParts": {"id": "w-parts", "q": "Are you wondering what each part of the relationship means?", "a": ["Each part answers one question about the wing and the air that meets it:", {"ul": ["Air density is how much air there is in each cubic meter. Near the sea it is about 1.2 kg/m³, and on this page it stays at that value.", "Speed is how fast the air moves past the wing, in m/s. It is squared because faster air does two things at once: more air reaches the wing every second, and the wing turns that air harder.", "Wing area is the size of the wings seen from above, in m². For this bird it is 0.20 m².", "The lift coefficient is how strongly the wing turns the air at its tilt. It is a plain number with no unit, about 0.1 for each degree of tilt.", "The ½ at the front belongs to the relationship itself, so you keep it in every calculation."]}, "Here is one worked through, for this bird with the air at 10 m/s and the wing tilted 6°:", {"ol": ["Find the lift coefficient from the tilt: 6 × 0.1 = 0.60.", "Square the speed: 10 m/s × 10 m/s = 100 m²/s².", "Multiply all five parts: ½ × 1.2 × 100 × 0.20 × 0.60 = 7.2 N."]}, "The bird weighs 9.8 N, so 7.2 N of lift is not enough to hold it up. It needs more speed or more tilt, and you can find out how much with the two sliders."]},
   "wUnit": {"id": "w-newton", "q": "Are you wondering why the answer is in newtons?", "peek": "A place to start: multiply the units the same way as the numbers. The question \"Are you wondering why the answer is in newtons?\" above goes on from there.", "a": ["Multiply the units the same way as the numbers: kg/m³ × m²/s² × m² = kg·m/s². One kg·m/s² is one newton, the unit of force. The lift coefficient has no unit, so it does not change this."]},
   "wStall": {"id": "w-stall", "q": "Are you wondering why the lift drops when the wing tilts past 15 degrees?", "peek": "The lift fell when the tilt passed 15°. The question above says why.", "a": ["Past 15° the air can no longer follow the curve of the wing's top, so it breaks away, the wing turns much less air, and the lift coefficient falls. That is a stall. You can see it on the drawing: move the wing tilt above 15°."]},
   "simFirst": {"b": "Find it on the simulation first.", "t": "Set the wing tilt to 15°, the largest tilt before the stall. Lower the air speed one step at a time and watch the lift bar come down toward the weight line."},
@@ -718,6 +721,7 @@ const COPY = {
    }
   ],
   "runTitle": "Run the whole program",
+  "oneLine": {"lead": {"b": "One line first.", "t": "A program is a list of lines, and each line does one small job. Before you run the whole program, look at one line taken from it:"}, "code": "nose = 3", "why": "This line holds the nose angle, which is what you controlled with the slider at Level 1. Here the program holds it at one value for the whole flight. Change the number and watch how the flight changes.", "slider": "nose", "result": "With nose = {n} the bird reaches the water {x} m from the cliff.", "after": "The whole program below has this line near its top. Every other line in it does a job as small as this one."},
   "run": [
    {
     "ol": [
@@ -1132,7 +1136,7 @@ const COPY = {
      "fb": "Check the ½ at the front of the relationship."
     }
    ],
-   "other": "Not yet. Use lift = ½ × air density × speed² × wing area × lift coefficient, and put every number in with its unit.",
+   "other": "Not yet. Use lift = ½ × air density × speed² × wing area × lift coefficient, and put every number in with its unit. The question \"Are you wondering what each part of the relationship means?\" above has one worked through, step by step.",
    "unitFb": "The number is right, but check the unit. You are answering with a force.",
    "hint": "Start with the speed. 9.0 m/s squared is 81 m²/s². Then multiply by the other numbers in the relationship."
   },
@@ -2097,7 +2101,7 @@ const COPY = {
       '<div class="simbar"><span></span>' + speedBar() + '</div></div>' +
       part(2, C.parts.l3[1]) + blocks(C.l3.p[1]) + predHTML('p3') + '<div class="msg info" id="l3lock">' + esc(C.l3.lock) + '</div><div id="l3rest" hidden>' +
       part(3, C.parts.l3[2]) + '<p>' + esc(C.l3.relLead) + '</p><div class="formula"><div class="f">' + esc(C.l3.formula) + '</div><div class="live" id="lift-live"></div></div>' +
-      blocks([C.l3.coef[0]]) + wonderHTML(C.l3.wUnit) + wonderHTML(C.l3.wStall) + '<p class="peek" id="l3peek" hidden></p>' +
+      blocks([C.l3.coef[0]]) + wonderHTML(C.l3.wParts) + wonderHTML(C.l3.wUnit) + wonderHTML(C.l3.wStall) + '<p class="peek" id="l3peek" hidden></p>' +
       part(4, C.parts.l3[3]) + '<p><b>' + esc(C.l3.task) + '</b></p>' + prHTML('pr2') + '<p class="peek" id="l3peekU" hidden></p>' + hardHTML('pr2', 'h2') +
       part(5, C.parts.l3[4]) + blocks(C.l3.stallText) + blocks([C.l3.simFirst]) + '<div class="msg info" id="l3-bracket" role="status" hidden></div>' +
       prHTML('pr3a') + '<div id="pr3wrap" hidden>' + prHTML('pr3') + hardHTML('pr3', 'h3') + '</div></div>' + part(6, C.parts.l3[5]) + exHTML('ex3', C.explain.ex3) + foot(l);
@@ -2651,6 +2655,25 @@ const COPY = {
     return draw;
   }
 
+  /* one line of the program, before the whole program (step 48, 9 Dec 2026): nothing here is saved */
+  const oneLineHTML = () => { const O = L5.oneLine;
+    return '<div class="sim" id="oneline">' + blocks([O.lead]) + '<p class="olc"><code>' + esc(O.code).replace(/\d+$/, '<span id="ol-n">$&</span>') + '</code></p>' + blocks([O.why]) +
+      hsl('l5o', O.slider, 0, 12, 1) + '<div class="canwrap"><canvas id="c5o" aria-hidden="true"></canvas></div><div class="msg info" id="ol-msg" role="status"></div>' + blocks([O.after]) + '</div>'; };
+  function oneLineBox(){
+    const O = L5.oneLine, cv = $('#c5o'), r = $('#l5o'), on = {lift:true, drag:true, weight:true};
+    let n = +L5.defaults.nose, fl = null;
+    const draw = () => pathStrip(cv, fl.path, fl.x, {h:150});
+    const paint = () => {
+      fl = PROG.flight(n, 1.0, 0.01, on, 120, null);
+      $('#l5o-o').textContent = String(n); $('#ol-n').textContent = String(n);
+      $('#ol-msg').textContent = O.result.replace('{n}', n).replace('{x}', Math.round(fl.x));
+      draw();
+    };
+    r.value = n; r.oninput = () => { n = +r.value; paint(); };
+    paint();
+    return draw;
+  }
+
   VIEW.code = function(l){
     const K = S.prog; if (!(K.part >= 0 && K.part <= 5) || !partOpen(K.part)) K.part = 0;
     const P = K.part, T = L5.sec;
@@ -2659,7 +2682,7 @@ const COPY = {
     const partHead = () => '<div class="step"><div class="eyebrow">' + esc(P === 5 ? L5.partAll : L5.partOf.replace('{n}', P)) + '</div><h3 class="parth">' + esc(L5.parts[P]) + '</h3>';
     let h = head(l), draw = null;
     if (P === 0){
-      h += '<p class="guide" id="l5second">' + esc(L5.second) + '</p>' + blocks(L5.intro) + sect(1, L5.runTitle) + blocks(L5.run) + runner() + sect(2, L5.builtTitle) + blocks(L5.built) + pmapHTML() + nextBtn();
+      h += '<p class="guide" id="l5second">' + esc(L5.second) + '</p>' + blocks(L5.intro) + sect(1, L5.runTitle) + oneLineHTML() + blocks(L5.run) + runner() + sect(2, L5.builtTitle) + blocks(L5.built) + pmapHTML() + nextBtn();
     } else if (P === 1){
       const R = L5.setup;
       h += pmapHTML() + partHead() + sect(1, T.idea) + blocks(R.idea) + sect(2, T.rule) + blocks(R.watch) +
@@ -2702,7 +2725,8 @@ const COPY = {
     };
     bindMap();
     if ($('#pnext')) $('#pnext').onclick = () => setPart(P + 1);
-    if (P === 1){ draw = setupBox(); bindPr('prSetup'); }
+    if (P === 0){ draw = oneLineBox(); }
+    else if (P === 1){ draw = setupBox(); bindPr('prSetup'); }
     else if (P === 2){ draw = liftBox(); bindPr('prTilt'); bindPr('prCL'); bindPr('prLift'); bindPz('pzLift'); }
     else if (P === 3){ bindPred('pDrag'); draw = netBox(); bindPr('prDrag'); bindPz('pzNet'); }
     else if (P === 4){ draw = stepperBox(); bindPred('pDt'); bindPr('prStep'); bindPz('pzStep'); }
