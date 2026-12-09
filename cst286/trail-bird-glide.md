@@ -21,6 +21,8 @@ You can ask for feedback on an explanation, improve it, and ask again.
 
 When you are ready to submit, press Copy my work to submit. The button appears at the top right of the page, beside About this trail, once you are halfway through the learning trail.
 
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
 (Page note: level map at the top: Start · Fly it · The forces · Where lift comes from · The best speed · Inside the simulation · Check what you can explain · Your side trail. Locked levels are greyed. With ?review=1 in the address every level is open and the page shows "Review mode: every level is open.")
 
 (Page note: the model. Gravity 9.8 m/s², air density 1.2 kg/m³, wing area 0.20 m², mass 1.0 kg (Level 4 also 1.3 kg). The student sets the nose angle; angle of attack = nose angle minus path angle. Lift coefficient 0.1 per degree from -5° to 15°, then falls (stall above 15°); drag coefficient 0.03 + 0.05 × CL², plus extra drag past 15°. Lift is at a right angle to the velocity, drag opposite it. Integrated with RK4 at 1/240 s. A flight starts at 30 m, 10 m/s, level. Steady glide: best glide ratio 12.91 at CL 0.775; best speed 10.27 m/s (1.0 kg) and 11.71 m/s (1.3 kg); stall speed 7.38 m/s (1.0 kg).)
@@ -933,6 +935,63 @@ If the browser blocks copying: Select the text below, copy it, and paste it wher
 (Page note: the panel shows the copied text and a "Close" button.)
 
 (Page note: the copied text: the title line "How a bird glides without flapping (CST286 learning trail)", date and time, levels opened, the Start answer, Level 1 flights (number, best distance, the last five), each prediction (question, first and final choice), each practice problem (answer with unit, result, checks), each Explain card (every version with its AI feedback, then the current text, and the number of feedback requests), Level 4 (best speed found for each bird), Level 5 (the time steps run to the water in the stepper, the forces switched off, each Put the lines in order puzzle with its result, the number of checks and the first order checked, and the changes made to the GlowScript program), the three teach-back conversations with their feedback, each of the six ideas with its mark and the answers given, and the side trail (option, plan, plan feedback rounds, report). Saved in this browser under the key cst286-trail-bird-glide-v1.)
+
+### The record of how the student worked (the last section of the copied text; added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. The lines below are the words the copied text uses. Words in {braces} are filled in by the page; level names, question titles and simulation names are the ones already on the page.)
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each explanation)
+
+Simulations and controls I used:
+  {level name}, {simulation name}: {n} changes
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events:
+- Opened {level name}
+- Opened the question: {question}
+- Launched a flight
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {simulation name} ({n} changes)
+- Ran the program
+- Checked a line-ordering puzzle: in a working order
+- Checked a line-ordering puzzle: not in a working order yet
+- Sent a message in teach-back {n}
+- Asked for feedback on teach-back {n}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
 
 Clear my saved work on this page / Yes, clear it
 
