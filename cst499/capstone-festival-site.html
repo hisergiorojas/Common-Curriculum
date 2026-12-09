@@ -406,7 +406,7 @@ if(S.length){
   }
 }
 const view=document.getElementById("view");
-let pg=0, shown=null, justStamped=null; let landLast=false;
+let pg=0, shown=null, justStamped=null;
 
 function go(h){ if(location.hash==="#"+h) render(); else location.hash=h; }
 function pick(list,n){ const out=[]; for(let i=0;i<list.length&&out.length<n;i++) out.push(list[(i+st.seed)%list.length]); return out; }
@@ -657,12 +657,12 @@ function pages(s){
   return P;
 }
 function show(id){
-  const s=byId(id); if(shown!==id){ pg=landLast?1e9:0; shown=id; } landLast=false;
+  const s=byId(id); if(shown!==id){ pg=0; shown=id; }
   st.cur=id; if(!st.seen.includes(id)) st.seen.push(id); save();
   const P=pages(s); pg=Math.max(0,Math.min(pg,P.length-1));
   const p=P[pg], last=pg===P.length-1, nx=last?nextTwo(id)[0]:null;
   const bars=`<div class="prog" role="img" aria-label="Screen ${pg+1} of ${P.length}">${P.map((_,i)=>`<i class="${i<=pg?"on":""}"></i>`).join("")}</div>`;
-  const at=st.route.indexOf(id), prev=at>0?st.route[at-1]:null;
+  const at=st.route.indexOf(id);
   const where=at>=0?`Your tour · ${at+1} of ${st.route.length}`:(area(s)||"All students");
   const draft=s.approved?"":`<span class="draftnote" title="${esc(s.first)} has not approved this page yet.">Draft</span>`;
   const top=pg===0||p.who?`${bars}<div class="bar"><span class="id eyebrow">${esc(where)}</span>${draft}${rolePill()}</div>`
@@ -671,7 +671,7 @@ function show(id){
   view.innerHTML=`<div class="pager"><article class="sheet">
     <div class="top">${top}</div>
     <div class="slide">${p.pre||""}<div class="one${p.top?" fromtop":""}">${p.h}</div></div>
-    <div class="nav">${pg===0?(prev?`<button class="back" type="button" data-prev="${prev}" aria-label="Back: ${esc(byId(prev).first)}">Back</button>`:`<button class="back" type="button" hidden>Back</button>`):`<button class="back" type="button" data-turn="-1">Back</button>`}
+    <div class="nav"><button class="back" type="button" data-turn="-1"${pg===0?" hidden":""}>Back</button>
       ${last?(nx?`<button type="button" data-go="${nx.id}" aria-label="Next: ${esc(nx.first)}">Next</button>`:""):`<button type="button" data-turn="1">Next</button>`}</div>
     ${tabs("route")}
   </article></div>`;
@@ -760,7 +760,6 @@ document.addEventListener("click",e=>{
     const sl=e.target.closest(".slide"); if(!sl||e.target.closest("a,input,label,textarea")) return;
     const r=sl.getBoundingClientRect(); return turn(e.clientX-r.left<r.width*.3?-1:1); }
   if(b.dataset.turn) return turn(Number(b.dataset.turn));
-  if(b.dataset.prev){ landLast=true; return go(b.dataset.prev); }
   if(b.dataset.roles){ return openRoles(); }
   if(b.dataset.sheet){ return openRoles(b.dataset.sheet); }
   if(b.dataset.role){ closeRoles(); st.role=b.dataset.role; st.sub=null; st.route=[]; st.seen=[]; st.cur=null; shown=null; save(); return go("ask"); }

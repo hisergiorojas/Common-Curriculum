@@ -32,8 +32,6 @@ All students and projects are made up (the same fifteen as before).
 
 9 Dec, late: on the Me page each card's Change opens its own single-card sheet, the shape the original role sheet had: the role card over the other roles, or the question card over the other options. The pill keeps the two-card sheet. Family's question button still opens the name search page. Code: `data-sheet="role-solo"` and `"sub-solo"`, the `solo` flag in `openRoles`.
 
-10 Dec: Back on a student's first screen opens the student before them in the tour, landing on that student's last screen, so Back pages backwards the way Next pages forwards. On the first student of the tour, and on a student opened outside the tour, Back stays hidden. Code: `data-prev`, `landLast`.
-
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
