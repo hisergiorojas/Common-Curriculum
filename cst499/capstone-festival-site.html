@@ -273,11 +273,11 @@ textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px 
 .tabs .n{position:absolute;top:2px;left:calc(50% + 8px);min-width:18px;height:18px;border-radius:9px;padding:0 5px;background:var(--bay);color:var(--white);font:700 11px/18px var(--display);text-align:center}
 .tabs.fixed{position:fixed;left:0;right:0;bottom:0;z-index:5}
 /* ---------- who I am: the chip and the role sheet ---------- */
-.rolehead{display:flex;align-items:center;gap:10px;margin:0 0 10px}
-.rolehead .eyebrow{margin:0;flex:1}
-.rolebtn{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:var(--white);display:grid;place-items:center;cursor:pointer;flex:none}
-.rolebtn svg{width:20px;height:20px;fill:none;stroke:var(--bay);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.rolebtn:hover{border-color:var(--ocean);background:var(--mist)}
+.rolehead,.hrow{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.rolehead .eyebrow,.hrow .h-q{margin:0;flex:1;min-width:0}
+.rolepill{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px 0 10px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font:600 13px/1 var(--display);color:var(--bay);cursor:pointer;flex:none;white-space:nowrap}
+.rolepill svg{width:18px;height:18px;fill:none;stroke:var(--bay);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rolepill:hover{border-color:var(--ocean);background:var(--mist)}
 .rolesheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;background:rgba(28,42,66,.45)}
 .rolesheet .box{width:100%;max-width:560px;max-height:85vh;overflow:auto;background:var(--paper);border-radius:18px 18px 0 0;padding:14px 16px calc(24px + env(safe-area-inset-bottom))}
 .rolesheet .grip{display:block;width:36px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 12px}
@@ -524,7 +524,9 @@ function subLabel(){ const r=st.role, k=st.sub; if(!k) return "";
   if(k==="any") return r==="employer"?"Any field":"A mix";
   return CATS[k]||"";
 }
-function roleHead(){ return `<div class="rolehead"><p class="eyebrow">${esc(ROLES[st.role].label)}</p><button class="rolebtn" type="button" data-roles="1" aria-label="${esc(ROLES[st.role].label)}. Change who I am">${ROLE_ICON[st.role]}</button></div>`; }
+const ROLE_SHORT={family:"Family",employer:"Hiring",faculty:"Faculty",admin:"Admin",student:"Student"};
+function rolePill(){ const r=st.role; if(!r) return ""; return `<button class="rolepill" type="button" data-roles="1" aria-label="${esc(ROLES[r].label)}. Change who I am">${ROLE_ICON[r]}${ROLE_SHORT[r]}</button>`; }
+function roleHead(){ return `<div class="rolehead"><p class="eyebrow">${esc(ROLES[st.role].label)}</p>${rolePill()}</div>`; }
 function openRoles(){
   closeRoles();
   const others=Object.entries(ROLES).filter(([k])=>k!==st.role);
@@ -631,8 +633,8 @@ function show(id){
   const at=st.route.indexOf(id);
   const where=at>=0?`Your tour · ${at+1} of ${st.route.length}`:(area(s)||"All students");
   const draft=s.approved?"":`<span class="draftnote" title="${esc(s.first)} has not approved this page yet.">Draft</span>`;
-  const top=pg===0||p.who?`${bars}<div class="bar"><span class="id eyebrow">${esc(where)}</span>${draft}</div>`
-    :`${bars}<div class="bar"><span class="av" aria-hidden="true">${esc(ini(s))}</span><span class="id">${esc(s.name)}<small>${esc(place(s)||area(s))}</small></span>${draft}</div>`;
+  const top=pg===0||p.who?`${bars}<div class="bar"><span class="id eyebrow">${esc(where)}</span>${draft}${rolePill()}</div>`
+    :`${bars}<div class="bar"><span class="av" aria-hidden="true">${esc(ini(s))}</span><span class="id">${esc(s.name)}<small>${esc(place(s)||area(s))}${s.approved?"":" · Draft"}</small></span>${rolePill()}</div>`;
   document.body.classList.add("pg");
   view.innerHTML=`<div class="pager"><article class="sheet">
     <div class="top">${top}</div>
@@ -646,7 +648,7 @@ function show(id){
 
 /* ---------- all students ---------- */
 function all(){
-  view.innerHTML=`<div class="wrap"><h1 class="h-q">All ${S.length} students</h1>
+  view.innerHTML=`<div class="wrap"><div class="hrow"><h1 class="h-q">All ${S.length} students</h1>${rolePill()}</div>
     <input class="search" id="q" type="search" placeholder="Name or project" autocomplete="off" aria-label="Search students">
     <ul class="rows" id="allrows"></ul></div>${tabs("all",true)}`;
   const inp=document.getElementById("q"); const draw=()=>{ const t=norm(inp.value.trim());
@@ -660,7 +662,7 @@ function my(){
   const n=stampCount(), stamped=S.filter(s=>st.stamps[s.id]), shortlist=st.list.map(byId).filter(Boolean);
   const groups=hasRooms?[...new Set(S.map(s=>s.room))].map(r=>({title:r!=null?"Room "+r:"Room to come",list:S.filter(s=>s.room===r)}))
     :[...new Set(S.map(s=>s.cat))].map(c=>({title:CATS[c]||"Students",list:S.filter(s=>s.cat===c)}));
-  view.innerHTML=`<div class="wrap"><h1 class="h-q">My passport</h1>
+  view.innerHTML=`<div class="wrap"><div class="hrow"><h1 class="h-q">My passport</h1>${rolePill()}</div>
     <p class="muted">This is kept on your phone only. Nothing is shared unless you press the button below.</p>
     <div class="cover"><span class="otter" role="img" aria-label="Otter mark"></span><b>PASSPORT</b><span>Capstone Festival · December 2026</span><small>${st.role?esc(ROLES[st.role].label):"Visitor"}</small></div>
     ${st.role==="employer"?`<p class="k">My shortlist${shortlist.length?" · "+shortlist.length:""}</p>${shortlist.length?`<ul class="rows">${shortlist.map(s=>`<li><button class="row" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span><br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")}</ul>

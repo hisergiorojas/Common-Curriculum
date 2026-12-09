@@ -26,6 +26,8 @@ All students and projects are made up (the same fifteen as before).
 
 9 Dec: on the question page the role chip became a plain eyebrow on the left and a round button with the role's icon on the right, which opens the switch-to sheet. Six tops were drawn on https://claude.ai/artifact/VFUxeRxDLZ8fq4x4LA1VKP; the round button was chosen. Code: `roleHead`, `.rolehead`, `.rolebtn`.
 
+9 Dec, later: the role now shows on top of the whole tour. A pill with the role's icon and a one-word name (Student, Family, Hiring, Faculty, Admin) sits at the right of each page's top bar: beside the eyebrow on the question page, in the student page's bar where Draft was (Draft moved under the student's name), and beside the heading on Students and Passport. The Me page keeps its role card instead. The pill opens the switch-to sheet. Six placements were drawn on https://claude.ai/artifact/HJGXSABwPaZLmTKS4yBKqh and six ways to state the role on https://claude.ai/artifact/YYvn6432ucyEweVbBbWw7h; the icon-and-word pill in each page's own bar was chosen. Code: `rolePill`, `ROLE_SHORT`, `.rolepill`, `.hrow`.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
