@@ -288,6 +288,18 @@ textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px 
 .rolesheet ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
 .rolesheet .pick{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:var(--white);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;font:600 15.5px/1.3 var(--display);color:var(--ink);cursor:pointer}
 .rolesheet .pick:hover{border-color:var(--ocean)}
+.rolesheet .pick>span:first-of-type{flex:1;min-width:0}
+.rolesheet .pick.on{background:var(--mist);border-color:var(--bay);cursor:default}
+.rolesheet .pick.card small{display:block;font:700 11px/1.3 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.rolesheet .pick.card b{font:600 16px/1.3 var(--display);color:var(--ink)}
+.rolesheet .chev{width:18px;height:18px;flex:none;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rolesheet .pick.on .chev{stroke:var(--bay)}
+.rolesheet .head{display:flex;flex-wrap:wrap;align-items:center;gap:0 4px}
+.rolesheet .head ul{width:100%;margin-top:10px}
+.rolesheet .title{flex:1;margin:0;font:700 17px/1.3 var(--display);color:var(--bay)}
+.rolesheet .back{width:32px;height:32px;margin-left:-8px;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.rolesheet .back .chev{transform:rotate(180deg);stroke:var(--bay);width:20px;height:20px}
+.rolesheet .head .label{width:100%;margin:0}
 .rolesheet .muted{margin:10px 0 0;font-size:13.5px}
 @media (min-width:700px){ .rolesheet{align-items:center} .rolesheet .box{border-radius:18px;padding-bottom:20px} }
 .mecard{display:flex;align-items:center;gap:12px;background:var(--white);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
@@ -527,17 +539,38 @@ function subLabel(){ const r=st.role, k=st.sub; if(!k) return "";
 const ROLE_SHORT={family:"Family",employer:"Hiring",faculty:"Faculty",admin:"Admin",student:"Student"};
 function rolePill(){ const r=st.role; if(!r) return ""; return `<button class="rolepill" type="button" data-roles="1" aria-label="${esc(ROLES[r].label)}. Change who I am">${ROLE_ICON[r]}${ROLE_SHORT[r]}</button>`; }
 function roleHead(){ return `<div class="rolehead"><p class="eyebrow">${esc(ROLES[st.role].label)}</p>${rolePill()}</div>`; }
-function openRoles(){
-  closeRoles();
-  const others=Object.entries(ROLES).filter(([k])=>k!==st.role);
-  const el=document.createElement("div"); el.className="rolesheet"; el.setAttribute("role","dialog"); el.setAttribute("aria-label","Who are you here as?");
-  el.innerHTML=`<div class="box"><i class="grip" aria-hidden="true"></i>
-    ${st.role?`<div class="now">${ROLE_ICON[st.role]}<span><small>You are here as a</small><b>${esc(ROLES[st.role].label)}</b></span></div>`:""}
-    <p class="label">${st.role?"Switch to":"Who are you here as?"}</p>
-    <ul>${others.map(([k,v])=>`<li><button class="pick" type="button" data-role="${k}">${ROLE_ICON[k]}${esc(v.label)}</button></li>`).join("")}</ul>
-    <p class="muted">Your stamps stay. Only the tour changes.</p></div>`;
+const CHEV=`<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>`;
+const CHECK=`<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>`;
+function subQuestion(){ return {student:"What are you curious about?",employer:"What kind of work do you hire for?",faculty:"What would you like to see today?",family:"Who are you here for?"}[st.role]||""; }
+function subOptions(){
+  const r=st.role;
+  if(r==="faculty") return Object.entries(LENS).map(([k,v])=>({k,label:v.label,icon:ICON[k]||""}));
+  if(r==="student"||r==="employer") return [...Object.entries(CATS).map(([k,v])=>({k,label:v,icon:ICON[k]||""})),{k:"any",label:r==="employer"?"Any of these":"Show me a mix",icon:ICON.mix}];
+  return null;
+}
+function openRoles(view){
+  closeRoles(); view=view||"menu";
+  const r=st.role, qlabel={student:"Curious about",employer:"Hiring for",faculty:"Looking at",family:"Here for"}[r];
+  const qvalue=r==="family"?((byId(st.sub)||{}).name||""):subLabel();
+  const opts=subOptions();
+  let title="Who are you here as?", inner="";
+  if(view==="role"||!r){
+    inner=`${r?`<button class="back" type="button" data-sheet="menu" aria-label="Back">${CHEV}</button><p class="title">Who are you here as?</p>`:`<p class="label">Who are you here as?</p>`}
+      <ul>${Object.entries(ROLES).map(([k,v])=>k===r?`<li><span class="pick on">${ROLE_ICON[k]}<span>${esc(v.label)}</span>${CHECK}</span></li>`:`<li><button class="pick" type="button" data-role="${k}">${ROLE_ICON[k]}<span>${esc(v.label)}</span></button></li>`).join("")}</ul>`;
+  } else if(view==="sub"&&opts){
+    title=subQuestion();
+    inner=`<button class="back" type="button" data-sheet="menu" aria-label="Back">${CHEV}</button><p class="title">${esc(title)}</p>
+      <ul>${opts.map(o=>o.k===st.sub?`<li><span class="pick on">${o.icon}<span>${esc(o.label)}</span>${CHECK}</span></li>`:`<li><button class="pick" type="button" data-sub="${o.k}">${o.icon}<span>${esc(o.label)}</span></button></li>`).join("")}</ul>`;
+  } else {
+    title="Your tour";
+    const q=qlabel?`<li><button class="pick card" type="button" ${opts?'data-sheet="sub"':'data-go="ask"'}>${(opts&&(opts.find(o=>o.k===st.sub)||{}).icon)||ICON.mix||""}<span><small>${qlabel}</small><b>${qvalue?esc(qvalue):"Not chosen yet"}</b></span>${CHEV}</button></li>`:"";
+    inner=`<p class="title">Your tour</p><ul>
+      <li><button class="pick card" type="button" data-sheet="role">${ROLE_ICON[r]}<span><small>You are here as a</small><b>${esc(ROLES[r].label)}</b></span>${CHEV}</button></li>${q}</ul>`;
+  }
+  const el=document.createElement("div"); el.className="rolesheet"; el.setAttribute("role","dialog"); el.setAttribute("aria-label",title);
+  el.innerHTML=`<div class="box"><i class="grip" aria-hidden="true"></i><div class="head">${inner}</div><p class="muted">Your stamps stay. Only the tour changes.</p></div>`;
   el.addEventListener("click",e=>{ if(e.target===el) closeRoles(); });
-  document.body.appendChild(el); el.querySelector(".pick").focus();
+  document.body.appendChild(el); (el.querySelector("button.pick")||el.querySelector("button")).focus();
 }
 function closeRoles(){ document.querySelectorAll(".rolesheet").forEach(n=>n.remove()); }
 function ask(){
@@ -729,8 +762,9 @@ document.addEventListener("click",e=>{
     const r=sl.getBoundingClientRect(); return turn(e.clientX-r.left<r.width*.3?-1:1); }
   if(b.dataset.turn) return turn(Number(b.dataset.turn));
   if(b.dataset.roles){ return openRoles(); }
+  if(b.dataset.sheet){ return openRoles(b.dataset.sheet); }
   if(b.dataset.role){ closeRoles(); st.role=b.dataset.role; st.sub=null; st.route=[]; st.seen=[]; st.cur=null; shown=null; save(); return go("ask"); }
-  if(b.dataset.sub){ st.sub=b.dataset.sub; buildRoute(); st.seen=[]; shown=null; return go(st.route.find(id=>!st.stamps[id])||st.route[0]); }
+  if(b.dataset.sub){ closeRoles(); st.sub=b.dataset.sub; buildRoute(); st.seen=[]; shown=null; return go(st.route.find(id=>!st.stamps[id])||st.route[0]); }
   if(b.dataset.list){ const id=b.dataset.list, i=st.list.indexOf(id); if(i>=0) st.list.splice(i,1); else st.list.push(id); save(); return show(id); }
   if(b.dataset.stamp){ const id=b.dataset.stamp; if(st.stamps[id]) delete st.stamps[id]; else { st.stamps[id]=Date.now(); justStamped=id; } save(); return show(id); }
   if(b.dataset.go){ if(b.dataset.change){ st.role=null; st.sub=null; st.route=[]; st.cur=null; shown=null; save(); }
