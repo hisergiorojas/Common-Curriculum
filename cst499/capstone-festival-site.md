@@ -30,6 +30,8 @@ All students and projects are made up (the same fifteen as before).
 
 9 Dec, night: the role pill's sheet keeps its original shape, with a second card added. Two cards sit on top: who you are, and what you asked for (Curious about, Hiring for, Looking at, Here for). The card you tapped is tinted, and the list under them is its list: the other roles under Switch to, or the other areas and the mix under the role's question (the three questions for faculty). No back arrow; tapping the other card swaps the list. An area rebuilds the tour and closes the sheet; a role goes to that role's question page. Family's second card opens the name search page; admin has no second card. Drawn on https://claude.ai/artifact/SpRw1Kn8s9MSmt9G9K31Ca (six sheets), https://claude.ai/artifact/L7uR6XauYEQKkFM3RnB46N (every screen of each) and https://claude.ai/artifact/WXEpdCQaCjw6Uhs1pCpMdg (what Change opens); Sathya asked for both cards to work alike, in one screen, with no back arrow. Code: `openRoles(view)`, `subOptions`, `subQuestion`, `data-sheet`, `.rolesheet .cards`.
 
+9 Dec, late: on the Me page the question card's Change (or Choose) button opens the same sheet, on the question's list, instead of going to the question page. Family's still opens the name search page.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science

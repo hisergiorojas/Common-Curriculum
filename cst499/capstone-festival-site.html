@@ -740,7 +740,7 @@ function me(){
   const qvalue=r==="family"?(byId(st.sub)||{}).name:subLabel();
   const role=r?`<div class="mecard role">${ROLE_ICON[r]}<span><small>You are here as a</small><b>${esc(ROLES[r].label)}</b></span><button type="button" data-roles="1">Change</button></div>`
     :`<div class="mecard role"><span><small>You are here as a</small><b>Visitor</b></span><button type="button" data-go="start">Choose</button></div>`;
-  const q=r&&qlabel?`<div class="mecard"><span><small>${qlabel}</small><b>${qvalue?esc(qvalue):"Not chosen yet"}</b></span><button type="button" data-go="ask">${qvalue?"Change":"Choose"}</button></div>`:"";
+  const q=r&&qlabel?`<div class="mecard"><span><small>${qlabel}</small><b>${qvalue?esc(qvalue):"Not chosen yet"}</b></span><button type="button" ${subOptions()?'data-sheet="sub"':'data-go="ask"'}>${qvalue?"Change":"Choose"}</button></div>`:"";
   view.innerHTML=`<div class="wrap"><h1 class="h-q">Me</h1>${role}${q}
     <p class="muted" style="margin:14px 0 0"><b style="color:var(--ink)">${n} of ${S.length} stamps.</b> Your passport has the full list.</p>
     <button class="btn ghost" type="button" id="startover" style="margin-top:20px">Start over</button>
