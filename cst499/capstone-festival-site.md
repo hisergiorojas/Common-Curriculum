@@ -32,6 +32,8 @@ All students and projects are made up (the same fifteen as before).
 
 9 Dec, late: on the Me page each card's Change opens its own single-card sheet, the shape the original role sheet had: the role card over the other roles, or the question card over the other options. The pill keeps the two-card sheet. Family's question button still opens the name search page. Code: `data-sheet="role-solo"` and `"sub-solo"`, the `solo` flag in `openRoles`.
 
+10 Dec: Back now walks all the way out. On a student's first screen Back is shown and goes to the role's question page (to the role page for admin, who has no question). The question page has a Back at the left of the pill row that goes to the role page; the full role name that used to sit in that row is gone, since the pill names the role. Picking a role again asks the question again; stamps stay.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
