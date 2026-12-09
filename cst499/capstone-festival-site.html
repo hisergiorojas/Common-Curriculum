@@ -169,8 +169,11 @@ img.photo{object-fit:cover}
 .hero .k{color:#c5d5e5;margin-bottom:4px}
 .hero .name{font-size:30px;margin-bottom:10px}
 .hero .name.long{font-size:24px}
-.hero .pill{background:var(--white);color:var(--bay)}
+/* room and table: small, always on one line */
+.hero .pills{flex-wrap:nowrap;gap:6px}
+.hero .pill{background:var(--white);color:var(--bay);font-size:12.5px;padding:4px 10px;white-space:nowrap;border:1.5px solid var(--white)}
 .hero .pill.o{background:transparent;color:var(--white)}
+.hero .name,.hero .name.long{margin-bottom:7px}
 .body{padding:20px 22px 14px;display:flex;flex-direction:column;gap:18px}
 .sec{display:flex;flex-direction:column;gap:8px}
 .claimbox{background:var(--mist);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
