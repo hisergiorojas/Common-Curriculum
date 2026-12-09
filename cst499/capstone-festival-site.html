@@ -275,8 +275,6 @@ textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px 
 /* ---------- who I am: the chip and the role sheet ---------- */
 .rolehead,.hrow{display:flex;align-items:center;gap:10px;margin:0 0 10px}
 .rolehead .eyebrow,.hrow .h-q{margin:0;flex:1;min-width:0}
-.backlink{display:inline-flex;align-items:center;gap:2px;margin-left:-6px;padding:6px 8px 6px 4px;border:0;background:none;font:600 14px/1 var(--display);color:var(--bay);cursor:pointer;flex:none}
-.backlink svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .rolepill{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px 0 10px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font:600 13px/1 var(--display);color:var(--bay);cursor:pointer;flex:none;white-space:nowrap}
 .rolepill svg{width:18px;height:18px;fill:none;stroke:var(--bay);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .rolepill:hover{border-color:var(--ocean);background:var(--mist)}
@@ -536,7 +534,7 @@ function subLabel(){ const r=st.role, k=st.sub; if(!k) return "";
 }
 const ROLE_SHORT={family:"Family",employer:"Hiring",faculty:"Faculty",admin:"Admin",student:"Student"};
 function rolePill(){ const r=st.role; if(!r) return ""; return `<button class="rolepill" type="button" data-roles="1" aria-label="${esc(ROLES[r].label)}. Change who I am">${ROLE_ICON[r]}${ROLE_SHORT[r]}</button>`; }
-function roleHead(){ return `<div class="rolehead"><button class="backlink" type="button" data-go="start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back</button><span style="flex:1"></span>${rolePill()}</div>`; }
+function roleHead(){ return `<div class="rolehead"><p class="eyebrow">${esc(ROLES[st.role].label)}</p>${rolePill()}</div>`; }
 const CHEV=`<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>`;
 const CHECK=`<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>`;
 function subQuestion(){ return {student:"What are you curious about?",employer:"What kind of work do you hire for?",faculty:"What would you like to see today?",family:"Who are you here for?"}[st.role]||""; }
@@ -673,7 +671,7 @@ function show(id){
   view.innerHTML=`<div class="pager"><article class="sheet">
     <div class="top">${top}</div>
     <div class="slide">${p.pre||""}<div class="one${p.top?" fromtop":""}">${p.h}</div></div>
-    <div class="nav">${pg===0?`<button class="back" type="button" data-go="${st.role&&st.role!=="admin"?"ask":"start"}">Back</button>`:`<button class="back" type="button" data-turn="-1">Back</button>`}
+    <div class="nav"><button class="back" type="button" data-turn="-1"${pg===0?" hidden":""}>Back</button>
       ${last?(nx?`<button type="button" data-go="${nx.id}" aria-label="Next: ${esc(nx.first)}">Next</button>`:""):`<button type="button" data-turn="1">Next</button>`}</div>
     ${tabs("route")}
   </article></div>`;
