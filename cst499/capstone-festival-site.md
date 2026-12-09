@@ -20,6 +20,8 @@ All students and projects are made up (the same fifteen as before).
 
 8 Dec: the bottom tab bar now marks the selected tab with a short blue bar on its top edge, under the bar's border, as well as the blue bold label it had before. Six options were drawn on https://claude.ai/artifact/WnyQJ1xuCf1szpx1dX5Qnt (top mark, icon pill, underline, filled icon, tinted cell, dot); the top mark was chosen, with the underline as the runner-up. It is the `.tabs a[aria-current]::before` rule in the site file.
 
+8 Dec, later: changing who you are no longer needs the card on the question page. The eyebrow there is now a chip with the role name and a chevron; tapping it, or "Change who I am" on a student's last screen, opens a sheet that says "You are here as a Student" and offers the other four roles under "Switch to", each with an icon, with the line "Your stamps stay. Only the tour changes." A pick closes the sheet, keeps the stamps, clears the tour and shows the new role's question. The sheet also closes on a tap outside, Escape, or any page change. Five placements were drawn on https://claude.ai/artifact/FkYZPbjrTmq53Ry92NYjj2 and six sheet layouts on https://claude.ai/artifact/VGrYEidV9QivejuJy4ttck; the built one is the chip with the "you are, then switch to" sheet. Code: `roleChip`, `openRoles`, `closeRoles`, `ROLE_ICON`, and the `data-roles` handler.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
