@@ -34,8 +34,6 @@ All students and projects are made up (the same fifteen as before).
 
 10 Dec: Back on a student's first screen opens the student before them in the tour, landing on that student's last screen, so Back pages backwards the way Next pages forwards. On the first student of the tour, and on a student opened outside the tour, Back stays hidden. Code: `data-prev`, `landLast`.
 
-10 Dec, later: Next on a student's last screen now follows the tour to the next unstamped student, instead of the Visit next pick, which skipped anyone already seen. Before this, Back and then Next jumped past the student you had just left. Past the end of the tour, Next still uses the Visit next pick. The Visit next cards are unchanged.
-
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
