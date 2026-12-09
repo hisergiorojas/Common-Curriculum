@@ -403,36 +403,37 @@ html.native-canvas-context .back-link { display: none !important; }
 @media print { .guided-walkthrough button, .guided-walkthrough .walk-feedback, .guided-walkthrough .walk-intro { display: none; } }
 </style>
 <div class="guided-workspace guided-walkthrough" id="guided-workspace">
-<aside class="walk-intro"><h2>How this Canvas Walkthrough works</h2><p>This Canvas Walkthrough takes you through the activity one step at a time, writing in the spaces provided. Your draft saves in this browser on this device when storage is available. At the bottom, download your work as a Word document and submit it in Canvas.</p>
+<aside class="walk-intro"><h2>How this Canvas Walkthrough works</h2><p>Write in the spaces below. Your draft saves in this browser on this device when storage is available. Use Get AI feedback to check a draft, then revise it in your own words. Share only anonymized information with the feedback service.</p>
 <p>Keep the downloaded Word document as your durable copy after submitting it.</p>
-
+<p>AI feedback is optional and is not a grade. It reviews only the response you choose to send. Remove confidential or identifying details before asking for feedback.</p>
 <p id="walk-save-status" role="status" aria-live="polite">Your draft will save as you type.</p></aside>
 <section>
-<p>Show the first version you put to work by the end of Sprint 3. A photo of a card in its usual place, a screenshot of a working tracker or the actual agreement you tried can show the version. Remove names and confidential details. Save a version you can share even if your design has already changed. Your instructor marks the submission Complete or Incomplete, looking for the version, the reason for a design decision, evidence from the first encounter and a next check.</p>
+<p>Open your Sprint 2 design and first-trial update. Put the version you actually tried beside them. By the end of week 6, show what someone could use and what you learned when they used it. Your instructor looks for the version, your design decision, evidence from use and the next check. If essential evidence is missing, you’ll see Incomplete and a revision to make.</p>
 </section><section class="walk-step" data-walk-step="version-decision">
-<p class="walk-step-number">Step 1</p><h2>What does the attached version show? What stayed or changed from your design, and what did the walkthrough help you fix?</h2>
+<p class="walk-step-number">Step 1</p><h2>Show the version you tried</h2>
 <div class="walk-teaching">
-<p>Identify what your file, photo or screenshot shows. Compare it with your Sprint 2 design. Name what stayed, what changed and why. Explain one thing you noticed walking through it from the people’s point of view and what you fixed. On a personal project, describe your walkthrough on a busy day.</p>
+<p>Show the actual fields on your tracker, the steps of your routine or the language of your agreement. You can describe them here, paste a link your instructor can open, or insert a redacted image into the DOCX after export. Name the need this version addresses. What did you keep or change from your plan after walking through the task from a user’s point of view?</p>
+<p><strong>For example</strong>, a card that said “lead/action” left two leads unsure who was responsible. Changing its fields to “next owner/next action” gave the incoming lead something they could act on. That rehearsal explained the wording change. The next handoff tested whether anyone would find the card.</p>
 </div>
-<details class="walk-check"><summary>What to check in your work</summary><ul><li>The reader can identify the version and connect a concrete change to a person’s experience.</li></ul></details>
+<details class="walk-check"><summary>What to check in your work</summary><ul><li>A reader can see or reproduce the version and tell how its use connects to the need you named.</li><li>One decision is explained with something you learned while walking through use.</li></ul></details>
 <label class="walk-field" for="walk-version-decision"><span>Your response</span>
 <textarea id="walk-version-decision" data-walk-answer="version-decision" maxlength="16000" rows="6"></textarea></label>
-</section><section class="walk-step" data-walk-step="first-use">
-<p class="walk-step-number">Step 2</p><h2>What happened the first time? What will you watch next, and why?</h2>
+<button type="button" data-walk-feedback="version-decision" data-checkpoint="version-decision" disabled>Get AI feedback</button><p class="walk-feedback" data-walk-feedback-result="version-decision" role="status" aria-live="polite"></p></section><section class="walk-step" data-walk-step="first-use">
+<p class="walk-step-number">Step 2</p><h2>What happened when the version met real use?</h2>
 <div class="walk-teaching">
-<p>Identify who really used it and what you saw or heard. If you only showed it to someone, distinguish their reaction from use and name the next real trial. State what you will watch next using your Sprint 2 sign of success. A snag is useful evidence.</p>
-<p><strong>Fictional example.</strong> “One of two incoming leads read the card before asking. The other lead said it was buried in the binder. We counted four follow-ups in two shifts, compared with six before. Next I’ll watch whether the lead sees the card earlier if we put it on the cover.”</p>
-<p>Keep the version and those observations for Sprint 4, including anything that went wrong.</p></div>
-<details class="walk-check"><summary>What to check in your work</summary><ul><li>An observed result or reaction is distinguished from a prediction.</li><li>The next check connects to the original sign of success.</li></ul></details>
+<p>Give the occasion, who used the version and one thing they actually did or said. For a personal routine, describe your own actual use. Compare what happened with the outcome and assumption signals you chose in Sprint 2. If you have only shown a demo, say so and return after the first real occasion to add what happened.</p>
+<p><strong>Fictional trial note.</strong> One of two incoming leads read the card before asking. The other said it was buried in the binder. Follow-ups fell from six in two shifts to four in two shifts. The count changed, but we cannot say why from two shifts. Next time we’ll put the card on the cover and watch whether the incoming lead reads it first.</p>
+<p>Keep the version and this record for Sprint 4. A failed attempt can supply exactly the evidence you need to decide what to change.</p></div>
+<details class="walk-check"><summary>What to check in your work</summary><ul><li>The occasion, user action or reaction and resulting observation are specific.</li><li>The next check follows from the outcome or assumption signal in your plan.</li></ul></details>
 <label class="walk-field" for="walk-first-use"><span>Your response</span>
 <textarea id="walk-first-use" data-walk-answer="first-use" maxlength="16000" rows="6"></textarea></label>
-</section><details class="walk-check walk-shared-check" open><summary>What to check in your work</summary><ul><li>Include your actual first version, or a clear redacted photo or screenshot.</li><li>You can place the redacted photo or screenshot inside the downloaded document, or attach it as a second file in the same Canvas submission. Confirm that Canvas received the complete set.</li></ul></details>
-<section class="walk-finish"><h2>Submit your work in Canvas</h2><p>Select Download as Word document below. In Canvas, select Start Assignment, attach the Word document and any other files named in the instructions above, then select Submit Assignment. Saving or downloading here does not submit your work.</p>
+<button type="button" data-walk-feedback="first-use" data-checkpoint="first-use" disabled>Get AI feedback</button><p class="walk-feedback" data-walk-feedback-result="first-use" role="status" aria-live="polite"></p></section><details class="walk-check walk-shared-check" open><summary>What to check in your work</summary><ul><li>My DOCX shows the version in words, as embedded evidence or through a tested link.</li><li>I included a design decision, an observation from use, its limits and a next check.</li></ul></details>
+<section class="walk-finish"><h2>Submit your work in Canvas</h2><p>Select Download as Word document. Open the DOCX to check your answers. Put any required evidence, including images or instructor-accessible links, inside this document. In Canvas, select Start Assignment, choose File Upload, attach the one .docx file, then select Submit Assignment and look for the submission confirmation. Downloading alone does not submit your work. Your instructor marks Complete when each essential task has its required evidence. For Incomplete, they will name the revision you need. Read their written feedback in Submission Details.</p>
 <button type="button" id="walk-download">Download as Word document</button>
 <p id="walk-copy-status" role="status" aria-live="polite"></p>
 <label for="walk-output">Your assembled responses</label><textarea id="walk-output" readonly rows="12"></textarea>
 <button type="button" id="walk-clear">Clear this browser draft</button><div id="walk-clear-confirm" hidden><p>Clear this saved draft? Keep a copy first.</p><button type="button" id="walk-clear-yes">Clear draft</button><button type="button" id="walk-clear-no">Keep draft</button></div>
-</section><script type="application/json" id="guided-config">{"artifactId": "cis502-heres-my-first-version", "title": "Here’s my first version", "version": "1.0", "tasks": [{"id": "version-decision", "kind": "response", "prompt": "What does the attached version show? What stayed or changed from your design, and what did the walkthrough help you fix?", "instruction_section": "Show the version and one design decision", "criteria": ["The reader can identify the version and connect a concrete change to a person’s experience."]}, {"id": "first-use", "kind": "response", "prompt": "What happened the first time? What will you watch next, and why?", "instruction_section": "Describe the first use and the next check", "criteria": ["An observed result or reaction is distinguished from a prediction.", "The next check connects to the original sign of success."]}], "hasWritable": true, "feedbackEndpoint": null, "feedbackOmissionReason": "The instructor reviews the actual version and the account of its use together.", "exportFilename": "cis502-first-version-notes.docx", "submissionType": "file_upload", "pdfFromDocument": false, "documentPrefix": [], "documentSuffix": []}</script>
+</section><script type="application/json" id="guided-config">{"artifactId": "cis502-heres-my-first-version", "title": "Here’s my first version", "version": "1.1", "tasks": [{"id": "version-decision", "kind": "response", "prompt": "Show the version you tried", "instruction_section": "Identify one design decision", "criteria": ["A reader can see or reproduce the version and tell how its use connects to the need you named.", "One decision is explained with something you learned while walking through use."], "feedback_enabled": true}, {"id": "first-use", "kind": "response", "prompt": "What happened when the version met real use?", "instruction_section": "Read your first trial note", "criteria": ["The occasion, user action or reaction and resulting observation are specific.", "The next check follows from the outcome or assumption signal in your plan."], "feedback_enabled": true}], "hasWritable": true, "feedbackEndpoint": "https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback", "feedbackOmissionReason": null, "exportFilename": "cis502-first-version-notes.docx", "submissionType": "file_upload", "pdfFromDocument": false, "linkEvidence": true, "documentPrefix": [], "documentSuffix": []}</script>
 <script></script><script>/* Client-side Word export; participant responses never reach an export service. */
 (function (root) {
   'use strict';
@@ -541,9 +542,28 @@ html.native-canvas-context .back-link { display: none !important; }
       for (const line of task.document_after || []) blocks.push(paragraph(line));
     }
     for (const line of config.documentSuffix || []) blocks.push(paragraph(line));
+    // Preserve actual web links as Word hyperlinks, including in table cells.
+    // Only HTTP(S) links become external relationships. No remote content is fetched.
+    const urls = [], linkId = value => {
+      if (!urls.includes(value)) urls.push(value);
+      return 'link' + (urls.indexOf(value) + 1);
+    };
+    let body = blocks.join('');
+    if (config.linkEvidence) body = body.replace(/<w:r><w:t xml:space="preserve">([^<]*)<\/w:t><\/w:r>/g, (whole, text) => {
+      if (!/https?:\/\//i.test(text)) return whole;
+      const run = t => '<w:r><w:t xml:space="preserve">' + t + '</w:t></w:r>';
+      let out = '', pos = 0;
+      for (const m of text.matchAll(/https?:\/\/[^\s<>]+/gi)) {
+        const url = m[0].replace(/[.,;!]+$/, '');
+        if (m.index > pos) out += run(text.slice(pos,m.index));
+        out += '<w:hyperlink r:id="' + linkId(url) + '"><w:r><w:rPr><w:color w:val="204B76"/><w:u w:val="single"/></w:rPr><w:t>' + url + '</w:t></w:r></w:hyperlink>';
+        pos = m.index + url.length;
+      }
+      return out + run(text.slice(pos));
+    });
     const documentXml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
-      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' +
-      blocks.join('') + '<w:sectPr/></w:body></w:document>';
+      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><w:body>' +
+      body + '<w:sectPr/></w:body></w:document>';
     const types = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
       '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
@@ -554,7 +574,11 @@ html.native-canvas-context .back-link { display: none !important; }
       '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
       '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>' +
       '</Relationships>';
-    return zip([['[Content_Types].xml', types], ['_rels/.rels', relationships], ['word/document.xml', documentXml]]);
+    const files = [['[Content_Types].xml', types], ['_rels/.rels', relationships], ['word/document.xml', documentXml]];
+    if (urls.length) files.push(['word/_rels/document.xml.rels',
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+      urls.map((url,i) => '<Relationship Id="link' + (i + 1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="' + url.replace(/"/g,'&quot;') + '" TargetMode="External"/>').join('') + '</Relationships>']);
+    return zip(files);
   }
   root.WalkthroughDocx = {build};
 }(globalThis));

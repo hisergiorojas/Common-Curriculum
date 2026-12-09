@@ -403,43 +403,94 @@ html.native-canvas-context .back-link { display: none !important; }
 @media print { .guided-walkthrough button, .guided-walkthrough .walk-feedback, .guided-walkthrough .walk-intro { display: none; } }
 </style>
 <div class="guided-workspace guided-walkthrough" id="guided-workspace">
-<aside class="walk-intro"><h2>How this Canvas Walkthrough works</h2><p>This Canvas Walkthrough takes you through the activity one step at a time, writing in the spaces provided. Your draft saves in this browser on this device when storage is available. At the bottom, download your work as a Word document and submit it in Canvas.</p>
+<aside class="walk-intro"><h2>How this Canvas Walkthrough works</h2><p>Write in the spaces below. Your draft saves in this browser on this device when storage is available. Use Get AI feedback to check a draft, then revise it in your own words. Share only anonymized information with the feedback service.</p>
 <p>Keep the downloaded Word document as your durable copy after submitting it.</p>
-
+<p>AI feedback is optional and is not a grade. It reviews only the response you choose to send. Remove confidential or identifying details before asking for feedback.</p>
 <p id="walk-save-status" role="status" aria-live="polite">Your draft will save as you type.</p></aside>
 <section>
-<p>Bring your working version, the evidence from your trials and a few notes on your decisions. Turn in both parts together. A disappointing result is worth showing when you can explain what occurred and point to the evidence.</p>
+<p>Open your own outline, the version you tried, and your Sprint 3 and 4 notes. You will use the same evidence twice. First, show a reader what happened. Then explain how you made a decision that mattered. Submit <strong>one DOCX</strong> with both parts by the end of week 10. Your instructor marks it Complete when each part has its required evidence. An Incomplete comes with a specific revision.</p>
 </section><section class="walk-step" data-walk-step="story">
-<p class="walk-step-number">Step 1</p><h2>Part 1 · Write your story or identify the video. Include the evidence captions.</h2>
+<p class="walk-step-number">Step 1</p><h2>Part 1 · Tell the story of one real use</h2>
 <div class="walk-teaching">
-<p>Write a short account or attach a short video that shows what you built. Start from your own outline. Introduce the problem and who needed a change, then take the reader through one real use of your solution. Show the version itself, or how the routine or agreement worked in practice. If you recorded your story, enter the filename or an instructor-accessible link here.</p>
-<p>Include two or three pieces of evidence from earlier sprints. Label each one and add a brief caption explaining what it shows. A photo, demonstration, tracking note or stakeholder observation can work. For example, a card on the binder cover shows the revised design. The accompanying shift tally shows what users did. Include the measurable result you can support and the limits of your comparison. Describe a failed or incomplete trial honestly.</p>
+<p>Start with your own outline. Introduce the problem and who experienced it. Take the reader through one actual use of the solution. What did the user do or say? What changed or failed? Give the outcome your evidence supports and one limit. A sole user can report their own real use.</p>
+<p>Write the story here, or enter the full instructor-accessible link to your short recorded story and a sentence telling the viewer what to watch. Test sharing without making private work public. A filename alone will not give your reader access.</p>
 </div>
-<details class="walk-check"><summary>What to check in your work</summary><ul><li>The story shows the actual solution, connects it to the original need and uses two or three captioned pieces of evidence to show use, outcomes and limits.</li></ul></details>
+<details class="walk-check"><summary>What to check in your work</summary><ul><li>The written or recorded story connects the original need, the actual version, what someone did and the result you can support.</li></ul></details>
 <label class="walk-field" for="walk-story"><span>Your response</span>
 <textarea id="walk-story" data-walk-answer="story" maxlength="16000" rows="6"></textarea></label>
-</section><section class="walk-step" data-walk-step="reflection">
-<p class="walk-step-number">Step 2</p><h2>Part 2 · Explain what happened and which judgments were yours.</h2>
+<button type="button" data-walk-feedback="story" data-checkpoint="story" disabled>Get AI feedback</button><p class="walk-feedback" data-walk-feedback-result="story" role="status" aria-live="polite"></p></section><section class="walk-step" data-walk-step="evidence">
+<p class="walk-step-number">Step 2</p><h2>Part 1 · Connect each piece of evidence to a claim</h2>
 <div class="walk-teaching">
-<p>Write this part in your own words. Look back at the story and explain what happened, what changed, what remains open and what a stakeholder said or did. If you were the only user, recall a real occasion and report your own observed reaction. Use those details to answer four questions. You can connect the answers in a few paragraphs.</p>
-<ul>
-<li><strong>Judgment.</strong> When did you steer the work, disagree with AI or change course? Point to an actual decision and why you made it.</li>
-<li><strong>Tradeoffs.</strong> Which needs pulled against each other? Who bore the cost of your choice, and why was that tradeoff worth making or reconsidering?</li>
-<li><strong>Sources of ideas.</strong> Did an approach from a different field, a past job or another activity help? If it did not, explain where your idea actually came from.</li>
-<li><strong>Putting it together.</strong> How did you combine what people showed you, what AI offered and what you knew yourself? End with something you would take on next and a first step informed by this trial.</li>
-</ul>
-<p>Download the Word document, add any images you want to show in it, and upload it in Canvas with any separate video or evidence files in the same submission. Select <strong>Submit Assignment</strong> and check the receipt. Your instructor reviews both the evidence-backed story and the reflection for Complete/Incomplete and gives feedback on the next useful change.</p></div>
-<details class="walk-check"><summary>What to check in your work</summary><ul><li>The reflection identifies outcomes, changes, uncertainties and the stakeholder’s real reaction.</li><li>Concrete decisions show steering, tradeoffs, sources of ideas, synthesis and a next step.</li></ul></details>
+<p>Choose two or three items that support the story. For each, name the item and write a caption explaining which detail supports which claim. You can put an instructor-accessible link in that row, include the relevant data in words, or insert a redacted image next to its caption after exporting. If you have two pieces, leave the third row empty.</p>
+<p><strong>Fictional captions.</strong> “Photo of the binder cover. The two-field card is visible next to the sign-in sheet, where the incoming lead looks first.” “Shift tally. Before the card, there were six follow-ups in two shifts. In the first trial there were four in two. The tally shows fewer questions on those shifts. We cannot tell what caused the drop.”</p>
+</div>
+<details class="walk-check"><summary>What to check in your work</summary><ul><li>Each caption names the item, the detail it shows and the claim that detail supports.</li></ul></details>
+<p class="walk-table-help">Write in the open cells. Use the AI feedback control beside a row after you write in it.</p><p class="walk-table-scroll-hint">Scroll sideways to see all columns.</p><div class="walk-table-scroll walk-table-with-feedback" role="region" aria-label="Part 1 · Connect each piece of evidence to a claim table" style="--walk-table-min-width:360px" tabindex="0"><table class="walk-source-table"><caption class="walk-sr-only">Part 1 · Connect each piece of evidence to a claim</caption><colgroup><col style="width:50.0000%"><col style="width:50.0000%"></colgroup><thead><tr><th scope="col">Piece</th><th scope="col">Evidence, caption and access</th></tr></thead><tbody><tr class="walk-source-response-row"><td><div class="walk-source-cell-text">Piece 1</div></td><td class="walk-source-input-cell walk-feedback-anchor"><label class="walk-sr-only" for="walk-evidence-piece-one-caption">Piece 1: Evidence, caption and access</label><textarea id="walk-evidence-piece-one-caption" data-walk-answer="evidence.piece-one.caption" maxlength="16000" rows="2"></textarea><div class="walk-row-feedback-control"><button type="button" data-walk-feedback="evidence.piece-one" data-checkpoint="evidence" aria-label="Get AI feedback on Piece 1" aria-controls="walk-feedback-evidence-piece-one" disabled><span>AI feedback</span><small>Piece 1</small></button></div></td></tr><tr class="walk-source-response-row"><td><div class="walk-source-cell-text">Piece 2</div></td><td class="walk-source-input-cell walk-feedback-anchor"><label class="walk-sr-only" for="walk-evidence-piece-two-caption">Piece 2: Evidence, caption and access</label><textarea id="walk-evidence-piece-two-caption" data-walk-answer="evidence.piece-two.caption" maxlength="16000" rows="2"></textarea><div class="walk-row-feedback-control"><button type="button" data-walk-feedback="evidence.piece-two" data-checkpoint="evidence" aria-label="Get AI feedback on Piece 2" aria-controls="walk-feedback-evidence-piece-two" disabled><span>AI feedback</span><small>Piece 2</small></button></div></td></tr><tr class="walk-source-response-row"><td><div class="walk-source-cell-text">Piece 3 (optional)</div></td><td class="walk-source-input-cell walk-feedback-anchor"><label class="walk-sr-only" for="walk-evidence-piece-three-caption">Piece 3 (optional): Evidence, caption and access</label><textarea id="walk-evidence-piece-three-caption" data-walk-answer="evidence.piece-three.caption" maxlength="16000" rows="2"></textarea><div class="walk-row-feedback-control"><button type="button" data-walk-feedback="evidence.piece-three" data-checkpoint="evidence" aria-label="Get AI feedback on Piece 3 (optional)" aria-controls="walk-feedback-evidence-piece-three" disabled><span>AI feedback</span><small>Piece 3 (optional)</small></button></div></td></tr></tbody></table></div><section class="walk-row-feedback-results" aria-label="AI feedback results"><div class="walk-row-feedback-result"><strong>Piece 1</strong><p id="walk-feedback-evidence-piece-one" class="walk-feedback" data-walk-feedback-result="evidence.piece-one" role="status" aria-live="polite"></p></div><div class="walk-row-feedback-result"><strong>Piece 2</strong><p id="walk-feedback-evidence-piece-two" class="walk-feedback" data-walk-feedback-result="evidence.piece-two" role="status" aria-live="polite"></p></div><div class="walk-row-feedback-result"><strong>Piece 3 (optional)</strong><p id="walk-feedback-evidence-piece-three" class="walk-feedback" data-walk-feedback-result="evidence.piece-three" role="status" aria-live="polite"></p></div></section></section><section class="walk-step" data-walk-step="reflection">
+<p class="walk-step-number">Step 3</p><h2>Part 2 · What judgment was yours?</h2>
+<div class="walk-teaching">
+<p>Choose a moment when you steered the work. Which decision was yours? Use a specific observation or stakeholder reaction to explain why you made it. Name the needs in tension, who bore the cost and what changed. Where did your idea come from, and how did you combine your own knowledge with what people and AI offered? Close with what remains uncertain and the first thing you would try next.</p>
+<p>In the volunteer project, one lead missed the card inside the binder. That observation explains why its maker chose to move it. The count alone would leave that choice unexplained. Find the equivalent decision in your own work. Write the reflection yourself. If you request feedback, use its question to reconsider your own answer.</p>
+<p>After exporting, open the DOCX and check that the story, captions and reflection travel together. Insert any remaining images and save the file before uploading it. Keep this copy as your portfolio record.</p></div>
+<details class="walk-check"><summary>What to check in your work</summary><ul><li>Explain a specific steering decision, the evidence that shaped it, a tradeoff and whose needs it affected.</li><li>Trace the origin of an idea, how you combined inputs, what remains open and what you would do next.</li></ul></details>
 <label class="walk-field" for="walk-reflection"><span>Your response</span>
 <textarea id="walk-reflection" data-walk-answer="reflection" maxlength="16000" rows="6"></textarea></label>
-</section><details class="walk-check walk-shared-check" open><summary>What to check in your work</summary><ul><li>My written or recorded story shows what I built and includes two or three captioned pieces from real use.</li><li>I distinguish what the evidence supports from what is still uncertain.</li><li>My own reflection names the stakeholder response, the change, a judgment, a tradeoff, my sources of ideas, how I combined them and what I would try next.</li><li>My files are readable, private details are removed, and the story and reflection are in the same submission.</li></ul></details>
-<section class="walk-finish"><h2>Submit your work in Canvas</h2><p>Select Download as Word document below. In Canvas, select Start Assignment, attach the Word document and any other files named in the instructions above, then select Submit Assignment. Saving or downloading here does not submit your work.</p>
+<button type="button" data-walk-feedback="reflection" data-checkpoint="reflection" disabled>Get AI feedback</button><p class="walk-feedback" data-walk-feedback-result="reflection" role="status" aria-live="polite"></p></section><details class="walk-check walk-shared-check" open><summary>What to check in your work</summary><ul><li>My DOCX contains both my story (or an accessible recording link) and my own reflection.</li><li>Two or three captioned pieces let the instructor see what was tried and what the evidence supports. I tested any links and removed private details.</li></ul></details>
+<section class="walk-finish"><h2>Submit your work in Canvas</h2><p>Select Download as Word document. Open the DOCX to check your answers. Put any required evidence, including images or instructor-accessible links, inside this document. In Canvas, select Start Assignment, choose File Upload, attach the one .docx file, then select Submit Assignment and look for the submission confirmation. Downloading alone does not submit your work. Your instructor marks Complete when each essential task has its required evidence. For Incomplete, they will name the revision you need. Read their written feedback in Submission Details.</p>
 <button type="button" id="walk-download">Download as Word document</button>
 <p id="walk-copy-status" role="status" aria-live="polite"></p>
-<label for="walk-output">Your assembled responses</label><textarea id="walk-output" readonly rows="12"></textarea>
+<details class="walk-plain-output" hidden><summary>Plain text backup</summary><label for="walk-output">Your assembled responses as text</label><textarea id="walk-output" readonly rows="12"></textarea></details><div id="walk-rich-output" class="walk-rich-output" hidden tabindex="0" aria-label="Tables and responses for manual copying"></div>
 <button type="button" id="walk-clear">Clear this browser draft</button><div id="walk-clear-confirm" hidden><p>Clear this saved draft? Keep a copy first.</p><button type="button" id="walk-clear-yes">Clear draft</button><button type="button" id="walk-clear-no">Keep draft</button></div>
-</section><script type="application/json" id="guided-config">{"artifactId": "cis502-the-story-and-the-reflection", "title": "The story and the reflection", "version": "1.0", "tasks": [{"id": "story", "kind": "response", "instruction_section": "Part 1 · The story", "prompt": "Part 1 · Write your story or identify the video. Include the evidence captions.", "criteria": ["The story shows the actual solution, connects it to the original need and uses two or three captioned pieces of evidence to show use, outcomes and limits."]}, {"id": "reflection", "kind": "response", "instruction_section": "Part 2 · The reflection", "prompt": "Part 2 · Explain what happened and which judgments were yours.", "criteria": ["The reflection identifies outcomes, changes, uncertainties and the stakeholder’s real reaction.", "Concrete decisions show steering, tradeoffs, sources of ideas, synthesis and a next step."]}], "hasWritable": true, "feedbackEndpoint": null, "feedbackOmissionReason": "The instructor reviews the portfolio evidence and the author’s independent reflection together in Canvas.", "exportFilename": "cis502-story-and-reflection.docx", "submissionType": "file_upload", "pdfFromDocument": false, "documentPrefix": [], "documentSuffix": []}</script>
-<script></script><script>/* Client-side Word export; participant responses never reach an export service. */
+</section><script type="application/json" id="guided-config">{"artifactId": "cis502-the-story-and-the-reflection", "title": "The story and the reflection", "version": "1.1", "tasks": [{"id": "story", "kind": "response", "prompt": "Part 1 · Tell the story of one real use", "instruction_section": "Show the solution in context", "criteria": ["The written or recorded story connects the original need, the actual version, what someone did and the result you can support."], "feedback_enabled": true}, {"id": "evidence", "kind": "table", "prompt": "Part 1 · Connect each piece of evidence to a claim", "instruction_section": "Build the evidence index", "columns": [{"id": "piece", "label": "Piece"}, {"id": "caption", "label": "Evidence, caption and access"}], "header_rows": 1, "rows": [{"id": "piece-one", "label": "Piece 1", "cells": [{"text": "Piece 1"}, {"text": "", "response": true}]}, {"id": "piece-two", "label": "Piece 2", "cells": [{"text": "Piece 2"}, {"text": "", "response": true}]}, {"id": "piece-three", "label": "Piece 3 (optional)", "cells": [{"text": "Piece 3 (optional)"}, {"text": "", "response": true}]}], "criteria": ["Each caption names the item, the detail it shows and the claim that detail supports."], "feedback_enabled": true}, {"id": "reflection", "kind": "response", "prompt": "Part 2 · What judgment was yours?", "instruction_section": "Reflect in your own words", "criteria": ["Explain a specific steering decision, the evidence that shaped it, a tradeoff and whose needs it affected.", "Trace the origin of an idea, how you combined inputs, what remains open and what you would do next."], "feedback_enabled": true}], "hasWritable": true, "feedbackEndpoint": "https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback", "feedbackOmissionReason": null, "exportFilename": "cis502-story-and-reflection.docx", "submissionType": "file_upload", "pdfFromDocument": false, "linkEvidence": true, "documentPrefix": [], "documentSuffix": []}</script>
+<script>/* Shared, answer-filled representation for table copying and feedback. */
+(function (root) {
+  'use strict';
+  const escape = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const key = (task, row, column) => task.id + '.' + row.id + '.' + column.id;
+  function answer(task, row, column, answers) {
+    return String(answers[key(task, row, column)] || '');
+  }
+  function cellText(task, row, index, answers) {
+    const cell = row.cells[index];
+    const written = cell.response ? answer(task, row, task.columns[index], answers) : '';
+    return [cell.text, written].filter(Boolean).join('\n');
+  }
+  function filledRow(task, row, answers) {
+    return task.columns.map((_, index) => cellText(task, row, index, answers));
+  }
+  function rowResponse(task, row, answers) {
+    if (!row.cells.some((cell, index) => cell.response &&
+      answer(task, row, task.columns[index], answers).trim())) return '';
+    return task.columns.map((column, index) => {
+      const cell = row.cells[index];
+      const written = cell.response ? answer(task, row, column, answers).trim() || '(not entered)' : '';
+      return column.label + ': ' + [cell.text, written].filter(Boolean).join('\n');
+    }).join('\n');
+  }
+  function html(task, answers) {
+    const widths = task.columns.map(column => column.width || 1);
+    const total = widths.reduce((sum, width) => sum + width, 0);
+    const colgroup = '<colgroup>' + widths.map(width =>
+      '<col style="width:' + (width / total * 100).toFixed(4) + '%">').join('') + '</colgroup>';
+    const heads = task.columns.map(column =>
+      '<th scope="col" style="border:1px solid #8999a5;padding:8px;background:#f2f5f7;text-align:left">' +
+      escape(column.label) + '</th>').join('');
+    const rows = task.rows.map(row => '<tr>' + filledRow(task, row, answers).map(value =>
+      '<td style="border:1px solid #8999a5;padding:8px;vertical-align:top">' +
+      escape(value).replace(/\n/g, '<br>') + '</td>').join('') + '</tr>').join('');
+    return '<table style="border-collapse:collapse;width:100%;--walk-table-min-width:' +
+      (task.columns.length * 180) + 'px">' + colgroup +
+      (task.header_rows === 0 ? '' : '<thead><tr>' + heads + '</tr></thead>') + '<tbody>' + rows + '</tbody></table>';
+  }
+  function tsv(task, answers) {
+    const quote = value => /[\t\r\n"]/.test(value) ? '"' + value.replace(/"/g, '""') + '"' : value;
+    return [...(task.header_rows === 0 ? [] : [task.columns.map(column => column.label)]),
+      ...task.rows.map(row => filledRow(task, row, answers))]
+      .map(row => row.map(value => quote(String(value))).join('\t')).join('\n');
+  }
+  root.WalkthroughTables = {answer, cellText, filledRow, rowResponse, html, tsv};
+}(globalThis));
+</script><script>/* Client-side Word export; participant responses never reach an export service. */
 (function (root) {
   'use strict';
   const encoder = new TextEncoder();
@@ -547,9 +598,28 @@ html.native-canvas-context .back-link { display: none !important; }
       for (const line of task.document_after || []) blocks.push(paragraph(line));
     }
     for (const line of config.documentSuffix || []) blocks.push(paragraph(line));
+    // Preserve actual web links as Word hyperlinks, including in table cells.
+    // Only HTTP(S) links become external relationships. No remote content is fetched.
+    const urls = [], linkId = value => {
+      if (!urls.includes(value)) urls.push(value);
+      return 'link' + (urls.indexOf(value) + 1);
+    };
+    let body = blocks.join('');
+    if (config.linkEvidence) body = body.replace(/<w:r><w:t xml:space="preserve">([^<]*)<\/w:t><\/w:r>/g, (whole, text) => {
+      if (!/https?:\/\//i.test(text)) return whole;
+      const run = t => '<w:r><w:t xml:space="preserve">' + t + '</w:t></w:r>';
+      let out = '', pos = 0;
+      for (const m of text.matchAll(/https?:\/\/[^\s<>]+/gi)) {
+        const url = m[0].replace(/[.,;!]+$/, '');
+        if (m.index > pos) out += run(text.slice(pos,m.index));
+        out += '<w:hyperlink r:id="' + linkId(url) + '"><w:r><w:rPr><w:color w:val="204B76"/><w:u w:val="single"/></w:rPr><w:t>' + url + '</w:t></w:r></w:hyperlink>';
+        pos = m.index + url.length;
+      }
+      return out + run(text.slice(pos));
+    });
     const documentXml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
-      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' +
-      blocks.join('') + '<w:sectPr/></w:body></w:document>';
+      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><w:body>' +
+      body + '<w:sectPr/></w:body></w:document>';
     const types = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
       '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
@@ -560,7 +630,11 @@ html.native-canvas-context .back-link { display: none !important; }
       '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
       '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>' +
       '</Relationships>';
-    return zip([['[Content_Types].xml', types], ['_rels/.rels', relationships], ['word/document.xml', documentXml]]);
+    const files = [['[Content_Types].xml', types], ['_rels/.rels', relationships], ['word/document.xml', documentXml]];
+    if (urls.length) files.push(['word/_rels/document.xml.rels',
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+      urls.map((url,i) => '<Relationship Id="link' + (i + 1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="' + url.replace(/"/g,'&quot;') + '" TargetMode="External"/>').join('') + '</Relationships>']);
+    return zip(files);
   }
   root.WalkthroughDocx = {build};
 }(globalThis));
