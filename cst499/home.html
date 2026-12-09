@@ -201,7 +201,7 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <tr class="wk"><th scope="row">Week 14<span>Nov 23</span></th><td colspan="2" class="brk">Fall break · Nov 23 – 27</td></tr>
 <tr class="wk"><th scope="row" rowspan="2">Week 15<span>Nov 30</span></th><td class="day">Wed Dec 2</td><td><b>In class · 12:00 to 2:00</b> · rehearsal in your group · professional headshots · final interview sign-up · <a href="https://docs.google.com/presentation/d/1OFo2CubiGtWz29K--6Ld_dIE8Y_cU0avutwnuNeNU80/edit?usp=sharing" target="_blank" rel="noopener">slides</a> · <a href="https://csumb.zoom.us/rec/share/bJbQPzoaD0Rn4nC1uVZhGov-6sBTFXHzlBp_bcr8n-7O6eCz0i9vD3aGY53ZJChT.PADkEKU7JtyCYs32" target="_blank" rel="noopener">recording</a></td></tr>
 <tr><td class="day">Fri Dec 4</td><td><b>Class</b> · festival preparation</td></tr>
-<tr class="wk cur"><th scope="row" rowspan="2">Week 16<span>Dec 7</span></th><td class="day">Wed Dec 9</td><td><b>In person</b> · final interviews with Prof. Paige or Prof. Sathya · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a></td></tr>
+<tr class="wk cur" data-sched-from="1"><th scope="row" rowspan="2">Week 16<span>Dec 7</span></th><td class="day">Wed Dec 9</td><td><b>In person</b> · final interviews with Prof. Paige or Prof. Sathya · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a></td></tr>
 <tr class="cur"><td class="day">Fri Dec 11</td><td><b>In person</b> · final interviews with Prof. Paige · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a></td></tr>
 <tr class="wk"><th scope="row" rowspan="2">Week 17<span>Dec 14</span></th><td class="day">Wed Dec 16</td><td><b>In person</b> · final interviews with Prof. Paige or Prof. Sathya · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a></td></tr>
 <tr><td class="day">Fri Dec 18</td><td><b>Capstone Festival</b> · 8:30 am to 12:00 pm · <a href="capstone-festival-site.html" target="_blank" rel="noopener">draft festival site</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4q7eYKxPbAQFOV8XC17U19qwrFb3Zmxl1AuBMrrMLit95NA/viewform" target="_blank" rel="noopener">changes to my page (form)</a></td></tr>
@@ -526,6 +526,9 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
   if(meet&&pC&&!pC.querySelector('section.meet')){
     var copy=meet.cloneNode(true); copy.removeAttribute('id');
     var withId=copy.querySelectorAll('[id]'); for(var i=0;i<withId.length;i++) withId[i].removeAttribute('id');
+    /* The Class Schedule tab shows only what is still to come: rows before the one marked data-sched-from are left out of the copy (8 Dec 2026). The full table stays at the foot of the Sprint 3 tab. */
+    var from=copy.querySelector('tr[data-sched-from]');
+    if(from){ var r=from.parentNode.firstElementChild; while(r&&r!==from){ var nx=r.nextElementSibling; r.parentNode.removeChild(r); r=nx; } }
     pC.appendChild(copy);
   }
   var bar=document.getElementById('viewtabs'); if(!bar) return;
@@ -572,7 +575,12 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
   if(first) keepSeen();
   var saved=get(KEY), start=0;
   tabs.forEach(function(t,j){ if(name(t)===saved) start=j; });
+  /* A link can open a tab directly: home.html#checklist, #schedule, #extra, #jobs, #semester or #sprint (8 Dec 2026).
+     The tab named in the address wins over the remembered one, and does not change what this browser remembers. */
+  function fromHash(){ var h=(location.hash||'').replace(/^#/,'').replace(/^tab-/,'').toLowerCase(), n=-1; tabs.forEach(function(t,j){ if(name(t)===h) n=j; }); return n; }
+  var hn=fromHash(); if(hn>=0) start=hn;
   show(start,false);
+  window.addEventListener('hashchange',function(){ var n=fromHash(); if(n>=0) show(n,false); });
 })();
 
 /* Two things this browser may hold for each item, both written on this computer only:
