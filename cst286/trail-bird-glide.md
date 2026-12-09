@@ -45,7 +45,7 @@ Your only control is where its nose points: a little up, level, or down. Use the
 
 Your goal is distance. A buoy floats 370 m from the cliff. Try to glide past it before the bird reaches the water.
 
-Fly as many times as you like. The page keeps your last five flights in a table so that you can compare them.
+Fly as many times as you like. Your first flight can be a practice one: move the nose up and down while the bird is in the air, and watch how the bird answers. The page keeps your last five flights in a table so that you can compare them.
 
 **Before your first flight** (Page note: shown above the simulation. The Launch button works once one option is chosen; until then the page shows beside it: Choose what you will do with the nose first. Nothing is marked right or wrong, and the choice cannot be changed after the first flight. A student who flew before 26 Nov 2026 is not asked.)
 
@@ -198,7 +198,25 @@ The relationship is:
 
 The lift coefficient describes how strongly the wing turns the air at its tilt. It is a number with no unit, and it grows by about 0.1 for each degree of tilt, up to a tilt of 15°.
 
-Two wondering questions, closed until the student clicks them:
+Three wondering questions, closed until the student clicks them:
+
+**Are you wondering what each part of the relationship means?** (added 9 Dec 2026, from Nancy's review)
+
+Each part answers one question about the wing and the air that meets it:
+
+- Air density is how much air there is in each cubic meter. Near the sea it is about 1.2 kg/m³, and on this page it stays at that value.
+- Speed is how fast the air moves past the wing, in m/s. It is squared because faster air does two things at once: more air reaches the wing every second, and the wing turns that air harder.
+- Wing area is the size of the wings seen from above, in m². For this bird it is 0.20 m².
+- The lift coefficient is how strongly the wing turns the air at its tilt. It is a plain number with no unit, about 0.1 for each degree of tilt.
+- The ½ at the front belongs to the relationship itself, so you keep it in every calculation.
+
+Here is one worked through, for this bird with the air at 10 m/s and the wing tilted 6°:
+
+1. Find the lift coefficient from the tilt: 6 × 0.1 = 0.60.
+2. Square the speed: 10 m/s × 10 m/s = 100 m²/s².
+3. Multiply all five parts: ½ × 1.2 × 100 × 0.20 × 0.60 = 7.2 N.
+
+The bird weighs 9.8 N, so 7.2 N of lift is not enough to hold it up. It needs more speed or more tilt, and you can find out how much with the two sliders.
 
 **Are you wondering why the answer is in newtons?** Multiply the units the same way as the numbers: kg/m³ × m²/s² × m² = kg·m/s². One kg·m/s² is one newton, the unit of force. The lift coefficient has no unit, so it does not change this.
 
@@ -216,7 +234,7 @@ Two wondering questions, closed until the student clicks them:
 - Correct: Correct. ½ × 1.2 × 9.0² × 0.20 × 1.0 = 9.72 N. That is almost exactly the weight of a 1.0 kg bird, so this gull can hold a steady glide at 9.0 m/s.
 - If the number is between 1.03 and 1.13: Check the speed. It is squared in the relationship.
 - If the number is between 19.24 and 19.64: Check the ½ at the front of the relationship.
-- Other: Not yet. Use lift = ½ × air density × speed² × wing area × lift coefficient, and put every number in with its unit.
+- Other: Not yet. Use lift = ½ × air density × speed² × wing area × lift coefficient, and put every number in with its unit. The question "Are you wondering what each part of the relationship means?" above has one worked through, step by step.
 - Right number, wrong unit: The number is right, but check the unit. You are answering with a force.
 - First step (after 2 misses): Start with the speed. 9.0 m/s squared is 81 m²/s². Then multiply by the other numbers in the relationship.
 
@@ -348,6 +366,16 @@ What you will do:
 4. Put the parts together again, and change the program to test an idea of your own.
 
 **1. Run the whole program**
+
+**One line first.** A program is a list of lines, and each line does one small job. Before you run the whole program, look at one line taken from it:
+
+`nose = 3`
+
+This line holds the nose angle, which is what you controlled with the slider at Level 1. Here the program holds it at one value for the whole flight. Change the number and watch how the flight changes.
+
+(Page note, added 9 Dec 2026 from Nancy's review: a box above the numbered steps and the runner. It shows the line `nose = 3` with its number set by a slider "nose" from 0 to 12, step 1, default 3. Beside it a small side view of the cliff and the sea draws the path of the whole flight for that nose angle, and under it the line: With nose = {n} the bird reaches the water {x} m from the cliff. The path and the line change with the slider. Nothing in the box is required and nothing in it is saved.)
+
+The whole program below has this line near its top. Every other line in it does a job as small as this one.
 
 1. Press Run. The white line is the path of the bird. The three arrows are the same three forces as at Level 2.
 2. When the bird reaches the water, read the line under the picture that starts with RESULT. It says where the bird landed.
