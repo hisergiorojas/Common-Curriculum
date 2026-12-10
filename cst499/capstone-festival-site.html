@@ -469,9 +469,12 @@ function nextTwo(cur){
   if(st.role==="admin"&&tour("admin").length){ const T=tour("admin"), nx=T.filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]="Stop "+(T.indexOf(e)+1)+" · "+e.why; if(nx.length) return nx.map(e=>byId(e.id)); }
   if(st.role==="faculty"&&tour(st.sub).length){ const nx=tour(st.sub).filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]=e.why; return nx.map(e=>byId(e.id)); }
   if(st.role==="employer"&&st.list.length){ const stars=st.list.map(byId).filter(Boolean), like=s=>stars.reduce((n,x)=>n+Math.max(0,alike(x,s)),0);
-    const nx=planned.concat(pool).filter(s=>!st.list.includes(s.id)).sort((x,y)=>like(y)-like(x)||(fits(y)-fits(x))||(st.route.includes(y.id)-st.route.includes(x.id))).slice(0,2);
+    const open=planned.concat(pool).filter(s=>!st.list.includes(s.id)).sort((x,y)=>like(y)-like(x)||(fits(y)-fits(x))||(st.route.includes(y.id)-st.route.includes(x.id)));
+    /* one pick in the chosen area and one from another area, each the closest to the shortlist; with "Any of these" there is no area, so the two closest */
+    const hasArea=st.sub&&st.sub!=="any", inA=hasArea?open.filter(s=>s.cat===st.sub):open, outA=hasArea?open.filter(s=>s.cat!==st.sub):[];
+    const nx=hasArea?[inA[0],outA[0]].filter(Boolean):open.slice(0,2); if(nx.length<2) for(const s of open) if(!nx.includes(s)&&nx.length<2) nx.push(s);
     for(const s of nx){ const b=stars.map(x=>({x,n:alike(x,s)})).sort((a,c)=>c.n-a.n)[0]; const sh=s.tags.filter(t=>b.x.tags.includes(t)).slice(0,2).join(", ");
-      WHY[s.id]="Like "+b.x.first+(sh?" · "+sh:s.cat===b.x.cat?" · same area":""); }
+      WHY[s.id]=(hasArea&&s.cat!==st.sub?(area(s)||"Another area")+" · ":"")+"Like "+b.x.first+(sh?" · "+sh:s.cat===b.x.cat?" · same area":""); }
     return nx; }
   if(st.role==="student"&&st.sub!=="any"){ const w=picture(), rank=l=>l.slice().sort((x,y)=>liking(y,w)-liking(x,w)||(st.route.includes(y.id)-st.route.includes(x.id)));
     const open=planned.concat(pool), inA=rank(open.filter(s=>s.cat===st.sub)), outA=rank(open.filter(s=>s.cat!==st.sub));
