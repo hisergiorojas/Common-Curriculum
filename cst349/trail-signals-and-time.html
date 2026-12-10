@@ -634,6 +634,13 @@
     wonderA: `A security company (Veracode) tested code written by AI tools. More than 95% of it ran without errors, and only about 55% of it also passed the security checks. The security number has stayed about the same from year to year.`,
     back: `<b>Back to your own Day 1.</b>`
   };
+  // 9 Dec 2026, from Nancy's review of the bird-glide trail: questions a student can click to read more (trail-signals-and-time.md)
+  const TQW = {
+    tradeoff: { id: `wq-tradeoff`, q: `Are you wondering what a tradeoff is?`, a: `A tradeoff is a choice in which getting one thing you want costs you some of another. For example, a change that makes a page load faster may also make the code harder for the next person to read. Explaining a tradeoff means saying what you chose, what it cost, and why you still chose it.` },
+    micro: { id: `wq-micro`, q: `Are you wondering what a micro-internship is?`, a: `A micro-internship is a short, paid project for an employer. It is usually a few weeks of part-time work on one defined task, so it gives you real work to point to without the months that a full internship takes.` },
+    selective: { id: `wq-selective`, q: `Are you wondering what selective means here?`, a: `A selective university admits only a part of the students who apply. A less-selective university admits most of the students who apply.` }
+  };
+  const tqHTML = w => '<details class="more" id="' + w.id + '"><summary>' + w.q + '</summary><p>' + w.a + '</p></details>';
   const hmReady = () => S.hm.asked.length >= 3 && !!S.hm.pick && S.hm.a1.trim().length >= 1 && S.hm.a2.trim().length >= 1;
   const COPY_NOTE = 'This starts as a copy of your first answer.';
 
@@ -653,7 +660,7 @@
     did(d){ if (!d.matches || !d.matches('#stop details.more')) return ''; const s = d.querySelector('summary'), t = s ? s.textContent.trim() : '', u = RA.cur(); return t === HMW.wonderQ ? 'wonder-' + u : t === RW.names.numbers ? 'numbers-' + u : t === RW.names.example ? 'example-' + u : ''; },
     // the questions a student can open to read more, box by box, in page order; the last value says whether the page offers it now
     qs(){ const N = RW.names, s2 = !!S.l2Open && S.l2Q !== null, s3 = !!S.l3Open && S.l3Q !== null, s4 = !!S.l4Open && S.l4Q !== null;
-      return [['wonder-hiring', 'hiring', HMW.wonderQ, s2], ['numbers-hiring', 'hiring', N.numbers, s2], ['numbers-door', 'door', N.numbers, s3], ['numbers-build', 'build', N.numbers, s4], ['example-month', 'month', N.example, true]]; },
+      return [[TQW.tradeoff.id, 'hiring', TQW.tradeoff.q, true], ['wonder-hiring', 'hiring', HMW.wonderQ, s2], ['numbers-hiring', 'hiring', N.numbers, s2], [TQW.selective.id, 'door', TQW.selective.q, !!S.l3Open], [TQW.micro.id, 'door', TQW.micro.q, s3], ['numbers-door', 'door', N.numbers, s3], ['numbers-build', 'build', N.numbers, s4], ['example-month', 'month', N.example, true]]; },
     // the check-in summary is the AI feedback of this page
     fb(){ try { if (!REC || REC_OFF) return; REC.asks++; recEv('tbf', RW.names.chat); } catch (e) {} },
     // a click: true when it is recorded here
@@ -1274,7 +1281,7 @@
       '<p>Go back to the week the hiring team chose you over the other candidates. What do you think mattered most to them?</p>' +
       '<div class="choices">' +
         PROOF_PICKS.map(p => '<button type="button" class="cbtn' + (S.l2Pick === p.id ? ' picked' : '') + '" data-l2p="' + p.id + '"' + (S.l2Open ? ' disabled' : '') + '>' + esc(p.label) + '</button>').join('') +
-      '</div>' +
+      '</div>' + tqHTML(TQW.tradeoff) +
       '<p style="margin-top:10px"><label for="l2-first">Write a line or two about what you showed that the other candidates did not:</label></p>' +
       '<textarea id="l2-first" class="note-in" rows="2"' + (S.l2Open ? ' readonly' : '') + ' placeholder="The hiring manager picked me over other finalists because I showed ...">' + esc(S.l2First) + '</textarea>' +
       (S.l2Open ? '<p class="muted">' + KRW.locked + '</p>' : '') +
@@ -1404,7 +1411,7 @@
           '</div>' +
           (S.l3Q ? '<div class="msg ' + (right ? 'ok' : 'info') + '">' + (right ? 'Yes. ' : 'It was about 47%. ') +
             'About <b>47%</b> of students at less-selective public universities did an internship, compared with about <b>70%</b> at selective ones.</div>' : '') +
-        '</div>';
+        '</div>' + tqHTML(TQW.selective);
 
       if (S.l3Q !== null){
         h += part('', PARTS.l3[1]) + '<div class="evcard">' +
@@ -1413,7 +1420,7 @@
           '<ul><li>contribute to an open-source project,</li><li>do a project for a client or a community organization, or</li><li>take a short micro-internship.</li></ul>' +
           '<div class="msg info"><b>For your first answer:</b> ' + esc(doorFeedback[S.l3Pick] || '') + '</div>' +
           '<div class="track-lens"><b>For ' + esc(tk.name) + ' (' + esc(curRunway().short) + '):</b> ' + esc(tk.l3Lens) + '</div>' +
-          '<p class="limit"><b>What this study cannot tell you:</b> Its graduate records end in 2023, before AI tools were widely used, and it shows a pattern without proving that internships caused the better outcomes.</p>' +
+          '<p class="limit"><b>What this study cannot tell you:</b> Its graduate records end in 2023, before AI tools were widely used, and it shows a pattern without proving that internships caused the better outcomes.</p>' + tqHTML(TQW.micro) +
           studyDetails([
             '<b>The study:</b> <a href="https://www.burningglassinstitute.org/research/the-internship-imperative" target="_blank" rel="noopener">The Internship Imperative</a> (Burning Glass Institute, November 2026). It draws on more than 65 million career histories of people who graduated between 2016 and 2023.',
             '<b>Internships are scarce:</b> nationally there are about <code>9.9</code> entry-level job ads for every internship ad. Small and mid-sized firms employ nearly half of private-sector workers and offer about <code>13%</code> of internships.',

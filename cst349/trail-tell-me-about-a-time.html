@@ -863,6 +863,13 @@ const COPY = {
    "t": "How many stories do you think you need for an interview, and why not one for every question?"
   },
   "private": "a sound explanation says a few true stories, around three to five, each of which can be opened and closed to fit different questions, because the middle of a story stays the same and questions overlap; preparing one per question is impossible and makes the stories thinner. The number itself does not matter. Common gaps: \"one story is enough for everything\"; \"memorize an answer for each question\". At this stop the student sees their question, both versions of their answer, any feedback they asked for, their looking-back answer, the second question and their two new sentences, and the Avery example.",
+  "wThin": {
+   "id": "w-thin",
+   "q": "Are you wondering what a thin part is?",
+   "a": [
+    "A part of an answer is thin when it is too short or too general to do its job for the interviewer. At Level 2 you saw the sizes that work: the situation and the task take a sentence or two, the action takes about half of the answer, and the result is something that can be seen or counted. A thin action is the most common case. It is a few general words, such as \"we talked it through\", in the place where the interviewer wanted to see what you did."
+   ]
+  },
   "w1": {
    "id": "w-impressive",
    "q": "Are you wondering what to do if nothing impressive has happened to you?",
@@ -1013,6 +1020,7 @@ const COPY = {
         [L1C.w1.id, 'chair', L1C.w1.q, shown(S.l1.compared)], [L1C.w2.id, 'chair', L1C.w2.q, shown(S.l1.compared)],
         [L2C.w1.id, 'parts', L2C.w1.q, shown(S.l2.shown)], [L2C.w2.id, 'parts', L2C.w2.q, shown(S.l2.shown)],
         [L3C.w1.id, 'followup', L3C.w1.q, shown(asked('a').length > 0)],
+        [L4C.wThin.id, 'answer', L4C.wThin.q, shown(!!chosenQ())],
         [L4C.w1.id, 'answer', L4C.w1.q, shown(v2Differs() || S.l4.back !== null)]
       ];
       try { ENDC.ideas.forEach((I, k) => q.push(['end-hard-' + k, 'teach', ENDW.hard + ' ' + endTxt(ENDW.ideaLbl, {n:k + 1}) + ': ' + I.t, !!conf[k]])); } catch (e) {}
@@ -1588,7 +1596,7 @@ const COPY = {
     function paint(){
       const a = $('#l4a');
       if (shown(!!chosenQ()) && !a.firstChild){
-        a.innerHTML = '<div class="step">' + part('', C.parts.l4[1]) + '<p>' + bt(L4C.write) + '</p><label class="sr" for="l4ans">' + esc(L4C.write.b) + '</label><textarea id="l4ans" class="editor" rows="9" maxlength="4000"></textarea>' +
+        a.innerHTML = '<div class="step">' + part('', C.parts.l4[1]) + '<p>' + bt(L4C.write) + '</p><label class="sr" for="l4ans">' + esc(L4C.write.b) + '</label><textarea id="l4ans" class="editor" rows="9" maxlength="4000"></textarea>' + wonderHTML(L4C.wThin) +
           '<div class="row"><button type="button" class="btn ghost" id="thinb">' + esc(L4C.thin) + '</button></div><div class="msg st" id="thinst" role="status"></div><div id="thinw"></div></div>';
         const ta = $('#l4ans'); ta.value = s.ans;
         ta.oninput = () => { s.ans = ta.value; save(); mirror(); paint(); refresh0(); };
