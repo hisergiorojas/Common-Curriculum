@@ -96,6 +96,10 @@ You are looking back from Day 1. Answer as the person who got there. (Page note:
 - Improving a system that had problems, and explaining the tradeoffs I made
 - Understanding the users and the problem the team is solving
 
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown under the Box 2 options, where the word tradeoff first appears. Nothing depends on it.)
+
+**Are you wondering what a tradeoff is?** A tradeoff is a choice in which getting one thing you want costs you some of another. For example, a change that makes a page load faster may also make the code harder for the next person to read. Explaining a tradeoff means saying what you chose, what it cost, and why you still chose it.
+
 Write a line or two about what you showed that the other candidates did not.
 
 **2. Now sit on the other side of the table.** (Page note: this step opens from a button with the same words, once the first answer has an option and a line. It took the place of the quick guess on 26 Nov 2026.)
@@ -197,6 +201,14 @@ Describe in a line or two how your name and your work reached a person who makes
   - Work that real people use: This path gives you proof that other people can check. When real users or partners depend on your work, you gain experience with real consequences and people who can speak for you.
 - **What this study cannot tell you:** Its graduate records end in 2023, before AI tools were widely used, and it shows a pattern without proving that internships caused the better outcomes.
 - Expander: *The Internship Imperative* (Burning Glass Institute, Nov 2026; 65 million career histories, graduates 2016 - 2023); 9.9 entry-level job ads per internship ad; small and mid-sized firms offer about 13% of internships; interns about half as likely to be underemployed, and large employers hire about half of their interns; Ashby Talent Trends (May 2026): more than 300 applications per hire, 60% of its startup customers use AI in hiring software; other ways to gain experience from *The 'Consequence' Gap* (pp. 24 - 25).
+
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown under the Box 3 finding that names a micro-internship. Nothing depends on it.)
+
+**Are you wondering what a micro-internship is?** A micro-internship is a short, paid project for an employer. It is usually a few weeks of part-time work on one defined task, so it gives you real work to point to without the months that a full internship takes.
+
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown under the Box 3 quick guess. Nothing depends on it.)
+
+**Are you wondering what selective means here?** A selective university admits only a part of the students who apply. A less-selective university admits most of the students who apply.
 
 **3. Keep or revise your answer.** The same step as in Box 2. If the student presses Revise it: Describe your plan for getting a person to see your work, given how far out your Day 1 is. Include a second path you would use if online applications or internships are crowded.
 

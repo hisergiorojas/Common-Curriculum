@@ -132,6 +132,10 @@ You describe a chip in HDL (hardware description language). Each line names one 
 
 Warm up with one line before the full build. This small chip adds only the 1s column. Its one part is already there, and its two outputs are already connected. Two blanks are left: after `a=` and `b=`, type the name of the wire that should go to that pin. The wires you have are the chip's inputs, a and b. Then press Run.
 
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown at Level 2 under the warm-up paragraph, above the warm-up editor. Nothing depends on it.)
+
+**Are you wondering how to read a line of HDL?** Take the line `HalfAdder(a=x, b=y, sum=s, carry=c);`. `HalfAdder` is the part. Inside the brackets, each pair connects one pin of that part to one wire. The name on the left of each = is a pin of the part, and the name on the right is the wire you connect to it. So `a=x` says: connect the wire x to the pin a.
+
 The line the student completes: `HalfAdder(a=, b=, sum=sum, carry=carry);`
 
 When it passes: That line is the whole pattern: the pin of the part on the left of each =, and your wire on the right. The full build below uses the same pattern four times.

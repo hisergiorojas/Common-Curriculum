@@ -269,6 +269,10 @@ You cannot know the exact question. You can know the kinds: What exactly happene
 
 (Page note: a large box. Under it, the button "Which part is thin?" asks the helper for feedback; it is offered, not required, and can be asked more than once, and every round is kept. The feedback appears under the heading "Feedback on your answer". While waiting: "Reading your answer..." If the helper does not answer: "The feedback helper is not answering right now. Your answer is still saved here. You can try again in a moment, or copy your answer and ask your own AI for feedback." With the box empty: "Write your answer first.")
 
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown under the box for the first answer, above the button "Which part is thin?". Nothing depends on it.)
+
+**Are you wondering what a thin part is?** A part of an answer is thin when it is too short or too general to do its job for the interviewer. At Level 2 you saw the sizes that work: the situation and the task take a sentence or two, the action takes about half of the answer, and the result is something that can be seen or counted. A thin action is the most common case. It is a few general words, such as "we talked it through", in the place where the interviewer wanted to see what you did.
+
 (Page note: once the answer has text, the page shows:)
 
 **Write it again.** Read your answer once more as the interviewer. Then write a second version below. Change at least what you found thin.
