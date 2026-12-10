@@ -100,13 +100,33 @@ Formula box: pocket push − weight = mass × acceleration
 
 (Page note: a live line under it, e.g. "2.62 N − 1.96 N = 0.20 kg × 3.3 m/s²".)
 
+Wondering question under the formula box, closed until the student clicks it (added 9 Dec 2026, from Nancy's review of the bird-glide trail):
+
+**Are you wondering what each part of the relationship means?**
+
+Each part is something you can point to on the simulation:
+
+- Pocket push is the upward force of the pocket on the phone, in newtons (N). It is the arrow that changes as the person walks.
+- Weight is the downward pull of the Earth on the phone, also in newtons. For this phone it is 0.20 kg × 9.8 m/s² = 1.96 N, and it stays the same.
+- Mass is how much matter the phone has, in kilograms (kg). For this phone it is 0.20 kg.
+- Acceleration is how quickly the velocity of the phone is changing, in m/s². It points upward when the pocket push is the larger force.
+
+The left side, pocket push − weight, is the force that is left over when you compare the two arrows.
+
+Here is one worked through. Suppose the phone accelerates upward at 2.0 m/s²:
+
+1. Find the leftover force: mass × acceleration = 0.20 kg × 2.0 m/s² = 0.40 N.
+2. The pocket has to supply the weight and the leftover force together: 1.96 N + 0.40 N = 2.36 N.
+
+So the pocket pushes with 2.36 N, which is 0.40 N more than the weight, and that extra 0.40 N is what accelerates the phone upward.
+
 **Practice:** The phone has a mass of 0.20 kg. At the bottom of a step it accelerates upward at 3.0 m/s². How hard is the pocket pushing on it at that moment?
 
 - Answer accepted: 2.53 to 2.59 N
 - Correct: Correct. The pocket has to do two jobs at once: hold the phone up against its weight (1.96 N) and also accelerate it upward (0.20 kg × 3.0 m/s² = 0.60 N). Together that is 2.56 N.
 - If the number is between 0.57 and 0.63: 0.60 N is the leftover force that accelerates the phone. The pocket also has to hold the phone up against its weight. Add that in.
 - If the number is between 1.93 and 1.99: 1.96 N is the push that would only hold the phone still. Here the phone is also accelerating upward, so the pocket must push harder than that.
-- Other: Not yet. Start from: pocket push − weight = mass × acceleration, and solve for the pocket push.
+- Other: Not yet. Start from: pocket push − weight = mass × acceleration, and solve for the pocket push. The question "Are you wondering what each part of the relationship means?" above has one worked through, step by step.
 - Right number, wrong unit: The number is right, but check the unit. You are answering with a force.
 - Wrong number and wrong unit: the line above for the number, followed by "Also check the unit."
 - No unit chosen: Choose a unit for your answer, then press Check again. (Page note: not counted as a check.)
@@ -292,6 +312,16 @@ What you will do:
 4. Put the parts together again, and change the program to test an idea of your own.
 
 **1. Run the whole program**
+
+**One line first.** A program is a list of lines, and each line does one small job. Before you run the whole program, look at one line taken from it:
+
+`pace = 110`
+
+This line holds the walking pace in steps per minute, which is what you set with the walking pace slider at Level 1. Change the number and watch how the count changes.
+
+(Page note, added 9 Dec 2026: a box above the numbered steps and the runner. It shows the line `pace = 110` with its number set by a slider "pace" from 80 to 140, step 10, default 110. Beside it a small graph draws the reading against time for that pace, with the count line and a dot at each step counted, and under it the line: With pace = {n} the program counts {x} steps. The graph and the line change with the slider. Nothing in the box is required and nothing in it is saved.)
+
+The whole program below has this line near its top. Every other line in it does a job as small as this one.
 
 1. Press Run. The curve is the reading from the sensor, the red line is the count line, and each dot is a step the program counted.
 2. When the run ends, read the line that starts with RESULT.
@@ -677,6 +707,66 @@ After saving: Do your side trail, then come back to this page. Your plan is save
 (Page note: one box.)
 
 When your report is written, press Copy my work to submit.
+
+## The record of how the student worked (added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. Words in {braces} are filled in by the page with names that are already on the page: the names of the levels, the question titles, the labels of controls and buttons.)
+
+On the front page and in About this trail, with the words about Copy my work to submit:
+
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
+The last section of the copied text:
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min (a level with less than a minute shows: less than 1 min)
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times; once: opened 1 time)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each answer)
+
+Simulations and controls I used:
+  {level name}, {control name}: {n} changes (one: 1 change)
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events (a page uses the ones that fit what it has):
+- Opened {level name}
+- Opened the question: {question}
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {control name} ({n} changes)
+- Pressed {button name} (for a button that starts or checks an activity and has no line of its own here; the name is the label on the button)
+- Sent a message in {conversation name}
+- Asked for feedback on {conversation name}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
 
 ## Save my work, and bring it back (under every level)
 
