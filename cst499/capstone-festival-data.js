@@ -31,9 +31,297 @@ window.FESTIVAL_DATA = {
       "partner": "Built for a real partner or project"
     }
   },
+  "tours": {
+    "admin": [
+      {
+        "id": "student-ethan-stucky",
+        "why": "Built a sensor simulation for a company, Aprentech, after the real vehicle did not arrive, and can say what testing that gave up."
+      },
+      {
+        "id": "student-jasmeen-hothi",
+        "why": "Built the service tracker that College Corps staff report from, and is planning tests with pod leaders."
+      },
+      {
+        "id": "student-justin-andreoli",
+        "why": "One of four students on DisceRNA, a game that teaches RNA motif analysis, and can say how the biology changed what the game scores."
+      },
+      {
+        "id": "student-jacob-banducci",
+        "why": "Tested two ways of scoring AI estimates against each other, and found the model rankings changed at different rates under each."
+      },
+      {
+        "id": "student-aliyah-mcdowell",
+        "why": "Chose the broad Security+ certificate after reviewing job listings, and can say what specialization that gave up."
+      }
+    ],
+    "d": [
+      {
+        "id": "student-ethan-stucky",
+        "why": "Chose simulation when the real vehicle was unavailable, and can say what testing that gave up."
+      },
+      {
+        "id": "student-lucy-blanco",
+        "why": "Supports uploads instead of pasted text, and can say what setup work that added."
+      },
+      {
+        "id": "student-rene-reyes",
+        "why": "Chose iOS first, and can name who cannot use the app because of it."
+      },
+      {
+        "id": "student-abdalla-ali",
+        "why": "Chose network logging over ticket handling, and knows what practice that gave up."
+      },
+      {
+        "id": "student-robyn-felton",
+        "why": "Chose Bevy over Unity or Godot, and paid for it by learning Rust."
+      },
+      {
+        "id": "student-alejandro-quezada",
+        "why": "Moved from recommending songs to letting the listener organize them, with a smaller model."
+      },
+      {
+        "id": "student-julius-sumagang",
+        "why": "Tested detection at the command line before building the dashboard."
+      },
+      {
+        "id": "student-nikolii-proud",
+        "why": "Chose Android Studio over React Native, which limits who can run the app."
+      },
+      {
+        "id": "student-bhavishya-dash",
+        "why": "Lets the entity remember one match only, and can say what persistent learning would do to later players."
+      },
+      {
+        "id": "student-lucas-tan",
+        "why": "Worked in a Linux VM instead of the Windows build, and can say what that changed."
+      },
+      {
+        "id": "student-jacob-banducci",
+        "why": "Scores an estimate with an interval score instead of right or wrong."
+      },
+      {
+        "id": "student-joshua-lum",
+        "why": "Kept the lab off the home network instead of connecting it to the internet."
+      },
+      {
+        "id": "student-jasmeen-hothi",
+        "why": "Lets fellows add a one-time site instead of recording everything under their main site."
+      },
+      {
+        "id": "student-jack-maldonado",
+        "why": "Put gameplay before visual design, and can list the style work left out."
+      },
+      {
+        "id": "student-augustin-morales",
+        "why": "Treats a blank reading as not delivered rather than missing, which changed the rejected-data count."
+      },
+      {
+        "id": "student-eric-salazar",
+        "why": "Ranks risks by impact instead of treating every alert the same."
+      },
+      {
+        "id": "student-daniel-everman",
+        "why": "Routes demo data through the backend loading path instead of hardcoding it."
+      },
+      {
+        "id": "student-raphael-berjaoui",
+        "why": "Gave weapons different damage and range, and plans player tests to challenge the balance."
+      },
+      {
+        "id": "student-timothy-felde",
+        "why": "Compared several metrics with listeners instead of taking one from the literature."
+      },
+      {
+        "id": "student-gael-romero",
+        "why": "Grants access at the bucket level instead of the project level, and checks for extra access."
+      },
+      {
+        "id": "student-ethan-ayaay",
+        "why": "Built one reusable tutorial component instead of hardcoding instructions into each level."
+      },
+      {
+        "id": "student-andres-naranjo",
+        "why": "Presents three projects instead of one large game, and carries the extra documentation."
+      },
+      {
+        "id": "student-kyan-lee",
+        "why": "Limited the model to electronic dance music instead of a broader dataset."
+      },
+      {
+        "id": "student-aliyah-mcdowell",
+        "why": "Chose the broad Security+ certificate over a focused one, and can say what specialization that gave up."
+      },
+      {
+        "id": "student-carlos-cupa",
+        "why": "Opens on a library of problems instead of dropping the user into one case."
+      },
+      {
+        "id": "student-justin-andreoli",
+        "why": "Switched to alignment ranges from the earlier scoring ranges."
+      },
+      {
+        "id": "student-achsah-jojo",
+        "why": "Chose current catalogs and manual checking over the first page a search returns."
+      },
+      {
+        "id": "student-tanner-butler",
+        "why": "Plans to compare performance, cost, security and scalability instead of choosing familiar services."
+      },
+      {
+        "id": "student-yadhira-bernal-morales",
+        "why": "Paired an AWS application with exam preparation instead of the certificate alone."
+      },
+      {
+        "id": "student-shannyn-cabi",
+        "why": "The same scoring question as Jacob, worth a second account."
+      },
+      {
+        "id": "student-liam-smith",
+        "why": "Made the iPhone central and the Mac peripheral in the Bluetooth design."
+      },
+      {
+        "id": "student-ryan-hopper",
+        "why": "Finished the grader before the grade evaluator, and can say what that delayed."
+      },
+      {
+        "id": "student-ruben-rivers",
+        "why": "Kept the planned app small instead of exploring more AWS services."
+      },
+      {
+        "id": "student-rigoberto-rayon",
+        "why": "No written question yet, so ask the general one.",
+        "ask": true
+      },
+      {
+        "id": "student-neil-cabanilla",
+        "why": "No written question yet, so ask the general one.",
+        "ask": true
+      },
+      {
+        "id": "student-fernando-alvarado",
+        "why": "No written question yet, so ask the general one.",
+        "ask": true
+      }
+    ],
+    "x": [
+      {
+        "id": "student-justin-andreoli",
+        "why": "Brings in biology: RNA motif research decides which residues the game scores."
+      },
+      {
+        "id": "student-eric-salazar",
+        "why": "Brings in management: organizational goals changed how technical findings were read."
+      },
+      {
+        "id": "student-lucy-blanco",
+        "why": "Brings in language: differences between languages shaped the text analysis."
+      },
+      {
+        "id": "student-ethan-stucky",
+        "why": "Brings in robotics: the vehicle's sensors shaped the simulation."
+      },
+      {
+        "id": "student-alejandro-quezada",
+        "why": "Brings in music: listeners' different ideas of similarity changed the interface."
+      },
+      {
+        "id": "student-daniel-everman",
+        "why": "Brings in communication design: earlier design work shaped the world and level screens."
+      },
+      {
+        "id": "student-augustin-morales",
+        "why": "Brings in environmental science: how air-quality readings behave changed the pipeline."
+      },
+      {
+        "id": "student-raphael-berjaoui",
+        "why": "Brings in play: what players expect of each weapon shaped the drawing rules and damage."
+      },
+      {
+        "id": "student-jacob-banducci",
+        "why": "Brings in forecasting: the nature of estimation questions changed the scoring method."
+      },
+      {
+        "id": "student-ethan-ayaay",
+        "why": "Brings in teaching: what new players need shaped the tutorial flow."
+      },
+      {
+        "id": "student-timothy-felde",
+        "why": "Brings in perception: human judgments of sound changed how the metrics were evaluated."
+      },
+      {
+        "id": "student-shannyn-cabi",
+        "why": "Same second field as Jacob: uncertainty in estimation questions changed the scoring design."
+      },
+      {
+        "id": "student-neil-cabanilla",
+        "why": "Part of the DisceRNA biology game. No written answer, so ask in person.",
+        "ask": true
+      }
+    ],
+    "a": [
+      {
+        "id": "student-ethan-stucky",
+        "why": "Made the design choices while AI generated the details, then verified them."
+      },
+      {
+        "id": "student-lucy-blanco",
+        "why": "Found the errors in the first AI-assisted code, and let tests guide the fixes."
+      },
+      {
+        "id": "student-andres-naranjo",
+        "why": "Tested AI-assisted enemy behavior in Unity, and changed it."
+      },
+      {
+        "id": "student-nikolii-proud",
+        "why": "Directed AI to keep the app in small files, and checked its navigation ideas."
+      },
+      {
+        "id": "student-justin-andreoli",
+        "why": "Had AI build levels, and checked its output against the RNA analysis."
+      },
+      {
+        "id": "student-rene-reyes",
+        "why": "Found what the AI-assisted features were missing, and reset priorities."
+      },
+      {
+        "id": "student-robyn-felton",
+        "why": "Tested the AI-suggested math, and changed the game's upgrade pacing."
+      },
+      {
+        "id": "student-daniel-everman",
+        "why": "Directed AI coding tools while keeping control of the feature structure."
+      },
+      {
+        "id": "student-ryan-hopper",
+        "why": "The project is about AI rather than built with it. No written answer, so ask in person.",
+        "ask": true
+      },
+      {
+        "id": "student-jacob-banducci",
+        "why": "Scores AI estimates. No written answer, so ask in person.",
+        "ask": true
+      },
+      {
+        "id": "student-shannyn-cabi",
+        "why": "Scores AI estimates. No written answer, so ask in person.",
+        "ask": true
+      },
+      {
+        "id": "student-kyan-lee",
+        "why": "A machine-learning predictor from front to back. No written answer, so ask in person.",
+        "ask": true
+      },
+      {
+        "id": "student-alejandro-quezada",
+        "why": "Pretrained models that organize music. No written answer, so ask in person.",
+        "ask": true
+      }
+    ]
+  },
   "students": [
     {
       "id": "student-ryan-hopper",
+      "tags": ["ai", "grading", "education", "evaluation"],
       "name": "Ryan Hopper",
       "project": "Capstone: Grading with AI",
       "cat": "ml",
@@ -61,6 +349,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-rigoberto-rayon",
+      "tags": ["data", "dashboard", "sustainability", "visualization"],
       "name": "Rigoberto Rayon",
       "project": "Showing how households could reduce resource use",
       "cat": "data",
@@ -86,6 +375,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-achsah-jojo",
+      "tags": ["ai", "text", "fact-checking", "education"],
       "name": "Achsah Jojo",
       "project": "Verifiable facts for graduate application drafts",
       "cat": "data",
@@ -113,6 +403,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-joshua-lum",
+      "tags": ["homelab", "networking", "security-plus", "certification"],
       "name": "Joshua Lum",
       "project": "Homelab supplementing Security+ certification",
       "cat": "security",
@@ -140,6 +431,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-jack-maldonado",
+      "tags": ["game", "shooter", "performance"],
       "name": "Jack Maldonado",
       "project": "Gun-N-Run movement shooter",
       "cat": "games",
@@ -167,6 +459,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-abdalla-ali",
+      "tags": ["homelab", "networking", "zeek", "logging"],
       "name": "Abdalla Mohamed Ali",
       "project": "Virtualized Homelab",
       "cat": "security",
@@ -194,6 +487,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-kyan-lee",
+      "tags": ["data", "music", "prediction", "machine-learning"],
       "name": "Kyan Lee",
       "project": "Wub and Bass: Lineup Predictor",
       "cat": "ml",
@@ -221,6 +515,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-lucas-tan",
+      "tags": ["zeek", "open-source", "networking", "packets"],
       "name": "Lucas Tan",
       "project": "Fixing packet reassembly in Zeek",
       "cat": "security",
@@ -251,6 +546,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-rene-reyes",
+      "tags": ["ios", "mobile", "marketplace", "web"],
       "name": "Rene Reyes",
       "project": "Influ: connecting shops with local influencers",
       "cat": "mobile",
@@ -282,6 +578,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-eric-salazar",
+      "tags": ["cybersecurity", "risk", "lab"],
       "name": "Eric Rubio Salazar",
       "project": "Connecting cybersecurity findings with organizational risk",
       "cat": "security",
@@ -312,6 +609,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-carlos-cupa",
+      "tags": ["networking", "troubleshooting", "web", "education"],
       "name": "Carlos Eduardo Cupa",
       "project": "PacketPath troubleshooting website",
       "cat": "security",
@@ -340,6 +638,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-lucy-blanco",
+      "tags": ["ocr", "text", "language", "ai"],
       "name": "Lucy Blanco",
       "project": "Multilingual PDF and image reader",
       "cat": "ml",
@@ -371,6 +670,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-jasmeen-hothi",
+      "tags": ["web", "reporting", "data", "community"],
       "name": "Jasmeen Hothi",
       "project": "College Corps Data Tracker",
       "cat": "web",
@@ -401,6 +701,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-augustin-morales",
+      "tags": ["data", "dashboard", "pipeline", "environment"],
       "name": "Augustin Morales",
       "project": "Air-quality data dashboard",
       "cat": "data",
@@ -432,6 +733,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-aliyah-mcdowell",
+      "tags": ["security-plus", "certification", "study"],
       "name": "Aliyah McDowell",
       "project": "Security+ certificate preparation",
       "cat": "security",
@@ -461,6 +763,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-andres-naranjo",
+      "tags": ["game", "portfolio", "ai-behavior", "stealth"],
       "name": "Andres Naranjo",
       "project": "Game development portfolio across three projects",
       "cat": "games",
@@ -492,6 +795,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-fernando-alvarado",
+      "tags": [],
       "name": "Fernando Alvarado",
       "project": "Fixing bad-input errors in the OpenAQ API",
       "cat": "web",
@@ -519,6 +823,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-robyn-felton",
+      "tags": ["game", "rust", "idle"],
       "name": "Robyn Felton",
       "project": "Bevy wheel-spinning game",
       "cat": "games",
@@ -547,6 +852,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-ethan-stucky",
+      "tags": ["simulation", "vehicle", "sensors", "robotics"],
       "name": "Ethan Stucky",
       "project": "Autonomous vehicle sensor simulation for Aprentech",
       "cat": "sim",
@@ -579,6 +885,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-alejandro-quezada",
+      "tags": ["music", "audio", "similarity", "machine-learning"],
       "name": "Alejandro Quezada",
       "project": "Music Information Retrieval",
       "cat": "ml",
@@ -610,6 +917,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-justin-andreoli",
+      "tags": ["disce-rna", "game", "biology", "education"],
       "name": "Justin Andreoli",
       "project": "DisceRNA: a game about RNA shapes",
       "cat": "games",
@@ -642,6 +950,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-timothy-felde",
+      "tags": ["audio", "similarity", "evaluation", "sound-design"],
       "name": "Timothy Felde",
       "project": "Sound similarity metrics for automatic sound design",
       "cat": "ml",
@@ -673,6 +982,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-gael-romero",
+      "tags": ["cloud", "permissions", "security", "google-cloud"],
       "name": "Gael Martinez Romero",
       "project": "Cloud security certificate",
       "cat": "cloud",
@@ -701,6 +1011,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-jacob-banducci",
+      "tags": ["ai", "evaluation", "scoring", "confidence"],
       "name": "Jacob Banducci",
       "project": "Scoring AI estimates with accuracy and confidence",
       "cat": "ml",
@@ -733,6 +1044,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-tanner-butler",
+      "tags": ["aws", "certification", "cloud", "architecture"],
       "name": "Tanner Butler",
       "project": "AWS Solutions Architect certification preparation",
       "cat": "cloud",
@@ -760,6 +1072,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-neil-cabanilla",
+      "tags": ["disce-rna", "game", "achievements", "education"],
       "name": "Neil Cabanilla",
       "project": "DisceRNA achievement and certificate feature",
       "cat": "games",
@@ -787,6 +1100,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-daniel-everman",
+      "tags": ["disce-rna", "game", "web", "levels"],
       "name": "Daniel Everman",
       "project": "DisceRNA world and level selection",
       "cat": "games",
@@ -820,6 +1134,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-shannyn-cabi",
+      "tags": ["ai", "evaluation", "scoring", "confidence"],
       "name": "Shannyn Cabi",
       "project": "Scoring AI estimates with accuracy and confidence",
       "cat": "ml",
@@ -852,6 +1167,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-ethan-ayaay",
+      "tags": ["disce-rna", "tutorial", "web", "education"],
       "name": "Ethan Ayaay",
       "project": "DisceRNA tutorial system",
       "cat": "games",
@@ -883,6 +1199,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-yadhira-bernal-morales",
+      "tags": ["aws", "certification", "cloud", "web"],
       "name": "Yadhira Bernal-Morales",
       "project": "AWS Developer certificate and application",
       "cat": "cloud",
@@ -910,6 +1227,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-nikolii-proud",
+      "tags": ["android", "mobile", "navigation", "campus"],
       "name": "Nikolii Proud",
       "project": "Campus Compass navigation app",
       "cat": "mobile",
@@ -941,6 +1259,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-ruben-rivers",
+      "tags": ["aws", "certification", "cloud", "web"],
       "name": "Ruben Rivers",
       "project": "AWS Developer certificate and small application",
       "cat": "cloud",
@@ -970,6 +1289,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-julius-sumagang",
+      "tags": ["security", "files", "hashing", "monitoring"],
       "name": "Julius Sumagang",
       "project": "FileShield for website owners",
       "cat": "security",
@@ -999,6 +1319,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-raphael-berjaoui",
+      "tags": ["game", "drawing", "recognition", "machine-learning"],
       "name": "Raphael Berjaoui",
       "project": "Doodle Arsenal: draw your own weapons",
       "cat": "games",
@@ -1029,6 +1350,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-liam-smith",
+      "tags": ["ios", "mobile", "bluetooth", "mac"],
       "name": "Liam Smith",
       "project": "Control your Mac from your iPhone",
       "cat": "mobile",
@@ -1056,6 +1378,7 @@ window.FESTIVAL_DATA = {
     },
     {
       "id": "student-bhavishya-dash",
+      "tags": ["game", "horror", "demo"],
       "name": "Bhavishya Dash",
       "project": "Psychological horror game demo",
       "cat": "games",
