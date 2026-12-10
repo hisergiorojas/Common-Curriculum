@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eric Rubio Salazar · Interactive Poster Draft</title><style>
+:root{--blue:#31456b;--ocean:#6b92b6;--ink:#14283c;--muted:#536377;--line:#d5dce5;--pale:#eef2f8;--amber:#a96c00}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#e9edf1;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.48}
+a{color:var(--blue);text-underline-offset:3px}
+.poster{max-width:1180px;margin:22px auto 40px;background:#fff;border:12px solid #1d2733;border-radius:16px;box-shadow:0 12px 28px #14283c1a;overflow:hidden}
+.mast{padding:24px 34px 22px;border-bottom:1px solid var(--line)}
+.mast-top{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.eyebrow{margin:0;color:var(--muted);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.draft{margin:0;border:1px solid var(--blue);border-radius:999px;padding:4px 10px;color:var(--blue);font-size:12px;font-weight:700}
+h1{font-size:clamp(22px,2.5vw,32px);line-height:1.15;margin:14px 0 3px}
+.project{font-size:16px;color:var(--muted);margin:0}
+.claim{background:var(--blue);color:#fff;padding:30px 34px 34px}
+.label{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.claim h2{max-width:33ch;font-size:clamp(23px,3vw,38px);line-height:1.18;margin:0;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:26px 34px}
+.card{min-width:0;border:2px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:12px;overflow-wrap:anywhere}
+.card:first-child{border-color:var(--blue)}
+.card:last-child{border-style:dashed;border-color:var(--amber)}
+.card .step{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--blue)}
+.card:last-child .step{color:var(--amber)}
+.card h3{font-size:19px;line-height:1.25;margin:0}
+.card p{margin:0;font-size:15px}
+.evidence{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
+.evidence strong{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.evidence p{margin:5px 0 0}
+.evidence a{display:inline-block;margin-top:9px;font-weight:700}
+.status{border-top:1px solid var(--line);background:var(--pale);padding:18px 34px}
+.status h2{font-size:14px;margin:0 0 5px}
+.status p{margin:0;font-size:15px}
+.source-note{padding:15px 34px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+@media(max-width:760px){
+ body{background:#fff}
+ .poster{border:0;border-radius:0;box-shadow:none;margin:0}
+ .mast{padding:20px}
+ .claim{padding:24px 20px}
+ .claim h2{font-size:clamp(22px,6vw,29px)}
+ .cards{grid-template-columns:1fr;padding:20px;gap:12px}
+ .card{padding:18px}
+ .status{padding:18px 20px}
+ .source-note{padding:16px 20px}
+}
+</style></head><body>
+<main class="poster">
+<header class="mast"><div class="mast-top"><p class="eyebrow">CST499 · Capstone Festival</p><p class="draft">AI-assembled draft · Student review pending</p></div><h1>Eric Rubio Salazar</h1><p class="project">Connecting cybersecurity findings with organizational risk</p></header>
+<section class="claim" aria-label="Working claim"><p class="label">Claim in the first-version submission</p><h2>I can apply technical cybersecurity skills while prioritizing the risks and information that matter most to an organization.</h2></section>
+<section class="cards" aria-label="The work, decision, and obstacle"><article class="card"><span class="step">The work</span><h3>A firewall lab in Kali Linux</h3><p>In his later decision reflection, Eric reports setting UFW to deny incoming connections and allow outgoing traffic in a Kali Linux virtual machine. He says the settings persisted after restart and a connection attempt from his Mac appeared as blocked in the firewall log.</p><div class="evidence"><strong>Reported test</strong><p>The configuration and matching log entry are described, but a screenshot or recording is not linked here.</p></div></article><article class="card"><span class="step">Decision</span><h3>Practice security rather than read only</h3><p>Eric chose a hands-on firewall lab while studying for Security+. He considered relying on reading and practice questions alone or starting with a local server project.</p><div class="evidence"><strong>Reason given</strong><p>He already had Kali running in UTM and could configure a control, then observe its effect. His reflection identifies a server project as a possible next step.</p></div></article><article class="card"><span class="step">Obstacle</span><h3>Show exactly what the test proves</h3><p>School Wi-Fi made downloads unreliable. He also notes that SSH was inactive during the port 22 test, so he needs to explain the firewall log carefully and label the source and destination addresses.</p><div class="evidence"><strong>Still needed</strong><p>A screenshot of UFW status and the log would show the reported result. The broader organizational risk ranking in his poster claim is not demonstrated by this lab alone.</p></div></article></section>
+<section class="status"><h2>Where it stands</h2><p>The later reflection gives a concrete reported firewall test. Its screenshots and logs are still missing, and the broader organizational-risk claim remains to be demonstrated.</p></section>
+<footer class="source-note">AI-assembled temporary draft from Eric’s midterm, claim, Poster Version 1, and decision reflection submissions. No HTML poster was submitted or approved by the student.</footer>
+</main></body></html>

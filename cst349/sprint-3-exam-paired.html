@@ -287,6 +287,26 @@ ul.wpair li{margin:0 0 5px;line-height:1.55;}
 .airow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 6px;}
 .aiwait{flex:1;min-width:0;font-size:13px;line-height:1.45;color:var(--muted);}
 .aiwait:empty{display:none;}
+/* Glossary bubbles — CSS-only: hover, keyboard focus, and tap all work with no script */
+.gl{display:inline;}
+/* the bubble anchors to the surrounding block, not the word, so it can never run off
+   the page edge — which keeps it correct with no script, i.e. after a Canvas paste */
+p.body,.pagehead .dt,.more-body p,.more-body li,.crit p,.crit li,.rbox > .qt,.refl li,.copyline,.pnamerow{position:relative;}
+.gt{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;
+border-bottom:1px dashed var(--blue);border-radius:0;}
+.gt:hover,.gt:focus{color:var(--blue);border-bottom-style:solid;}
+.gt:focus{outline:2px solid rgba(3,116,181,.35);outline-offset:2px;}
+.bub{display:none;position:absolute;z-index:60;top:100%;left:0;margin-top:7px;
+width:340px;max-width:100%;background:#fff;border:1px solid var(--border);
+border-radius:6px;box-shadow:0 8px 24px rgba(45,59,69,.18);padding:11px 13px;
+font-size:12.5px;line-height:1.5;color:var(--text);text-align:left;font-weight:400;
+font-style:normal;letter-spacing:0;text-transform:none;white-space:normal;}
+.gl:hover > .bub,.gl:focus-within > .bub{display:block;}
+.bub .bt{display:block;font-size:13px;font-weight:700;color:var(--blue-dark);
+padding-bottom:5px;margin-bottom:6px;border-bottom:1px solid var(--border-light);}
+.bub .br{display:block;margin-bottom:6px;color:var(--text);}
+.bub .br:last-child{margin-bottom:0;}
+.bub .br i{font-style:normal;font-weight:700;color:var(--muted);}
 /* Read it aloud - dictation into the six transcription boxes (2026-09-24) */
 .dictrow{position:relative;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 8px;font-size:var(--fs-xs);color:var(--muted);}
 .dictrow .btn{display:inline-flex;align-items:center;gap:.4rem;font-size:var(--fs-xs);padding:.35rem .7rem;}
@@ -478,7 +498,7 @@ code { overflow-wrap: anywhere; }
 </li>
 
 <li class="task" id="task-3">
-<div class="ttext"><span class="tn">3.</span><span class="tt">Ask your partner at least two follow-up questions about what they wrote. Write down each question you asked and what your partner said.</span></div>
+<div class="ttext"><span class="tn">3.</span><span class="tt">Ask your partner at least two follow-up questions. The first one is set for you, in the first box below: use your partner's line on their report. Choose the second one yourself, about what they wrote. Write down each question you asked and what your partner said.</span></div>
 <p class="body">A follow-up question that teaches you something points at one specific thing in their answer - the line they chose, what they said their quality assurance partner will look at, the reason they gave for their own answer, the thing they will do, a word they used. A general question could be asked of any paper in the room, so the answer tells you nothing about this paper.</p>
 <ul class="wpair">
 <li><b>General:</b> "Was it hard to evaluate your own report?"</li>
@@ -493,7 +513,7 @@ code { overflow-wrap: anywhere; }
 <li>Read your partner's six answers again.</li>
 <li>Write down every question that comes to you. Do not stop to judge or answer them. If you write a statement, change it into a question. Truly care about the questions.</li>
 <li>For each question you wrote, find the exact words or phrases in their answer that it points at. Cross out any question you cannot point at.</li>
-<li>Pick the two questions you are most curious about. Ask those two.</li>
+<li>Pick the question you are most curious about. Ask it as your second follow-up question.</li>
 </ol>
 <div class="rbox">
 <label class="qt" for="f-own"><b>The questions I wrote down</b></label>
@@ -505,7 +525,7 @@ code { overflow-wrap: anywhere; }
 <details class="route">
 <summary><span class="plus" aria-hidden="true"></span><span class="rtx"><span class="rt">Use the AI Question Suggestions button</span></span></summary>
 <div class="route-body">
-<p class="body">Press the button. It reads the six answers you typed and suggests five questions, each one naming the part of the answer it comes from. Pick two and adapt to ask your partner - again your curiosity is your guide. Change the wording to make it your own.</p>
+<p class="body">Press the button. It reads the six answers you typed and suggests five questions, each one naming the part of the answer it comes from. Pick one and adapt to ask your partner as your second follow-up question - again your curiosity is your guide. Change the wording to make it your own.</p>
 <div class="airow">
 <button type="button" class="btn" id="ai-btn" aria-describedby="ai-wait" disabled>AI Question Suggestions</button>
 <span class="aiwait" id="ai-wait" role="status" aria-live="polite">Type all six answers and have your partner tick <b>Checked by the writer</b>, then the suggestions open.</span>
@@ -515,7 +535,7 @@ code { overflow-wrap: anywhere; }
 </details>
 
 <div class="rbox">
-<div class="fuq"><label class="fulab" for="f-q1">Follow-up question 1</label><input type="text" id="f-q1" data-field="q1" autocomplete="off"><label class="qt" for="f-r1" style="margin-top:7px;">What I learned from my partner's response</label><textarea class="box box-sm" id="f-r1" data-field="r1"></textarea></div>
+<div class="fuq"><p class="fulab">Follow-up question 1 · Use your partner's line on their report</p><p class="body">Ask your partner to open My Sprint 3 report and winter break plan in Canvas and show you the part they named in 1b. Write down what you read there. Then answer your partner's line (1a) yourself: yes, partly or not yet, with your reason. Tell your partner whether you could answer it from what you read, and write down what they said.</p><div class="wcheck"><input type="checkbox" id="nosub-tick" data-check="nosub" aria-describedby="nosub-line"><label for="nosub-tick"><b>My partner has not submitted My Sprint 3 report.</b></label></div><p class="wline" id="nosub-line">If you tick this, write down what your partner tells you is in that part of their report, and answer their line from that.</p><label class="qt" for="f-read" style="margin-top:7px;">What I read in their report</label><textarea class="box box-sm" id="f-read" data-field="read"></textarea><label class="qt" for="f-q1" style="margin-top:7px;">My answer to their line: yes, partly or not yet, and my reason</label><textarea class="box box-sm" id="f-q1" data-field="q1"></textarea><label class="qt" for="f-r1" style="margin-top:7px;">What my partner said</label><textarea class="box box-sm" id="f-r1" data-field="r1"></textarea></div>
 <div class="fuq"><label class="fulab" for="f-q2">Follow-up question 2</label><input type="text" id="f-q2" data-field="q2" autocomplete="off"><label class="qt" for="f-r2" style="margin-top:7px;">What I learned from my partner's response</label><textarea class="box box-sm" id="f-r2" data-field="r2"></textarea></div>
 <div class="fuq"><label class="fulab" for="f-q3">Follow-up question 3 (if you asked one)</label><input type="text" id="f-q3" data-field="q3" autocomplete="off"><label class="qt" for="f-r3" style="margin-top:7px;">What I learned from my partner's response</label><textarea class="box box-sm" id="f-r3" data-field="r3"></textarea></div>
 </div>
@@ -576,7 +596,7 @@ code { overflow-wrap: anywhere; }
 
 <footer class="page-footer">
 <img src="https://computingtalentinitiative.org/wp-content/uploads/2026/06/New._CTI_Logo_RGB-1.png" alt="" onerror="this.style.display='none'">
-<span>Computing Talent Initiative &middot; CSU Monterey Bay - CST349 Professional Seminar &middot; Sprint 3 Exam, the paired half &middot; Version of 2026-11-23</span>
+<span>Computing Talent Initiative &middot; CSU Monterey Bay - CST349 Professional Seminar &middot; Sprint 3 Exam, the paired half &middot; Version of 2026-12-01</span>
 </footer>
 
 <script>
@@ -820,11 +840,16 @@ code { overflow-wrap: anywhere; }
         if (val('own')) { md += 'THE QUESTIONS I WROTE DOWN\n' + val('own') + '\n\n'; }
         md += 'FOLLOW-UP QUESTIONS AND WHAT I LEARNED\n';
         var any = false;
-        [['q1', 'r1'], ['q2', 'r2'], ['q3', 'r3']].forEach(function (pair, i) {
+        md += '1. Use your partner\'s line on their report\n';
+        md += '   ' + (state.checks.nosub ? '[x] ' : '[ ] ') + 'My partner has not submitted My Sprint 3 report\n';
+        md += '   What I read in their report: ' + (val('read') || '(not written down)') + '\n';
+        md += '   My answer to their line: ' + (val('q1') || '(not written down)') + '\n';
+        md += '   What my partner said: ' + (val('r1') || '(not written down)') + '\n';
+        any = true;
+        [['q2', 'r2'], ['q3', 'r3']].forEach(function (pair, i) {
             var q = val(pair[0]), r = val(pair[1]);
             if (!q && !r) { return; }
-            any = true;
-            md += (i + 1) + '. ' + (q || '(question not written down)') + '\n';
+            md += (i + 2) + '. ' + (q || '(question not written down)') + '\n';
             md += '   What I learned: ' + (r || '(not written down)') + '\n';
         });
         if (!any) { md += '(none written down)\n'; }

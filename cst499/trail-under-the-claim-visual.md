@@ -34,6 +34,8 @@ Before you start, write two things.
 
 ## Stop 1: The hiring seat
 
+(Page note: Stop 1 is in 4 parts, each starting with a numbered band across the page: "1 Read the first screen", "2 Make your first call", "3 Why the closed cards matter", "4 Explain your thinking". Parts 3 and 4 appear after "I have made my call".)
+
 **You are a software engineer, and your team is hiring one junior engineer. You have five minutes with this student's poster before you talk to them.**
 
 Jordan is graduating in December. This is the first screen of Jordan's Interactive Poster.
@@ -74,6 +76,8 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 
 ## Stop 2: The change they made
 (Page note: from stop2-visual-spec.md, sections A and B, as written.)
+
+(Page note: of the six steps, only step 3 "What happened" is in parts, each starting with a band across the page; the bands have no number, because the step bar already numbers the steps: "See where each version led", "Look again at your pick". The other steps are one part each and have no band.)
 
 ## A. The layer map (whole page, small, stays in view)
 
@@ -234,6 +238,8 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 ## Stop 3: The domain they crossed
 
+(Page note: Stop 3 is in 7 parts, each starting with a numbered band across the page: "1 Read the case and predict", "2 Pick a version and say why", "3 See where each version led", "4 What a visitor can check", "5 Think about the trend", "6 Teach it back to a classmate", "7 Your own capstone". Part 2 appears after "Show the three versions", parts 3 and 4 after "Show what each version led to", and parts 5 to 7 one at a time as the student finishes the part before.)
+
 **Jordan's fix is a few lines of code. Deciding what the screen should say took longer than writing them.**
 
 In CST499 this layer was One claim about my T-Shaped Skill and the Integrative Solving Reflection. Both asked what your work reaches into beyond its main skill.
@@ -321,6 +327,8 @@ If your work stays in one domain:
 
 ## Stop 4: What they had to learn
 
+(Page note: Stop 4 is in 7 parts, each starting with a numbered band across the page: "1 Read the case and predict", "2 Pick a version and say why", "3 See where each version led", "4 Look at your December evidence again", "5 Think about the trend", "6 Teach it back to a classmate", "7 Your own capstone". Part 2 appears after "Show the three versions", parts 3 and 4 after "Show what each version led to", and parts 5 to 7 one at a time as the student finishes the part before.)
+
 **Which part of Jordan's August explains the project you saw in December?**
 
 In CST499 this layer was where the semester began: Explore my job options and the Learning Plan. You read what the jobs you want ask for, identified what you could not do yet, and planned how to learn it.
@@ -406,6 +414,8 @@ If you did not set a learning goal, or cannot recall it, choose one now:
 *A good place to stop. Your work is saved.*
 
 ## Stop 5: Your own claim
+
+(Page note: Stop 5 is in 4 parts, each starting with a numbered band across the page: "1 Sit in the visitor's seat", "2 Write your claim", "3 Tie your claim to the job market", "4 One step, with a date".)
 
 **Now you are back on your own side of the table. A visitor sits down at your laptop and reads your first screen.**
 

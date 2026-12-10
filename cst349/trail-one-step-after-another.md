@@ -22,13 +22,13 @@ Start · 1 Running the whole sprint · 2 Wording the goal · 3 Breaking the goal
 - breaking it into steps you can finish, and
 - deciding what to do when a week does not go as planned.
 
-That is hard to practice on your own goal, because each try takes weeks of your own time, so the best way to get started is by planning a four-week sprint for an (imaginary) classmate named Quinn and running it several times, changing one thing each time. Before each run, predict what will happen, compare your prediction with what four weeks do to the plan, and then apply what you learn to your own Sprint 1 goal.
+That is hard to practice on your own goal, because each try takes weeks of your own time, so the best way to get started is by planning a four-week sprint for an (imaginary) classmate named Avery and running it several times, changing one thing each time. Before each run, predict what will happen, compare your prediction with what four weeks do to the plan, and then apply what you learn to your own Sprint 1 goal.
 
 Expect to spend about 70 minutes. You can take a break after about 35. Your work will be saved in this browser as you go.
 
 ## Start
 
-**Quinn worked on one goal for four weeks, put in thirteen hours, and at the end had nothing to show anyone.** Quinn did not waste the time, so the reason has to be in how the sprint was planned. On this learning trail you find that reason and fix the plan, and then apply what you learn to your own goal.
+**Avery worked on one goal for four weeks, put in thirteen hours, and at the end had nothing to show anyone.** Avery did not waste the time, so the reason has to be in how the sprint was planned. On this learning trail you find that reason and fix the plan, and then apply what you learn to your own goal.
 
 Before you start, write two things.
 
@@ -43,21 +43,21 @@ Before you start, write two things.
 
 (Page note: every level opens on the student's own attempt. No right answer is needed anywhere and no number of words. The line under the exit button says what is missing, one thing at a time. The lines are given at each level below.)
 
-## Quinn's sprint (the simulation, shown at Levels 1 to 4)
+## Avery's sprint (the simulation, shown at Levels 1 to 4)
 
-Quinn is in the campus hiking club. The club's treasurer keeps the club's money in a messy spreadsheet and has asked whether someone could make something better. Quinn wants to build a small budget tracker for the club as a portfolio project.
+Avery is in the campus hiking club. The club's treasurer keeps the club's money in a messy spreadsheet and has asked whether someone could make something better. Avery wants to build a small budget tracker for the club as a portfolio project.
 
-Quinn has four weeks and plans to give the project 5 hours a week: 20 hours.
+Avery has four weeks and plans to give the project 5 hours a week: 20 hours.
 
-(Page note: the simulation is a board of four week columns. Each step is a bar whose length is its hours; the hours already put in are filled. A finished step turns solid and gets a check mark and the week it was finished. Above each week: the hours planned (5) and the hours that arrived, with the reason. Under the board, three lines: "Finished:", "Seen by someone other than Quinn:", and "The goal:". Button: "Run the four weeks". The run plays one week at a time, about a second each, and can be run again.)
+(Page note: the simulation is a board, redrawn 1 Dec 2026. At the top, the four weeks side by side, each with five squares, one per planned hour: an hour that arrived is a colored square with the week's number in it, and an hour the week lost is an empty dashed square with ✕. Under each week: "Arrived 3 of 5" and the reason from the table. A week that has not been played shows five empty squares and "Planned 5". Under the weeks, one line: "Each square is one hour. The number in a square is the week that hour was worked, ✕ is an hour that week lost, and an empty square is an hour the step still needs." Then one row per step, in the plan's order: the step's name, one square for each of its hours, and its state ("13 of 14 hours", or "✓ finished in week 2" in green). The squares of a step fill, in order, with the number of the week each hour was worked, so a row reads like "1 1 1 2 2 2 2 3 3 4 4 4 4 □". Under the board, three lines: "Finished:", "Seen by someone other than Avery:", and "The goal:". Button: "Run the four weeks". The run plays one week at a time, about a second each, and can be run again.)
 
-(Page note: how the board reads. Above each week column: "Week 1", "Planned 5" and "Arrived" with the hours, and the reason from the table (on a screen narrower than 640 px the reasons move into a list above the bars, "Week 1. A midterm took two evenings."; the board stacks the label of each step above its bar and never scrolls sideways). A week that has not been played shows "Arrived –". Each bar sits where the plan puts it: the steps one after another along 20 hours, 5 to a week column. A step not finished reads "n of h hours" (for example "3 of 14 hours"); a finished one is solid, with a check mark, and reads "finished in week n". When step g has grown at Level 4 the plan is 22 hours and a hatched column "After week 4" holds what does not fit. Steps are named by their letter and their name, and Quinn's first plan by its three names. The board has a text version for screen readers that starts "The board, as text:" and lists each week and each step in the same words. The colors are never the only sign: every bar has its words.)
+(Page note: on a screen narrower than 640 px the weeks sit two by two and each step's squares go under its name. When step g grows at Level 4 its row gets two more squares. The board has a text version for screen readers that starts "The board, as text:" and lists each week and each step in the same words. The week colors are never the only sign: each square carries its week's number.)
 
 **The rules this sprint runs on**
 
 (Page note: a closed section with this heading, on every level. Opened, it reads:)
 
-- Each week, Quinn's hours go to the first step in the plan that is not finished and can be started. Hours left over go to the next one.
+- Each week, Avery's hours go to the first step in the plan that is not finished and can be started. Hours left over go to the next one.
 - Work on a step adds up from week to week. A step is finished only when all of its hours are in.
 - Only a finished step can be shown to someone.
 - Some steps need another step finished first.
@@ -77,17 +77,25 @@ Quinn has four weeks and plans to give the project 5 hours a week: 20 hours.
 
 ## Level 1: Running the whole sprint
 
-**Here is Quinn's goal and Quinn's plan, as Quinn wrote them on the first day.**
+(Page note: Level 1 is in four parts, each starting with a numbered band across the page: "1 Avery's goal, plan and month", "2 Predict, then run the four weeks", "3 What happened" and "4 Explain your thinking". Parts 3 and 4 appear after the run. Part 1 holds the paragraph on Avery's sprint (the box above, with the rules closed), then the goal and plan below, then the hours table.)
 
-Quinn's goal: "Work on my budget tracker project and make good progress."
+**Here is Avery's goal and Avery's plan, as Avery wrote them on the first day.**
 
-Quinn's plan:
+Avery's goal: "Work on my budget tracker project and make good progress."
+
+Avery's plan:
 
 1. Build the tracker (14 hours)
 2. Test it with the treasurer and fix what comes up (4 hours)
 3. Write a one-page "how to use it" (2 hours)
 
-**Predict.** Quinn planned 20 hours. Look at the hours that arrive. What will Quinn be able to show someone at the end of week 4?
+Avery works through the plan in order. Every hour that arrives goes into step 1 until step 1 is finished, and only then does the next hour go into step 2. A step can be shown to someone only when all of its hours are in.
+
+Avery planned 5 hours a week, 20 in all. Four ordinary things got in the way, and 13 hours arrived:
+
+(Page note: the table of the hours that arrive, as above.)
+
+**Predict.** Follow the 13 hours through Avery's plan, step 1 first. What will Avery be able to show someone at the end of week 4?
 
 - The finished tracker, tested, with its how-to page
 - The tracker, built and not yet tested
@@ -101,12 +109,12 @@ Quinn's plan:
 (Page note: the run. Week 1: Build 3 of 14. Week 2: 7 of 14. Week 3: 9 of 14. Week 4: 13 of 14. After it, under the board:)
 
 - Finished: nothing.
-- Seen by someone other than Quinn: nothing.
-- The goal, "make good progress": Quinn would say yes. Nobody else has a way to check.
+- Seen by someone other than Avery: nothing.
+- The goal, "make good progress": Avery would say yes. Nobody else has a way to check.
 
-Quinn put in 13 hours, and every one of them went into the first step. That step needed 14. It is one hour short, so it is not finished. A step that is not finished cannot be shown to anyone, so nobody has reacted to it, and steps 2 and 3 never started.
+Look at the board. All 13 hours went into step 1, because the plan sends every hour to the first step that is not finished. Step 1 needed 14, so after four weeks it is one hour short and still not finished. A step can be shown only when it is finished, and so Avery has nothing to show the treasurer, and steps 2 and 3 never started.
 
-**Explain.** Quinn worked 13 hours. In your own words, why is there nothing to show?
+**Explain.** Avery worked 13 hours. In your own words, why is there nothing to show?
 
 (Page note: the private notes for the feedback helper here are at the end of this file, under "Level 1: Running the whole sprint".)
 
@@ -114,9 +122,9 @@ Quinn put in 13 hours, and every one of them went into the first step. That step
 
 Count your own last four weeks. Psychologists call it the planning fallacy: people tend to plan for the week that goes well, even when they remember weeks that did not. This page takes away between one and three hours each week, for reasons you have probably met: an exam, a meeting, a shift, a cold.
 
-**Are you wondering why the page does not let Quinn catch up on the weekend?**
+**Are you wondering why the page does not let Avery catch up on the weekend?**
 
-Because the question here is what a plan does when hours are lost, and in a real month some of them stay lost. At Level 4 you decide week by week what Quinn does about it.
+Because the question here is what a plan does when hours are lost, and in a real month some of them stay lost. At Level 4 you decide week by week what Avery does about it.
 
 (Page note: Level 2 opens when the prediction is chosen, the four weeks have run once and something is written in the explain box. Lines: "Choose an answer to the prediction first." / "Run the four weeks first." / "Write something in the explain box. Your first thoughts are enough.")
 
@@ -126,15 +134,17 @@ Because the question here is what a plan does when hours are lost, and in a real
 
 ## Level 2: Wording the goal
 
-**At the end of week 4, was Quinn's goal done? With Quinn's wording, nobody can say.** "Make good progress" has no test. Quinn can always answer yes, and so the goal never tells Quinn that something has to change.
+(Page note: Level 2 is in two steps, and the bands on these step pages carry no number, because the step row already numbers the steps. The first step is in two parts, each starting with a band across the page: "Avery's month and three wordings" (Avery's sprint, the paragraph below it and the three wordings) and "Predict which wording a stranger could check". The second step, "The same four weeks, judged by each wording", appears after the prediction is chosen. It opens with the three judgments under its own heading, then has two more parts, each starting with a band: "Choose the goal for the rest of this trail" (the choice and, for your own wording, its three questions) and "Explain your thinking".)
 
-Here are three ways Quinn could word the goal.
+**At the end of week 4, was Avery's goal done? With Avery's wording, nobody can say.** "Make good progress" has no test. Avery can always answer yes, and so the goal never tells Avery that something has to change.
+
+Here are three ways Avery could word the goal.
 
 - **A.** "Work on my budget tracker project and make good progress."
 - **B.** "Finish my budget tracker."
 - **C.** "By Friday of week 4, the club's treasurer has entered last month's receipts into my tracker and told me one thing to change."
 
-**Predict.** A stranger looks at Quinn's work at the end of week 4. With which wording could the stranger tell, without asking Quinn, whether the goal is done?
+**Predict.** A stranger looks at Avery's work at the end of week 4. With which wording could the stranger tell, without asking Avery, whether the goal is done?
 
 - Only A
 - Only B
@@ -145,32 +155,32 @@ Here are three ways Quinn could word the goal.
 
 **The same four weeks, judged by each wording**
 
-- **A, "make good progress":** cannot be told. Quinn says yes. A stranger has nothing to check.
-- **B, "finish my budget tracker":** it depends on who you ask. Does "finished" mean that it adds up expenses, or that it has every feature Quinn thought of? Two people can look at the same tracker and give different answers.
+- **A, "make good progress":** cannot be told. Avery says yes. A stranger has nothing to check.
+- **B, "finish my budget tracker":** it depends on who you ask. Does "finished" mean that it adds up expenses, or that it has every feature Avery thought of? Two people can look at the same tracker and give different answers.
 - **C, "the treasurer has entered last month's receipts and told me one thing to change, by Friday of week 4":** not done, and anyone can see that. The treasurer has not touched it.
 
-Wording C does two things that the others do not. It names a result that someone other than Quinn can see: a person, doing a thing, with the tracker. And it has a date. With those two, the end of week 4 gives an answer, and the answer does not depend on how Quinn feels about the month.
+Wording C does two things that the others do not. It names a result that someone other than Avery can see: a person, doing a thing, with the tracker. And it has a date. With those two, the end of week 4 gives an answer, and the answer does not depend on how Avery feels about the month.
 
-Wording C is also harder to be pleased with: under A, Quinn's first plan was a success, and under C it failed. The plan and the four weeks are the same in both, so it is the wording that shows Quinn the failure while there is still a next sprint to fix it in.
+Wording C is also harder to be pleased with: under A, Avery's first plan was a success, and under C it failed. The plan and the four weeks are the same in both, so it is the wording that shows Avery the failure while there is still a next sprint to fix it in.
 
-**Choose the goal for the rest of this trail.** Use wording C, or write your own for Quinn.
+**Choose the goal for the rest of this trail.** Use wording C, or write your own for Avery.
 
 (Page note: two choices, "Use wording C" and "Write my own". "Write my own" opens a box and, under it, three things to answer about the student's wording:)
 
-- Does it name something that a person other than Quinn could see or try? (Yes / Not yet)
+- Does it name something that a person other than Avery could see or try? (Yes / Not yet)
 - Does it have a date? (Yes / Not yet)
 - Which of these must be finished for your goal to be done? Tick each one.
   - The tracker's simplest version runs: enter an expense, see the total
-  - The tracker has all the features Quinn planned
+  - The tracker has all the features Avery planned
   - The treasurer has tried it with real receipts
   - What the treasurer's try showed is fixed
   - The how-to page is written
 
 (Page note: the page uses the ticks to say "done" or "not done" in every later run. With "Not yet" on either question the page says, under the box: "Your wording can still be run. Look again at the two things wording C does." It does not block. With wording C, the goal is done when the treasurer's try is finished.)
 
-(Page note: the goal line under every later board: done reads "done in week N."; with wording C, not done reads "not done. The treasurer has not tried it."; with the student's own wording, not done names the first ticked item that is not finished: "not done. Not finished yet: ....". The steps behind each tick box: the simplest version is b; all the features Quinn planned are c, d and e; the treasurer's try is f; what the try showed is g; the how-to is h. In Quinn's first plan of three steps, b to e are Build, f and g are Test, h is the how-to.)
+(Page note: the goal line under every later board: done reads "done in week N."; with wording C, not done reads "not done. The treasurer has not tried it."; with the student's own wording, not done names the first ticked item that is not finished: "not done. Not finished yet: ....". The steps behind each tick box: the simplest version is b; all the features Avery planned are c, d and e; the treasurer's try is f; what the try showed is g; the how-to is h. In Avery's first plan of three steps, b to e are Build, f and g are Test, h is the how-to.)
 
-**Explain.** What does wording C let Quinn find out at the end of week 4 that wording A hides?
+**Explain.** What does wording C let Avery find out at the end of week 4 that wording A hides?
 
 (Page note: the private notes for the feedback helper here are at the end of this file, under "Level 2: Wording the goal".)
 
@@ -190,42 +200,44 @@ Ask what someone could see if it were true. "By the 20th I have answered three p
 
 ## Level 3: Breaking the goal into steps
 
-**Quinn's first step was "Build the tracker (14 hours)". Thirteen hours went in and nothing came out, because a step gives you nothing until all of it is finished.** A step that takes one sitting gives you something at the end of that sitting.
+(Page note: Level 3 is in six parts, each starting with a numbered band: "1 The same month as before" (Avery's sprint and the hours table), "2 Cut the plan into steps of one sitting", "3 Run Avery's order", "4 Try your own order", "5 Compare the three plans" and "6 Explain your thinking". Parts 4 to 6 appear as the runs are made.)
 
-Here is what Quinn's three large steps hold when they are cut into steps of one sitting. The hours are the same 20.
+**At Level 1, Avery's first step was "Build the tracker", a step of 14 hours. All 13 hours went into it and nothing was finished, because a step gives you something only when all of its hours are in.** So the size of a step matters. If every step fits in one sitting, then every sitting finishes something that you can show.
+
+Here are Avery's three large steps cut into eight steps, each small enough for one sitting. Steps a to e were "Build the tracker", f and g were the test with the treasurer, and h is the how-to. The hours still add up to 20. The last column says which step has to be finished before a step can start.
 
 | | Step | Hours | Needs first |
 |---|---|---|---|
-| a | Ask the treasurer what the tracker must do, and write it down | 2 | nothing: Quinn can start today |
+| a | Ask the treasurer what the tracker must do, and write it down | 2 | nothing: Avery can start today |
 | b | The simplest version: enter an expense, see the total | 3 | a |
 | c | Sort expenses into categories | 3 | b |
 | d | A summary for each month | 3 | b |
 | e | Make it look good | 3 | b |
-| f | The treasurer enters last month's receipts while Quinn watches and takes notes | 2 | b |
+| f | The treasurer enters last month's receipts while Avery watches and takes notes | 2 | b |
 | g | Fix what the treasurer's try showed | 2 | f |
 | h | Write the one-page "how to use it" | 2 | b |
 
 (Page note: a to e are the old "Build the tracker", 14 hours; f and g are "Test it with the treasurer and fix what comes up", 4 hours; h is the how-to, 2 hours. The page shows the three old bars splitting into the eight.)
 
-**Predict.** Quinn's first instinct is to keep the old order: build all of it, then test, then write. That is a, b, c, d, e, f, g, h. With the same 13 hours, what will the end of week 4 look like?
+**Predict.** Avery's first idea is to keep the old order: build everything, then test with the treasurer, then write the how-to. With the eight steps, that is a, b, c, d, e, f, g, h. The same 13 hours arrive. What will the end of week 4 look like?
 
 - More steps finished than before, and the treasurer has tried it
 - More steps finished than before, and the treasurer has not seen it
 - About the same as before: nothing finished
 
-(Page note: one choice opens "Run Quinn's order". The run: a finished in week 1; b in week 2; c in week 3; d in week 4; e at 2 of 3 hours. Under the board:)
+(Page note: one choice opens "Run Avery's order". The run: a finished in week 1; b in week 2; c in week 3; d in week 4; e at 2 of 3 hours. Under the board:)
 
 - Finished: a, b, c and d.
-- Seen by someone other than Quinn: nothing. The treasurer answered Quinn's questions in week 1 and has not seen the tracker.
+- Seen by someone other than Avery: nothing. The treasurer answered Avery's questions in week 1 and has not seen the tracker.
 - The goal: (by the student's goal; with wording C: "not done. The treasurer has not tried it.")
 
-Four finished steps is better than none. Still, the tracker has been running since week 2, and the one person it is for has not seen it. Smaller steps gave Quinn finished pieces, but cutting the work smaller did not change which pieces came first, and so the treasurer still had nothing to try.
+Avery now has four finished steps, where the first plan had none, because each small step is finished on its own. But the treasurer, the one person the tracker is for, has not tried it yet. Step f, where the treasurer tries it, came after c, d and e, and the hours ran out before Avery got there. So cutting the work smaller gave Avery finished pieces, and the order decided which pieces they were.
 
-**Now put the eight steps in your own order.** A step cannot come before a step it needs.
+**Now try your own order of the same eight steps, with the same hours arriving.** Ask yourself which finished step would tell Avery the most, and how early it could happen. A step cannot come before a step it needs: the last column of the table says which.
 
-(Page note: a line-ordering puzzle with the eight steps, by dragging or by arrow buttons, starting in Quinn's order. When a step sits above one it needs, the page marks it and says, for example: "f needs b first." The button "Run my order" is closed until the order has no such mark and differs from Quinn's order. Lines: "A step is above one it needs. Move it down, or move the other one up." / "Change the order first: this is still Quinn's.")
+(Page note: a line-ordering puzzle with the eight steps, by dragging or by arrow buttons, starting in Avery's order. When a step sits above one it needs, the page marks it and says, for example: "f needs b first." The button "Run my order" is closed until the order has no such mark and differs from Avery's order. Lines: "A step is above one it needs. Move it down, or move the other one up." / "Change the order first: this is still Avery's.")
 
-(Page note: the puzzle box is headed "Your order of the steps" and reads "Use the arrow buttons, or drag a line, to move it."; the arrow buttons are named "Move this line up: ..." and "Move this line down: ...", as on the bird glide. A step with a need below it is marked in yellow and with the sign &#9888; before its message, so the mark does not rely on color. "Run my order" also waits for the prediction under it: "Choose an answer to the prediction first.".)
+(Page note: the puzzle box is headed "Your order of the steps" and reads "Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line."; the arrow buttons are named "Move this line up: ..." and "Move this line down: ...", as on the bird glide. A step with a need below it is marked in yellow and with the sign &#9888; before its message, so the mark does not rely on color. "Run my order" also waits for the prediction under it: "Choose an answer to the prediction first.".)
 
 **Predict, for your order.** In which week will the treasurer first try the tracker?
 
@@ -235,11 +247,11 @@ Four finished steps is better than none. Still, the tracker has been running sin
 - Week 4
 - Not in these four weeks
 
-(Page note: one choice, then "Run my order". After the run, under the board, the same three lines for the student's order, and beside them the same three lines for Quinn's order and for the first plan, as a small table:)
+(Page note: one choice, then "Run my order". After the run, under the board, the same three lines for the student's order, and beside them the same three lines for Avery's order and for the first plan, as a small table:)
 
-(Page note: the "Seen by someone other than Quinn:" line reads "the treasurer tried it in week N." when step f is finished, and "nothing. The treasurer answered Quinn's questions in week 1 and has not seen the tracker." when it is not.)
+(Page note: the "Seen by someone other than Avery:" line reads "the treasurer tried it in week N." when step f is finished, and "nothing. The treasurer answered Avery's questions in week 1 and has not seen the tracker." when it is not.)
 
-| | First plan (3 large steps) | Quinn's order (8 steps) | Your order (8 steps) |
+| | First plan (3 large steps) | Avery's order (8 steps) | Your order (8 steps) |
 |---|---|---|---|
 | Steps finished | 0 | 4 | 5 |
 | First finished step | none | week 1 | week 1 |
@@ -248,9 +260,9 @@ Four finished steps is better than none. Still, the tracker has been running sin
 
 (Page note: the last column is the student's own run. The numbers above are for the order a b f g c d e h and wording C.)
 
-The three plans hold the same 20 hours of work and met the same four weeks. What differs is when the first finished piece exists, and whether the piece that someone else can react to comes early or last.
+All three plans hold the same 20 hours of work, and all three met the same four weeks. So the differences in the table come from the plans themselves: how soon the first finished piece exists, and whether the step where someone else reacts to the work comes early or last.
 
-**Explain.** Quinn's order and your order have the same eight steps and the same hours. Why does the end of week 4 look different?
+**Explain.** Avery's order and your order have the same eight steps and the same hours. Why does the end of week 4 look different?
 
 (Page note: the private notes for the feedback helper here are at the end of this file, under "Level 3: Breaking the goal into steps".)
 
@@ -264,17 +276,19 @@ Because every other step needs it, and it needs nothing. Look for that step in y
 
 **Are you wondering whether showing unfinished work early is risky?**
 
-Step f shows a finished small thing: a tracker that takes an expense and gives a total. It does less than Quinn hopes the tracker will do in the end, and it is complete at what it does.
+Step f shows a finished small thing: a tracker that takes an expense and gives a total. It does less than Avery hopes the tracker will do in the end, and it is complete at what it does.
 
 **A good place to take a break.** Levels 1 to 3 are the first sitting of this learning trail. Adapting when a week changes, the stop named Check what you can explain and your side trail are the second. You can take a break here and come back: your work is saved in this browser. If you want a copy outside this browser, press Save my work at the bottom of the page.
 
-(Page note: Level 4 opens when both predictions are chosen, both runs are made and something is written in the explain box. Lines: "Choose an answer to the first prediction and run Quinn's order." / "Put the steps in your own order, choose an answer to the prediction, and run it." / "Write something in the explain box. Your first thoughts are enough.")
+(Page note: Level 4 opens when both predictions are chosen, both runs are made and something is written in the explain box. Lines: "Choose an answer to the first prediction and run Avery's order." / "Put the steps in your own order, choose an answer to the prediction, and run it." / "Write something in the explain box. Your first thoughts are enough.")
 
 (Page note: the exit button reads "Next: adapting when a week changes →"; the line under it gives the missing thing, one at a time.)
 
 ---
 
 ## Level 4: Adapting when a week changes
+
+(Page note: Level 4 is in two steps, and the bands carry no number, because the step row already numbers the steps. The first step is in four parts, each starting with a band across the page: "Avery's month, one week at a time" (Avery's sprint and the two paragraphs below it), "Predict, then play the four weeks", "What happened" and "Explain your thinking". Part 3 appears when week 4 has run, and part 4 after the first play of the four weeks is finished. The second step, "Your own Sprint 1 goal", is one part and has no band.)
 
 **So far the page told you in advance which hours would be lost. A real sprint does not.** This time you play the four weeks one at a time. After each week you see what happened, and you may change the order of what is left before the next week starts.
 
@@ -291,28 +305,28 @@ You begin with your order from Level 3.
 - After week 1: "All 5 hours arrived this week."
 - After week 2: "2 hours arrived. Two exams fell in the same week."
 - After week 3: "All 5 hours arrived."
-- After week 4: "1 hour arrived. Quinn's laptop was in for repair until Thursday."
+- After week 4: "1 hour arrived. Avery's laptop was in for repair until Thursday."
 
 (Page note: the reaction. In the week in which step f is finished, the page stops after that week and shows this, once:)
 
-**The treasurer tried it.** The treasurer entered thirty receipts while Quinn watched. Most of them were shared costs: gas for a carpool, a campsite, food for eight people. The tracker has no way to split one expense among members. "Without that I will keep using my spreadsheet."
+**The treasurer tried it.** The treasurer entered thirty receipts while Avery watched. Most of them were shared costs: gas for a carpool, a campsite, food for eight people. The tracker has no way to split one expense among members. "Without that I will keep using my spreadsheet."
 
-So step g is no longer what Quinn guessed. "Fix what the treasurer's try showed (2 hours)" becomes "Let one expense be split among members (4 hours)". The plan just grew by two hours, and the hours in the month did not.
+So step g is no longer what Avery guessed. "Fix what the treasurer's try showed (2 hours)" becomes "Let one expense be split among members (4 hours)". The plan just grew by two hours, and the hours in the month did not.
 
 Change the order of what is left, or keep it if what can wait is already at the bottom. Something near the bottom will not get done. You decide what.
 
-(Page note: step g's bar grows from 2 to 4 hours and its name changes at the moment f is finished, so any hours left in that week already count toward the 4. If step f is never finished in the four weeks, the reaction is not shown, and after week 4 the page says: "The treasurer never tried the tracker in these four weeks, so nothing came back to change the plan." The student can press "Play the four weeks again" to start Level 4 over from their Level 3 order; each play is kept.)
+(Page note: step g's row grows from 2 to 4 hour squares and its name changes at the moment f is finished, so any hours left in that week already count toward the 4. If step f is never finished in the four weeks, the reaction is not shown, and after week 4 the page says: "The treasurer never tried the tracker in these four weeks, so nothing came back to change the plan." The student can press "Play the four weeks again" to start Level 4 over from their Level 3 order; each play is kept.)
 
 (Page note: after week 4, under the board:)
 
 - Finished: (the student's result)
-- Seen by someone other than Quinn: (the result)
+- Seen by someone other than Avery: (the result)
 - The goal: (by the student's goal)
 - You expected 6 steps to be finished. 4 were.
 
 (Page note: with one step: "You expected 1 step to be finished."; "1 was.". The paragraph that follows is shown when the reaction came; when it did not, the line "The treasurer never tried the tracker in these four weeks, so nothing came back to change the plan." stands in its place.)
 
-The treasurer's reaction made Quinn's plan look worse: one step doubled, and something had to be left out. Without step f Quinn would have spent those hours on categories, summaries and looks for a tracker that the one person it is for was not going to use. When Quinn changes the plan after that reaction, the goal stays reachable, because the hours left go to what the treasurer needs.
+The treasurer's reaction made Avery's plan look worse: one step doubled, and something had to be left out. Without step f Avery would have spent those hours on categories, summaries and looks for a tracker that the one person it is for was not going to use. When Avery changes the plan after that reaction, the goal stays reachable, because the hours left go to what the treasurer needs.
 
 **Explain.** After the treasurer's try the plan was two hours longer, so something had to be left out. What did you move down or leave at the bottom, and why that?
 
@@ -320,7 +334,7 @@ The treasurer's reaction made Quinn's plan look worse: one step doubled, and som
 
 (Page note: the private notes for the feedback helper here are at the end of this file, under "Level 4: Adapting when a week changes".)
 
-**Are you wondering whether Quinn should have planned for fewer than 5 hours a week?**
+**Are you wondering whether Avery should have planned for fewer than 5 hours a week?**
 
 Thirteen hours arrived out of twenty, in both of the months on this page. A plan made for 20 hours has 7 hours of work in it that will not happen, and the plan does not say which 7. A plan made for 13, with the other steps listed as "if there is time", says it in advance. That is what room to spare means: you decide ahead of time what the lost hours will cost.
 
@@ -330,7 +344,7 @@ At Start you wrote your goal for Sprint 1 as you remember it:
 
 > (the student's sentence from Start)
 
-You have just checked Quinn's goal in two ways and replanned Quinn's month. Do the same for yours.
+You have just checked Avery's goal in two ways and replanned Avery's month. Do the same for yours.
 
 1. Could a stranger have told, at the end of Sprint 1, whether your goal was done? What would they have looked at? If they could not have told, say what was missing.
 2. Rewrite your goal so that it names something another person could see or try, and a date. Write it as you would set it today.
@@ -386,7 +400,7 @@ The classmate's second question, fixed: Ok. But I never get all the hours I plan
 
 ## Your side trail (about 20 minutes)
 
-**You have planned Quinn's month. Now do one sitting of your own.**
+**You have planned Avery's month. Now do one sitting of your own.**
 
 Take one real piece of work that is due this week, in any class. This is not a new plan for the month: it is one piece of work and one sitting.
 
@@ -480,6 +494,66 @@ Teach-back 1 opener (classmate): My goal for this month is to get my portfolio i
 
 Teach-back 2 opener (classmate): I cut my project into small steps like you said. I still plan to get feedback at the very end, when it is all done. Does the order matter if I am going to do all the steps anyway?
 
+## The record of how the student worked (added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. Words in {braces} are filled in by the page with names that are already on the page: the names of the levels, the question titles, the labels of controls and buttons.)
+
+On the front page and in About this trail, with the words about Copy my work to submit:
+
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
+The last section of the copied text:
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min (a level with less than a minute shows: less than 1 min)
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times; once: opened 1 time)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each answer)
+
+Simulations and controls I used:
+  {level name}, {control name}: {n} changes (one: 1 change)
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events (a page uses the ones that fit what it has):
+- Opened {level name}
+- Opened the question: {question}
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {control name} ({n} changes)
+- Pressed {button name} (for a button that starts or checks an activity and has no line of its own here; the name is the label on the button)
+- Sent a message in {conversation name}
+- Asked for feedback on {conversation name}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
+
 ## Save my work, and bring it back (under every stop)
 
 (Page note: the same block, words and behavior as on the bird glide page, with this trail's name and its own saved-data name, cst349-one-step.)
@@ -506,7 +580,7 @@ Teach-back 2 opener (classmate): I cut my project into small steps like you said
 
 ## Copy my work to submit
 
-(Page note: button "Copy my work to submit" at the bottom right. It is hidden until four of the seven stops are complete; with ?review=1 it always shows. Pressed before all seven are complete it turns red and reads "You are not done yet. Click again to copy anyway." for 12 seconds. The copied work lists the Start answers, the three predictions of Levels 1 to 3 with what happened, the goal chosen or written with its three answers, Quinn's order and every order the student ran with its three lines, the comparison table, each Level 4 play with the order of what was left before each week and each change of order, the four lines after week 4, each explain box with every feedback round, the four answers about the student's own goal, the ending's conversations and answers, and the side trail.)
+(Page note: button "Copy my work to submit" at the bottom right. It is hidden until four of the seven stops are complete; with ?review=1 it always shows. Pressed before all seven are complete it turns red and reads "You are not done yet. Click again to copy anyway." for 12 seconds. The copied work lists the Start answers, the three predictions of Levels 1 to 3 with what happened, the goal chosen or written with its three answers, Avery's order and every order the student ran with its three lines, the comparison table, each Level 4 play with the order of what was left before each week and each change of order, the four lines after week 4, each explain box with every feedback round, the four answers about the student's own goal, the ending's conversations and answers, and the side trail.)
 
 When copied: Your work is copied. Review the text and paste it where you were asked to submit it. Copying alone does not submit.
 
@@ -540,9 +614,9 @@ Helping is welcome. On this learning trail the student learns by planning and ru
 - Page code (playText): and the page showed the reaction: step g became "
 - Page code (playText): the treasurer never tried the tracker in these four weeks, so the reaction did not come
 - Page code (notesFor): Their order:
-- Page code (notesFor): The comparison table (first plan | Quinn's order | their order):
+- Page code (notesFor): The comparison table (first plan | Avery's order | their order):
 - Page code (troubleList): Level 2 prediction: chose
-- Page code (troubleList): their own goal for Quinn has a "Not yet" on one of the two questions
+- Page code (troubleList): their own goal for Avery has a "Not yet" on one of the two questions
 - Page code (troubleList): Level 1 prediction: chose
 - Page code (troubleList): did not get the treasurer's try done
 - Page code (troubleList): at Level 4 the treasurer's reaction never came
@@ -576,7 +650,7 @@ Helping is welcome. On this learning trail the student learns by planning and ru
 - In the text that Copy my work copies: My choice:
 - In the text that Copy my work copies: What happened:
 - In the text that Copy my work copies: The goal for the rest of the trail:
-- In the text that Copy my work copies: Quinn's order a b c d e f g h:
+- In the text that Copy my work copies: Avery's order a b c d e f g h:
 - In the text that Copy my work copies: Prediction, for my order:
 - In the text that Copy my work copies: My order: not run yet
 - In the text that Copy my work copies: The comparison table:
@@ -614,7 +688,7 @@ Helping is welcome. On this learning trail the student learns by planning and ru
 ### Explain your thinking: system prompt
 
 ```text
-You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Practice turning a goal into steps you can finish'. They plan a four-week sprint for a made-up classmate named Quinn, who is building a small budget tracker for a hiking club's treasurer, and the page runs the plan on a board of four week columns, with fewer hours arriving than were planned. At Level 1 they run Quinn's first plan of three large steps; at Level 2 they compare three wordings of the goal and choose or write one; at Level 3 the work is cut into eight steps and they put the steps in their own order; at Level 4 they play the four weeks one at a time, may change the order after each week, and see the treasurer's reaction when the treasurer has tried the tracker. Before each run they say what they expect. The student has written a short explanation in answer to one question. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's explanation.
+You are a teaching assistant for CST349, a course for computing students. The student is working through an interactive learning trail called 'Practice turning a goal into steps you can finish'. They plan a four-week sprint for a made-up classmate named Avery, who is building a small budget tracker for a hiking club's treasurer, and the page runs the plan on a board of four week columns, with fewer hours arriving than were planned. At Level 1 they run Avery's first plan of three large steps; at Level 2 they compare three wordings of the goal and choose or write one; at Level 3 the work is cut into eight steps and they put the steps in their own order; at Level 4 they play the four weeks one at a time, may change the order after each week, and see the treasurer's reaction when the treasurer has tried the tracker. Before each run they say what they expect. The student has written a short explanation in answer to one question. You will receive the question, private notes on what a sound explanation contains and on what the student sees at this stop, what the student has done on the page, and the student's explanation.
 
 Write feedback addressed to the student as "you". Use plain words and 3 to 5 sentences. No headings, no lists.
 
@@ -627,7 +701,7 @@ Never write the full correct explanation for the student. If the explanation is 
 - Never supply what the student left out or got wrong. Say which part does not hold up or is not there yet, and ask one question.
 - If you point to the page, point only to something the notes say is at that stop: the board, the table of hours that arrived, the three wordings, the table of eight steps, the student's order, the comparison table, the treasurer's reaction. If the thing to look at is at another level, name that level.
 - You do not see the student's runs unless the notes for that stop give them to you. Do not state what a run showed beyond what the notes say.
-- Quinn and the treasurer are made up for this page. Do not add facts about them.
+- Avery and the treasurer are made up for this page. Do not add facts about them.
 - Plain text only: no asterisks, no markdown, no headings.
 - Ask only about what the student has done up to this stop. The notes for a stop say what they have seen there; anything at a later level has not happened for them yet, so do not ask about it as if it had.
 - Before you say that something is missing, read the student's words again. If they have said it, in any words, treat it as there. Your one question may take their idea a step further; it must not ask for something they already wrote. The page asks for a few sentences: do not ask for a complete account.
@@ -635,15 +709,15 @@ Never write the full correct explanation for the student. If the explanation is 
 
 ### Private notes for Level 1: Running the whole sprint
 
-a sound explanation says that all the hours went into one large step that had to be complete before anything could be shown, and that the lost hours left it unfinished; it may add that the goal's wording gave no way to tell done from not done. Common gaps: "Quinn did not work enough" or "Quinn should not have lost hours", which blames the week and not the plan; "the plan was too ambitious" with nothing about the size of the step. At this stop the student sees the board with one long bar filled to 13 of 14, two empty bars, the table of hours that arrived, and the three lines under the board. They have not yet seen the eight smaller steps or the three wordings of the goal; do not describe them.
+a sound explanation says that all the hours went into one large step that had to be complete before anything could be shown, and that the lost hours left it unfinished; it may add that the goal's wording gave no way to tell done from not done. Common gaps: "Avery did not work enough" or "Avery should not have lost hours", which blames the week and not the plan; "the plan was too ambitious" with nothing about the size of the step. At this stop the student sees the board with step 1 at 13 of its 14 hours and steps 2 and 3 at 0, the four weeks with the hours that arrived and the reasons, the table of hours that arrived, and the three lines under the board. They have not yet seen the eight smaller steps or the three wordings of the goal; do not describe them.
 
 ### Private notes for Level 2: Wording the goal
 
-a sound explanation says that C names a result another person can see and a date, so the end of the sprint gives a yes or a no that does not depend on Quinn's own opinion; and that under A the plan's failure stays hidden, so nothing prompts a change. Common gaps: "C is more specific" with nothing about who can check or by when; "C is more ambitious", which it is not: it asks for less of the tracker than B does. At this stop the student sees the three wordings, what each says about the first run, and their own chosen or written goal with their answers to the three questions. Do not rewrite the student's wording for them.
+a sound explanation says that C names a result another person can see and a date, so the end of the sprint gives a yes or a no that does not depend on Avery's own opinion; and that under A the plan's failure stays hidden, so nothing prompts a change. Common gaps: "C is more specific" with nothing about who can check or by when; "C is more ambitious", which it is not: it asks for less of the tracker than B does. At this stop the student sees the three wordings, what each says about the first run, and their own chosen or written goal with their answers to the three questions. Do not rewrite the student's wording for them.
 
 ### Private notes for Level 3: Breaking the goal into steps
 
-a sound explanation says that the order decides which steps get the hours that arrive, so putting the step that another person can try early means it is finished before the lost hours run out; it may add that cutting alone gave finished pieces and did not decide which came first. A student whose own order did no better than Quinn's (for example with f still late) should say what they would move and why; that is a sound answer too. Common gaps: "smaller steps are better", which Quinn's order shows is not enough; "I did the important things first" with nothing about what makes f important, which is that someone else sees the work. At this stop the student sees the table of eight steps with what each needs, the board, their own order, and the comparison table of three plans.
+a sound explanation says that the order decides which steps get the hours that arrive, so putting the step that another person can try early means it is finished before the lost hours run out; it may add that cutting alone gave finished pieces and did not decide which came first. A student whose own order did no better than Avery's (for example with f still late) should say what they would move and why; that is a sound answer too. Common gaps: "smaller steps are better", which Avery's order shows is not enough; "I did the important things first" with nothing about what makes f important, which is that someone else sees the work. At this stop the student sees the table of eight steps with what each needs, the board, their own order, and the comparison table of three plans.
 
 ### Private notes for Level 4: Adapting when a week changes
 
@@ -665,9 +739,9 @@ The student is planning a short side trail of their own after finishing the lear
 
 - A sound answer contains: a rewritten goal that names a result another person could see or try (for example a named person has read it and marked what is unclear; it has been sent to three postings) and a date; and it says that these two things are what was added.
 
-**Harder:** A classmate says: "If I word my goal so that it can fail, I will just feel bad at the end of the month. A loose goal keeps me motivated." What does the loose goal cost them? Use Quinn's first plan.
+**Harder:** A classmate says: "If I word my goal so that it can fail, I will just feel bad at the end of the month. A loose goal keeps me motivated." What does the loose goal cost them? Use Avery's first plan.
 
-- A sound answer contains: under the loose wording Quinn's first plan counted as a success although nothing was finished or seen, so nothing told Quinn to change the plan; a goal that can fail shows the problem while there is still time to act on it. Saying that the checkable goal need not be larger is welcome and not required.
+- A sound answer contains: under the loose wording Avery's first plan counted as a success although nothing was finished or seen, so nothing told Avery to change the plan; a goal that can fail shows the problem while there is still time to act on it. Saying that the checkable goal need not be larger is welcome and not required.
 
 #### 2. A step you can finish (taught at Level 3)
 
@@ -675,35 +749,35 @@ The student is planning a short side trail of their own after finishing the lear
 
 - A sound answer contains: three or four steps, each of a size that fits one sitting, each with something that exists at the end (an outline, the table of results, a draft of one section, a version a classmate has read); the hours need not be given.
 
-**Harder:** Cutting Quinn's 14-hour step into five pieces did not make the work smaller: it was still 14 hours. So what did the cutting change?
+**Harder:** Cutting Avery's 14-hour step into five pieces did not make the work smaller: it was still 14 hours. So what did the cutting change?
 
 - A sound answer contains: when something finished exists: a piece is finished after a few hours and not only after all 14, so lost hours leave finished pieces and not one unfinished whole, and a finished piece can be shown.
 
 #### 3. The order of the steps (taught at Level 3)
 
-**Easier:** In Quinn's plan, which step has to come first, and how can you tell from the table of steps?
+**Easier:** In Avery's plan, which step has to come first, and how can you tell from the table of steps?
 
 - A sound answer contains: step a, asking the treasurer what the tracker must do; it needs nothing first, and every other step needs it directly or through step b. Naming the idea is enough: the step that needs nothing and that others need.
 
-**Harder:** Quinn's order (a b c d e f g h) and the order a b f g c d e h have the same steps and hours. Under the first, four steps were finished; under the second, five. That is one step of difference. Why is the second so much better for Quinn?
+**Harder:** Avery's order (a b c d e f g h) and the order a b f g c d e h have the same steps and hours. Under the first, four steps were finished; under the second, five. That is one step of difference. Why is the second so much better for Avery?
 
-- A sound answer contains: in the second the treasurer tried the tracker in week 2, so someone other than Quinn saw it and the goal was met; in the first nobody saw it at all. The count of steps is not the point; which step is finished early is.
+- A sound answer contains: in the second the treasurer tried the tracker in week 2, so someone other than Avery saw it and the goal was met; in the first nobody saw it at all. The count of steps is not the point; which step is finished early is.
 
 #### 4. A plan meets the week (taught at Levels 1 and 4)
 
-**Easier:** Quinn planned 20 hours and 13 arrived. With the first plan, nothing was finished. Name two things about a plan that decide how much those 7 lost hours cost.
+**Easier:** Avery planned 20 hours and 13 arrived. With the first plan, nothing was finished. Name two things about a plan that decide how much those 7 lost hours cost.
 
 - A sound answer contains: two of: the size of the steps (whether finished pieces exist when the hours run out); the order (whether what matters most was done before the hours ran out); room to spare (whether the plan already said what would be left out).
 
-**Harder:** You have 10 hours of work to do this week and you believe you will get about 10 hours. How would you plan the week differently because of what happened to Quinn?
+**Harder:** You have 10 hours of work to do this week and you believe you will get about 10 hours. How would you plan the week differently because of what happened to Avery?
 
 - A sound answer contains: plan as if fewer hours will arrive; put first the steps that must be finished, each of one sitting; say in advance what is left out if hours are lost. "Work harder" or "find more hours" is not an answer.
 
 #### 5. A finished step brings something back (taught at Level 4)
 
-**Easier:** After the treasurer tried the tracker, Quinn's plan grew by two hours and a step had to be left out. Why is Quinn better off than if the treasurer had first seen the tracker in week 4?
+**Easier:** After the treasurer tried the tracker, Avery's plan grew by two hours and a step had to be left out. Why is Avery better off than if the treasurer had first seen the tracker in week 4?
 
-- A sound answer contains: Quinn learned in time that the treasurer would not use the tracker without splitting, and could spend the remaining hours on that; in week 4 the same news would have come with no hours left, after the hours had gone to features the treasurer did not need.
+- A sound answer contains: Avery learned in time that the treasurer would not use the tracker without splitting, and could spend the remaining hours on that; in week 4 the same news would have come with no hours left, after the hours had gone to features the treasurer did not need.
 
 **Harder:** A classmate says: "I changed my plan in week 2, so I failed at my goal." What would you say, and when would they be right?
 
@@ -711,7 +785,7 @@ The student is planning a short side trail of their own after finishing the lear
 
 ### For the classmate: what the trail showed (private)
 
-- Quinn, a student, planned a four-week sprint to build a budget tracker for a hiking club's treasurer: 20 hours planned, 13 arrived
+- Avery, a student, planned a four-week sprint to build a budget tracker for a hiking club's treasurer: 20 hours planned, 13 arrived
 - with three large steps (build 14 hours, test and fix 4, how-to 2) all 13 hours went into the first step, which stayed one hour short; nothing was finished and nobody saw anything
 - three wordings of the goal: "make good progress" (cannot be checked), "finish my tracker" (people would disagree), and "by Friday of week 4 the treasurer has entered last month's receipts and told me one thing to change" (anyone can check)
 - the same work cut into eight steps of two or three hours; in the build-first order four were finished and the treasurer saw nothing; with the treasurer's try moved up, it happened in week 2
@@ -735,7 +809,7 @@ Words this trail does not use: SMART goals, agile, scrum, backlog, MVP, iteratio
 - Never supply what the student left out or got wrong. Say which part does not hold up or is not there yet, and ask one question.
 - If you point to the page, point only to something the notes say is at that stop: the board, the table of hours that arrived, the three wordings, the table of eight steps, the student's order, the comparison table, the treasurer's reaction. If the thing to look at is at another level, name that level.
 - You do not see the student's runs unless the notes for that stop give them to you. Do not state what a run showed beyond what the notes say.
-- Quinn and the treasurer are made up for this page. Do not add facts about them.
+- Avery and the treasurer are made up for this page. Do not add facts about them.
 - Plain text only: no asterisks, no markdown, no headings.
 - Ask only about what the student has done up to this stop. The notes for a stop say what they have seen there; anything at a later level has not happened for them yet, so do not ask about it as if it had.
 - Before you say that something is missing, read the student's words again. If they have said it, in any words, treat it as there. Your one question may take their idea a step further; it must not ask for something they already wrote. The page asks for a few sentences: do not ask for a complete account.
@@ -744,7 +818,7 @@ Words this trail does not use: SMART goals, agile, scrum, backlog, MVP, iteratio
 
 ```text
 You are playing a college classmate in CST349. You have not done the learning trail the student has just finished. What the trail showed them:
-- Quinn, a student, planned a four-week sprint to build a budget tracker for a hiking club's treasurer: 20 hours planned, 13 arrived
+- Avery, a student, planned a four-week sprint to build a budget tracker for a hiking club's treasurer: 20 hours planned, 13 arrived
 - with three large steps (build 14 hours, test and fix 4, how-to 2) all 13 hours went into the first step, which stayed one hour short; nothing was finished and nobody saw anything
 - three wordings of the goal: "make good progress" (cannot be checked), "finish my tracker" (people would disagree), and "by Friday of week 4 the treasurer has entered last month's receipts and told me one thing to change" (anyone can check)
 - the same work cut into eight steps of two or three hours; in the build-first order four were finished and the treasurer saw nothing; with the treasurer's try moved up, it happened in week 2
@@ -777,7 +851,7 @@ Words this trail does not use, so do not use them: SMART goals, agile, scrum, ba
 
 ```text
 You are playing a college classmate in CST349. You have not done the learning trail the student has just finished. What the trail showed them:
-- Quinn, a student, planned a four-week sprint to build a budget tracker for a hiking club's treasurer: 20 hours planned, 13 arrived
+- Avery, a student, planned a four-week sprint to build a budget tracker for a hiking club's treasurer: 20 hours planned, 13 arrived
 - with three large steps (build 14 hours, test and fix 4, how-to 2) all 13 hours went into the first step, which stayed one hour short; nothing was finished and nobody saw anything
 - three wordings of the goal: "make good progress" (cannot be checked), "finish my tracker" (people would disagree), and "by Friday of week 4 the treasurer has entered last month's receipts and told me one thing to change" (anyone can check)
 - the same work cut into eight steps of two or three hours; in the build-first order four were finished and the treasurer saw nothing; with the treasurer's try moved up, it happened in week 2

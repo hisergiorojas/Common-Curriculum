@@ -354,6 +354,14 @@
   #s38panel .s38box .hero h1{font-size:revert !important; white-space:normal !important}
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
+  /* 1 Dec: parts of a level */
+  .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
+  #stop h2 + .lvpart, .step > .lvpart:first-child, .step > h3 + .lvpart{border-top:0; padding-top:0; margin-top:6px}
+  .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
+  /* 1 Dec: band numbers count only the bands on screen, so they never skip */
+  #stop{counter-reset:lvp}
+  .lvpart .pn{counter-increment:lvp}
+  .lvpart .pn::before{content:counter(lvp)}
 </style>
 </head>
 <body>
@@ -372,6 +380,7 @@
       <h1>Start at Day 1 in the role you want, then <em>open the box back to this week</em></h1>
       <p>We want what you do this week to connect to the role you want after graduation. This learning trail is practice in planning backward from that role, which will help you decide where your time goes now. The best way to do that is to picture your first day in a job or internship you want, and then work backward one step at a time, asking what had to happen before each step, until you reach what you will do this week.</p>
       <p class="dest">Where you end up: you can explain how what you do this week leads toward the role you want, and you have checked that explanation against recent studies of how hiring works now.</p>
+      <p>The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each box. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.</p>
       <button type="button" class="btn btn-hero" id="startbtn">Start at Day 1</button>
       <div class="meta">6 boxes &middot; about 35 - 45 minutes &middot; saved automatically in this browser</div>
     </div>
@@ -557,7 +566,7 @@
 
   let S = freshState();
   try {
-    if (new URLSearchParams(location.search).get('reset') === '1'){ localStorage.removeItem(STORE_KEY); localStorage.removeItem(STORE_KEY + '.save'); }
+    if (new URLSearchParams(location.search).get('reset') === '1'){ localStorage.removeItem(STORE_KEY); localStorage.removeItem(STORE_KEY + '.save'); try { localStorage.removeItem(STORE_KEY + '.activity'); } catch (e) {} }
     const raw = localStorage.getItem(STORE_KEY);
     if (raw){
       const parsed = JSON.parse(raw);
@@ -588,6 +597,8 @@
   S.unlockedAll = REVIEWER;
   const UI = { busy: false, err: '', draft: '', fbFail: false };
   /* ---------- Box 2: the student sits in the hiring manager's place (words okayed 26 Nov 2026) ---------- */
+  // 1 Dec: the parts of a step page, one band each (Box 2, 3 and 4, step 2)
+  const PARTS = {"l2": ["Ask your three questions", "Choose your finalist"], "l3": ["Make a quick guess", "Read the finding"], "l4": ["Make a quick guess", "Read the finding"]};
   const HMW = {
     title: `Now sit on the other side of the table`,
     intro: `<p><b>For the next few minutes you are the hiring manager.</b> Your team looks after the sign-up page that a campus club uses for its events. You have two finalists, Morgan and Jamie, and one job.</p><p>Last week you sent both of them the same piece of work. An AI tool had written a waiting list for events that are full, and you asked each finalist to get it ready for members to use. Each of them starts by telling you what they did.</p>`,
@@ -623,12 +634,199 @@
     wonderA: `A security company (Veracode) tested code written by AI tools. More than 95% of it ran without errors, and only about 55% of it also passed the security checks. The security number has stayed about the same from year to year.`,
     back: `<b>Back to your own Day 1.</b>`
   };
+  // 9 Dec 2026, from Nancy's review of the bird-glide trail: questions a student can click to read more (trail-signals-and-time.md)
+  const TQW = {
+    tradeoff: { id: `wq-tradeoff`, q: `Are you wondering what a tradeoff is?`, a: `A tradeoff is a choice in which getting one thing you want costs you some of another. For example, a change that makes a page load faster may also make the code harder for the next person to read. Explaining a tradeoff means saying what you chose, what it cost, and why you still chose it.` },
+    micro: { id: `wq-micro`, q: `Are you wondering what a micro-internship is?`, a: `A micro-internship is a short, paid project for an employer. It is usually a few weeks of part-time work on one defined task, so it gives you real work to point to without the months that a full internship takes.` },
+    selective: { id: `wq-selective`, q: `Are you wondering what selective means here?`, a: `A selective university admits only a part of the students who apply. A less-selective university admits most of the students who apply.` }
+  };
+  const tqHTML = w => '<details class="more" id="' + w.id + '"><summary>' + w.q + '</summary><p>' + w.a + '</p></details>';
   const hmReady = () => S.hm.asked.length >= 3 && !!S.hm.pick && S.hm.a1.trim().length >= 1 && S.hm.a2.trim().length >= 1;
   const COPY_NOTE = 'This starts as a copy of your first answer.';
 
+  /* ---------- step 50 (9 Dec 2026): what the record of how the student worked needs to know about this page.
+     RW holds its words (from trail-signals-and-time.md); RA says what this page has: its six boxes, controls, closed sections and clicks. ---------- */
+  const RW = {"head": "How I worked through this trail", "first": "The page kept this record in my browser. It began on {date}.", "pre": "I started this trail before that date, so my earlier work is not in this record.", "days": "Days I worked on this trail: {dates}", "time": "Time with the page open and in use, by box:", "timeRow": "{box name}: {n} min", "opened": "Questions I opened to read more:", "openedRow": "{box name}: {question} (opened {n} times)", "none": "none yet", "notOpened": "Questions I did not open:", "notOpenedRow": "{box name}: {question}", "asks": "Times I asked for AI feedback: {n} (the feedback is above, with each answer)", "ctl": "Simulations and controls I used:", "ctlRow": "{box name}, {control name}: {n} changes", "order": "What I did, in order:", "evRow": "{date}, {time}  {event}", "cut": "The oldest events are counted above but are not listed here.", "ev": {"lv": "Opened {box name}", "q": "Opened the question: {question}", "pred": "Answered a prediction: {prediction label}", "predc": "Changed my answer to a prediction: {prediction label}", "prOk": "Checked a practice answer: correct", "prNo": "Checked a practice answer: not correct yet", "ai": "Asked for AI feedback: {box name}", "c": "Changed {control name} ({n} changes)", "btn": "Pressed {button name}", "tbs": "Sent a message in {conversation name}", "tbf": "Asked for feedback on {conversation name}", "idea": "Answered a question about an idea", "save": "Pressed Save my work", "back": "Brought back saved work", "copy": "Pressed Copy my work to submit", "about": "Opened About this trail", "email": "Pressed Email Prof. Sathya", "came": "Came back to the page"}, "one": {"time": "less than 1", "openedMany": "opened {n} times", "opened": "opened 1 time", "changeMany": "{n} changes", "change": "1 change"}, "names": {"track": "Which path is this role in?", "runway": "Roughly how far from today is that Day 1?", "day1": "Write one sentence describing your Day 1", "first2": "Write your first answer", "first3": "Write your first answer: how did you get the interview?", "first4": "Write your first answer: what went into your work?", "hours": "Divide your weekly hours for the next 30 days", "chat": "Talk through your chain in a short check-in interview", "numbers": "See the numbers and where they come from", "example": "See one example of dividing 10 hours"}};
+  const RA = {
+    state: () => S,
+    // the stored work already held something when the record began
+    pre(){ const raw = localStorage.getItem(STORE_KEY); if (!raw) return false; const p = JSON.parse(raw); if (!p || typeof p !== 'object' || Array.isArray(p)) return false; const f = freshState(), m = Object.assign(freshState(), p); f.unlockedAll = m.unlockedAll = false; return JSON.stringify(m) !== JSON.stringify(f); },
+    cur: () => STOPS[S.stop] ? STOPS[S.stop].id : null,
+    units: () => STOPS.map(s => ({id:s.id, name:s.title})),
+    pname: k => (STOPS.find(s => s.id === k) || {}).title || k,
+    // the controls: the choices and buttons of each box, named by the step heading they sit under
+    ctl: (() => { try { const N = RW.names; return {track:['day1', N.track], runway:['day1', N.runway], day1:['day1', N.day1], pick2:['hiring', N.first2], finalist:['hiring', PARTS.l2[1]], pick3:['door', N.first3], pick4:['build', N.first4], hours:['month', N.hours]}; } catch (e) { return {}; } })(),
+    // the closed sections (no id on the page) are named by what they are and the box they are opened in
+    did(d){ if (!d.matches || !d.matches('#stop details.more')) return ''; const s = d.querySelector('summary'), t = s ? s.textContent.trim() : '', u = RA.cur(); return t === HMW.wonderQ ? 'wonder-' + u : t === RW.names.numbers ? 'numbers-' + u : t === RW.names.example ? 'example-' + u : ''; },
+    // the questions a student can open to read more, box by box, in page order; the last value says whether the page offers it now
+    qs(){ const N = RW.names, s2 = !!S.l2Open && S.l2Q !== null, s3 = !!S.l3Open && S.l3Q !== null, s4 = !!S.l4Open && S.l4Q !== null;
+      return [[TQW.tradeoff.id, 'hiring', TQW.tradeoff.q, true], ['wonder-hiring', 'hiring', HMW.wonderQ, s2], ['numbers-hiring', 'hiring', N.numbers, s2], [TQW.selective.id, 'door', TQW.selective.q, !!S.l3Open], [TQW.micro.id, 'door', TQW.micro.q, s3], ['numbers-door', 'door', N.numbers, s3], ['numbers-build', 'build', N.numbers, s4], ['example-month', 'month', N.example, true]]; },
+    // the check-in summary is the AI feedback of this page
+    fb(){ try { if (!REC || REC_OFF) return; REC.asks++; recEv('tbf', RW.names.chat); } catch (e) {} },
+    // a click: true when it is recorded here
+    click(t){
+      let b;
+      const ctl = (sel, id) => { if (!t.closest(sel)) return false; recAfter(was => { if (JSON.stringify(S) !== was) recCtl(id); }); return true; };
+      if (ctl('[data-track]', 'track') || ctl('[data-rw]', 'runway') || ctl('[data-d1ex]', 'day1') || ctl('[data-l2p]', 'pick2') || ctl('[data-hmp]', 'finalist') || ctl('[data-l3p]', 'pick3') || ctl('[data-chip], [data-top]', 'pick4') || ctl('#stop .console .stepbtn, #hrs-zero', 'hours')) return true;
+      const pick = (sel, get, k) => { if (!t.closest(sel)) return false; const was = get(); recPend = () => { if (get() !== was) recEv(was === null ? 'pred' : 'predc', k); }; return true; };
+      if (pick('[data-l3q]', () => S.l3Q, 'door') || pick('[data-l4q]', () => S.l4Q, 'build')) return true;
+      if ((b = t.closest('[data-hmq], [data-kr]'))){ const lab = b.textContent.trim(); recAfter(was => { if (JSON.stringify(S) !== was) recEv('btn', lab); }); return true; }
+      if ((b = t.closest('#l2-open-btn, #l2-study-btn, #l3-open-btn, #l4-open-btn, #chat-dojo, #chat-reset, [data-idea]'))){ recEv('btn', b.textContent.trim()); return true; }
+      return false;
+    },
+    // the weekly hours typed in the box: each keystroke that changes the number is a change of the hours (one event, with a count)
+    listen(){ document.addEventListener('input', e => { const t = e.target; if (t && t.id === 'tot-in') recCtl('hours'); }, true); }
+  };
+
+  /* ---------- step 50 (9 Dec 2026): the record of how the student worked. It lives under its own key, apart from the saved work, and the page sends it nowhere.
+     It is the last section of Copy my work to submit, it travels inside the Save my work block, and Clear my saved work clears it.
+     The same code as the bird glide (step 49); what is particular to this page is in RA, just above. ---------- */
+  const RKEY = STORE_KEY + '.activity', R_MAX = 600, R_IDLE = 120000, R_AWAY = 300000, R_WRITE = 15000;
+  let REC = null, REC_OFF = false, recDirty = false, recWrote = 0, recSum = null, recPend = null, recLv = null;
+  let recAct = Date.now(), recTick = Date.now(), recBack = 0;
+  const recDay = ms => { const d = new Date(ms); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+  function recNorm(o){
+    if (!o || typeof o !== 'object' || Array.isArray(o) || o.v !== 1) return null;
+    const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
+    const r = {v:1, since:+o.since || Date.now(), pre:!!o.pre, days:Array.isArray(o.days) ? o.days.filter(d => typeof d === 'string') : [], secs:obj(o.secs), opens:obj(o.opens), ctl:obj(o.ctl), asks:+o.asks || 0,
+      ev:Array.isArray(o.ev) ? o.ev.filter(e => Array.isArray(e) && typeof e[1] === 'string') : [], cut:+o.cut || 0, last:+o.last || 0};
+    if (r.ev.length > R_MAX){ r.cut += r.ev.length - R_MAX; r.ev.splice(0, r.ev.length - R_MAX); }
+    return r;
+  }
+  function recWrite(){ if (!REC) return; try { localStorage.setItem(RKEY, JSON.stringify(REC)); recDirty = false; recWrote = Date.now(); } catch (e) {} }
+  try {
+    try { REC = recNorm(JSON.parse(localStorage.getItem(RKEY) || 'null')); } catch (e) { REC = null; }
+    if (!REC){
+      // pre: the saved work already held something when the record began
+      let pre = false; try { pre = !!RA.pre(); } catch (e) {}
+      REC = {v:1, since:Date.now(), pre, days:[], secs:{}, opens:{}, ctl:{}, asks:0, ev:[], cut:0, last:0}; recDirty = true;
+    }
+  } catch (e) { REC = null; }
+  function recSeen(now){ if (!REC) return; const d = recDay(now); if (REC.days.indexOf(d) < 0) REC.days.push(d); }
+  function recEv(code, arg){
+    if (REC_OFF || !REC) return;
+    try {
+      const now = Date.now(), L = REC.ev, z = L[L.length - 1];
+      recSeen(now);
+      if (code === 'c' && z && z[1] === 'c' && z[2] === arg) z[3] = (+z[3] || 1) + 1;   // one control changed again and again is one event with a count
+      else L.push(code === 'c' ? [now, code, arg, 1] : arg === undefined ? [now, code] : [now, code, arg]);
+      if (L.length > R_MAX){ REC.cut += L.length - R_MAX; L.splice(0, L.length - R_MAX); }
+      recDirty = true;
+    } catch (e) {}
+  }
+  const recCur = () => { try { return RA.cur(); } catch (e) { return null; } };
+  // a unit (level or box) is opened
+  function recUnit(id){ try { if (!REC || id == null || id === recLv) return; recLv = id; if (!(id in REC.secs)) REC.secs[id] = 0; recEv('lv', id); } catch (e) {} }
+  function recAsk(unit){ try { if (!REC || REC_OFF) return; REC.asks++; recEv('ai', unit || recCur()); } catch (e) {} }
+  function recCtl(id){ if (!REC || REC_OFF || !RA.ctl[id]) return; REC.ctl[id] = (+REC.ctl[id] || 0) + 1; recEv('c', id); }
+  // a click, a key or a scroll; after five minutes or more away, the first one is a return to the page
+  function recActive(){
+    if (!REC || REC_OFF) return;
+    const now = Date.now();
+    if (now - Math.max(recAct, recBack) >= R_AWAY) recEv('came');
+    recAct = now; REC.last = now; recSeen(now); recDirty = true;
+  }
+  // the clock: the unit on screen gets the time while the page is in front and in use (until two minutes after the last click, key or scroll)
+  function recClock(){
+    if (!REC || REC_OFF) return;
+    const now = Date.now(), dt = Math.max(0, Math.min(now - recTick, 10000)); recTick = now;
+    if (document.visibilityState === 'visible' && now - recAct < R_IDLE && dt > 0){ const id = recCur(); if (id != null){ REC.secs[id] = Math.round(((+REC.secs[id] || 0) + dt / 1000) * 10) / 10; recSeen(now); recDirty = true; } }
+    if (recDirty && now - recWrote >= R_WRITE) recWrite();
+  }
+  function recClickCap(e){
+    const t = e.target && e.target.closest ? e.target : null; if (!t || !REC || REC_OFF) return;
+    recPend = null;
+    const sm = t.closest('summary'); if (sm && sm.parentElement && sm.parentElement.tagName === 'DETAILS') recSum = sm.parentElement;
+    try { if (RA.click(t)) return; } catch (err) {}
+    if (t.closest('#s38about')) recEv('about');
+    else if (t.closest('#em39')) recEv('email');
+    else if (t.closest('#ts-save')) recEv('save');
+  }
+  // after the page's own handler has run: what the click changed
+  function recClickBub(){ const p = recPend; recPend = null; if (!p) return; try { p(); } catch (e) {} }
+  // a click whose event depends on what the page's handler does: the saved work before, and a function that reads it after
+  function recAfter(fn){ let b = null; try { b = JSON.stringify(RA.state()); } catch (e) {} recPend = () => fn(b); }
+  function recInit(){
+    if (!REC) return;
+    try {
+      const now = Date.now();
+      if (REC.last && now - REC.last >= R_AWAY) recEv('came');
+      recLv = recCur(); if (recLv != null && !(recLv in REC.secs)) REC.secs[recLv] = 0;
+      recSeen(now); REC.last = now; recAct = now; recTick = now; recDirty = true;
+      ['pointerdown', 'keydown'].forEach(t => document.addEventListener(t, recActive, true));
+      document.addEventListener('click', e => { recActive(); recClickCap(e); }, true);
+      document.addEventListener('click', recClickBub);
+      window.addEventListener('scroll', recActive, {capture:true, passive:true});
+      document.addEventListener('toggle', e => { const d = e.target; if (!d || d !== recSum) return; recSum = null; let id = d.id; try { if (!id && RA.did) id = RA.did(d); } catch (x) {} if (d.open && id && REC && !REC_OFF){ REC.opens[id] = (+REC.opens[id] || 0) + 1; recEv('q', id); } }, true);
+      try { RA.listen(); } catch (e) {}
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'hidden'){ recClock(); if (!REC_OFF) recWrite(); }
+        else { const n2 = Date.now(); recTick = n2; if (n2 - Math.max(recAct, recBack) >= R_AWAY) recEv('came'); recBack = n2; }
+      });
+      window.addEventListener('pagehide', () => { recClock(); if (!REC_OFF) recWrite(); });
+      setInterval(recClock, 5000);
+      recWrite();
+    } catch (e) {}
+  }
+  setTimeout(recInit, 0);
+  // the last section of the copied work
+  function recReport(L){
+    if (!REC) return;
+    try {
+      const W = RW, U = RA.units(), uName = id => { const l = U.find(x => x.id === id); return l ? l.name : id; }, fill = (t, o) => Object.keys(o).reduce((s, k) => s.split('{' + k + '}').join(o[k]), t);
+      const nm = n => ({'level name':n, 'box name':n});
+      const fd = ms => new Date(ms).toLocaleDateString(), ft = ms => new Date(ms).toLocaleTimeString([], {hour:'numeric', minute:'2-digit'});
+      const dd = d => { const p = d.split('-').map(Number); return new Date(p[0], p[1] - 1, p[2]).toLocaleDateString(); };
+      const Q = RA.qs(), qName = id => { const x = Q.find(z => z[0] === id); return x ? x[2] : id; };
+      const rows = [];
+      rows.push('', W.head, fill(W.first, {date:fd(REC.since)}));
+      if (REC.pre) rows.push(W.pre);
+      rows.push(fill(W.days, {dates:REC.days.map(dd).join(', ')}), '', W.time);
+      const tl = U.filter(l => +REC.secs[l.id] > 0);
+      if (tl.length) tl.forEach(l => rows.push('  ' + fill(W.timeRow, Object.assign(nm(l.name), {n:Math.round(REC.secs[l.id] / 60) || W.one.time})))); else rows.push('  ' + W.none);
+      rows.push('', W.opened);
+      const op = Q.filter(x => +REC.opens[x[0]] > 0);
+      if (op.length) op.forEach(x => rows.push('  ' + fill(W.openedRow, Object.assign(nm(uName(x[1])), {question:x[2], n:REC.opens[x[0]]})).replace(fill(W.one.openedMany, {n:1}), W.one.opened))); else rows.push('  ' + W.none);
+      const no = Q.filter(x => x[3] && !(+REC.opens[x[0]] > 0) && (x[1] in REC.secs));
+      if (no.length){ rows.push('', W.notOpened); no.forEach(x => rows.push('  ' + fill(W.notOpenedRow, Object.assign(nm(uName(x[1])), {question:x[2]})))); }
+      rows.push('', fill(W.asks, {n:REC.asks}), '', W.ctl);
+      const cs = {}, ord = []; U.forEach(l => Object.keys(RA.ctl).forEach(id => { const c = RA.ctl[id]; if (c[0] !== l.id || !(+REC.ctl[id] > 0)) return; const k = l.name + '\u0000' + c[1]; if (!(k in cs)){ cs[k] = 0; ord.push(k); } cs[k] += +REC.ctl[id]; }));
+      const one = s => s.replace(fill(W.one.changeMany, {n:1}), W.one.change);
+      if (ord.length) ord.forEach(k => { const p = k.split('\u0000'); rows.push('  ' + one(fill(W.ctlRow, Object.assign(nm(p[0]), {'control name':p[1], n:cs[k]})))); }); else rows.push('  ' + W.none);
+      rows.push('', W.order);
+      if (REC.cut) rows.push('  ' + W.cut);
+      if (!REC.ev.length) rows.push('  ' + W.none);
+      REC.ev.forEach(e => {
+        const c = e[1], a = e[2], T = W.ev[c]; if (!T) return;
+        const t = fill(T, Object.assign(nm(uName(a)), {question:qName(a), 'prediction label':RA.pname ? RA.pname(a) : uName(a), 'control name':RA.ctl[a] ? RA.ctl[a][1] : a, 'button name':a, 'conversation name':a, n:c === 'c' ? (e[3] || 1) : a}));
+        rows.push('  ' + fill(W.evRow, {date:fd(e[0]), time:ft(e[0]), event:one(t)}));
+      });
+      rows.forEach(r => L.push(r));
+    } catch (e) {}
+  }
+  // inside the Save my work block, after the saved work: a line "-activity-" and then the record
+  function recBlock(){ if (!REC) return ''; try { const b = btoa(unescape(encodeURIComponent(JSON.stringify(REC)))); return '\n-activity-\n' + (b.match(/.{1,72}/g) || []).join('\n'); } catch (e) { return ''; } }
+  function recRead(txt){
+    const m = String(txt || '').replace(/ /g, ' ').match(/===\s*TRAIL SAVE START\s*===([\s\S]*?)===\s*TRAIL SAVE END\s*===/);
+    if (!m) return null;
+    const body = m[1].replace(/[\s​﻿>]/g, ''), i = body.indexOf('-activity-');
+    if (i < 0) return null;
+    try { return recNorm(JSON.parse(decodeURIComponent(escape(atob(body.slice(i + 10)))))); } catch (e) { return null; }
+  }
+  // Bring back saved work: the record in the save replaces this one; a save made before the record existed leaves this one as it is
+  function recRestore(txt){
+    if (!REC) return;
+    const o = recRead(txt); if (o) REC = o;
+    REC_OFF = false; recEv('back'); recWrite(); REC_OFF = true;   // the page reloads next; nothing more is written before it does
+  }
+  // for automated checks of this page
+  window.__rec = {get(){ return REC; }, flush(){ recClock(); recWrite(); }, qs(){ return RA.qs(); }, ctl:RA.ctl, units(){ return RA.units(); }};
+  // Reset (Clear my saved work on this page) does not reload the page: the record starts again here, empty
+  function recFresh(){ try { const now = Date.now(); REC = {v:1, since:now, pre:false, days:[], secs:{}, opens:{}, ctl:{}, asks:0, ev:[], cut:0, last:now}; REC_OFF = false; recLv = recCur(); if (recLv != null) REC.secs[recLv] = 0; recSeen(now); recAct = now; recTick = now; recWrite(); } catch (e) {} }
+
   /* ---------- Box 1 examples, keep-or-revise, Box 5 words (step4-words-draft1.md, 26 Nov 2026) ---------- */
   const D1W = {
-    settle: `If you have not settled on a role, choose one to explore today. You can come back and change it. If you set a goal in an earlier CST349 assignment, bring it here.`,
+    settle: `If you have not settled on a role, choose one to explore today. You can come back and change it. You have set goals in this course before, most recently the winter break goal in My Sprint 3 report. You can open that submission on Canvas and build on it here, or start from a different role.`,
     above: `Here are three examples for this path. Press one to put it in the box, then change any details needed to fit the role and problem you want to explore.`,
     mine: `Your own sentence is in the box. Clear the box first if you want to start from an example.`,
     same: `This is still the example. Change any details needed to fit the role and problem you want to explore.`
@@ -761,6 +959,7 @@
   const $ = (sel, root) => (root || document).querySelector(sel);
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
   const esc = s => String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn"></span>' : '') + esc(t) + '</div>';
   function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e) {} }
   function clearIdleOpener(){ if (S.chat && (!S.chat.msgs || !S.chat.msgs.length)) S.chat.opener = ''; }
 
@@ -804,7 +1003,7 @@
     if (idx < 0 || idx >= STOPS.length || !isUnlocked(idx)) return;
     S.stop = idx;
     S.visited[idx] = true;
-    save();
+    save(); recUnit(STOPS[idx].id);
     render();
     const el = $('#stop');
     if (el){ el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.focus({ preventScroll: true }); }
@@ -1082,7 +1281,7 @@
       '<p>Go back to the week the hiring team chose you over the other candidates. What do you think mattered most to them?</p>' +
       '<div class="choices">' +
         PROOF_PICKS.map(p => '<button type="button" class="cbtn' + (S.l2Pick === p.id ? ' picked' : '') + '" data-l2p="' + p.id + '"' + (S.l2Open ? ' disabled' : '') + '>' + esc(p.label) + '</button>').join('') +
-      '</div>' +
+      '</div>' + tqHTML(TQW.tradeoff) +
       '<p style="margin-top:10px"><label for="l2-first">Write a line or two about what you showed that the other candidates did not:</label></p>' +
       '<textarea id="l2-first" class="note-in" rows="2"' + (S.l2Open ? ' readonly' : '') + ' placeholder="The hiring manager picked me over other finalists because I showed ...">' + esc(S.l2First) + '</textarea>' +
       (S.l2Open ? '<p class="muted">' + KRW.locked + '</p>' : '') +
@@ -1092,14 +1291,14 @@
 
     if (S.l2Open){
       const HM = S.hm, full = HM.asked.length >= 3, studyOpen = S.l2Q !== null, who = k => '<b>' + HMW.names[k] + ':</b> ';
-      h += '<div class="step"><h3><span class="stepn">2</span>' + HMW.title + '</h3>' + HMW.intro +
+      h += '<div class="step"><h3><span class="stepn">2</span>' + HMW.title + '</h3>' + part('', PARTS.l2[0]) + HMW.intro +
         '<div class="hm-claims"><p>' + who('m') + esc(HMW.claim.m) + '</p><p>' + who('j') + esc(HMW.claim.j) + '</p></div>' +
         '<p>' + HMW.ask + '</p>' +
         HMW.qs.map((q, i) => { const on = HM.asked.includes(i);
           return '<div class="hm-q"><button type="button" class="cbtn' + (on ? ' picked' : '') + '" data-hmq="' + i + '" aria-pressed="' + (on ? 'true' : 'false') + '"' + (!on && full ? ' disabled' : '') + '>' + (i + 1) + '. ' + esc(q.q) + '</button>' +
             (on ? '<div class="hm-ans"><p>' + who('m') + esc(q.m) + '</p><p>' + who('j') + esc(q.j) + '</p></div>' : '') + '</div>'; }).join('');
       if (full || HM.pick){
-        h += '<h4 class="hm-offer">' + HMW.offer + '</h4><p><b>' + HMW.which + '</b></p><div class="choices">' +
+        h += part('', PARTS.l2[1]) + '<h4 class="hm-offer">' + HMW.offer + '</h4><p><b>' + HMW.which + '</b></p><div class="choices">' +
           ['m', 'j'].map(k => '<button type="button" class="cbtn' + (HM.pick === k ? ' picked' : '') + '" data-hmp="' + k + '" aria-pressed="' + (HM.pick === k ? 'true' : 'false') + '">' + HMW.names[k] + '</button>').join('') + '</div>';
         if (HM.pick){
           h += '<p><label for="hm-a1">1. ' + HMW.p1 + '</label></p><textarea id="hm-a1" class="note-in" rows="2">' + esc(HM.a1) + '</textarea>' +
@@ -1202,7 +1401,7 @@
 
     if (S.l3Open){
       const right = S.l3Q === '47';
-      h += '<div class="step"><h3><span class="stepn">2</span>See what a recent study found</h3>' +
+      h += '<div class="step"><h3><span class="stepn">2</span>See what a recent study found</h3>' + part('', PARTS.l3[0]) +
         '<div class="probe">' +
           '<div class="probe-q">Make a quick guess first. A 2026 study of 65 million career histories found that about 70% of students at selective public universities did an internship. What do you think the share was at less-selective public universities?</div>' +
           '<div class="choices">' +
@@ -1212,16 +1411,16 @@
           '</div>' +
           (S.l3Q ? '<div class="msg ' + (right ? 'ok' : 'info') + '">' + (right ? 'Yes. ' : 'It was about 47%. ') +
             'About <b>47%</b> of students at less-selective public universities did an internship, compared with about <b>70%</b> at selective ones.</div>' : '') +
-        '</div>';
+        '</div>' + tqHTML(TQW.selective);
 
       if (S.l3Q !== null){
-        h += '<div class="evcard">' +
+        h += part('', PARTS.l3[1]) + '<div class="evcard">' +
           '<span class="lbl">What the study found</span>' +
           '<h4>An internship helps, and when a formal internship is hard to get, you can build credible experience in other ways:</h4>' +
           '<ul><li>contribute to an open-source project,</li><li>do a project for a client or a community organization, or</li><li>take a short micro-internship.</li></ul>' +
           '<div class="msg info"><b>For your first answer:</b> ' + esc(doorFeedback[S.l3Pick] || '') + '</div>' +
           '<div class="track-lens"><b>For ' + esc(tk.name) + ' (' + esc(curRunway().short) + '):</b> ' + esc(tk.l3Lens) + '</div>' +
-          '<p class="limit"><b>What this study cannot tell you:</b> Its graduate records end in 2023, before AI tools were widely used, and it shows a pattern without proving that internships caused the better outcomes.</p>' +
+          '<p class="limit"><b>What this study cannot tell you:</b> Its graduate records end in 2023, before AI tools were widely used, and it shows a pattern without proving that internships caused the better outcomes.</p>' + tqHTML(TQW.micro) +
           studyDetails([
             '<b>The study:</b> <a href="https://www.burningglassinstitute.org/research/the-internship-imperative" target="_blank" rel="noopener">The Internship Imperative</a> (Burning Glass Institute, November 2026). It draws on more than 65 million career histories of people who graduated between 2016 and 2023.',
             '<b>Internships are scarce:</b> nationally there are about <code>9.9</code> entry-level job ads for every internship ad. Small and mid-sized firms employ nearly half of private-sector workers and offer about <code>13%</code> of internships.',
@@ -1303,7 +1502,7 @@
 
     if (S.l4Open){
       const right = S.l4Q === 'codified' || S.l4Q === 'tacit';
-      h += '<div class="step"><h3><span class="stepn">2</span>See what a recent study found</h3>' +
+      h += '<div class="step"><h3><span class="stepn">2</span>See what a recent study found</h3>' + part('', PARTS.l4[0]) +
         '<div class="probe">' +
           '<div class="probe-q">Make a quick guess first. A Stanford study of payroll records found that companies have been hiring fewer 22 to 25 year-olds in the jobs most exposed to AI. Which kind of work was affected most?</div>' +
           '<div class="choices">' +
@@ -1320,7 +1519,7 @@
         '</div>';
 
       if (S.l4Q !== null){
-        h += '<div class="evcard">' +
+        h += part('', PARTS.l4[1]) + '<div class="evcard">' +
           '<span class="lbl">What the study found</span>' +
           '<h4>In the study, jobs built on judgment learned through practice kept growing for experienced workers.</h4>' +
           '<p>You build that kind of judgment by working on real problems and getting feedback from other people, so it is worth starting now.</p>' +
@@ -1412,6 +1611,7 @@
       '</div>' +
 
       '<div class="step"><h3><span class="stepn">2</span>Identify one step you will finish in the next 7 days</h3>' +
+      '<p>In My Sprint 3 report you identified a first step to take before 18 December. Now that you have worked back from Day 1, you can keep that step, revise it, or write a new one.</p>' +
       '<p><label for="step-7d">Write one step that you will finish in the next 7 days. Say what will exist that does not exist today, and who could check it. Choose a step that is in your own hands: sending a message to a specific person is in your hands, and getting a reply is not.</label></p>' +
       '<p class="muted">For example: a list of the problems you found in a specific repository or dataset, the first page of your decision notes, a message sent to a specific person, or notes from testing your project with one real user.</p>' +
       '<textarea id="step-7d" class="note-in" rows="3" placeholder="In the next 7 days, I will ... (someone could confirm this by ...)">' + esc(S.step7d) + '</textarea>' +
@@ -1624,7 +1824,7 @@
     const full = userCount >= CHAT_MAX;
     // write the summary, or write it again after a reply to one more question
     const summarize = () => {
-      UI.err = ''; UI.busy = 'fb'; renderChat(box);
+      RA.fb(); UI.err = ''; UI.busy = 'fb'; renderChat(box);
       const transcript = 'Interviewer (question about idea 4): ' + opener + '\n' + T.msgs.map(m => (m.r === 'u' ? 'Student: ' : 'Interviewer' + (typeof m.i === 'number' ? ' (question about idea ' + (m.i + 1) + ')' : '') + ': ') + m.t).join('\n');
       // a summary that comes back without its five lines is asked for once more
       const sumMsgs = [{ role: 'user', content: 'Backward-chain snapshot:\n' + buildPrivateContext() + '\n\nInterview transcript:\n' + transcript }];
@@ -1694,10 +1894,10 @@
       const txt = (UI.draft || '').trim();
       if (!txt || UI.busy) return;
       if (T.fb){   // the reply to one more question about an idea: keep it, then write the summary again
-        T.msgs.push({ r: 'u', t: txt }); T.ask = null; UI.draft = ''; save(); summarize(); return;
+        T.msgs.push({ r: 'u', t: txt }); recEv('idea'); T.ask = null; UI.draft = ''; save(); summarize(); return;
       }
       if (!T.msgs.length) T.sig = planSig();
-      T.msgs.push({ r: 'u', t: txt });
+      T.msgs.push({ r: 'u', t: txt }); recEv('tbs', RW.names.chat);
       UI.draft = ''; UI.err = ''; UI.busy = 'chat';
       save(); updateMap(); renderChat(box);
 
@@ -1866,13 +2066,13 @@
   // the readable work, then the block that restores the page
   function tsText(){
     const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(TSC.state())))), lines = b64.match(/.{1,72}/g) || [];
-    return TSC.work() + '\n\n' + TSW.block + '\n=== TRAIL SAVE START ===\n' + TSC.id + ':\n' + lines.join('\n') + '\n=== TRAIL SAVE END ===\n';
+    return TSC.work() + '\n\n' + TSW.block + '\n=== TRAIL SAVE START ===\n' + TSC.id + ':\n' + lines.join('\n') + recBlock() + '\n=== TRAIL SAVE END ===\n';
   }
   // the state inside a pasted save, or null; spaces and line breaks inside the block are ignored
   function tsRead(txt){
     const m = String(txt || '').replace(/\u00a0/g, ' ').match(/===\s*TRAIL SAVE START\s*===([\s\S]*?)===\s*TRAIL SAVE END\s*===/);
     if (!m) return null;
-    const body = m[1].replace(/[\s\u200b\ufeff>]/g, ''), i = body.indexOf(':');
+    const body = m[1].replace(/[\s\u200b\ufeff>]/g, '').split('-activity-')[0], i = body.indexOf(':');
     if (i < 0 || body.slice(0, i) !== TSC.id) return null;
     try { const o = JSON.parse(decodeURIComponent(escape(atob(body.slice(i + 1))))); return o && typeof o === 'object' && !Array.isArray(o) ? o : null; } catch (e) { return null; }
   }
@@ -1920,6 +2120,7 @@
       el('ts-no').onclick = () => { ask.innerHTML = ''; };
       el('ts-yes').onclick = () => {
         try { localStorage.setItem(TSC.key, JSON.stringify(st)); sessionStorage.setItem(TSC.key + '.restored', '1'); } catch (e) {}
+        recRestore(el('ts-in').value);
         try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) {}   // a ?reset=1 in the address must not clear what was just brought back
         location.reload();
       };
@@ -2056,11 +2257,12 @@
     } else {
       L.push('--- Box 6: Check-In Interview not started yet (or completed in CST349 AI Dojo - paste Dojo transcript below if used) ---');
     }
+    recReport(L);
     return { text: L.join('\n'), done, total: STOPS.length };
   }
 
   function copyWork(){
-    const r = workReport(), box = $('#subbox');
+    recEv('copy'); const r = workReport(), box = $('#subbox');
     const partial = r.done < r.total ? ' Some boxes are not finished yet (' + r.done + ' of ' + r.total + ' complete) - you can keep going and copy again anytime.' : '';
     const show = ok => {
       box.hidden = false;
@@ -2099,9 +2301,9 @@
   };
   $('#resetbtn').onclick = () => {
     if (!confirm('Clear your saved choices and notes on this browser and start fresh?')) return;
-    localStorage.removeItem(STORE_KEY); localStorage.removeItem(STORE_KEY + '.save');
+    localStorage.removeItem(STORE_KEY); localStorage.removeItem(STORE_KEY + '.save'); try { localStorage.removeItem(STORE_KEY + '.activity'); } catch (e) {}
     S = freshState();
-    render();
+    render(); recFresh();
   };
 
 

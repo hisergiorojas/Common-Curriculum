@@ -33,6 +33,8 @@ Before you start, write two things.
 
 ## Level 1: Interviewer's view
 
+(Page note: Level 1 is split into steps, so its bands carry no number. The step "Avery" is one part and has no band. The step "Devon" is in two parts, each starting with a band across the page: "Read Devon's answer" (under the heading Devon) and "Predict, then write what it told you" (the prediction and the box). The step "What each answer gives an interviewer to go on" is in two parts: "Compare the two answers" (under the heading: the table and the two paragraphs) and "Explain your thinking" (the explain box and the wondering questions). That step appears after Compare the two answers.)
+
 **You are hiring a student assistant for a campus lab. You have two candidates and time for a few questions each.** You ask both of them the same one:
 
 > Tell me about a time you disagreed with a teammate.
@@ -90,13 +92,15 @@ Avery's answer takes about a minute to say and Devon's about half that. Length d
 
 ## Level 2: Parts of an answer
 
+(Page note: Level 2 is split into steps, so its bands carry no number. The first step (the puzzle) is one part and has no band. The step "The four parts of Kai's answer" is in two parts, each starting with a band across the page: "Where Kai's words go" (Kai's answer by part, the list, the bar and the paragraph under it) and "Predict how much of Avery's answer is action". The step "Avery" is in three parts: "Where Avery's words go" (Avery's answer by part and its bar), "Sort Devon's sentences" (the five sentences, Show me and the two paragraphs after it) and "Explain your thinking" (the explain box and the wondering questions). The first two parts appear after the first check, the next two after the prediction, and "Explain your thinking" after Show me.)
+
 **An answer like Avery's has four parts, and they come in an order.** Before the names, try the order yourself.
 
 A third candidate, Kai, was asked: "Tell me about a time you had to learn something quickly." Here is Kai's answer, cut into seven pieces and shuffled.
 
 **Put the pieces in the order Kai would say them.**
 
-(Page note: a line-ordering puzzle: "Use the arrow buttons, or drag a line, to move it." (the bird's puzzle words; the arrow buttons are labelled "Move this line up" and "Move this line down" for screen readers). The pieces start in this order, by number: 2, 6, 7, 1, 3, 5, 4; no piece starts in its own place. Button "Check my order". One check opens the rest, right or wrong. When it is not right, the pieces in a wrong place are marked with a dashed outline and a cross, with the screen-reader text "This piece is in a wrong place.", and the page says: "Some pieces are out of order. Ask of each one: could Kai say this before the piece above it has been said?" When it is right: "That is Kai's order." Any move clears the marks.)
+(Page note: a line-ordering puzzle: "Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line." (the bird's puzzle words; the arrow buttons are labelled "Move this line up" and "Move this line down" for screen readers). The pieces start in this order, by number: 2, 6, 7, 1, 3, 5, 4; no piece starts in its own place. Button "Check my order". One check opens the rest, right or wrong. When it is not right, the pieces in a wrong place are marked with a dashed outline and a cross, with the screen-reader text "This piece is in a wrong place.", and the page says: "Some pieces are out of order. Ask of each one: could Kai say this before the piece above it has been said?" When it is right: "That is Kai's order." Any move clears the marks.)
 
 1. Last fall I worked the evening shift at the campus IT help desk.
 2. One night the Wi-Fi went down for a whole floor of a dorm, the network admin had gone home, and I had never touched the settings of a switch.
@@ -157,6 +161,8 @@ Something still came of it: what you fixed, what you learned and did differently
 (Page note: Level 3 opens when the order has been checked once, the prediction is chosen, the five sentences are tagged and shown, and something is written in the explain box. Lines: "Check your order once first. It does not have to be right." / "Choose an answer to the prediction first." / "Choose a part for each of Devon's five sentences and press Show me." / "Write something in the explain box. Your first thoughts are enough.")
 
 ## Level 3: Asking follow-up questions
+
+(Page note: Level 3 is in three parts, each starting with a numbered band across the page: "1 Ask Devon a follow-up question" (the opening paragraph, the box and Devon's three questions), "2 Predict, then ask Avery a follow-up question" and "3 Explain your thinking" (the paragraph on follow-ups, the explain box, the wondering question and the break note). Part 2 appears after one question to Devon, part 3 after one question to Avery.)
 
 **You have time for one more question to each candidate. A follow-up question is how an interviewer settles the one thing an answer left unclear.**
 
@@ -242,6 +248,8 @@ You cannot know the exact question. You can know the kinds: What exactly happene
 
 ## Level 4: Prepare your own answer
 
+(Page note: Level 4 is split into steps, so its bands carry no number. The first step is in four parts, each starting with a band across the page: "Choose your question", "Write your answer" (the box and Which part is thin?), "Write it again" and "Looking back". The step "The same story for a second question" is in two parts: "Write a new first and last sentence" (under the heading: the paragraphs, the second question, the two boxes and Avery's example) and "Explain your thinking" (the explain box and the wondering question). "Write your answer" appears once a question is chosen, "Write it again" once the answer has text, and "Looking back" with the second step once the second version differs from the first.)
+
 **Now the chairs turn. You are the candidate.**
 
 **Choose your question.** If you answered a behavioral question in Sprint 2, you can use that question and the story you told then.
@@ -260,6 +268,10 @@ You cannot know the exact question. You can know the kinds: What exactly happene
 **Write your answer, as you would say it.** Use something that happened to you: in a class, at a job, on a team, in a club. It does not have to be about computing. Leave out other people's last names.
 
 (Page note: a large box. Under it, the button "Which part is thin?" asks the helper for feedback; it is offered, not required, and can be asked more than once, and every round is kept. The feedback appears under the heading "Feedback on your answer". While waiting: "Reading your answer..." If the helper does not answer: "The feedback helper is not answering right now. Your answer is still saved here. You can try again in a moment, or copy your answer and ask your own AI for feedback." With the box empty: "Write your answer first.")
+
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown under the box for the first answer, above the button "Which part is thin?". Nothing depends on it.)
+
+**Are you wondering what a thin part is?** A part of an answer is thin when it is too short or too general to do its job for the interviewer. At Level 2 you saw the sizes that work: the situation and the task take a sentence or two, the action takes about half of the answer, and the result is something that can be seen or counted. A thin action is the most common case. It is a few general words, such as "we talked it through", in the place where the interviewer wanted to see what you did.
 
 (Page note: once the answer has text, the page shows:)
 
@@ -390,6 +402,66 @@ After saving: Do your side trail, then come back to this page. Your plan is save
 **Your report.** Write your answer, the two new sentences for the second question, how long it took to say, and whether the hardest part was the one you expected. Leave out other people's last names.
 
 When your report is written, press Copy my work to submit.
+
+## The record of how the student worked (added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. Words in {braces} are filled in by the page with names that are already on the page: the names of the levels, the question titles, the labels of controls and buttons.)
+
+On the front page and in About this trail, with the words about Copy my work to submit:
+
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
+The last section of the copied text:
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min (a level with less than a minute shows: less than 1 min)
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times; once: opened 1 time)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each answer)
+
+Simulations and controls I used:
+  {level name}, {control name}: {n} changes (one: 1 change)
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events (a page uses the ones that fit what it has):
+- Opened {level name}
+- Opened the question: {question}
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {control name} ({n} changes)
+- Pressed {button name} (for a button that starts or checks an activity and has no line of its own here; the name is the label on the button)
+- Sent a message in {conversation name}
+- Asked for feedback on {conversation name}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
 
 ## Save my work, and bring it back (under every stop)
 

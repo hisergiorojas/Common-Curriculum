@@ -40,6 +40,8 @@ How do you think a phone knows that you took a step? Or write what you wonder ab
 
 ## Level 1: The walk
 
+(Page note: Level 1 is in three parts, each starting with a numbered band across the page: "1 Watch the walk" (the simulation and the two paragraphs), "2 Predict when the pocket pushes hardest" (the prediction and the two wondering questions) and "3 Explain your thinking".)
+
 (Page note: canvas. Side view of a person walking in place. A blue phone in the hip pocket rides a small wave, down as each foot lands and up as the body passes over the leg. A dotted trail shows the wave. A badge shows how many steps the phone has counted.)
 
 Watch the phone as the person walks. It does not travel in a straight line. Each step lowers the hip a little as the foot lands, then lifts it again as the body passes over the leg. So the phone rides a small wave, down and up once for every step. That wave is the only clue the phone has.
@@ -75,6 +77,8 @@ Exit button: Zoom in: the phone
 
 ## Level 2: The forces on the phone
 
+(Page note: Level 2 is in four parts, each starting with a numbered band across the page: "1 Watch the two forces" (the simulation and the first paragraph), "2 Predict, then check it" (the prediction), "3 Use Newton's second law" (the paragraph on Newton's second law, the relationship, the practice problem and the two wondering questions) and "4 Explain your thinking".)
+
 (Page note: canvas. The phone, drawn large, sitting in a pocket and bobbing up and down. A purple arrow shows its constant weight pulling down. A teal arrow shows the pocket pushing up, growing and shrinking with each step. A separate amber arrow on the right shows the net force and the acceleration.)
 
 Only two things push or pull on the phone. The Earth pulls it down with its weight, and that pull never changes. The pocket pushes it up, and that push is the one that changes as you walk.
@@ -96,13 +100,33 @@ Formula box: pocket push − weight = mass × acceleration
 
 (Page note: a live line under it, e.g. "2.62 N − 1.96 N = 0.20 kg × 3.3 m/s²".)
 
+Wondering question under the formula box, closed until the student clicks it (added 9 Dec 2026, from Nancy's review of the bird-glide trail):
+
+**Are you wondering what each part of the relationship means?**
+
+Each part is something you can point to on the simulation:
+
+- Pocket push is the upward force of the pocket on the phone, in newtons (N). It is the arrow that changes as the person walks.
+- Weight is the downward pull of the Earth on the phone, also in newtons. For this phone it is 0.20 kg × 9.8 m/s² = 1.96 N, and it stays the same.
+- Mass is how much matter the phone has, in kilograms (kg). For this phone it is 0.20 kg.
+- Acceleration is how quickly the velocity of the phone is changing, in m/s². It points upward when the pocket push is the larger force.
+
+The left side, pocket push − weight, is the force that is left over when you compare the two arrows.
+
+Here is one worked through. Suppose the phone accelerates upward at 2.0 m/s²:
+
+1. Find the leftover force: mass × acceleration = 0.20 kg × 2.0 m/s² = 0.40 N.
+2. The pocket has to supply the weight and the leftover force together: 1.96 N + 0.40 N = 2.36 N.
+
+So the pocket pushes with 2.36 N, which is 0.40 N more than the weight, and that extra 0.40 N is what accelerates the phone upward.
+
 **Practice:** The phone has a mass of 0.20 kg. At the bottom of a step it accelerates upward at 3.0 m/s². How hard is the pocket pushing on it at that moment?
 
 - Answer accepted: 2.53 to 2.59 N
 - Correct: Correct. The pocket has to do two jobs at once: hold the phone up against its weight (1.96 N) and also accelerate it upward (0.20 kg × 3.0 m/s² = 0.60 N). Together that is 2.56 N.
 - If the number is between 0.57 and 0.63: 0.60 N is the leftover force that accelerates the phone. The pocket also has to hold the phone up against its weight. Add that in.
 - If the number is between 1.93 and 1.99: 1.96 N is the push that would only hold the phone still. Here the phone is also accelerating upward, so the pocket must push harder than that.
-- Other: Not yet. Start from: pocket push − weight = mass × acceleration, and solve for the pocket push.
+- Other: Not yet. Start from: pocket push − weight = mass × acceleration, and solve for the pocket push. The question "Are you wondering what each part of the relationship means?" above has one worked through, step by step.
 - Right number, wrong unit: The number is right, but check the unit. You are answering with a force.
 - Wrong number and wrong unit: the line above for the number, followed by "Also check the unit."
 - No unit chosen: Choose a unit for your answer, then press Check again. (Page note: not counted as a check.)
@@ -127,6 +151,8 @@ The amber arrow is what is left when you take the weight away from the pocket's 
 Exit button: Zoom in: the sensor
 
 ## Level 3: Inside the sensor
+
+(Page note: Level 3 is in four parts, each starting with a numbered band across the page: "1 Watch the spring" (the two opening paragraphs, the simulation, the paragraph under it and two wondering questions), "2 Practice with the reading" (the relationship and the practice problem), "3 Explain your thinking" (the explain box and the wondering question offered after it) and "4 Predict the stroll".)
 
 **The phone cannot feel the pocket's push directly, so it carries a sensor called an accelerometer that turns a push into a number.** Inside it, a tiny mass hangs on a spring from a frame, and the frame is fixed to the phone.
 
@@ -186,6 +212,8 @@ The person slows down to a stroll of 60 steps per minute. The bounce stays at 5 
 Exit button: Zoom in: the signal
 
 ## Level 4: From the signal to a step count
+
+(Page note: Level 4 is split into steps, so its bands carry no number. The step "The signal" is in three parts, each starting with a band across the page: "Test your prediction on the stroll" (the two paragraphs, the test button and the graph), "The highest reading" (the relationship and the two wondering questions) and "Your three tasks" (the box "Now you are the engineer"). The step "Task 3. Choose your count line." ends with the band "Explain your thinking" above the explain box. The steps for Tasks 1 and 2 have no band.)
 
 This is what the phone actually has to work with: one number from the sensor, changing over time. Each step makes one hill in the signal, so the phone counts a step each time the signal climbs above a count line.
 
@@ -284,6 +312,16 @@ What you will do:
 4. Put the parts together again, and change the program to test an idea of your own.
 
 **1. Run the whole program**
+
+**One line first.** A program is a list of lines, and each line does one small job. Before you run the whole program, look at one line taken from it:
+
+`pace = 110`
+
+This line holds the walking pace in steps per minute, which is what you set with the walking pace slider at Level 1. Change the number and watch how the count changes.
+
+(Page note, added 9 Dec 2026: a box above the numbered steps and the runner. It shows the line `pace = 110` with its number set by a slider "pace" from 80 to 140, step 10, default 110. Beside it a small graph draws the reading against time for that pace, with the count line and a dot at each step counted, and under it the line: With pace = {n} the program counts {x} steps. The graph and the line change with the slider. Nothing in the box is required and nothing in it is saved.)
+
+The whole program below has this line near its top. Every other line in it does a job as small as this one.
 
 1. Press Run. The curve is the reading from the sensor, the red line is the count line, and each dot is a step the program counted.
 2. When the run ends, read the line that starts with RESULT.
@@ -670,6 +708,66 @@ After saving: Do your side trail, then come back to this page. Your plan is save
 
 When your report is written, press Copy my work to submit.
 
+## The record of how the student worked (added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. Words in {braces} are filled in by the page with names that are already on the page: the names of the levels, the question titles, the labels of controls and buttons.)
+
+On the front page and in About this trail, with the words about Copy my work to submit:
+
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
+The last section of the copied text:
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min (a level with less than a minute shows: less than 1 min)
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times; once: opened 1 time)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each answer)
+
+Simulations and controls I used:
+  {level name}, {control name}: {n} changes (one: 1 change)
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events (a page uses the ones that fit what it has):
+- Opened {level name}
+- Opened the question: {question}
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {control name} ({n} changes)
+- Pressed {button name} (for a button that starts or checks an activity and has no line of its own here; the name is the label on the button)
+- Sent a message in {conversation name}
+- Asked for feedback on {conversation name}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
+
 ## Save my work, and bring it back (under every level)
 
 (Page note: the same block, words and behavior as on the bird glide page, with this trail's name and its own saved-data name, cst286-step-counter. Two buttons under every level: "Save my work" and "Bring back saved work".)
@@ -732,7 +830,7 @@ Helping is welcome. On this page the student learns by predicting, running the s
 - Page code (COPY.l5.count.canvas): A short stretch of the reading at 110 steps per minute with the count line at 11.0. One reading is highlighted, with the reading before it.
 - Practice questions and puzzles: You can move on and come back to this problem.
 - Practice questions and puzzles: Checks made:
-- Practice questions and puzzles: Use the arrow buttons, or drag a line, to move it.
+- Practice questions and puzzles: Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.
 - Practice questions and puzzles: Move this line up
 - Practice questions and puzzles: Move this line down
 - Practice questions and puzzles: You can move on and come back to this puzzle.

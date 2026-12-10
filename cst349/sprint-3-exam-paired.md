@@ -4,6 +4,10 @@
      - Date and week: Week 16, Wednesday 9 December.
      - The new-partner rule names both earlier exams, as he set for CST286 on 22 Nov.
      - Alan's wording he has not read, marked [for Sathya's read] here and unmarked on the page: the list of specific things in Task 3, the worked question pair, Task 4, self-check line 8 and "What makes it strong".
+     1 Dec 2026 (Alan), at Prof. Sathya's ask: Grade your partners is dropped, so follow-up question 1 in Task 3 is set -
+     the exam partner looks at the part of the report named in 1b on the writer's own screen, writes down what they read,
+     and answers the writer's line; a tick notes a partner who has not submitted My Sprint 3 report. Wording marked
+     [for Sathya's read]. The builder now also sets the date line (its CST286 base still carries 2 December).
      Everything else - purpose, task wording, the two routes, the single "Checked by the writer" tick, the self-check points, Read it aloud, Copy my answers - is his Sprint 2 wording, with "four" changed to "six".
      The .html is built by cowork/fall-2026-courses/mk_sprint3_exam_paired_349.py; it never writes this .md. -->
 
@@ -48,7 +52,7 @@ Each box shows the question from the paper above it.
 
 ### Task 3
 
-Ask your partner at least two follow-up questions about what they wrote. Write down each question you asked and what your partner said.
+Ask your partner at least two follow-up questions. The first one is set for you, in the first box below: use your partner's line on their report. Choose the second one yourself, about what they wrote. Write down each question you asked and what your partner said. [for Sathya's read]
 
 A follow-up question that teaches you something points at one specific thing in their answer - the line they chose, what they said their quality assurance partner will look at, the reason they gave for their own answer, the thing they will do, a word they used. [for Sathya's read] A general question could be asked of any paper in the room, so the answer tells you nothing about this paper.
 
@@ -63,19 +67,27 @@ Come up with your questions in either of these two ways, or both.
 1. Read your partner's six answers again.
 2. Write down every question that comes to you. Do not stop to judge or answer them. If you write a statement, change it into a question. Truly care about the questions.
 3. For each question you wrote, find the exact words or phrases in their answer that it points at. Cross out any question you cannot point at.
-4. Pick the two questions you are most curious about. Ask those two.
+4. Pick the question you are most curious about. Ask it as your second follow-up question. [for Sathya's read]
 
 *Box label:* **The questions I wrote down**
 
 **Route 2 (+): Use the AI Question Suggestions button**
 
-Press the button. It reads the six answers you typed and suggests five questions, each one naming the part of the answer it comes from. Pick two and adapt to ask your partner - again your curiosity is your guide. Change the wording to make it your own.
+Press the button. It reads the six answers you typed and suggests five questions, each one naming the part of the answer it comes from. Pick one and adapt to ask your partner as your second follow-up question - again your curiosity is your guide. Change the wording to make it your own.
 
 *Button:* AI Question Suggestions. Greyed until all six boxes have text and the **Checked by the writer** tick is on. *Line beside it while greyed:* Type all six answers and have your partner tick **Checked by the writer**, then the suggestions open.
 *What it does:* reads the six typed answers and returns five questions. Each question quotes the words in the answer it comes from, and asks about that. It does not suggest questions about the report in general, about how hard it was to evaluate, or about anything that is not in the six boxes.
 *If the call fails:* AI Question Suggestions is not available right now. Use "Write your own questions" above.
 
-*Fields:* Follow-up question 1 / What I learned from my partner's response - Follow-up question 2 / What I learned from my partner's response - Follow-up question 3 (if you asked one) / What I learned from my partner's response
+**Follow-up question 1 · Use your partner's line on their report** [for Sathya's read]
+
+Ask your partner to open My Sprint 3 report and winter break plan in Canvas and show you the part they named in 1b. Write down what you read there. Then answer your partner's line (1a) yourself: yes, partly or not yet, with your reason. Tell your partner whether you could answer it from what you read, and write down what they said.
+
+*Tick box:* **My partner has not submitted My Sprint 3 report.** *Line under it:* If you tick this, write down what your partner tells you is in that part of their report, and answer their line from that.
+
+*Fields:* What I read in their report / My answer to their line: yes, partly or not yet, and my reason / What my partner said
+
+*Fields:* Follow-up question 2 / What I learned from my partner's response - Follow-up question 3 (if you asked one) / What I learned from my partner's response
 
 ### Task 4
 

@@ -73,6 +73,8 @@ Casey is on a four-person student team that built a sign-up page for the campus 
 
 ## Level 1: Reading it once
 
+(Page note: Level 1 is in four parts, each starting with a numbered band across the page: "1 The situation" (the paragraph on Casey), "2 Predict, then read the update once" (the prediction, the task box, the work, the question and the button), "3 What one read found" and "4 Explain your thinking". Parts 3 and 4 appear after "I have finished my read".)
+
 (Page note: the paragraph on Casey above is shown at the top of Level 1; the work itself sits under the prediction.)
 
 **Predict.** When you read your own work once before you send it, how much of what is wrong with it do you think you catch?
@@ -84,7 +86,13 @@ Casey is on a four-person student team that built a sign-up page for the campus 
 
 (Page note: one choice, no right answer, kept for the scoreboard at Level 3.)
 
-**Now read Casey's update once, the way you read your own work before you send it.** Look at the request and the table as much as you normally would, and no more. Click any sentence that has something wrong with it, and write in a few words what is wrong.
+(Page note: a task box with a colored border, right above the work, so that it sits between the prediction and the request and cannot be read past.)
+
+**Your task: read Casey's update once**
+
+1. Read Casey's update below once, the way you read your own work before you send it. Look at Alex's request and the team's numbers as much as you normally would, and no more.
+2. When a sentence has something wrong with it, click the sentence and write in a few words what is wrong.
+3. When you have finished your read, answer the question under the update.
 
 When you have finished your read, answer one question.
 
@@ -125,6 +133,8 @@ It is more than a careful update has. They are packed into one page so that one 
 
 ## Level 2: Checking against a list
 
+(Page note: Level 2 is in five parts, each starting with a numbered band: "1 Why a list", "2 Write your list", "3 Predict, then check the update against your list" (the prediction, the task box, the work and the button), "4 What the list found" and "5 Explain your thinking". Parts 4 and 5 appear after "I have checked against my list".)
+
 **A read checks the update against whatever you happen to remember of the request. A list checks it against the request.**
 
 When you read something you wrote, you already know what you meant. So where a part is missing, you fill it in without noticing, and your eyes move on. Psychologists call this the curse of knowledge. In a 1990 Stanford study, people who tapped out a well-known song guessed that half of their listeners would name it, and the listeners named 3 of 120, because only the tapper could hear the tune. A list written from the request does not know what you meant. It asks one small question at a time, and each question has to be answered from the page in front of you.
@@ -139,7 +149,13 @@ When you read something you wrote, you already know what you meant. So where a p
 
 (Page note: a number box, 0 to 12.)
 
-**Check the update against your list, one item at a time.** For each item, find the sentence that answers it. Mark what you find.
+(Page note: a task box with a colored border, right above the work, as at Level 1.)
+
+**Your task: check the update against your list**
+
+1. Take the items on your list one at a time, starting with item 1.
+2. For each item, find the sentence in Casey's update that answers it. If that sentence falls short of the item, click it and write in a few words what is missing or wrong.
+3. When you have gone through every item, press "I have checked against my list" under the update.
 
 (Page note: the work, as above. Button "I have checked against my list". Closed until one own item is written and the number is entered. Lines: "Write at least one item of your own first." / "Enter how many more you expect first.")
 
@@ -184,6 +200,8 @@ Then the list comes from somewhere else: the assignment's rubric, the ticket, th
 (Page note: Level 3 opens when the check against the list has been made and something is written in the explain box. Lines: "Check the update against your list first." / "Write something in the explain box. Your first thoughts are enough.")
 
 ## Level 3: Reading it as the next person
+
+(Page note: Level 3 is in two steps, and the bands carry no number, because the step row already numbers the steps. The first step is in two parts, each starting with a band across the page: "Why three more ways" and "Predict, then check in three ways" (the prediction, the work and the three ways). The second step, "Your scoreboard", appears after the third way. It opens with the scoreboard under its own heading, then a band "Explain your thinking" before the explain box.)
 
 **The four faults that are left are inside sentences that are there, so a list that asks only whether each part is there walks past them.** To find them you have to stop reading as the person who wrote the update. Here are three ways to do that. Take them one at a time.
 
@@ -257,6 +275,8 @@ On this page the three ways took a few minutes for twelve sentences. On your own
 
 ## Level 4: Asking for a second check
 
+(Page note: Level 4 is in three steps, and the bands carry no number, because the step row already numbers the steps. The first step (the prediction) and the third step ("Your three checks") are one part each and have no band. The second step appears after the prediction is chosen. It opens with the two replies under their own headings, then has two more parts, each starting with a band across the page: "Check the checker" (the three points, "Show me" and the answers) and "Explain your thinking". The band "Explain your thinking" and the explain box appear after "Show me", below the paragraph on what a second checker finds.)
+
 **Casey fixed the six faults. Before sending, Casey wants one more check and asks an AI assistant. How Casey asks decides what comes back.**
 
 **Predict.** Casey could ask in two ways. Which do you think turns up more?
@@ -323,8 +343,11 @@ You have used a list, three other ways of reading and a second checker on someon
 Think of the kind of work you do most in your path: code, a lab write-up, an analysis, a game build, a resume. If the piece of work you wrote about at Start fits, use that one. Write three checks that you could run in about ten minutes before you send or submit it. Make each one something you do, with a result you can see.
 
 1. A check against what was asked:
+   At Level 2 you turned the request into a short list and ticked each item against the update. What would that list be for your work, and where would it come from: a ticket, a rubric, a lab sheet, a job posting?
 2. A check that reads it or runs it in another way:
+   At Level 3 you read the update as the person who receives it and followed its steps exactly as written. Who receives your work, and how could you read it or run it the way they will?
 3. A check of one number or one case:
+   At Level 3 you also tried the update's numbers against the table and found 81 where the table says 71. Which one number, result or input in your work could you work out again from its source?
 
 (Page note: three boxes. Something in each is needed. When all three have text, a closed section appears under them: "See how these could look in four paths")
 
@@ -466,6 +489,66 @@ After saving: Do your side trail, then come back to this page. Your plan is save
 **Your report.** Write what each check found, how that compares with what you expected, and one check that you will keep using.
 
 When your report is written, press Copy my work to submit.
+
+## The record of how the student worked (added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. Words in {braces} are filled in by the page with names that are already on the page: the names of the levels, the question titles, the labels of controls and buttons.)
+
+On the front page and in About this trail, with the words about Copy my work to submit:
+
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
+The last section of the copied text:
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min (a level with less than a minute shows: less than 1 min)
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times; once: opened 1 time)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each answer)
+
+Simulations and controls I used:
+  {level name}, {control name}: {n} changes (one: 1 change)
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events (a page uses the ones that fit what it has):
+- Opened {level name}
+- Opened the question: {question}
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {control name} ({n} changes)
+- Pressed {button name} (for a button that starts or checks an activity and has no line of its own here; the name is the label on the button)
+- Sent a message in {conversation name}
+- Asked for feedback on {conversation name}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
 
 ## Save my work, and bring it back (under every stop)
 

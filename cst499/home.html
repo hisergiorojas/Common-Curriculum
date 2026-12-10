@@ -42,6 +42,8 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 .title{font-size:16px;font-weight:700;line-height:1.3}
 .title.wip{color:#8A949C} .title.wip .wiptag{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8A949C;border:1px solid var(--border);border-radius:3px;padding:0 5px;margin-left:8px;vertical-align:middle}
 .carry{font-size:12.5px;color:var(--muted);margin-top:2px}
+/* Festival Checklist tab: the line under each item is larger than on the other tabs (8 Dec 2026) */
+#checklist-view .carry{font-size:14.5px;line-height:1.45;margin-top:4px}
 .carry.mine{color:var(--text);font-style:italic} .carry.mine::before{content:"\201C";color:var(--muted);margin-right:2px}
 .when{font-size:13px;color:var(--muted);white-space:nowrap;text-align:right} .when b{color:var(--text)}
 .exam .num{border-radius:8px}
@@ -113,12 +115,17 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 .sched tr.cur th,.sched tr.cur:not(.evt) td{background:#F6F7F8}
 .sched tr.wk.cur th{box-shadow:inset 3px 0 0 var(--blue)}
 .sched tr.wk.cur th::after{content:"this week";display:block;margin-top:2px;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--blue)}
+/* Missed-class notice above the tabs (2 Dec 2026) */
+.missed{border:1px solid var(--border);border-left:4px solid var(--blue);background:#EEF4F8;border-radius:6px;padding:10px 14px;margin:0 0 14px;font-size:15px;line-height:1.5}
+.missed a{color:var(--blue-dark);font-weight:700}
 </style>
 </head>
 <body>
 <div class="page">
 
-<div class="viewtabs" id="viewtabs" role="tablist" aria-label="Home page views"><button type="button" role="tab" id="tab-sprint" aria-controls="sprint-view" aria-selected="true">Sprint 3</button><button type="button" role="tab" id="tab-schedule" aria-controls="schedule-view" aria-selected="false">Class Schedule</button><button type="button" role="tab" id="tab-semester" aria-controls="semester-view" aria-selected="false">Semester Plan</button><button type="button" role="tab" id="tab-jobs" aria-controls="jobs-view" aria-selected="false">Own Your Job Search</button></div>
+<div class="missed"><b>Missed class on Wed Dec 2?</b> Watch the <a href="https://csumb.zoom.us/rec/share/bJbQPzoaD0Rn4nC1uVZhGov-6sBTFXHzlBp_bcr8n-7O6eCz0i9vD3aGY53ZJChT.PADkEKU7JtyCYs32" target="_blank" rel="noopener">class recording</a>, open the <a href="https://docs.google.com/presentation/d/1OFo2CubiGtWz29K--6Ld_dIE8Y_cU0avutwnuNeNU80/edit?usp=sharing" target="_blank" rel="noopener">slides</a>, and sign up for your final interview with <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> or <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a>.</div>
+
+<div class="viewtabs" id="viewtabs" role="tablist" aria-label="Home page views"><button type="button" role="tab" id="tab-sprint" aria-controls="sprint-view" aria-selected="true">Sprint 3</button><button type="button" role="tab" id="tab-checklist" aria-controls="checklist-view" aria-selected="false">Festival Checklist</button><button type="button" role="tab" id="tab-schedule" aria-controls="schedule-view" aria-selected="false">Class Schedule</button><button type="button" role="tab" id="tab-extra" aria-controls="extra-view" aria-selected="false">Extra Credit</button><button type="button" role="tab" id="tab-jobs" aria-controls="jobs-view" aria-selected="false">Own Your Job Search</button><button type="button" role="tab" id="tab-semester" aria-controls="semester-view" aria-selected="false">Semester Plan</button></div>
 
 <div class="mailbar" id="mailbar" hidden><span class="nudge" id="mailnudge"></span><button type="button" class="mailbtn" id="mailbtn">Email my notes to me</button></div>
 
@@ -166,25 +173,25 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <div class="carry">You leave with: the questions your group asked about your poster, and what you will change because of them</div></div>
 <div class="when"><b>Wed Dec 2</b> · in class · 100 pts</div></li>
 
-<li class="ch" data-key="cst499.s3.poster2.leave" data-due="2026-12-07"><div class="num">8</div>
+<li class="ch" data-key="cst499.s3.poster2.leave" data-due="2026-12-11"><div class="num">8</div>
 <div><div class="title"><a href="interactive-poster-final.html" data-canvas-href="https://csumb.instructure.com/courses/33649/assignments/657417" target="_blank" rel="noopener">Interactive Poster, final version</a></div>
 <div class="carry">You leave with: the finished poster you will present at the Capstone Festival</div></div>
-<div class="when"><b>Mon Dec 7</b> · 100 pts</div></li>
+<div class="when"><b>Fri Dec 11</b> · 100 pts</div></li>
 
 <li class="ch" data-key="cst499.s3.interview"><div class="num">9</div>
-<div><div class="title wip">Final interview<span class="wiptag">coming</span></div>
-<div class="carry">A 10-minute conversation, in person, with Prof. Paige or Prof. Sathya about your poster and your decisions</div></div>
+<div><div class="title">Final interview</div>
+<div class="carry">A 10-minute conversation, in person, with Prof. Paige or Prof. Sathya about your poster and your decisions · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a></div></div>
 <div class="when"><b>Wed Dec 9, Fri Dec 11 or Wed Dec 16</b></div></li>
 
 <li class="ch" data-key="cst499.s3.festival"><div class="num">10</div>
-<div><div class="title wip">Capstone Festival<span class="wiptag">coming</span></div>
-<div class="carry">You present your poster to visitors at your laptop, and visit your classmates' posters in the other shift</div></div>
-<div class="when"><b>Fri Dec 18</b> · 9:00 am – 12:00 pm</div></li>
+<div><div class="title">Capstone Festival</div>
+<div class="carry">You present your poster to visitors at your laptop, and check in with at least six other students in your room · <a href="capstone-festival-site.html" target="_blank" rel="noopener">draft festival site</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4q7eYKxPbAQFOV8XC17U19qwrFb3Zmxl1AuBMrrMLit95NA/viewform" target="_blank" rel="noopener">request changes to my page</a></div></div>
+<div class="when"><b>Fri Dec 18</b> · 8:30 am – 12:00 pm</div></li>
 
 </ol>
 
 <section class="meet"><h2>When we meet</h2>
-<p class="meet-note">Wednesdays 12–1 in person · Fridays 12–1, unless the table gives another time. Final interviews are in person on Dec 9, 11 and 16. You sign up for a 10-minute slot in class on Dec 2.</p>
+<p class="meet-note">Wednesdays 12–1 in person · Fridays 12–1, unless the table gives another time. Final interviews are in person on Dec 9, 11 and 16. Sign up for a 10-minute slot with <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> or <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a>.</p>
 <table class="sched"><thead><tr><th>Week</th><th>Day</th><th>What happens</th></tr></thead><tbody>
 <tr class="wk"><th scope="row" rowspan="2">Week 11<span>Nov 2</span></th><td class="day">Wed Nov 4</td><td><b>In class</b> · full-class session · <a href="https://docs.google.com/presentation/d/13m8bhqAUa9eOV6l1ICeBSVFi-FnQ9_FNHJW1Oydr_nQ/edit?usp=sharing" target="_blank" rel="noopener">slides</a></td></tr>
 <tr><td class="day">Fri Nov 6</td><td>Check-ins with Prof. Sathya on <a href="https://csumb.zoom.us/my/profsathya" target="_blank" rel="noopener">Zoom</a></td></tr>
@@ -194,17 +201,73 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <tr class="evt"><td class="day">Wed Nov 18</td><td><span class="tm">4:00 – 5:50 pm</span> <b>On Zoom</b> · Virtual visit with alumni and industry professionals<ol class="zl"><li>Join on the <a href="https://csumb.zoom.us/j/85088147703" target="_blank" rel="noopener">event Zoom</a></li><li>Who is coming: industry professionals page to come (TBD)</li></ol></td></tr>
 <tr><td class="day">Fri Nov 20</td><td>Check-ins with Prof. Sathya on <a href="https://csumb.zoom.us/my/profsathya" target="_blank" rel="noopener">Zoom</a></td></tr>
 <tr class="wk"><th scope="row">Week 14<span>Nov 23</span></th><td colspan="2" class="brk">Fall break · Nov 23 – 27</td></tr>
-<tr class="wk cur"><th scope="row" rowspan="2">Week 15<span>Nov 30</span></th><td class="day">Wed Dec 2</td><td><b>In class · 12:00 to 2:00</b> · rehearsal in your group · professional headshots · final interview sign-up · <a href="https://docs.google.com/presentation/d/1OFo2CubiGtWz29K--6Ld_dIE8Y_cU0avutwnuNeNU80/edit?usp=sharing" target="_blank" rel="noopener">slides</a></td></tr>
-<tr class="cur"><td class="day">Fri Dec 4</td><td><b>Class</b> · festival preparation</td></tr>
-<tr class="wk"><th scope="row" rowspan="2">Week 16<span>Dec 7</span></th><td class="day">Wed Dec 9</td><td><b>In person</b> · final interviews with Prof. Paige or Prof. Sathya · come at the time of your slot</td></tr>
-<tr><td class="day">Fri Dec 11</td><td><b>In person</b> · final interviews with Prof. Paige · come at the time of your slot</td></tr>
-<tr class="wk"><th scope="row" rowspan="2">Week 17<span>Dec 14</span></th><td class="day">Wed Dec 16</td><td><b>In person</b> · final interviews with Prof. Paige or Prof. Sathya · come at the time of your slot</td></tr>
-<tr><td class="day">Fri Dec 18</td><td><b>Capstone Festival</b> · 9:00 am to 12:00 pm · <a href="capstone-festival-site.html" target="_blank" rel="noopener">draft festival site</a></td></tr>
+<tr class="wk"><th scope="row" rowspan="2">Week 15<span>Nov 30</span></th><td class="day">Wed Dec 2</td><td><b>In class · 12:00 to 2:00</b> · rehearsal in your group · professional headshots · final interview sign-up · <a href="https://docs.google.com/presentation/d/1OFo2CubiGtWz29K--6Ld_dIE8Y_cU0avutwnuNeNU80/edit?usp=sharing" target="_blank" rel="noopener">slides</a> · <a href="https://csumb.zoom.us/rec/share/bJbQPzoaD0Rn4nC1uVZhGov-6sBTFXHzlBp_bcr8n-7O6eCz0i9vD3aGY53ZJChT.PADkEKU7JtyCYs32" target="_blank" rel="noopener">recording</a></td></tr>
+<tr><td class="day">Fri Dec 4</td><td><b>Class</b> · festival preparation</td></tr>
+<tr class="wk cur" data-sched-from="1"><th scope="row" rowspan="2">Week 16<span>Dec 7</span></th><td class="day">Wed Dec 9</td><td><b>In person</b> · final interviews with Prof. Paige or Prof. Sathya · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a></td></tr>
+<tr class="cur"><td class="day">Fri Dec 11</td><td><b>In person</b> · final interviews with Prof. Paige · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a></td></tr>
+<tr class="wk"><th scope="row" rowspan="2">Week 17<span>Dec 14</span></th><td class="day">Wed Dec 16</td><td><b>In person</b> · final interviews with Prof. Paige or Prof. Sathya · come at the time of your slot · sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a></td></tr>
+<tr><td class="day">Fri Dec 18</td><td><b>Capstone Festival</b> · 8:30 am to 12:00 pm · <a href="capstone-festival-site.html" target="_blank" rel="noopener">draft festival site</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4q7eYKxPbAQFOV8XC17U19qwrFb3Zmxl1AuBMrrMLit95NA/viewform" target="_blank" rel="noopener">changes to my page (form)</a></td></tr>
 </tbody></table></section>
 
 </div>
 
 <!-- ============ CLASS SCHEDULE ============ -->
+<!-- Festival Checklist tab (added 8 Dec 2026). Words: cowork/fall-2026-courses/cst499-home-text.md. The headshot folder link is still to come. -->
+<div id="checklist-view" role="tabpanel" aria-labelledby="tab-checklist" hidden>
+
+<div class="eyebrow">CST499 · Capstone Festival · Fri Dec 18 · 8:30 am – 12:00 pm · BIT building</div>
+<h1>Festival Checklist</h1>
+<p class="foot">Click a number to check an item off. Click <b>Notes</b> to keep notes on an item. Both stay on this computer.</p>
+
+<div class="eyebrow" style="margin-top:20px">Before the festival</div>
+<ol class="seq">
+
+<li class="ch" data-key="cst499.fest.interview"><div class="num">1</div>
+<div><div class="title">Final interview</div>
+<div class="carry">Sign up for a 10-minute slot and come at your time: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a> · Reference: <a href="https://docs.google.com/spreadsheets/d/1RZnM6zc3U31zICQty5C9hDpz4SS7JH8nsMR0w-gVQVo/edit" target="_blank" rel="noopener">final interview rubric</a></div></div>
+<div class="when"><b>Wed Dec 9, Fri Dec 11 or Wed Dec 16</b></div></li>
+
+<li class="ch" data-key="cst499.fest.poster"><div class="num">2</div>
+<div><div class="title">Interactive Poster, final version</div>
+<div class="carry">Submit your poster's HTML file on Canvas: <a href="https://csumb.instructure.com/courses/33649/assignments/657417" target="_blank" rel="noopener">Interactive Poster, final version (Canvas)</a></div></div>
+<div class="when"><b>Fri Dec 11</b></div></li>
+
+<li class="ch" data-key="cst499.fest.headshot"><div class="num">3</div>
+<div><div class="title">Headshot file name</div>
+<div class="carry">Rename your headshot file as lastname_firstname. The link to the headshot folder is coming.</div></div></li>
+
+<li class="ch" data-key="cst499.fest.page"><div class="num">4</div>
+<div><div class="title">Review your page on the festival website</div>
+<div class="carry">Read your page on the <a href="capstone-festival-site.html" target="_blank" rel="noopener">draft festival website</a> and send any changes through the <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4q7eYKxPbAQFOV8XC17U19qwrFb3Zmxl1AuBMrrMLit95NA/viewform" target="_blank" rel="noopener">change form</a></div></div>
+<div class="when"><b>Wed Dec 16</b></div></li>
+
+<li class="ch" data-key="cst499.fest.linkedin"><div class="num">5</div>
+<div><div class="title">LinkedIn profile link</div>
+<div class="carry">Put the link to your LinkedIn profile in the same <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4q7eYKxPbAQFOV8XC17U19qwrFb3Zmxl1AuBMrrMLit95NA/viewform" target="_blank" rel="noopener">change form</a></div></div>
+<div class="when"><b>Wed Dec 16</b></div></li>
+
+</ol>
+
+<div class="eyebrow" style="margin-top:24px">On the day · Fri Dec 18</div>
+<ol class="seq">
+
+<li class="ch" data-key="cst499.fest.laptop"><div class="num">6</div>
+<div><div class="title">Laptop</div>
+<div class="carry">Charge your laptop and bring the charger. Save your poster and any demo material on it.</div></div></li>
+
+<li class="ch" data-key="cst499.fest.arrive"><div class="num">7</div>
+<div><div class="title">Arrival</div>
+<div class="carry">Arrive between 8:15 and 8:30 am, and plan to stay until 12:00 pm. You will receive your assigned room and table by email.</div></div>
+<div class="when"><b>8:15 – 8:30 am</b></div></li>
+
+<li class="ch" data-key="cst499.fest.checkins"><div class="num">8</div>
+<div><div class="title">Check-ins</div>
+<div class="carry">During the festival, check in with at least six other students in your room.</div></div></li>
+
+</ol>
+
+</div>
+
 <!-- Filled on load by the tab script with a copy of the "When we meet" section on the Sprint 3 tab. Edit the schedule there, not here. -->
 <div id="schedule-view" role="tabpanel" aria-labelledby="tab-schedule" hidden></div>
 
@@ -257,9 +320,9 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <li class="ch"><div class="num">7</div><div><div class="title"><a href="decisions-behind-my-work.html" data-canvas-href="https://csumb.instructure.com/courses/33649/assignments/657415" target="_blank" rel="noopener">Reflection on my decisions</a></div></div><div class="when"><b>Mon Nov 30</b> · 100 pts</div></li>
 <li class="ch"><div class="num">8</div><div><div class="title"><a href="dojo-critical-feedback-partner.html" data-canvas-href="https://csumb.instructure.com/courses/33649/assignments/658652" target="_blank" rel="noopener">Using the AI Dojo as a critical feedback partner</a></div></div><div class="when"><b>Mon Nov 30</b> · own your progress</div></li>
 <li class="ch"><div class="num">9</div><div><div class="title"><a href="rehearsal-in-class.html" data-canvas-href="https://csumb.instructure.com/courses/33649/assignments/657416" target="_blank" rel="noopener">Rehearsal: practice articulating your unique value proposition</a></div></div><div class="when"><b>Wed Dec 2</b> · in class · 100 pts</div></li>
-<li class="ch"><div class="num">10</div><div><div class="title"><a href="interactive-poster-final.html" data-canvas-href="https://csumb.instructure.com/courses/33649/assignments/657417" target="_blank" rel="noopener">Interactive Poster, final version</a></div></div><div class="when"><b>Mon Dec 7</b> · 100 pts</div></li>
-<li class="ch"><div class="num">11</div><div><div class="title wip">Final interview<span class="wiptag">coming</span></div></div><div class="when"><b>Dec 9, 11 or 16</b></div></li>
-<li class="ch"><div class="num">12</div><div><div class="title wip">Capstone Festival<span class="wiptag">coming</span></div></div><div class="when"><b>Fri Dec 18</b></div></li>
+<li class="ch"><div class="num">10</div><div><div class="title"><a href="interactive-poster-final.html" data-canvas-href="https://csumb.instructure.com/courses/33649/assignments/657417" target="_blank" rel="noopener">Interactive Poster, final version</a></div></div><div class="when"><b>Fri Dec 11</b> · 100 pts</div></li>
+<li class="ch"><div class="num">11</div><div><div class="title">Final interview</div><div class="carry">Sign up: <a href="https://calendar.app.google/qnxKf6qXxCbSTndH8" target="_blank" rel="noopener">Prof. Paige</a> · <a href="https://calendar.app.google/z5tF7ppK595qNChp6" target="_blank" rel="noopener">Prof. Sathya</a></div></div><div class="when"><b>Dec 9, 11 or 16</b></div></li>
+<li class="ch"><div class="num">12</div><div><div class="title">Capstone Festival</div><div class="carry"><a href="capstone-festival-site.html" target="_blank" rel="noopener">draft festival site</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4q7eYKxPbAQFOV8XC17U19qwrFb3Zmxl1AuBMrrMLit95NA/viewform" target="_blank" rel="noopener">request changes to my page</a></div></div><div class="when"><b>Fri Dec 18</b> · 8:30 am – 12:00 pm</div></li>
 </ol>
 <p class="hint">Dates and the schedule are on the Class Schedule tab.</p></div></details></li>
 
@@ -418,6 +481,29 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 
 </div>
 
+<div id="extra-view" role="tabpanel" aria-labelledby="tab-extra" class="ec" hidden>
+
+<div class="eyebrow">CST499 &middot; Extra credit &middot; Due Sun Dec 20</div>
+<h1>Extra credit learning trail &middot; Earn back up to half of the points you lost</h1>
+
+<p>Business schools teach judgment with case studies: you study someone else&rsquo;s decisions before you make your own. This extra credit tries that with a capstone. You look under another student&rsquo;s claim one decision at a time, and then you look under yours. It is an experiment, and the cases are simulated.</p>
+
+<div class="ec-h">The learning trail</div>
+<ul>
+<li><b><a href="https://csumb.instructure.com/courses/33649/assignments/661077" target="_blank" rel="noopener">Practice thinking deeply about a unique value proposition you claim</a></b><br>Choose one of four cases: software, cybersecurity, data science or game development. Each case follows an imaginary student, created with AI from the kinds of decisions in real capstones this semester.</li>
+</ul>
+
+<div class="ec-h">What it takes</div>
+<ul>
+<li>Plan for about 2 to 2.5 hours, in levels of about 30 minutes. Your work is saved in your browser as you go, so you can stop after any level.</li>
+<li>Have a claim on your own Interactive Poster before you start. The trail asks you to apply the same thinking to it.</li>
+<li>The trail earns points back when it is finished: you have AI feedback on both conversations at the last level, and each of the five ideas at the end is checked off. A trail that is partly done does not earn part of the points. You can try as many times as you want.</li>
+<li>When you finish, use <b>Copy my work</b> and paste it into the Canvas assignment by <b>Sunday, December 20, at 11:59 pm</b>.</li>
+<li>Extra credit is given at Prof. Sathya&rsquo;s discretion. If you have a question or a suggestion anywhere in the trail, please email him.</li>
+</ul>
+
+</div>
+
 <p class="page-footer">Questions: <a href="mailto:snarayanan@csumb.edu">snarayanan@csumb.edu</a> &middot; <a href="https://bit.ly/profsathya" target="_blank" rel="noopener">Schedule office hours</a> &middot; <a href="https://forms.gle/ssHfShC6QECbW7WQ6" target="_blank" rel="noopener">Tell me anonymously</a> what is working and what is not.</p>
 
 </div>
@@ -442,6 +528,9 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
   if(meet&&pC&&!pC.querySelector('section.meet')){
     var copy=meet.cloneNode(true); copy.removeAttribute('id');
     var withId=copy.querySelectorAll('[id]'); for(var i=0;i<withId.length;i++) withId[i].removeAttribute('id');
+    /* The Class Schedule tab shows only what is still to come: rows before the one marked data-sched-from are left out of the copy (8 Dec 2026). The full table stays at the foot of the Sprint 3 tab. */
+    var from=copy.querySelector('tr[data-sched-from]');
+    if(from){ var r=from.parentNode.firstElementChild; while(r&&r!==from){ var nx=r.nextElementSibling; r.parentNode.removeChild(r); r=nx; } }
     pC.appendChild(copy);
   }
   var bar=document.getElementById('viewtabs'); if(!bar) return;
@@ -488,7 +577,12 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
   if(first) keepSeen();
   var saved=get(KEY), start=0;
   tabs.forEach(function(t,j){ if(name(t)===saved) start=j; });
+  /* A link can open a tab directly: home.html#checklist, #schedule, #extra, #jobs, #semester or #sprint (8 Dec 2026).
+     The tab named in the address wins over the remembered one, and does not change what this browser remembers. */
+  function fromHash(){ var h=(location.hash||'').replace(/^#/,'').replace(/^tab-/,'').toLowerCase(), n=-1; tabs.forEach(function(t,j){ if(name(t)===h) n=j; }); return n; }
+  var hn=fromHash(); if(hn>=0) start=hn;
   show(start,false);
+  window.addEventListener('hashchange',function(){ var n=fromHash(); if(n>=0) show(n,false); });
 })();
 
 /* Two things this browser may hold for each item, both written on this computer only:

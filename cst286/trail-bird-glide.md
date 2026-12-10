@@ -21,6 +21,8 @@ You can ask for feedback on an explanation, improve it, and ask again.
 
 When you are ready to submit, press Copy my work to submit. The button appears at the top right of the page, beside About this trail, once you are halfway through the learning trail.
 
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
 (Page note: level map at the top: Start · Fly it · The forces · Where lift comes from · The best speed · Inside the simulation · Check what you can explain · Your side trail. Locked levels are greyed. With ?review=1 in the address every level is open and the page shows "Review mode: every level is open.")
 
 (Page note: the model. Gravity 9.8 m/s², air density 1.2 kg/m³, wing area 0.20 m², mass 1.0 kg (Level 4 also 1.3 kg). The student sets the nose angle; angle of attack = nose angle minus path angle. Lift coefficient 0.1 per degree from -5° to 15°, then falls (stall above 15°); drag coefficient 0.03 + 0.05 × CL², plus extra drag past 15°. Lift is at a right angle to the velocity, drag opposite it. Integrated with RK4 at 1/240 s. A flight starts at 30 m, 10 m/s, level. Steady glide: best glide ratio 12.91 at CL 0.775; best speed 10.27 m/s (1.0 kg) and 11.71 m/s (1.3 kg); stall speed 7.38 m/s (1.0 kg).)
@@ -37,13 +39,15 @@ What made you choose this learning trail, and what do you want to be able to exp
 
 ## Level 1: Fly it
 
+(Page note: the step "Your last five flights" of Level 1 is in three parts: the table under the step heading, then two parts, each starting with a band across the page without a number: "What to do with the nose", "Explain your thinking". The two banded parts appear after the third flight lands, or once a flight has passed the buoy.)
+
 **Start by flying.** The bird leaves a cliff 30 m above the sea, already moving at 10 m/s. It does not flap.
 
 Your only control is where its nose points: a little up, level, or down. Use the slider or the up and down arrow keys.
 
 Your goal is distance. A buoy floats 370 m from the cliff. Try to glide past it before the bird reaches the water.
 
-Fly as many times as you like. The page keeps your last five flights in a table so that you can compare them.
+Fly as many times as you like. Your first flight can be a practice one: move the nose up and down while the bird is in the air, and watch how the bird answers. The page keeps your last five flights in a table so that you can compare them.
 
 **Before your first flight** (Page note: shown above the simulation. The Launch button works once one option is chosen; until then the page shows beside it: Choose what you will do with the nose first. Nothing is marked right or wrong, and the choice cannot be changed after the first flight. A student who flew before 26 Nov 2026 is not asked.)
 
@@ -85,6 +89,8 @@ When a flight passes the buoy: You passed the buoy.
 (Page note: exit button "Zoom in: the forces on the bird" opens once the prediction has been answered, with any option, and something is written in the explain box. Until then: "The next level opens when you have answered the prediction and written your explanation." Before the prediction is on the page, the line reads: "Fly first. The prediction and the explain box appear after your third flight, or when you pass the buoy." A level finished before 26 Nov 2026 stays finished.)
 
 ## Level 2: The forces on the bird
+
+(Page note: Level 2 is in 5 parts, each starting with a numbered band across the page: "1 Watch the three forces", "2 Predict, then add the forces", "3 The glide ratio", "4 Practice", "5 Explain your thinking".)
 
 **If you drew an arrow for each force on a gliding bird, you would draw three, and none of them would point in the direction the bird is moving:**
 
@@ -160,6 +166,8 @@ Offered after the first correct check on the practice, closed until the student 
 
 ## Level 3: Where lift comes from
 
+(Page note: Level 3 is in 6 parts, each starting with a numbered band across the page: "1 Watch the wing turn the air", "2 Predict the lift", "3 The relationship for lift", "4 Practice", "5 The slowest speed for a steady glide", "6 Explain your thinking". Parts 3 to 5 appear after the first choice on the prediction.)
+
 **A wing makes lift by pushing air down.** Look at the air leaving the back of the wing: it is heading downward, although it arrived level.
 
 The wing changed the air's direction, and changing the motion of something takes a force. The wing pushes the air down, and by Newton's third law the air pushes the wing up with an equal force. That upward push is lift. If you have held your hand out of a car window and tilted it, you have felt this push.
@@ -192,7 +200,25 @@ The relationship is:
 
 The lift coefficient describes how strongly the wing turns the air at its tilt. It is a number with no unit, and it grows by about 0.1 for each degree of tilt, up to a tilt of 15°.
 
-Two wondering questions, closed until the student clicks them:
+Three wondering questions, closed until the student clicks them:
+
+**Are you wondering what each part of the relationship means?** (added 9 Dec 2026, from Nancy's review)
+
+Each part answers one question about the wing and the air that meets it:
+
+- Air density is how much air there is in each cubic meter. Near the sea it is about 1.2 kg/m³, and on this page it stays at that value.
+- Speed is how fast the air moves past the wing, in m/s. It is squared because faster air does two things at once: more air reaches the wing every second, and the wing turns that air harder.
+- Wing area is the size of the wings seen from above, in m². For this bird it is 0.20 m².
+- The lift coefficient is how strongly the wing turns the air at its tilt. It is a plain number with no unit, about 0.1 for each degree of tilt.
+- The ½ at the front belongs to the relationship itself, so you keep it in every calculation.
+
+Here is one worked through, for this bird with the air at 10 m/s and the wing tilted 6°:
+
+1. Find the lift coefficient from the tilt: 6 × 0.1 = 0.60.
+2. Square the speed: 10 m/s × 10 m/s = 100 m²/s².
+3. Multiply all five parts: ½ × 1.2 × 100 × 0.20 × 0.60 = 7.2 N.
+
+The bird weighs 9.8 N, so 7.2 N of lift is not enough to hold it up. It needs more speed or more tilt, and you can find out how much with the two sliders.
 
 **Are you wondering why the answer is in newtons?** Multiply the units the same way as the numbers: kg/m³ × m²/s² × m² = kg·m/s². One kg·m/s² is one newton, the unit of force. The lift coefficient has no unit, so it does not change this.
 
@@ -210,7 +236,7 @@ Two wondering questions, closed until the student clicks them:
 - Correct: Correct. ½ × 1.2 × 9.0² × 0.20 × 1.0 = 9.72 N. That is almost exactly the weight of a 1.0 kg bird, so this gull can hold a steady glide at 9.0 m/s.
 - If the number is between 1.03 and 1.13: Check the speed. It is squared in the relationship.
 - If the number is between 19.24 and 19.64: Check the ½ at the front of the relationship.
-- Other: Not yet. Use lift = ½ × air density × speed² × wing area × lift coefficient, and put every number in with its unit.
+- Other: Not yet. Use lift = ½ × air density × speed² × wing area × lift coefficient, and put every number in with its unit. The question "Are you wondering what each part of the relationship means?" above has one worked through, step by step.
 - Right number, wrong unit: The number is right, but check the unit. You are answering with a force.
 - First step (after 2 misses): Start with the speed. 9.0 m/s squared is 81 m²/s². Then multiply by the other numbers in the relationship.
 
@@ -269,6 +295,8 @@ Offered after the first correct check on the practice above, closed until the st
 
 ## Level 4: Why one speed goes farthest
 
+(Page note: Level 4 is in 3 parts, each starting with a numbered band across the page: "1 Find the lowest point of the curve", "2 Predict for a heavier bird", "3 Explain your thinking". Part 2 appears once the student has found the best speed or let go of the speed slider three times; part 3 appears after the prediction is answered.)
+
 **At Level 2 you found that distance comes from the glide ratio, lift ÷ drag.** In a steady glide the lift stays very nearly equal to the weight, so the only way to make lift ÷ drag larger is to make the drag smaller.
 
 That is why the bird goes farthest at the speed where drag is smallest. The graph shows the total drag at every glide speed. Move the speed slider and find the lowest point of the curve.
@@ -326,6 +354,8 @@ A place to start: think about what this model held fixed. The air was still, the
 
 ## Level 5: Inside the simulation
 
+(Page note: in Put it together, the step "Further changes you could try" is in two parts: the list of changes under the step heading, then a band across the page without a number, "Explain your thinking", above the explain box.)
+
 *This is where the second sitting begins.*
 
 **Every flight on this page was calculated by a program.** At this level you open that program and see how it works.
@@ -338,6 +368,16 @@ What you will do:
 4. Put the parts together again, and change the program to test an idea of your own.
 
 **1. Run the whole program**
+
+**One line first.** A program is a list of lines, and each line does one small job. Before you run the whole program, look at one line taken from it:
+
+`nose = 3`
+
+This line holds the nose angle, which is what you controlled with the slider at Level 1. Here the program holds it at one value for the whole flight. Change the number and watch how the flight changes.
+
+(Page note, added 9 Dec 2026 from Nancy's review: a box above the numbered steps and the runner. It shows the line `nose = 3` with its number set by a slider "nose" from 0 to 12, step 1, default 3. Beside it a small side view of the cliff and the sea draws the path of the whole flight for that nose angle, and under it the line: With nose = {n} the bird reaches the water {x} m from the cliff. The path and the line change with the slider. Nothing in the box is required and nothing in it is saved.)
+
+The whole program below has this line near its top. Every other line in it does a job as small as this one.
 
 1. Press Run. The white line is the path of the bird. The three arrows are the same three forces as at Level 2.
 2. When the bird reaches the water, read the line under the picture that starts with RESULT. It says where the bird landed.
@@ -486,7 +526,7 @@ The wing tilt keeps growing although the nose has not moved. When it passes 15°
 
 **Put the lines in order:** These are the five lines that find the lift. Put them in an order that works.
 
-*(Use the arrow buttons, or drag a line, to move it.)*
+*(Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.)*
 
 The lines, in the order the page first shows them:
 
@@ -580,7 +620,7 @@ In GlowScript, vector(x, y, 0) writes an arrow as how far right and how far up i
 
 **Put the lines in order:** These are the five lines that find the drag and add the forces. Put them in an order that works.
 
-*(Use the arrow buttons, or drag a line, to move it.)*
+*(Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.)*
 
 The lines, in the order the page first shows them:
 
@@ -662,7 +702,7 @@ When the bird reaches the water: The bird reached the water {x} m from the cliff
 
 **Put the lines in order:** These are the four lines of one time step. Put them in an order that works.
 
-*(Use the arrow buttons, or drag a line, to move it.)*
+*(Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.)*
 
 The lines, in the order the page first shows them:
 
@@ -895,6 +935,63 @@ If the browser blocks copying: Select the text below, copy it, and paste it wher
 (Page note: the panel shows the copied text and a "Close" button.)
 
 (Page note: the copied text: the title line "How a bird glides without flapping (CST286 learning trail)", date and time, levels opened, the Start answer, Level 1 flights (number, best distance, the last five), each prediction (question, first and final choice), each practice problem (answer with unit, result, checks), each Explain card (every version with its AI feedback, then the current text, and the number of feedback requests), Level 4 (best speed found for each bird), Level 5 (the time steps run to the water in the stepper, the forces switched off, each Put the lines in order puzzle with its result, the number of checks and the first order checked, and the changes made to the GlowScript program), the three teach-back conversations with their feedback, each of the six ideas with its mark and the answers given, and the side trail (option, plan, plan feedback rounds, report). Saved in this browser under the key cst286-trail-bird-glide-v1.)
+
+### The record of how the student worked (the last section of the copied text; added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. The lines below are the words the copied text uses. Words in {braces} are filled in by the page; level names, question titles and simulation names are the ones already on the page.)
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each explanation)
+
+Simulations and controls I used:
+  {level name}, {simulation name}: {n} changes
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events:
+- Opened {level name}
+- Opened the question: {question}
+- Launched a flight
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {simulation name} ({n} changes)
+- Ran the program
+- Checked a line-ordering puzzle: in a working order
+- Checked a line-ordering puzzle: not in a working order yet
+- Sent a message in teach-back {n}
+- Asked for feedback on teach-back {n}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
 
 Clear my saved work on this page / Yes, clear it
 

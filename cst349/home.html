@@ -112,12 +112,17 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 .sched tr.cur th,.sched tr.cur:not(.evt) td{background:#F6F7F8}
 .sched tr.wk.cur th{box-shadow:inset 3px 0 0 var(--blue)}
 .sched tr.wk.cur th::after{content:"this week";display:block;margin-top:2px;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--blue)}
+/* Missed-class notice above the tabs (2 Dec 2026) */
+.missed{border:1px solid var(--border);border-left:4px solid var(--blue);background:#EEF4F8;border-radius:6px;padding:10px 14px;margin:0 0 14px;font-size:15px;line-height:1.5}
+.missed a{color:var(--blue-dark);font-weight:700}
 </style>
 </head>
 <body>
 <div class="page">
 
-<div class="viewtabs" id="viewtabs" role="tablist" aria-label="Home page views"><button type="button" role="tab" id="tab-sprint" aria-controls="sprint-view" aria-selected="true">Sprint 3</button><button type="button" role="tab" id="tab-schedule" aria-controls="schedule-view" aria-selected="false">Class Schedule</button><button type="button" role="tab" id="tab-semester" aria-controls="semester-view" aria-selected="false">Semester Plan</button><button type="button" role="tab" id="tab-extra" aria-controls="extra-view" aria-selected="false">Extra Credit</button></div>
+<div class="missed"><b>Missed class on Wed Dec 2?</b> Watch the <a href="https://csumb.zoom.us/rec/share/0HFPlCql--TeVeY4RXMRihHCJL8Hx5xqbjg0lOGFj7UQx-4_T5cH1JPrmhAAnSDJ.9SP8BnrW3TWCeUG0" target="_blank" rel="noopener">class recording</a> and open the <a href="https://docs.google.com/presentation/d/1Bld7g3Z3NlFIvtlQTVbQ1XLGJOZ20UrANDMywoiM0d8/edit?usp=sharing" target="_blank" rel="noopener">slides</a>.</div>
+
+<div class="viewtabs" id="viewtabs" role="tablist" aria-label="Home page views"><button type="button" role="tab" id="tab-sprint" aria-controls="sprint-view" aria-selected="true">Sprint 3</button><button type="button" role="tab" id="tab-schedule" aria-controls="schedule-view" aria-selected="false">Class Schedule</button><button type="button" role="tab" id="tab-extra" aria-controls="extra-view" aria-selected="false">Extra Credit</button><button type="button" role="tab" id="tab-semester" aria-controls="semester-view" aria-selected="false">Semester Plan</button></div>
 
 <div class="mailbar" id="mailbar" hidden><span class="nudge" id="mailnudge"></span><button type="button" class="mailbtn" id="mailbtn">Email my notes to me</button></div>
 
@@ -177,10 +182,6 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <div class="carry">In class, closed-book written exam and partner conversation</div></div>
 <div class="when"><b>Wed Dec 9</b> &middot; 200 pts</div></li>
 
-<li class="ch" data-key="cst349.s3.6.leave" data-due="2026-12-14"><div class="num">6</div>
-<div><div class="title"><a href="grade-your-partners.html" data-canvas-href="https://csumb.instructure.com/courses/34789/assignments/657510" target="_blank" rel="noopener">Grade your partners</a></div>
-<div class="carry">You leave with: a score and a sentence of evidence for every line of each classmate's report, and your reasoning on the lines that took a judgment call</div></div>
-<div class="when"><b>Mon Dec 14</b> &middot; 100 pts</div></li>
 
 </ol>
 
@@ -189,6 +190,16 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <div class="eyebrow s4eb">CST349 &middot; Weeks 16&ndash;17 &middot; Dec 7 &ndash; Dec 20</div>
 <h2 class="s4h">Sprint 4 &middot; Reflect and conclude with sustainable practice</h2>
 <ol class="seq">
+
+<li class="ch" data-key="cst349.s4.midas" data-due="2026-12-11"><div class="num">&#9733;</div>
+<div><div class="title"><a href="where-the-hard-work-lives.html" data-canvas-href="https://csumb.instructure.com/courses/34789/assignments/661093" target="_blank" rel="noopener">Where the hard work lives when AI writes the code</a></div>
+<div class="carry">You leave with: what stood out to you in Eduardo Pelegri-Llopart&rsquo;s post, how it compares with where the hard work was in your own projects, and one action you will take with the date you will start</div></div>
+<div class="when"><b>Fri Dec 11</b> &middot; recommended, will not affect your final grade</div></li>
+
+<li class="ch" data-key="cst349.s4.final" data-due="2026-12-16"><div class="num">&#9733;</div>
+<div><div class="title"><a href="https://csumb.instructure.com/courses/34789/assignments/661362" target="_blank" rel="noopener">Final Exam Conversations</a></div>
+<div class="carry">In class, attendance required: 30 minutes on the learning trail in the group I form, then a conversation about your work, with notes handed in on paper</div></div>
+<div class="when"><b>Wed Dec 16</b> &middot; 100 pts</div></li>
 
 <li class="ch" data-key="cst349.s4.1.leave" data-due="2026-12-16"><div class="num">1</div>
 <div><div class="title"><a href="trail-signals-and-time.html" data-canvas-href="https://csumb.instructure.com/courses/34789/assignments/660844" target="_blank" rel="noopener">Learning trail: Work back from the role you want</a></div>
@@ -205,9 +216,9 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <tr class="wk"><th scope="row">Week 12<span>Nov 9</span></th><td class="day">Wed Nov 11</td><td><b>No class</b> &middot; campus closed</td></tr>
 <tr class="wk"><th scope="row">Week 13<span>Nov 16</span></th><td class="day">Wed Nov 18</td><td><b>On Zoom</b> &middot; Virtual visit with alumni and industry professionals<ol class="zl"><li>Join on the <a href="https://csumb.zoom.us/j/85088147703" target="_blank" rel="noopener">event Zoom</a></li><li>Who is coming: industry professionals page to come (TBD)</li></ol></td></tr>
 <tr class="wk"><th scope="row">Week 14<span>Nov 23</span></th><td colspan="2" class="brk">Fall break &middot; Nov 23 &ndash; 27</td></tr>
-<tr class="wk cur"><th scope="row">Week 15<span>Nov 30</span></th><td class="day">Wed Dec 2</td><td><b>In class &middot; Required</b> &middot; Planning and catch-up</td></tr>
-<tr class="wk"><th scope="row">Week 16<span>Dec 7</span></th><td class="day">Wed Dec 9</td><td><b>In class</b> &middot; Sprint 3 Exam</td></tr>
-<tr class="wk"><th scope="row">Week 17<span>Dec 14</span></th><td colspan="2">Catching up &middot; 1-on-1 and small-group help</td></tr>
+<tr class="wk"><th scope="row">Week 15<span>Nov 30</span></th><td class="day">Wed Dec 2</td><td><b>In class &middot; Required</b> &middot; Planning and catch-up &middot; <a href="https://docs.google.com/presentation/d/1Bld7g3Z3NlFIvtlQTVbQ1XLGJOZ20UrANDMywoiM0d8/edit?usp=sharing" target="_blank" rel="noopener">slides</a> &middot; <a href="https://csumb.zoom.us/rec/share/0HFPlCql--TeVeY4RXMRihHCJL8Hx5xqbjg0lOGFj7UQx-4_T5cH1JPrmhAAnSDJ.9SP8BnrW3TWCeUG0" target="_blank" rel="noopener">recording</a></td></tr>
+<tr class="wk cur"><th scope="row">Week 16<span>Dec 7</span></th><td class="day">Wed Dec 9</td><td><b>In class</b> &middot; Sprint 3 Exam</td></tr>
+<tr class="wk"><th scope="row">Week 17<span>Dec 14</span></th><td class="day">Wed Dec 16</td><td><b>In class</b> &middot; Final Exam Conversations activity</td></tr>
 </tbody></table></section>
 
 </div>
@@ -265,7 +276,6 @@ h1{font-size:21px;font-weight:700;margin:3px 0 0;line-height:1.25}
 <li class="ch"><div class="num">4</div><div><div class="title"><a href="my-sprint-3-report.html" data-canvas-href="https://csumb.instructure.com/courses/34789/assignments/657509" target="_blank" rel="noopener">My Sprint 3 report and winter break plan</a></div></div><div class="when"><b>Mon Nov 30</b> &middot; 100 pts</div></li>
 <li class="ch"><div class="num">&#9733;</div><div><div class="title"><a href="sprint-3-exam.html">Sprint 3 Exam · What to prepare</a></div></div><div class="when"><b>Before Wed Dec 9</b></div></li>
 <li class="ch exam"><div class="num">5</div><div><div class="title"><a href="https://csumb.instructure.com/courses/34789/assignments/660619" target="_blank" rel="noopener">Sprint 3 Exam</a></div></div><div class="when"><b>Wed Dec 9</b> &middot; 200 pts</div></li>
-<li class="ch"><div class="num">6</div><div><div class="title"><a href="grade-your-partners.html" data-canvas-href="https://csumb.instructure.com/courses/34789/assignments/657510" target="_blank" rel="noopener">Grade your partners</a></div></div><div class="when"><b>Mon Dec 14</b> &middot; 100 pts</div></li>
 </ol>
 <p class="hint">Dates and the schedule are on the Class Schedule tab.</p></div></details></li>
 

@@ -355,6 +355,14 @@
   #s38panel .s38box .hero h1{font-size:revert !important; white-space:normal !important}
   #s38panel .s38close{display:flex; justify-content:flex-end; margin-bottom:6px}
   @media (max-width:820px){ #s38panel .s38box .hero{grid-template-columns:1fr !important} #s38panel .s38box .heroart{max-width:280px} }
+  /* 1 Dec: parts of a level */
+  .lvpart{display:flex; align-items:center; gap:10px; margin:30px 0 12px; padding-top:14px; border-top:2px solid var(--line); font-family:Fraunces,Georgia,serif; font-size:1.12rem; font-weight:600; color:var(--ink)}
+  #stop h2 + .lvpart, #stop h3 + .lvpart, .step > .lvpart:first-child{border-top:0; padding-top:0; margin-top:6px}
+  .lvpart .pn{display:inline-grid; place-items:center; flex:none; width:1.75em; height:1.75em; border-radius:50%; background:var(--tc); color:#04130C; font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:700}
+  /* 1 Dec: band numbers count only the bands on screen, so they never skip */
+  #stop{counter-reset:lvp}
+  .lvpart .pn{counter-increment:lvp}
+  .lvpart .pn::before{content:counter(lvp)}
 </style>
 </head>
 <body>
@@ -597,6 +605,7 @@ What every request to the helper carries: The current level by number and title.
 </script>
 <script>
 const COPY = {
+ "parts": {"l1": ["Read the first screen", "Make your first call", "What this level stands for", "Explain your thinking"], "l2": ["Read the case and predict", "Pick a version and say why", "See where each version led", "Look again at your pick", "Think about the trend"], "l3": ["Read the case and predict", "Pick a version and say why", "See where each version led", "What a hiring manager can check", "Think about the trend"], "l4": ["Read the case and predict", "Pick a version and say why", "See where each version led", "Look at your December evidence again", "Think about the trend"], "l5": ["Sit in the hiring manager's seat", "Write your claim", "Tie your claim to the job market", "One step, with a date"]},
  "eyebrow": "CST499 · Learning trail · Extra credit",
  "title": "Practice thinking deeply about a unique value proposition you claim",
  "intro": [
@@ -1388,6 +1397,7 @@ const COPY = {
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;'}[c]));
+  const part = (n, t) => '<div class="lvpart" role="heading" aria-level="3">' + (n ? '<span class="pn"></span>' : '') + esc(t) + '</div>';
   const C = COPY, X = C.x;
   const escc = t => esc(t).replace(/`([^`]+)`/g, '<code>$1</code>');   // `words` in the copy are shown as code
   const blocks = a => a.map(x => typeof x === 'string' ? '<p>' + esc(x) + '</p>' : x.b ? '<p><b class="pop">' + esc(x.b) + '</b>' + (x.t ? ' ' + esc(x.t) : '') + '</p>' : x.f ? '<div class="formula"><div class="f">' + esc(x.f) + '</div></div>' :
@@ -1799,8 +1809,8 @@ const COPY = {
 
   VIEW.s1 = function(l){
     const W = C.s1, s = S.s1;
-    main.innerHTML = head(l) + '<p>' + W.lead.h + '</p><p>' + W.p.h + '</p>' + posterHTML() +
-      '<p>' + W.call.h + '</p><div class="q"><p class="ask">1. ' + W.q[0].h + '</p>' + choiceHTML('belief', W.opts.map(esc), s.belief) + '</div>' +
+    main.innerHTML = head(l) + part(1, C.parts.l1[0]) + '<p>' + W.lead.h + '</p><p>' + W.p.h + '</p>' + posterHTML() +
+      part(2, C.parts.l1[1]) + '<p>' + W.call.h + '</p><div class="q"><p class="ask">1. ' + W.q[0].h + '</p>' + choiceHTML('belief', W.opts.map(esc), s.belief) + '</div>' +
       plainBox('s1q2', '2. ' + W.q[1].h, s.q[0]) +
       '<div class="row"><button type="button" class="btn" id="s1made">' + esc(W.btn) + '</button></div>' +
       '<div id="s1rev"></div>' + foot(l) + goodStop(W.stop.h);
@@ -1808,7 +1818,7 @@ const COPY = {
     const ok = () => s.belief !== null && has(s.q[0]);   // 28 Nov: the third question (what would you ask Taylor to check) was cut; s.q[1] is kept only so old saved work loads
     function paint(){
       b.disabled = !REVIEW && (s.made || !ok());
-      if (reveal('s1rev', s.made, () => '<div class="step"><p>' + W.reveal.h + '</p>' + W.w.map(wHTML).join('') + '<p>' + W.own.h + '</p>' + boxHTML('s1q4', '3. ' + W.q4.h) + '</div>')) bindBox('s1q4', W.q4.t);
+      if (reveal('s1rev', s.made, () => '<div class="step">' + part(3, C.parts.l1[2]) + '<p>' + W.reveal.h + '</p>' + W.w.map(wHTML).join('') + part(4, C.parts.l1[3]) + '<p>' + W.own.h + '</p>' + boxHTML('s1q4', '3. ' + W.q4.h) + '</div>')) bindBox('s1q4', W.q4.t);
     }
     bindChoice('belief', i => { s.belief = i; save(); paint(); });
     bindPlain('s1q2', () => s.q[0], v => { s.q[0] = v; }, paint);
@@ -1859,15 +1869,15 @@ const COPY = {
 
   function stopView(k){
     return function(l){
-      const W = C[k], s = S[k];
-      main.innerHTML = head(l) + '<p>' + W.lead.h + '</p>' + (W.layer ? '<p>' + W.layer.h + '</p>' : '') +
+      const W = C[k], s = S[k], P = C.parts['l' + k.slice(1)];
+      main.innerHTML = head(l) + part('', P[0]) + '<p>' + W.lead.h + '</p>' + (W.layer ? '<p>' + W.layer.h + '</p>' : '') +
         W.moment.map(m => m.quote ? '<blockquote class="review"><p>' + m.h + '</p></blockquote>' : '<p>' + m.h + '</p>').join('') +
         plainBox(k + 'pred', W.pred.h, s.pred) +
         '<div class="row"><button type="button" class="btn" id="' + k + 'show">' + esc(W.showBtn) + '</button></div><p class="muted" id="' + k + 'showwhy" role="status"></p>' +
         '<div id="' + k + 'vers"></div><div id="' + k + 'cons"></div><div id="' + k + 'fol"></div><div id="' + k + 'trd"></div><div id="' + k + 'tbw"></div><div id="' + k + 'oww"></div>' + foot(l) + goodStop(W.stop.h);
       function paint(){
         const sb = $('#' + k + 'show'); sb.disabled = !REVIEW && (s.shown || !has(s.pred)); $('#' + k + 'showwhy').textContent = !s.shown && !has(s.pred) ? W.showEmpty : '';
-        if (reveal(k + 'vers', s.shown, () => '<div class="step"><p>' + W.vhead.h + '</p><div class="vcards">' + W.vers.map(v => '<div class="vcard"><h4>' + esc(v.title) + '</h4> <p>' + v.h + '</p></div>').join('') + '</div>' +
+        if (reveal(k + 'vers', s.shown, () => '<div class="step">' + part('', P[1]) + '<p>' + W.vhead.h + '</p><div class="vcards">' + W.vers.map(v => '<div class="vcard"><h4>' + esc(v.title) + '</h4> <p>' + v.h + '</p></div>').join('') + '</div>' +
             boxHTML(k + 'why', W.pick.h, choiceHTML(k + 'pick', W.vers.map(v => esc(v.title)), s.pick, cons(k) && !REVIEW)) + shelfHTML(W) +
             '<div class="row"><button type="button" class="btn" id="' + k + 'consgo">' + esc(W.consBtn) + '</button></div><p class="muted" id="' + k + 'conswhy" role="status"></p></div>')){
           bindChoice(k + 'pick', i => { if (cons(k) && !REVIEW) return; s.pick = i; save(); paint(); refresh0(); });
@@ -1877,9 +1887,9 @@ const COPY = {
         if (cons(k)) $$('#' + k + 'pick .opt').forEach(b => { b.disabled = !REVIEW; });
         const cb = $('#' + k + 'consgo');
         if (cb){ cb.disabled = !REVIEW && (cons(k) || !consReady(k)); $('#' + k + 'conswhy').textContent = !cons(k) && !consReady(k) ? W.consEmpty : ''; }
-        if (reveal(k + 'cons', cons(k), () => '<div class="step"><h3>' + esc(W.consHead) + '</h3>' + consOrder(k).map(i => '<div class="cons' + (i === s.pick ? ' mine' : '') + '"><p>' + W.cons[VERS[i]].h + '</p></div>').join('') + W.w.map(wHTML).join('') + '</div>' +
-            '<div class="step">' + followHTML(k) + '</div>')) bindFollow(k, paint);
-        if (reveal(k + 'trd', againOK(k), () => '<div class="step">' + boxHTML(k + 'trend', W.trend.h, choiceHTML(k + 'tch', X.trend.map(esc), s.trend)) + '</div>')){
+        if (reveal(k + 'cons', cons(k), () => '<div class="step"><h3>' + esc(W.consHead) + '</h3>' + part('', P[2]) + consOrder(k).map(i => '<div class="cons' + (i === s.pick ? ' mine' : '') + '"><p>' + W.cons[VERS[i]].h + '</p></div>').join('') + W.w.map(wHTML).join('') + '</div>' +
+            '<div class="step">' + part('', P[3]) + followHTML(k) + '</div>')) bindFollow(k, paint);
+        if (reveal(k + 'trd', againOK(k), () => '<div class="step">' + part('', P[4]) + boxHTML(k + 'trend', W.trend.h, choiceHTML(k + 'tch', X.trend.map(esc), s.trend)) + '</div>')){
           bindChoice(k + 'tch', i => { s.trend = i; save(); paint(); refresh0(); });
           bindBox(k + 'trend', W.trend.t, paint);
         }
@@ -1906,17 +1916,17 @@ const COPY = {
   VIEW.s5 = function(l){
     const W = C.s5, s = S.s5;
     const firstSentence = h => h.split(/(?<=[.?!])\s/)[0];
-    main.innerHTML = head(l) + '<p>' + W.lead.h + '</p>' + (W.p1 ? '<p>' + W.p1.h + '</p>' : '') + '<p>' + W.p2.h + '</p>' +
+    main.innerHTML = head(l) + part(1, C.parts.l5[0]) + '<p>' + W.lead.h + '</p>' + (W.p1 ? '<p>' + W.p1.h + '</p>' : '') + '<p>' + W.p2.h + '</p>' +
       '<div class="recap"><div class="lbl">' + firstSentence(C.start.q[1].h) + '</div><blockquote class="mine">' + (has(S.start[1]) ? esc(S.start[1].trim()) : '&nbsp;') + '</blockquote>' +
       '<div class="lbl">' + firstSentence(C.s1.q4.h) + '</div><blockquote class="mine">' + (exOK('s1q4') ? esc(exText('s1q4').trim()) : '&nbsp;') + '</blockquote></div>' +
       '<p>' + W.t1.h + '</p>' +
       [0, 1, 2].map(i => '<div class="layer"><h4 class="sub">' + esc(layerHead(i)) + '</h4>' + layerAnswers(i) + choiceHTML('lay' + i, W.opts.map(esc), s.v[i]) + '</div>').join('') +
-      '<p>' + W.t2.h + '</p><p class="muted">' + W.t2tip.h + '</p>' + wHTML(W.t2w) +
+      part(2, C.parts.l5[1]) + '<p>' + W.t2.h + '</p><p class="muted">' + W.t2tip.h + '</p>' + wHTML(W.t2w) +
       '<div class="field"><label class="sr" for="s5c">' + esc(W.t2.t) + '</label><textarea id="s5c" class="editor" rows="3" maxlength="1500"></textarea></div>' +
       '<div class="compare"><blockquote class="mine">' + (has(S.start[1]) ? esc(S.start[1].trim()) : '&nbsp;') + '</blockquote><p class="muted">' + esc(W.compare) + '</p></div>' +
       choiceHTML('stay', W.stay.map(esc), s.stay) + plainBox('s5d', esc(W.decided), s.decided) + blockBtnHTML('s5claim') +
-      boxHTML('s5market', W.t3.h, '<ul class="steps shelfagain">' + W.reports.map(x => '<li>' + x.h + '</li>').join('') + '</ul>') +
-      plainBox('s5step', W.t4.h, s.step) + '<div class="field"><input type="date" id="s5date" class="datein" aria-label="' + esc(X.dateLabel) + '" value="' + esc(s.date) + '"></div>' +
+      part(3, C.parts.l5[2]) + boxHTML('s5market', W.t3.h, '<ul class="steps shelfagain">' + W.reports.map(x => '<li>' + x.h + '</li>').join('') + '</ul>') +
+      part(4, C.parts.l5[3]) + plainBox('s5step', W.t4.h, s.step) + '<div class="field"><input type="date" id="s5date" class="datein" aria-label="' + esc(X.dateLabel) + '" value="' + esc(s.date) + '"></div>' +
       foot(l) + goodStop(W.stop.h);
     const sync = () => { blockSync('s5claim'); save(); refresh0(); };
     [0, 1, 2].forEach(i => bindChoice('lay' + i, v => { s.v[i] = v; sync(); }));

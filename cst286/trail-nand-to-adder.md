@@ -61,6 +61,8 @@ You now know when the machine goes wrong. Before you look inside, write what you
 
 ## Level 2 - Inside the adder: numbers on wires (Add4)
 
+(Page note: in Step 3, "Wire the columns", a band across the page, "Wire all four columns", sits between the warm-up and "Column 0 is written for you", so the full build starts as its own part. The band has no number, because the step row already numbers the steps. The other steps of this trail have no bands: where a step page holds more than one part, each part already opens with its own heading.)
+
 **After this level you can**
 - Read and write 4-bit binary numbers, and add two of them by hand with carries.
 - Build a 4-bit adder by chaining one small adder for each column.
@@ -129,6 +131,10 @@ You describe a chip in HDL (hardware description language). Each line names one 
 **First, one line (warm-up build)**
 
 Warm up with one line before the full build. This small chip adds only the 1s column. Its one part is already there, and its two outputs are already connected. Two blanks are left: after `a=` and `b=`, type the name of the wire that should go to that pin. The wires you have are the chip's inputs, a and b. Then press Run.
+
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown at Level 2 under the warm-up paragraph, above the warm-up editor. Nothing depends on it.)
+
+**Are you wondering how to read a line of HDL?** Take the line `HalfAdder(a=x, b=y, sum=s, carry=c);`. `HalfAdder` is the part. Inside the brackets, each pair connects one pin of that part to one wire. The name on the left of each = is a pin of the part, and the name on the right is the wire you connect to it. So `a=x` says: connect the wire x to the pin a.
 
 The line the student completes: `HalfAdder(a=, b=, sum=sum, carry=carry);`
 
@@ -659,6 +665,66 @@ Under the whole section: What you type here is sent to the course AI helper so t
 
 
 ---
+
+## The record of how the student worked (added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. Words in {braces} are filled in by the page with names that are already on the page: the names of the levels, the question titles, the labels of controls and buttons.)
+
+On the front page and in About this trail, with the words about Copy my work to submit:
+
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
+The last section of the copied text:
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min (a level with less than a minute shows: less than 1 min)
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times; once: opened 1 time)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each answer)
+
+Simulations and controls I used:
+  {level name}, {control name}: {n} changes (one: 1 change)
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events (a page uses the ones that fit what it has):
+- Opened {level name}
+- Opened the question: {question}
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {control name} ({n} changes)
+- Pressed {button name} (for a button that starts or checks an activity and has no line of its own here; the name is the label on the button)
+- Sent a message in {conversation name}
+- Asked for feedback on {conversation name}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
 
 ## Save my work, and bring it back (under every level)
 

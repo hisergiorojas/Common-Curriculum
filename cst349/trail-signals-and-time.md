@@ -8,6 +8,8 @@ Editable companion to `trail-signals-and-time.html`. Edit the student-facing wor
 
 Shape (v2 backward chain, 16 Nov 2026; revised 18 Nov 2026 from Nancy's review): six boxes that run backward from a role the student wants to the next 30 days and the next 7 days, then a short check-in interview that walks the chain forward. In Boxes 2 to 4 the student writes a first answer, makes one quick guess, sees one finding from a recent study, and updates the answer. The numbers and sources sit behind a "See the numbers and where they come from" expander. Reviewer shortcut: press **Open all boxes** at the top right, or add `?unlock=1` to the URL.
 
+What changed on 3 Dec 2026: Box 1 and the 7-day step in Box 5 each point the student to their My Sprint 3 report (winter break goal, first step before 18 December), which they can keep, revise or replace.
+
 What changed on 26 Nov 2026: in Box 2 the quick guess is replaced by a short scenario in which the student is the hiring manager choosing between two finalists, Morgan and Jamie. The Veracode numbers moved behind a wondering question. Boxes 3 and 4 keep their quick guess.
 
 Also changed on 26 Nov 2026 (words in `cowork/fall-2026-courses/learning-trails/trails/work-back-from-the-role/step4-words-draft1.md`):
@@ -38,7 +40,7 @@ We want what you do this week to connect to the role you want after graduation. 
 
 ## Box 1 - Imagine Day 1 in a role you genuinely want
 
-If you have not settled on a role, choose one to explore today. You can come back and change it. If you set a goal in an earlier CST349 assignment, bring it here.
+If you have not settled on a role, choose one to explore today. You can come back and change it. You have set goals in this course before, most recently the winter break goal in My Sprint 3 report. You can open that submission on Canvas and build on it here, or start from a different role.
 
 **How each box works:** you start at the day you are aiming for and work backward to this week. In Boxes 2 to 4 you do the same three things:
 - Write your first answer.
@@ -84,6 +86,8 @@ Shown while the box holds an example that has not been changed (Box 2 stays clos
 
 ## Box 2 - What convinced the hiring manager to pick you over other finalists?
 
+(Page note: Box 2 is split into steps, so its bands carry no number. Step 2, "Now sit on the other side of the table", is in two parts, each starting with a band across the page: "Ask your three questions" (under the step heading: the scene, the two claims and the five questions) and "Choose your finalist" (above "Make the offer", with the questions under it and the study button). "Choose your finalist" appears after three questions are asked. Steps 1, 3 and 4 are one part each and have no band.)
+
 You are looking back from Day 1. Answer as the person who got there. (Page note: the same line is at the top of Boxes 3 and 4.)
 
 **1. Write your first answer.** Go back to the week the hiring team chose you over the other candidates. What do you think mattered most to them?
@@ -91,6 +95,10 @@ You are looking back from Day 1. Answer as the person who got there. (Page note:
 - Solving technical problems in the interview without AI help
 - Improving a system that had problems, and explaining the tradeoffs I made
 - Understanding the users and the problem the team is solving
+
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown under the Box 2 options, where the word tradeoff first appears. Nothing depends on it.)
+
+**Are you wondering what a tradeoff is?** A tradeoff is a choice in which getting one thing you want costs you some of another. For example, a change that makes a page load faster may also make the code harder for the next person to read. Explaining a tradeoff means saying what you chose, what it cost, and why you still chose it.
 
 Write a line or two about what you showed that the other candidates did not.
 
@@ -170,6 +178,8 @@ Under the first answer in step 1, once the next step is open: Your first answer 
 
 ## Box 3 - Before you could impress that hiring manager, how did a human actually see your work?
 
+(Page note: Box 3 is split into steps, so its bands carry no number. Step 2, "See what a recent study found", is in two parts, each starting with a band across the page: "Make a quick guess" (under the step heading: the guess and its answer) and "Read the finding" (the study card). "Read the finding" appears after the guess. Steps 1 and 3 are one part each and have no band.)
+
 **1. Write your first answer: how did you get the interview?**
 - Applying online through job boards
 - An internship at that organization that turned into a job
@@ -192,11 +202,21 @@ Describe in a line or two how your name and your work reached a person who makes
 - **What this study cannot tell you:** Its graduate records end in 2023, before AI tools were widely used, and it shows a pattern without proving that internships caused the better outcomes.
 - Expander: *The Internship Imperative* (Burning Glass Institute, Nov 2026; 65 million career histories, graduates 2016 - 2023); 9.9 entry-level job ads per internship ad; small and mid-sized firms offer about 13% of internships; interns about half as likely to be underemployed, and large employers hire about half of their interns; Ashby Talent Trends (May 2026): more than 300 applications per hire, 60% of its startup customers use AI in hiring software; other ways to gain experience from *The 'Consequence' Gap* (pp. 24 - 25).
 
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown under the Box 3 finding that names a micro-internship. Nothing depends on it.)
+
+**Are you wondering what a micro-internship is?** A micro-internship is a short, paid project for an employer. It is usually a few weeks of part-time work on one defined task, so it gives you real work to point to without the months that a full internship takes.
+
+(Page note, added 9 Dec 2026 from Nancy's review of the bird-glide trail: a question the student can click to read more, closed until clicked, shown under the Box 3 quick guess. Nothing depends on it.)
+
+**Are you wondering what selective means here?** A selective university admits only a part of the students who apply. A less-selective university admits most of the students who apply.
+
 **3. Keep or revise your answer.** The same step as in Box 2. If the student presses Revise it: Describe your plan for getting a person to see your work, given how far out your Day 1 is. Include a second path you would use if online applications or internships are crowded.
 
 ---
 
 ## Box 4 - How did you actually build that portfolio, and what help & resources did you use?
+
+(Page note: Box 4 is split into steps, so its bands carry no number. Step 2, "See what a recent study found", is in two parts, each starting with a band across the page: "Make a quick guess" (under the step heading: the guess and its answer) and "Read the finding" (the study card). "Read the finding" appears after the guess. Steps 1 and 3 are one part each and have no band.)
 
 **1. Write your first answer: what went into your work?** Select every way you picture building that body of work:
 - Solo projects I started from scratch
@@ -259,7 +279,7 @@ Expander, "See one example of dividing 10 hours": A student who is about a year 
 
 Your split follows your own three answers, so it may look different.
 
-**2. Identify one step you will finish in the next 7 days.** Write one step that you will finish in the next 7 days. Say what will exist that does not exist today, and who could check it. Choose a step that is in your own hands: sending a message to a specific person is in your hands, and getting a reply is not.
+**2. Identify one step you will finish in the next 7 days.** In My Sprint 3 report you identified a first step to take before 18 December. Now that you have worked back from Day 1, you can keep that step, revise it, or write a new one. Write one step that you will finish in the next 7 days. Say what will exist that does not exist today, and who could check it. Choose a step that is in your own hands: sending a message to a specific person is in your hands, and getting a reply is not.
 
 For example: a list of the problems you found in a specific repository or dataset, the first page of your decision notes, a message sent to a specific person, or notes from testing your project with one real user.
 
@@ -323,6 +343,66 @@ When every idea is checked off: Your check-in checked off all five ideas.
 
 
 ---
+
+## The record of how the student worked (added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. Words in {braces} are filled in by the page with names that are already on the page: the names of the boxs, the question titles, the labels of controls and buttons.)
+
+On the front page and in About this trail, with the words about Copy my work to submit:
+
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each box. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
+The last section of the copied text:
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by box:
+  {box name}: {n} min (a box with less than a minute shows: less than 1 min)
+
+(Page note: the clock for a box runs while that box is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {box name}: {question} (opened {n} times; once: opened 1 time)
+If none: none yet
+
+Questions I did not open:
+  {box name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each answer)
+
+Simulations and controls I used:
+  {box name}, {control name}: {n} changes (one: 1 change)
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events (a page uses the ones that fit what it has):
+- Opened {box name}
+- Opened the question: {question}
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {box name}
+- Changed {control name} ({n} changes)
+- Pressed {button name} (for a button that starts or checks an activity and has no line of its own here; the name is the label on the button)
+- Sent a message in {conversation name}
+- Asked for feedback on {conversation name}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
 
 ## Save my work, and bring it back (under every box)
 

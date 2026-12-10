@@ -2,11 +2,34 @@ window.FESTIVAL_DATA = {
   "sample": false,
   "allApproved": false,
   "areas": {
-    "software": "Open source and software",
-    "security": "Security and certificates",
-    "data": "Data and AI",
-    "web": "Web and mobile apps",
-    "games": "Games and interactive"
+    "games": "Game development",
+    "security": "Cybersecurity and networking",
+    "ml": "Machine learning and AI",
+    "data": "Data pipelines and dashboards",
+    "web": "Web apps and APIs",
+    "cloud": "Cloud",
+    "mobile": "Mobile apps",
+    "sim": "Simulation and robotics"
+  },
+  "tags": {
+    "work": {
+      "games": "Game development",
+      "security": "Cybersecurity and networking",
+      "ml": "Machine learning and AI",
+      "data": "Data pipelines and dashboards",
+      "web": "Web apps and APIs",
+      "cloud": "Cloud",
+      "mobile": "Mobile apps",
+      "sim": "Simulation and robotics"
+    },
+    "how": {
+      "team": "Worked on a team or a shared codebase",
+      "evidence": "Gathered evidence before deciding",
+      "ai": "Directed AI and checked its work",
+      "pivot": "Changed direction when the plan broke",
+      "field": "Brought in another field",
+      "partner": "Built for a real partner or project"
+    }
   },
   "tours": {
     "admin": [
@@ -301,7 +324,11 @@ window.FESTIVAL_DATA = {
       "tags": ["ai", "grading", "education", "evaluation"],
       "name": "Ryan Hopper",
       "project": "Capstone: Grading with AI",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Ryan built a program that uses artificial intelligence to grade work and is testing whether its marks are similar to a teacher's. He set aside a tool for evaluating grades until the grader could produce results.",
@@ -326,18 +353,22 @@ window.FESTIVAL_DATA = {
       "name": "Rigoberto Rayon",
       "project": "Showing how households could reduce resource use",
       "cat": "data",
+      "work": [
+        "data"
+      ],
+      "how": [],
       "room": null,
       "table": null,
-      "plain": "Rigoberto made an app or interactive presentation with graphs about how households could use fewer resources. He plans to add more precise findings before claiming what the change would save.",
-      "desc": "Built an app or interactive presentation with graphs about household resource use; more precise findings are planned.",
+      "plain": "Rigoberto is exploring how households could use less water and electricity. He reports asking people about their utility habits and plans to add real numbers to his app or presentation.",
+      "desc": "Explored household resource use through reported interviews; an app or presentation, measured usage, and savings evidence remain to be shown.",
       "claim": "I can help reduce overconsumption of resources to help households save money.",
       "fam": [
-        "What household use do your graphs show?",
+        "What did people tell you about their water or electricity use?",
         "How will you make the findings more precise?"
       ],
       "pro": "What evidence would support the savings shown in your graphs?",
       "lens": {},
-      "poster": "",
+      "poster": "posters/rigoberto-rayon.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -348,6 +379,10 @@ window.FESTIVAL_DATA = {
       "name": "Achsah Jojo",
       "project": "Verifiable facts for graduate application drafts",
       "cat": "data",
+      "work": [
+        "data"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Achsah gathered facts from university pages for a tool that helps students draft application essays. She saved the source and exact quote for each fact, then made a check that rejects facts whose quotes are missing from the saved page.",
@@ -361,7 +396,7 @@ window.FESTIVAL_DATA = {
       "lens": {
         "d": "Why did you choose current catalogs and manual verification over the first available page?"
       },
-      "poster": "",
+      "poster": "posters/achsah-jojo.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -372,6 +407,10 @@ window.FESTIVAL_DATA = {
       "name": "Joshua Lum",
       "project": "Homelab supplementing Security+ certification",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Joshua built a practice network with a firewall, a gate that controls which computers can talk. He separated three test computers from his home network and confirmed that they can connect. The full firewall rules and attack tests are still ahead.",
@@ -396,6 +435,10 @@ window.FESTIVAL_DATA = {
       "name": "Jack Maldonado",
       "project": "Gun-N-Run movement shooter",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Jack built the movement and basic combat for a fast shooting game. He put gameplay before visual design because of the time available, then changed parts of the game that slowed it down.",
@@ -420,6 +463,10 @@ window.FESTIVAL_DATA = {
       "name": "Abdalla Mohamed Ali",
       "project": "Virtualized Homelab",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Abdalla built a virtual office-like computer environment. He chose to study network logs, records of computer traffic, instead of practicing support tickets. The environment is ready; logging and a written runbook are next.",
@@ -443,7 +490,11 @@ window.FESTIVAL_DATA = {
       "tags": ["data", "music", "prediction", "machine-learning"],
       "name": "Kyan Lee",
       "project": "Wub and Bass: Lineup Predictor",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Kyan gathered music festival data and built an early model that tries to predict which artists will appear at an electronic dance music festival. He limited the music type so he could focus on improving the model.",
@@ -467,7 +518,14 @@ window.FESTIVAL_DATA = {
       "tags": ["zeek", "open-source", "networking", "packets"],
       "name": "Lucas Tan",
       "project": "Fixing packet reassembly in Zeek",
-      "cat": "software",
+      "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [
+        "team",
+        "partner"
+      ],
       "room": null,
       "table": null,
       "plain": "Lucas worked on a bug in Zeek, a tool that watches network traffic. It was putting pieces of data back together incorrectly. He set up a Linux computer inside his Windows machine to test the fix and is still working on an IPv6 test.",
@@ -481,7 +539,7 @@ window.FESTIVAL_DATA = {
       "lens": {
         "d": "Why use a Linux VM instead of the Windows build, and what did that choice change?"
       },
-      "poster": "",
+      "poster": "posters/lucas-tan.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -491,7 +549,14 @@ window.FESTIVAL_DATA = {
       "tags": ["ios", "mobile", "marketplace", "web"],
       "name": "Rene Reyes",
       "project": "Influ: connecting shops with local influencers",
-      "cat": "web",
+      "cat": "mobile",
+      "work": [
+        "mobile"
+      ],
+      "how": [
+        "evidence",
+        "ai"
+      ],
       "room": null,
       "table": null,
       "plain": "Rene built parts of an iPhone app where local shops can find social media promoters and propose exchanges. It has profiles, search filters, and requests. He chose iPhone after observing shop owners use theirs, but still needs to test the app with both groups.",
@@ -517,21 +582,27 @@ window.FESTIVAL_DATA = {
       "name": "Eric Rubio Salazar",
       "project": "Connecting cybersecurity findings with organizational risk",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [
+        "field"
+      ],
       "room": null,
       "table": null,
-      "plain": "Eric described a way to rank security risks by their possible effect on an organization. His poster plans a lab recording and a chart; the test results are still to be shown.",
-      "desc": "Planned to connect cybersecurity lab work to organizational risk, with a chart, recording, and troubleshooting evidence still to be made.",
+      "plain": "Eric reports setting a computer's firewall to block incoming connections and checking its log after a test from his Mac. He still needs to show the settings and log on the poster.",
+      "desc": "Reported configuring a Kali Linux firewall and observing a blocked test connection; screenshots and broader organizational risk analysis remain to be shown.",
       "claim": "I can apply technical cybersecurity skills while prioritizing the risks and information that matter most to an organization.",
       "fam": [
-        "How would your risk chart show what to fix first?",
-        "What part of the security lab will your recording show?"
+        "What did your firewall block in the test?",
+        "How will you show the firewall settings and log?"
       ],
-      "pro": "What evidence would let an organization check your risk ranking against its goals and resources?",
+      "pro": "What do the firewall status and matching log entry prove, and what more would support your organizational risk claim?",
       "lens": {
         "d": "Why rank risks by impact instead of treating every alert equally?",
         "x": "How did organizational goals change the way you interpreted technical security findings?"
       },
-      "poster": "",
+      "poster": "posters/eric-rubio-salazar.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -541,7 +612,12 @@ window.FESTIVAL_DATA = {
       "tags": ["networking", "troubleshooting", "web", "education"],
       "name": "Carlos Eduardo Cupa",
       "project": "PacketPath troubleshooting website",
-      "cat": "web",
+      "cat": "security",
+      "work": [
+        "security",
+        "web"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Carlos built a website that helps new computer support workers work through a user's connection problem. It starts with a library of problems, then shows checks, likely causes, and fixes. One internet scenario works so far.",
@@ -565,7 +641,13 @@ window.FESTIVAL_DATA = {
       "tags": ["ocr", "text", "language", "ai"],
       "name": "Lucy Blanco",
       "project": "Multilingual PDF and image reader",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [
+        "ai"
+      ],
       "room": null,
       "table": null,
       "plain": "Lucy made a tool that reads words from uploaded documents and pictures in several languages. It can process English, Spanish, and French. She fixed setup problems in the text reading tools; translation is still planned.",
@@ -592,6 +674,13 @@ window.FESTIVAL_DATA = {
       "name": "Jasmeen Hothi",
       "project": "College Corps Data Tracker",
       "cat": "web",
+      "work": [
+        "web",
+        "data"
+      ],
+      "how": [
+        "partner"
+      ],
       "room": null,
       "table": null,
       "plain": "Jasmeen built a website for College Corps fellows to record where they served. Staff can use the entries for reports. She let fellows add a one-time service site instead of counting all work under their regular site; testing with pod leaders is still planned.",
@@ -616,6 +705,13 @@ window.FESTIVAL_DATA = {
       "name": "Augustin Morales",
       "project": "Air-quality data dashboard",
       "cat": "data",
+      "work": [
+        "data",
+        "web"
+      ],
+      "how": [
+        "field"
+      ],
       "room": null,
       "table": null,
       "plain": "Augustin built a process that collects air-quality readings, cleans them, and shows them on a dashboard, a screen of charts. When a reading came back blank, he treated it as not delivered yet and used a later overlapping run to recover it.",
@@ -630,7 +726,7 @@ window.FESTIVAL_DATA = {
         "d": "Why treat a blank reading as not delivered rather than missing, and how did that change the rejected-data count?",
         "x": "How did the behavior of air-quality readings change your data pipeline?"
       },
-      "poster": "",
+      "poster": "posters/augustin-morales.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -641,6 +737,12 @@ window.FESTIVAL_DATA = {
       "name": "Aliyah McDowell",
       "project": "Security+ certificate preparation",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [
+        "evidence"
+      ],
       "room": null,
       "table": null,
       "plain": "Aliyah studied the broad basics of computer security for the Security+ certificate. She chose it after finding it in several job listings, then reviewed the questions she missed on practice tests before trying them again.",
@@ -665,6 +767,13 @@ window.FESTIVAL_DATA = {
       "name": "Andres Naranjo",
       "project": "Game development portfolio across three projects",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [
+        "team",
+        "ai"
+      ],
       "room": null,
       "table": null,
       "plain": "Andres chose three games to show his own development work, his role on a team, and his work leading a team. He has built the basic enemy behavior for a stealth game and still needs to document his part in the two team projects.",
@@ -688,20 +797,26 @@ window.FESTIVAL_DATA = {
       "id": "student-fernando-alvarado",
       "tags": [],
       "name": "Fernando Alvarado",
-      "project": "",
-      "cat": "software",
+      "project": "Fixing bad-input errors in the OpenAQ API",
+      "cat": "web",
+      "work": [
+        "web"
+      ],
+      "how": [],
       "room": null,
       "table": null,
-      "plain": "",
-      "desc": "",
+      "plain": "Fernando tested what happens when people ask an air-quality data service for information incorrectly. He reports finding one cause of misleading error messages and testing a fix across 39 kinds of requests.",
+      "desc": "Reported testing 485 bad-input requests across 39 OpenAQ API endpoints; a shared validation change reduced 30 crashes to zero in his tests.",
       "claim": "When the API fails on bad inputs I can trace the failure to its root cause, and ship a tested fix",
       "fam": [
-        "What project will replace the blank title on your poster?",
-        "How will you fill in the work card on your poster?"
+        "What happened when you sent an incorrect request?",
+        "How did your change help people understand the error?"
       ],
-      "pro": "What project evidence will replace the template prompts before visitors review your work?",
-      "lens": {},
-      "poster": "",
+      "pro": "Can you show the test script and before-and-after results across 39 endpoints, and link any contribution submitted to OpenAQ maintainers?",
+      "lens": {
+        "d": "Why fix the shared validation path rather than only the bounding-box case, and what did that choice reveal?"
+      },
+      "poster": "posters/fernando-alvarado.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -712,6 +827,10 @@ window.FESTIVAL_DATA = {
       "name": "Robyn Felton",
       "project": "Bevy wheel-spinning game",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Robyn built a spinning wheel game in Rust and Bevy, a game engine. The wheel and basic upgrades work. She chose a new engine over ones she knew and is still planning features that reset progress or spin automatically.",
@@ -736,7 +855,14 @@ window.FESTIVAL_DATA = {
       "tags": ["simulation", "vehicle", "sensors", "robotics"],
       "name": "Ethan Stucky",
       "project": "Autonomous vehicle sensor simulation for Aprentech",
-      "cat": "software",
+      "cat": "sim",
+      "work": [
+        "sim"
+      ],
+      "how": [
+        "pivot",
+        "partner"
+      ],
       "room": null,
       "table": null,
       "plain": "Ethan built a simulation of sensors for a slow-moving vehicle after the physical vehicle was unavailable. It shows what a distance sensor sees around the vehicle and what a depth camera sees ahead.",
@@ -762,7 +888,14 @@ window.FESTIVAL_DATA = {
       "tags": ["music", "audio", "similarity", "machine-learning"],
       "name": "Alejandro Quezada",
       "project": "Music Information Retrieval",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [
+        "pivot",
+        "evidence"
+      ],
       "room": null,
       "table": null,
       "plain": "Alejandro made a tool that builds a playlist from songs that sound like a chosen song. A listener can change how similar the songs must be. He used a smaller existing audio model and saved its results so new searches run faster.",
@@ -788,6 +921,13 @@ window.FESTIVAL_DATA = {
       "name": "Justin Andreoli",
       "project": "DisceRNA: a game about RNA shapes",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [
+        "field",
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Justin worked on a game where players compare shapes from RNA, a molecule in living cells. He used a research tool to find which parts should line up and changed the game so it highlights and scores those parts.",
@@ -813,7 +953,14 @@ window.FESTIVAL_DATA = {
       "tags": ["audio", "similarity", "evaluation", "sound-design"],
       "name": "Timothy Felde",
       "project": "Sound similarity metrics for automatic sound design",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml"
+      ],
+      "how": [
+        "evidence",
+        "field"
+      ],
       "room": null,
       "table": null,
       "plain": "Timothy tested ways to measure whether two sounds seem alike. He compared the measurements with what people said in a listening test and found that sounds judged alike and different can receive overlapping scores.",
@@ -837,22 +984,27 @@ window.FESTIVAL_DATA = {
       "id": "student-gael-romero",
       "tags": ["cloud", "permissions", "security", "google-cloud"],
       "name": "Gael Martinez Romero",
-      "project": "Limited access to shared cloud files",
-      "cat": "security",
+      "project": "Cloud security certificate",
+      "cat": "cloud",
+      "work": [
+        "cloud",
+        "security"
+      ],
+      "how": [],
       "room": null,
       "table": null,
-      "plain": "Gael planned an online file-storage setup that lets a teammate open files without uploading or deleting them. He chose a read-only role for one storage bucket and still needs to test whether another role grants extra access.",
-      "desc": "Planned a Google Cloud bucket-level read-only role and tests for unintended project-level permissions; the lab results remain pending.",
-      "claim": "By Monday, December 7, I can build and test state-based interaction systems that respond to user input and prevent conflicting actions.",
+      "plain": "Gael is working through a Google Cloud cybersecurity certificate and studying how cloud access controls protect systems and data. He has described the security questions he is exploring, but has not yet shown a tested setup or lab evidence in the poster.",
+      "desc": "Studying Google Cloud access controls; lab evidence is still pending.",
+      "claim": "I can identify potential security risks in cloud environments and apply cybersecurity principles to protect systems, sensitive data, and user access.",
       "fam": [
-        "What should the test account be able to do?",
-        "How will you check for extra permissions?"
+        "What security risk are you investigating in the cloud labs?",
+        "What have you tried so far to protect access?"
       ],
-      "pro": "What access tests will confirm the account can read files but cannot upload or delete them?",
+      "pro": "Which completed lab or access test will demonstrate the protection described in your claim?",
       "lens": {
-        "d": "Why grant access at the bucket level instead of the project level, and what extra access are you checking for?"
+        "d": "Why focus on the certificate instead of a separate project, and how will you show what you can do with the skills?"
       },
-      "poster": "",
+      "poster": "posters/gael-martinez-romero.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -862,7 +1014,15 @@ window.FESTIVAL_DATA = {
       "tags": ["ai", "evaluation", "scoring", "confidence"],
       "name": "Jacob Banducci",
       "project": "Scoring AI estimates with accuracy and confidence",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml",
+        "data"
+      ],
+      "how": [
+        "evidence",
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Jacob and his research partner compared two ways to score AI answers to estimation questions. The scores gave different rankings of the same models. Jacob is working on combining them into one score and testing whether it improves on either alone.",
@@ -877,7 +1037,7 @@ window.FESTIVAL_DATA = {
         "d": "Why use the Winkler interval score instead of a right-or-wrong calibration measure?",
         "x": "How did the nature of estimation questions change the scoring method?"
       },
-      "poster": "",
+      "poster": "posters/shannyn-cabi.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -887,7 +1047,11 @@ window.FESTIVAL_DATA = {
       "tags": ["aws", "certification", "cloud", "architecture"],
       "name": "Tanner Butler",
       "project": "AWS Solutions Architect certification preparation",
-      "cat": "security",
+      "cat": "cloud",
+      "work": [
+        "cloud"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Tanner studied how cloud services work together to run an application. He is preparing for the AWS Solutions Architect exam and plans to show an architecture diagram that weighs speed, cost, security, and growth.",
@@ -901,7 +1065,7 @@ window.FESTIVAL_DATA = {
       "lens": {
         "d": "How will you compare performance, cost, security, and scalability instead of choosing familiar services?"
       },
-      "poster": "",
+      "poster": "posters/tanner-butler.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -912,6 +1076,12 @@ window.FESTIVAL_DATA = {
       "name": "Neil Cabanilla",
       "project": "DisceRNA achievement and certificate feature",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Neil changed a game screen so players can see achievements they have earned and ones still locked. Printable certificates work, but the achievements and certificate name are still fixed in the code. He plans to connect them to each player's progress.",
@@ -933,12 +1103,20 @@ window.FESTIVAL_DATA = {
       "tags": ["disce-rna", "game", "web", "levels"],
       "name": "Daniel Everman",
       "project": "DisceRNA world and level selection",
-      "cat": "web",
+      "cat": "games",
+      "work": [
+        "games",
+        "web"
+      ],
+      "how": [
+        "ai",
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Daniel built the screens where players choose a world and level in DisceRNA, a game about RNA shapes. He made the demo world load through the same path as future saved data and added a check between the changing backend and the screen.",
       "desc": "Built DisceRNA world and level select screens, routing demo and backend data through one loader and a validating parser.",
-      "claim": "I can design how a feature is structured to fit its requirements, then direct AI coding tools to build it.",
+      "claim": "I can design how a feature is structured to fit its requirements, then direct AI coding tools to build it faster without losing control of the design.",
       "fam": [
         "What does a player see when choosing a level?",
         "What does using the same loading path reveal about the demo world?"
@@ -949,7 +1127,7 @@ window.FESTIVAL_DATA = {
         "x": "How did the earlier Communication Design work shape the world and level screens?",
         "a": "How did you direct AI coding tools while keeping control of the feature structure?"
       },
-      "poster": "",
+      "poster": "posters/daniel-everman.html",
       "linkedin": "",
       "photo": "",
       "approved": false
@@ -959,7 +1137,15 @@ window.FESTIVAL_DATA = {
       "tags": ["ai", "evaluation", "scoring", "confidence"],
       "name": "Shannyn Cabi",
       "project": "Scoring AI estimates with accuracy and confidence",
-      "cat": "data",
+      "cat": "ml",
+      "work": [
+        "ml",
+        "data"
+      ],
+      "how": [
+        "evidence",
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Shannyn and her research partner compared two scores for AI estimates. One measures how close an answer is; the other checks whether its stated range contains the answer. Their results showed that the scores tell different stories about the same models.",
@@ -984,7 +1170,14 @@ window.FESTIVAL_DATA = {
       "tags": ["disce-rna", "tutorial", "web", "education"],
       "name": "Ethan Ayaay",
       "project": "DisceRNA tutorial system",
-      "cat": "web",
+      "cat": "games",
+      "work": [
+        "games",
+        "web"
+      ],
+      "how": [
+        "team"
+      ],
       "room": null,
       "table": null,
       "plain": "Ethan worked on a tutorial for DisceRNA, a game that asks players to compare RNA shapes. He designed reusable instructions and highlights so different levels can teach different actions without rebuilding the tutorial each time.",
@@ -1009,7 +1202,11 @@ window.FESTIVAL_DATA = {
       "tags": ["aws", "certification", "cloud", "web"],
       "name": "Yadhira Bernal-Morales",
       "project": "AWS Developer certificate and application",
-      "cat": "web",
+      "cat": "cloud",
+      "work": [
+        "cloud"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Yadhira studied AWS cloud tools and plans to build an application that uses them. She chose to show development and security practice along with certification preparation. The working application is still a next step.",
@@ -1033,7 +1230,14 @@ window.FESTIVAL_DATA = {
       "tags": ["android", "mobile", "navigation", "campus"],
       "name": "Nikolii Proud",
       "project": "Campus Compass navigation app",
-      "cat": "web",
+      "cat": "mobile",
+      "work": [
+        "mobile"
+      ],
+      "how": [
+        "ai",
+        "pivot"
+      ],
       "room": null,
       "table": null,
       "plain": "Nikolii made an early Android app to help students find campus resources. It runs in an Android emulator. He chose a tool he knew and used AI to help build it, while steering the code into smaller parts.",
@@ -1058,7 +1262,13 @@ window.FESTIVAL_DATA = {
       "tags": ["aws", "certification", "cloud", "web"],
       "name": "Ruben Rivers",
       "project": "AWS Developer certificate and small application",
-      "cat": "web",
+      "cat": "cloud",
+      "work": [
+        "cloud"
+      ],
+      "how": [
+        "ai"
+      ],
       "room": null,
       "table": null,
       "plain": "Ruben finished an AWS certification course and is studying for the exam. He plans to build a small cloud application with basic security after that. The application has not been built or deployed yet.",
@@ -1083,6 +1293,12 @@ window.FESTIVAL_DATA = {
       "name": "Julius Sumagang",
       "project": "FileShield for website owners",
       "cat": "security",
+      "work": [
+        "security"
+      ],
+      "how": [
+        "evidence"
+      ],
       "room": null,
       "table": null,
       "plain": "Julius made a command-line tool that remembers a website's files and alerts the owner when a file is added, removed, or changed. He is testing how to tell normal updates from suspicious changes before building a dashboard.",
@@ -1107,6 +1323,12 @@ window.FESTIVAL_DATA = {
       "name": "Raphael Berjaoui",
       "project": "Doodle Arsenal: draw your own weapons",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [
+        "pivot"
+      ],
       "room": null,
       "table": null,
       "plain": "Raphael built a game where drawing a weapon chooses what the player uses. When similar drawings confused the game, he added distinguishing shapes, a teaching mode, and an unsure response. He also gave each weapon different strengths and drawbacks.",
@@ -1131,7 +1353,11 @@ window.FESTIVAL_DATA = {
       "tags": ["ios", "mobile", "bluetooth", "mac"],
       "name": "Liam Smith",
       "project": "Control your Mac from your iPhone",
-      "cat": "web",
+      "cat": "mobile",
+      "work": [
+        "mobile"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Liam built a phone app that sends movement and clicks to a Mac over Bluetooth, a short-range wireless link. The connection dropped after idle time, so he added a signal every ten seconds. Keyboard shortcuts and a polished device menu are still planned.",
@@ -1156,11 +1382,15 @@ window.FESTIVAL_DATA = {
       "name": "Bhavishya Dash",
       "project": "Psychological horror game demo",
       "cat": "games",
+      "work": [
+        "games"
+      ],
+      "how": [],
       "room": null,
       "table": null,
       "plain": "Bhavishya planned a small horror game demo with four houses, a creature that follows the player, and ways to hide or escape. The poster says the claim and evidence are still unsettled.",
       "desc": "Planned a four-house pre-alpha horror demo with an entity, hiding, escape, and basic gameplay; evidence remains unsettled.",
-      "claim": "I can turn Project Suburbia’s design into a playable single-player psychological horror slice, where a player investigates an abandoned suburb",
+      "claim": "Claim still being decided for Poster Version 1.",
       "fam": [
         "How will the creature find the player?",
         "What can a player do to hide or escape?"
@@ -1169,10 +1399,152 @@ window.FESTIVAL_DATA = {
       "lens": {
         "d": "Why should the entity remember behavior for one match only, and what would persistently learning do to later players?"
       },
-      "poster": "",
+      "poster": "posters/bhavishya-dash.html",
       "linkedin": "",
       "photo": "",
       "approved": false
+    },
+    {
+      "id": "student-brandon-algarra",
+      "name": "Brandon Algarra",
+      "project": "DisceRNA frontend hub",
+      "cat": "games",
+      "work": [
+        "games",
+        "web"
+      ],
+      "how": [
+        "team"
+      ],
+      "room": null,
+      "table": null,
+      "plain": "Brandon built a frontend hub for DisceRNA, a public science game about RNA structures. It brings level navigation, saved progress, achievements, settings, tutorials, and a lab page together. He still needs to test how consistently those features work with the existing gameplay.",
+      "desc": "Built the frontend hub for an RNA analysis game; integration with existing gameplay still needs testing.",
+      "claim": "I can design, build, test, and document a full-stack public science game that helps users analyze and compare RNA structures.",
+      "fam": [
+        "What can players do from the new hub?",
+        "Which hub features have you tested with the existing game?"
+      ],
+      "pro": "What tests show that navigation, saved progress, and achievements work consistently with the gameplay?",
+      "lens": {
+        "d": "Why organize the game through a central hub, and what testing time did that decision use?"
+      },
+      "poster": "posters/brandon-algarra.html",
+      "linkedin": "",
+      "photo": "",
+      "approved": false
+    },
+    {
+      "id": "student-jiaheng-xu",
+      "name": "Jiaheng Xu",
+      "project": "Gaze-Based Interactive Game",
+      "cat": "games",
+      "work": [
+        "games",
+        "mobile"
+      ],
+      "how": [],
+      "room": null,
+      "table": null,
+      "plain": "Jiaheng connected tracking data from external devices to a computer and converted it into values a game can use. He added iPhone ARKit so players would not need a VR headset. He is testing whether the tracking makes gameplay reliable and intuitive.",
+      "desc": "Implemented a tracking connection and parameter conversion for a gaze-based game; gameplay reliability and usability remain under test.",
+      "claim": "I can integrate real-time tracking data from external devices into software and turn it into meaningful user interactions.",
+      "fam": [
+        "What changes in the game when your gaze moves?",
+        "Why add a phone-based tracking option?"
+      ],
+      "pro": "What real-device tests show that gaze tracking produces reliable, usable game interactions?",
+      "lens": {
+        "d": "Why add iPhone ARKit alongside VR headsets, and what extra testing does that require?"
+      },
+      "poster": "posters/jiaheng-xu.html",
+      "linkedin": "",
+      "photo": "",
+      "approved": false
+    },
+    {
+      "id": "student-desiree-torres",
+      "name": "Desiree Torres",
+      "project": "Tracking otter behavior from video",
+      "cat": "ml",
+      "work": ["ml", "data"],
+      "how": ["partner"],
+      "room": null,
+      "table": null,
+      "plain": "Desiree is developing a way to track otters in aquarium video so staff can study where they spend time. She reports a recording and labeling pipeline; behavior summaries are still being built.",
+      "desc": "Reported building an otter-video pipeline and labeling workflow; a detector evaluation is described, while behavior measures and wider testing remain unfinished.",
+      "claim": "I can fine-tune a computer vision model to detect an animal and turn its positions over time into behavior measures.",
+      "fam": ["What can the detector tell staff about where otters spend time?", "Why check labels made by the model?"],
+      "pro": "What new clips and tests will show whether the detector works for otters in water?",
+      "lens": {"d": "Why keep human review in the labeling loop, and when would reviewing a sample be enough?"},
+      "poster": "posters/desiree-torres.html",
+      "linkedin": "",
+      "photo": "",
+      "approved": false,
+      "placeholder": true
+    },
+    {
+      "id": "student-chris-rensel-smith",
+      "name": "Chris Rensel-Smith",
+      "project": "A short game built from connected systems",
+      "cat": "games",
+      "work": ["games"],
+      "how": [],
+      "room": null,
+      "table": null,
+      "plain": "Chris is making a short game in Unity. He says the individual systems exist, and he is working to make them interact so visitors can play a complete slice.",
+      "desc": "Reported building individual Unity game systems; their integration and a playable demonstration remain to be shown.",
+      "claim": "I can create multiple systems in a game and link them together into a fun experience.",
+      "fam": ["What systems have you built for the game?", "What happens when two systems interact?"],
+      "pro": "What playable test shows that the systems work together as one game?",
+      "lens": {"d": "Why use Unity rather than another engine, and how did that choice affect integration?"},
+      "poster": "posters/chris-rensel-smith.html",
+      "linkedin": "",
+      "photo": "",
+      "approved": false,
+      "placeholder": true
+    },
+    {
+      "id": "student-charles-stremel",
+      "name": "Charles Stremel",
+      "project": "Decoding embedded-device management traffic",
+      "cat": "security",
+      "work": ["security"],
+      "how": ["field"],
+      "room": null,
+      "table": null,
+      "plain": "Charles is building a Wireshark add-on that reads messages sent to manage small devices. He reports a first outline of the decoder and still needs to test it with recorded messages.",
+      "desc": "Developing a Lua decoder for Zephyr device-management messages; packet-capture validation and a device demonstration remain planned.",
+      "claim": "I know how to compare an SMP packet with Zephyr’s specification and decode its header in Wireshark.",
+      "fam": ["What can your decoder show about a device message?", "How will you know it read a packet correctly?"],
+      "pro": "Which sample captures and expected fields will validate the decoder against Zephyr’s SMP specification?",
+      "lens": {"d": "Why build a Wireshark decoder instead of a Python parser or general system-setup project?"},
+      "poster": "posters/charles-stremel.html",
+      "linkedin": "",
+      "photo": "",
+      "approved": false,
+      "placeholder": true
+    },
+    {
+      "id": "student-kevin-crapo",
+      "name": "Kevin Crapo",
+      "project": "A D&D character creator with an AWS backend",
+      "cat": "cloud",
+      "work": ["cloud", "web"],
+      "how": [],
+      "room": null,
+      "table": null,
+      "plain": "Kevin plans a D&D character creator that saves characters for later use. He is studying AWS cloud tools for its back end, but says the application and its connections are still to be built.",
+      "desc": "Completed early AWS labs; plans a serverless backend and mobile-friendly D&D character creator, with application integration still pending.",
+      "claim": "I can build and deploy a serverless API by creating functions with Lambda and routing HTTP requests through API Gateway.",
+      "fam": ["What will players save in the character creator?", "How will a player find a character later?"],
+      "pro": "What deployed test will show create, save, retrieve, and update through the AWS backend?",
+      "lens": {"d": "Why connect AWS training to the character creator rather than keep certification work separate?"},
+      "poster": "posters/kevin-crapo.html",
+      "linkedin": "",
+      "photo": "",
+      "approved": false,
+      "placeholder": true
     }
   ]
 };

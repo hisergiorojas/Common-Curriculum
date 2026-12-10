@@ -91,6 +91,7 @@ a{color:inherit}
 .row .pj{font-size:14.5px;line-height:1.3;color:var(--muted)}
 .row .where{text-align:right;font-size:13.5px;color:var(--muted);white-space:nowrap}
 .row .where b{display:block;color:var(--bay);font:700 14px/1.3 var(--display)}
+.row.now{border-color:var(--bay);box-shadow:inset 0 0 0 1px var(--bay)}
 .tag{display:inline-block;font:700 11px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--bay);margin-left:6px}
 .tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:5px}
 
@@ -131,12 +132,22 @@ body.pg #view{height:100%}
 .one>.visited{position:absolute;z-index:0;right:14px;bottom:10px;pointer-events:none}
 .visited .stamp{width:108px}
 .draftnote{font:600 12.5px/1.3 var(--body);color:var(--muted)}
+.steps{display:flex;gap:8px;flex:none}
+.steps button{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;padding:0;border:1.5px solid var(--bay);background:var(--bay);color:var(--white);cursor:pointer}
+.steps button.back{background:var(--white);color:var(--bay)}
+.steps button:disabled{opacity:.3;cursor:default}
+.steps svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 img.photo{object-fit:cover}
 .btn.ghost{background:var(--white);color:var(--bay)}
 .btn.ghost:hover{background:var(--mist)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .two .btn{padding:10px 10px;font-size:14.5px}
 .made{font-size:13px;line-height:1.4;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:12px 0 10px;padding:0}
+.tags li{font:600 12.5px/1.25 var(--display);padding:5px 10px;border-radius:999px;background:var(--bay);color:var(--white)}
+.tags.below{margin:0 0 16px;gap:5px}
+.tags.below li{font-size:11px;padding:3px 8px}
+.tags li.how{background:transparent;color:var(--bay);box-shadow:inset 0 0 0 1.5px var(--bay)}
 .draft{display:inline-block;font:700 10.5px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;border-radius:4px;padding:3px 5px;margin-left:6px;vertical-align:middle}
 .nav{display:flex;gap:10px;padding:10px 16px 16px}
 .nav button{flex:1;border-radius:12px;padding:13px 12px;font:700 16px/1.2 var(--display);border:1.5px solid var(--bay);background:var(--bay);color:var(--white)}
@@ -160,14 +171,19 @@ img.photo{object-fit:cover}
 .slide.bay .pill.o{background:transparent;color:var(--white)}
 .logo{display:block;height:auto}
 .mast .logo{width:214px;max-width:62%;margin:0 0 8px -3px}
-.hero .logo{grid-column:1 / -1;justify-self:end;width:138px;margin:-2px -4px 0 0}
+/* the logo sits above the photo, the same width as the photo */
+.hero .side{display:flex;flex-direction:column;align-items:center;gap:8px}
+.hero .logo{width:96px;display:block}
 .hero{flex:none;background:var(--bay);color:var(--white);padding:18px 22px 20px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
 .hero .photo{width:96px;height:96px;border-radius:18px;font-size:30px;background:rgba(255,255,255,.16);color:var(--white)}
 .hero .k{color:#c5d5e5;margin-bottom:4px}
 .hero .name{font-size:30px;margin-bottom:10px}
 .hero .name.long{font-size:24px}
-.hero .pill{background:var(--white);color:var(--bay)}
+/* room and table: small, always on one line */
+.hero .pills{flex-wrap:nowrap;gap:6px}
+.hero .pill{background:var(--white);color:var(--bay);font-size:12.5px;padding:4px 10px;white-space:nowrap;border:1.5px solid var(--white)}
 .hero .pill.o{background:transparent;color:var(--white)}
+.hero .name,.hero .name.long{margin-bottom:7px}
 .body{padding:20px 22px 14px;display:flex;flex-direction:column;gap:18px}
 .sec{display:flex;flex-direction:column;gap:8px}
 .claimbox{background:var(--mist);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
@@ -191,6 +207,13 @@ img.photo{object-fit:cover}
 .stamp.in{animation:thump .42s cubic-bezier(.2,.9,.3,1.2) both}
 @keyframes thump{from{transform:rotate(var(--r,-8deg)) scale(1.8);opacity:0}60%{opacity:.92}to{transform:rotate(var(--r,-8deg)) scale(1);opacity:.92}}
 @media (prefers-reduced-motion:reduce){.stamp.in{animation:none}}
+/* the stamp screen, once stamped: the stamp gets smaller and a box for a sentence or two about this student sits beside it */
+.stampzone.noted{align-items:stretch;gap:12px}
+.one.fromtop .stampzone.noted .target,.one.fromtop .stampzone.noted .stamp{width:100px;height:100px}
+.stampzone.noted textarea{flex:1;min-width:0;min-height:0;height:100px;padding:9px 12px;font-size:16px;line-height:1.35;resize:none}
+.stampline{font-size:13.5px;line-height:1.35;color:var(--muted);margin-top:-6px}
+.stampline b{color:var(--bay);font-weight:700}
+@media (max-height:700px){.stampline .more{display:none}}
 /* the stamp screen: next students on one line each, so the screen never needs a scroll */
 .one.fromtop .row{padding:8px 12px}
 .one.fromtop .row>span:nth-child(2){min-width:0}
@@ -205,7 +228,7 @@ img.photo{object-fit:cover}
   .nav button{padding:12px}
   .one{padding:14px 20px;gap:12px}
   .hero{padding:12px 20px 16px;gap:8px 14px}
-  .hero .logo{width:128px}
+  .hero .logo{width:80px}
   .hero .photo{width:80px;height:80px;font-size:26px;border-radius:16px}
   .hero .name{font-size:27px;margin-bottom:8px}
   .hero .name.long{font-size:21px}
@@ -247,6 +270,9 @@ img.photo{object-fit:cover}
 .slot em{font:600 14px/1.2 var(--display);font-style:normal;color:var(--ink)}
 .room{font:700 13px/1.3 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--bay);border-bottom:1px solid var(--line);padding-bottom:6px}
 /* the who-I-am card at the end of each stop and of the question screen */
+/* the Tour tab: who the visitor is, as a small button beside the heading */
+.headrow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px}
+.whobtn{flex:none;border-radius:999px;padding:7px 12px;font:600 13px/1.2 var(--display);color:var(--bay);background:var(--white);border:1.5px solid var(--line);cursor:pointer}
 .whocard{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;background:var(--white);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:6px}
 .sheet .whocard{flex:none;margin:0 16px;border-radius:12px;background:var(--paper)}
 .sheet .whocard>span{flex:1 1 150px;font-size:13.5px}
@@ -278,6 +304,10 @@ textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px 
 .rolepill{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px 0 10px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font:600 13px/1 var(--display);color:var(--bay);cursor:pointer;flex:none;white-space:nowrap}
 .rolepill svg{width:18px;height:18px;fill:none;stroke:var(--bay);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .rolepill:hover{border-color:var(--ocean);background:var(--mist)}
+/* on a student's top bar the pill is icon-only, since the Draft mark and the two arrows share the row */
+.bar .rolepill{width:36px;height:36px;padding:0;justify-content:center}
+.bar .rolepill span{display:none}
+.bar .id.eyebrow{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rolesheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;background:rgba(28,42,66,.45)}
 .rolesheet .box{width:100%;max-width:560px;max-height:85vh;overflow:auto;background:var(--paper);border-radius:18px 18px 0 0;padding:14px 16px calc(24px + env(safe-area-inset-bottom))}
 .rolesheet .grip{display:block;width:36px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 12px}
@@ -327,8 +357,16 @@ textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px 
    This page holds the design and the wording only. The data format is described in capstone-festival-site.md. */
 const DATA=window.FESTIVAL_DATA||{areas:{},students:[]};
 const TOURS=DATA.tours||{}; /* faculty tours: one ordered list per lens, each entry {id, why, ask}; drafted in capstone-festival-faculty-tours.md */
-const tour=k=>(TOURS[k]||[]).filter(e=>e&&byId(e.id));
+const tourOf=k=>(TOURS[k]||[]).filter(e=>e&&byId(e.id));
+/* A faculty question is a "how" tag. Its tour is the curated list for the question the tag maps to, kept to students who carry the tag; an empty cut falls back to the whole list. */
+const lensOf=k=>LENS_FOR[k]||(LENS[k]?k:"d");
+function facultyList(k){ if(!k||k==="any") return []; const L=tourOf(lensOf(k)), cut=L.filter(e=>has(byId(e.id),"how",k)); return cut.length?cut:L; }
+const tourFor=k=>k==="admin"?tourOf("admin"):facultyList(k);
 const CATS=DATA.areas||{};
+/* Two kinds of tag on each student: what the work is (work) and how the work was done (how).
+   A tag becomes a menu option when three or more students carry it. Without tags, the menus fall back to the areas and the three lenses. */
+const TAGS=DATA.tags||{}, WORK=TAGS.work||{}, HOW=TAGS.how||{};
+const MENU_MIN=3;
 const LENS={
   d:{label:"How students made decisions",line:"What they chose, what else they considered, and what the choice cost."},
   x:{label:"How students worked across domains",line:"Where a second field of knowledge changed the work."},
@@ -344,6 +382,11 @@ const ICON={
   d:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6c0 3 3 4 6 5s6 2 6 5v2M6 9c0 3 3 4 6 5"/><circle cx="6" cy="3" r="1.5"/><circle cx="18" cy="21" r="1.5"/><circle cx="18" cy="3" r="1.5"/><path d="M18 3v4"/></svg>',
   x:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg>',
   a:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>',
+  ml:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>',
+  cloud:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg>',
+  mobile:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2"/></svg>',
+  sim:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14l2-5h14l2 5v4H3z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/><path d="M7 9V6h10v3"/></svg>',
+  how:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg>',
   star:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>'
 };
 const ROLES={
@@ -362,11 +405,20 @@ const ROLE_ICON={
 };
 const UNIVERSAL="What was the hardest decision you made, and what did you give up by making it?";
 const S=(DATA.students||[]).filter(r=>r&&r.id&&r.name).map(r=>Object.assign({first:String(r.name).split(" ")[0],project:"",cat:"",desc:"",plain:"",claim:"",pro:"",room:null,table:null},r,
-  {fam:Array.isArray(r.fam)?r.fam:[],tags:Array.isArray(r.tags)?r.tags:[],lens:r.lens||{},approved:!!(DATA.allApproved||r.approved)}));
+  {fam:Array.isArray(r.fam)?r.fam:[],tags:Array.isArray(r.tags)?r.tags:[],lens:r.lens||{},work:Array.isArray(r.work)?r.work:[],how:Array.isArray(r.how)?r.how:[],approved:!!(DATA.allApproved||r.approved)}));
 const hasRooms=S.some(s=>s.room!=null);
 // Shown on a student's first screen until the data file gives that student a room. Set to null to show nothing.
 const PLACE_HOLDER={room:"X",table:"Y"};
 const area=s=>CATS[s.cat]||"";
+const has=(s,kind,k)=>kind==="work"?(s.work.length?s.work.includes(k):s.cat===k):(s.how.length?s.how.includes(k):!!s.lens[k]);
+function menu(kind){
+  const labels=kind==="work"?WORK:HOW;
+  if(!Object.keys(labels).length) return kind==="work"?Object.entries(CATS):Object.entries(LENS).map(([k,v])=>[k,v.label]);
+  const n={}; S.forEach(s=>s[kind].forEach(k=>n[k]=(n[k]||0)+1));
+  return Object.keys(labels).filter(k=>(n[k]||0)>=MENU_MIN).sort((a,b)=>n[b]-n[a]).map(k=>[k,labels[k]]);
+}
+/* The faculty question that fits a how tag: AI tags get the AI question, another field gets the across-domains question, the rest get the decision question. */
+const LENS_FOR={ai:"a",field:"x"};
 const place=s=>s.room!=null?`Room ${s.room}`+(s.table!=null?` · Table ${s.table}`:""):"";
 
 
@@ -375,7 +427,7 @@ const LOGO_WHITE=`<img class="logo" alt="Cal State Monterey Bay" src="data:image
 /* Where "Share my visit" sends a visitor's summary: the web app address of the script attached to the festival spreadsheet.
    Empty means the button only shows what would be shared and sends nothing. */
 const SHARE_URL="https://script.google.com/macros/s/AKfycbymeB9ckvNwwMs-32yeGJGIcDkIL2kRruZTa4jp3t66yL_ekM9LJXuqhhVek_d-V7bp/exec";
-const PAGE_ID="capstone-festival-site 2026-11-23";
+const PAGE_ID="capstone-festival-site 2026-12-08";
 
 const byId=id=>S.find(s=>s.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -385,13 +437,15 @@ const order=ids=>ids.slice().sort((a,b)=>{const x=byId(a),y=byId(b);return (x.ro
 
 /* A visitor's answers stay on their own device. */
 const KEY="capstone-festival-passport-v2";
-const fresh=()=>({role:null,sub:null,route:[],seen:[],stamps:{},list:[],cur:null,seed:Math.floor(Math.random()*7)});
+const fresh=()=>({role:null,sub:null,route:[],seen:[],stamps:{},notes:{},list:[],cur:null,seed:Math.floor(Math.random()*7)});
 let st=fresh();
 try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&typeof j==="object")st=Object.assign(st,j);}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}};
 /* A phone can hold answers from an earlier list of students (the made-up ones, or a student since removed). Drop what no longer matches anyone, so the stamp count agrees with the circles. */
+if(!st.notes||typeof st.notes!=="object") st.notes={};
 if(S.length){
   if(!st.stamps||typeof st.stamps!=="object") st.stamps={};
+  Object.keys(st.notes).filter(id=>!byId(id)).forEach(id=>delete st.notes[id]);
   const stale=Object.keys(st.stamps).filter(id=>!byId(id));
   if(!Array.isArray(st.route)) st.route=[]; if(!Array.isArray(st.seen)) st.seen=[];
   if(!Array.isArray(st.list)) st.list=[]; st.list=st.list.filter(id=>byId(id)); /* the hiring manager's shortlist */
@@ -448,13 +502,13 @@ function buildRoute(){
   if(r==="family"){ const me=byId(sub);
     const rest=mostAlike(me,T.filter(s=>s.id!==me.id));
     list=[me,rest[0],rest[1]].filter(Boolean); st.route=list.map(s=>s.id); save(); return; }
-  const lensed=T.filter(s=>s.lens[sub]), inCat=T.filter(s=>s.cat===sub);
-  if(r==="faculty"&&tour(sub).length){ st.route=tour(sub).map(e=>e.id); save(); return; }
-  if(r==="admin"&&tour("admin").length){ st.route=tour("admin").map(e=>e.id); save(); return; }
-  if(r==="faculty") list=onePerRoom(lensed.length?lensed:T,4);
+  const lensed=T.filter(s=>has(s,"how",sub)), inCat=T.filter(s=>has(s,"work",sub));
+  if(r==="faculty"&&sub!=="any"&&facultyList(sub).length){ st.route=facultyList(sub).map(e=>e.id); save(); return; }
+  if(r==="admin"&&tourOf("admin").length){ st.route=tourOf("admin").map(e=>e.id); save(); return; }
+  if(r==="faculty") list=onePerRoom(sub!=="any"&&lensed.length?lensed:T,4);
   else if(r==="admin") list=onePerRoom(T,5);
   else if(sub==="any") list=r==="student"?coverage(T,5):onePerRoom(T,4);
-  else if(inCat.length){ const three=inCat.slice(0,3), out=T.filter(s=>s.cat!==sub); let fourth=pick(out,1);
+  else if(inCat.length){ const three=inCat.slice(0,3), out=T.filter(s=>!has(s,"work",sub)); let fourth=pick(out,1);
     if(r==="student"){ const w={}; three.forEach(s=>s.tags.forEach(t=>w[t]=(w[t]||0)+1)); const best=out.map((s,i)=>({s,i,n:liking(s,w)})).sort((a,b)=>b.n-a.n||a.i-b.i)[0]; if(best&&best.n>0) fourth=[best.s]; }
     st.route=three.concat(fourth).map(s=>s.id); save(); return; }
   else list=onePerRoom(T,4);
@@ -462,26 +516,26 @@ function buildRoute(){
 }
 function nextTwo(cur){
   const me=byId(cur), seen=new Set(st.seen.concat([cur]));
-  const fits=s=>st.role==="faculty"?!!s.lens[st.sub]:(st.role==="employer"||st.role==="student")&&st.sub!=="any"?s.cat===st.sub:false;
+  const fits=s=>st.sub==="any"?false:st.role==="faculty"?has(s,"how",st.sub):(st.role==="employer"||st.role==="student")?has(s,"work",st.sub):false;
   const planned=st.route.filter(id=>!seen.has(id)&&!st.stamps[id]).map(byId).filter(Boolean);
   const pool=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id));
   for(const k in WHY) delete WHY[k];
-  if(st.role==="admin"&&tour("admin").length){ const T=tour("admin"), nx=T.filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]="Stop "+(T.indexOf(e)+1)+" · "+e.why; if(nx.length) return nx.map(e=>byId(e.id)); }
-  if(st.role==="faculty"&&tour(st.sub).length){ const nx=tour(st.sub).filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]=e.why; return nx.map(e=>byId(e.id)); }
+  if(st.role==="admin"&&tourOf("admin").length){ const T=tourOf("admin"), nx=T.filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]="Stop "+(T.indexOf(e)+1)+" · "+e.why; if(nx.length) return nx.map(e=>byId(e.id)); }
+  if(st.role==="faculty"&&facultyList(st.sub).length){ const nx=facultyList(st.sub).filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]=e.why; return nx.map(e=>byId(e.id)); }
   if(st.role==="employer"&&st.list.length){ const stars=st.list.map(byId).filter(Boolean), like=s=>stars.reduce((n,x)=>n+Math.max(0,alike(x,s)),0);
     const open=planned.concat(pool).filter(s=>!st.list.includes(s.id)).sort((x,y)=>like(y)-like(x)||(fits(y)-fits(x))||(st.route.includes(y.id)-st.route.includes(x.id)));
     /* one pick in the chosen area and one from another area, each the closest to the shortlist; with "Any of these" there is no area, so the two closest */
-    const hasArea=st.sub&&st.sub!=="any", inA=hasArea?open.filter(s=>s.cat===st.sub):open, outA=hasArea?open.filter(s=>s.cat!==st.sub):[];
+    const hasArea=st.sub&&st.sub!=="any", inA=hasArea?open.filter(s=>has(s,"work",st.sub)):open, outA=hasArea?open.filter(s=>!has(s,"work",st.sub)):[];
     const nx=hasArea?[inA[0],outA[0]].filter(Boolean):open.slice(0,2); if(nx.length<2) for(const s of open) if(!nx.includes(s)&&nx.length<2) nx.push(s);
     for(const s of nx){ const b=stars.map(x=>({x,n:alike(x,s)})).sort((a,c)=>c.n-a.n)[0]; const sh=s.tags.filter(t=>b.x.tags.includes(t)).slice(0,2).join(", ");
-      WHY[s.id]=(hasArea&&s.cat!==st.sub?(area(s)||"Another area")+" · ":"")+"Like "+b.x.first+(sh?" · "+sh:s.cat===b.x.cat?" · same area":""); }
+      WHY[s.id]=(hasArea&&!has(s,"work",st.sub)?(area(s)||"Another area")+" · ":"")+"Like "+b.x.first+(sh?" · "+sh:s.cat===b.x.cat?" · same area":""); }
     return nx; }
   if(st.role==="student"&&st.sub!=="any"){ const w=picture(), rank=l=>l.slice().sort((x,y)=>liking(y,w)-liking(x,w)||(st.route.includes(y.id)-st.route.includes(x.id)));
-    const open=planned.concat(pool), inA=rank(open.filter(s=>s.cat===st.sub)), outA=rank(open.filter(s=>s.cat!==st.sub));
+    const open=planned.concat(pool), inA=rank(open.filter(s=>has(s,"work",st.sub))), outA=rank(open.filter(s=>!has(s,"work",st.sub)));
     const safe=inA[0], stretch=outA.find(s=>liking(s,w)>0)||outA[0];
     const nx=[safe,stretch].filter(Boolean); if(nx.length<2) for(const s of inA.concat(outA)) if(!nx.includes(s)&&nx.length<2) nx.push(s);
     const plain=t=>!(t.startsWith(st.sub)||st.sub.startsWith(t)), say=l=>l.filter(plain).slice(0,2).join(", ");
-    for(const s of nx){ const sh=say(shared(s,w)); WHY[s.id]=s.cat===st.sub?(sh?"Same area · also "+sh:"Same area"):(area(s)||"Another area")+(sh?" · also "+sh:" · something different"); }
+    for(const s of nx){ const sh=say(shared(s,w)); WHY[s.id]=has(s,"work",st.sub)?(sh?"Same area · also "+sh:"Same area"):(area(s)||"Another area")+(sh?" · also "+sh:" · something different"); }
     return nx; }
   if(st.role==="student"&&st.sub==="any"&&planned.length<2) return planned.concat(coverage(pool,2-planned.length,S.filter(s=>seen.has(s.id)||st.stamps[s.id]).concat(planned)));
   const others=pool
@@ -497,8 +551,7 @@ function render(){
   if(h==="my") return my();
   if(h==="me") return me();
   if(h.startsWith("student-")&&byId(h)) return show(h);
-  if(h==="route"&&(st.cur||st.route.length)) return go(st.cur||st.route[0]);
-  if(h==="route"&&st.role) return ask();
+  if(h==="route") return tour();
   return start();
 }
 
@@ -526,27 +579,27 @@ function start(){
       <ul class="choices">${Object.entries(ROLES).map(([k,v])=>`<li><button class="choice" type="button" data-role="${k}"><b>${esc(v.label)}</b><i aria-hidden="true">›</i></button></li>`).join("")}</ul></section>
     <div class="tail"><div class="count"><span class="mini" aria-hidden="true">${stamp("front",true,false)}</span>
         <p><b>${stampCount()?`${stampCount()} of ${S.length} stamps so far`:`${S.length} stamps to collect`}</b>Your passport lives on this phone. No sign-in.</p></div>
-      <p class="proto">${DATA.sample?"Prototype. The students and projects on this page are made up, and the links on each page are samples.":S.length?"Each student's pages were drafted by AI from their Interactive Poster. A page marked Draft has not been approved by the student yet.":"The student pages are being prepared."}</p></div>
+      <p class="proto">${DATA.sample?"Prototype. The students and projects on this page are made up, and the links on each page are samples.":S.length?"Each student's pages were drafted by AI from their course submissions. A page marked Draft has not been approved by the student yet.":"The student pages are being prepared."}</p></div>
   </div>${tabs("route",true)}`;
 }
 
 /* Who the visitor said they are, with a way to change it. Changing keeps the stamps; only the role and route go. */
 function subLabel(){ const r=st.role, k=st.sub; if(!k) return "";
   if(r==="family"){ const s=byId(k); return s?"Here for "+s.first:""; }
-  if(r==="faculty") return LENS[k]?LENS[k].label:"";
   if(k==="any") return r==="employer"?"Any field":"A mix";
-  return CATS[k]||"";
+  if(r==="faculty") return HOW[k]||(LENS[k]?LENS[k].label:"");
+  return WORK[k]||CATS[k]||"";
 }
 const ROLE_SHORT={family:"Family",employer:"Hiring",faculty:"Faculty",admin:"Admin",student:"Student"};
-function rolePill(){ const r=st.role; if(!r) return ""; return `<button class="rolepill" type="button" data-roles="1" aria-label="${esc(ROLES[r].label)}. Change who I am">${ROLE_ICON[r]}${ROLE_SHORT[r]}</button>`; }
+function rolePill(){ const r=st.role; if(!r) return ""; return `<button class="rolepill" type="button" data-roles="1" aria-label="${esc(ROLES[r].label)}. Change who I am">${ROLE_ICON[r]}<span>${ROLE_SHORT[r]}</span></button>`; }
 function roleHead(){ return `<div class="rolehead"><p class="eyebrow">${esc(ROLES[st.role].label)}</p>${rolePill()}</div>`; }
 const CHEV=`<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>`;
 const CHECK=`<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>`;
 function subQuestion(){ return {student:"What are you curious about?",employer:"What kind of work do you hire for?",faculty:"What would you like to see today?",family:"Who are you here for?"}[st.role]||""; }
 function subOptions(){
   const r=st.role;
-  if(r==="faculty") return Object.entries(LENS).map(([k,v])=>({k,label:v.label,icon:ICON[k]||""}));
-  if(r==="student"||r==="employer") return [...Object.entries(CATS).map(([k,v])=>({k,label:v,icon:ICON[k]||""})),{k:"any",label:r==="employer"?"Any of these":"Show me a mix",icon:ICON.mix}];
+  if(r==="faculty") return [...menu("how").map(([k,v])=>({k,label:v,icon:ICON[k]||ICON.how})),{k:"any",label:"Show me a mix",icon:ICON.mix}];
+  if(r==="student"||r==="employer") return [...menu("work").map(([k,v])=>({k,label:v,icon:ICON[k]||ICON.how})),{k:"any",label:r==="employer"?"Any of these":"Show me a mix",icon:ICON.mix}];
   return null;
 }
 function openRoles(view){
@@ -585,13 +638,14 @@ function ask(){
     <div class="letters" id="letters" aria-label="Jump to a first letter">${letters.map(L=>`<button class="letter" type="button" data-letter="${L}">${L}</button>`).join("")}</div>
     <ul class="rows" id="names"></ul>`;
   else if(r==="faculty") body=`<h1 class="h-q">What would you like to see today?</h1>
-    <div class="tiles">${Object.entries(LENS).map(([k,v])=>`<button class="tile wide" type="button" data-sub="${k}">${ICON[k]}<span><b>${esc(v.label)}</b><small>${esc(v.line)}</small></span></button>`).join("")}</div>
+    <div class="tiles">${menu("how").map(([k,v])=>`<button class="tile wide" type="button" data-sub="${k}">${ICON[k]||ICON.how}<span><b>${esc(v)}</b><small>${facultyList(k).length} students</small></span></button>`).join("")}
+    <button class="tile wide" type="button" data-sub="any">${ICON.mix}<span><b>Show me a mix</b><small>Four students, spread out</small></span></button></div>
     <p class="muted">Each question has its own tour, in an order chosen for it. Visit next follows the tour, and the Students tab shows the whole list.</p>`;
   else if(r==="admin"){ buildRoute(); st.seen=[]; return go(st.route[0]); }
   else body=`<h1 class="h-q">${r==="employer"?"What kind of work do you hire for?":"What are you curious about?"}</h1>
-    <div class="tiles">${Object.entries(CATS).map(([k,v])=>{ const c=S.filter(s=>s.cat===k).length;
-      return `<button class="tile" type="button" data-sub="${k}">${ICON[k]||""}<span><b>${esc(v)}</b><small>${c===1?"1 student":c+" students"}</small></span></button>`; }).join("")}
-    <button class="tile wide" type="button" data-sub="any">${ICON.mix}<span><b>${r==="employer"?"Any of these":"Show me a mix"}</b><small>One table from each area</small></span></button></div>`;
+    <div class="tiles">${menu("work").map(([k,v])=>{ const c=S.filter(s=>has(s,"work",k)).length;
+      return `<button class="tile" type="button" data-sub="${k}">${ICON[k]||ICON.how}<span><b>${esc(v)}</b><small>${c===1?"1 student":c+" students"}</small></span></button>`; }).join("")}
+    <button class="tile wide" type="button" data-sub="any">${ICON.mix}<span><b>${r==="employer"?"Any of these":"Show me a mix"}</b><small>${r==="employer"?"Four students, spread out":"A walk across the program"}</small></span></button></div>`;
   view.innerHTML=`<div class="wrap">${roleHead()}${body}</div>${tabs("route",true)}`;
   if(r==="family"){ const inp=document.getElementById("who"), lets=document.getElementById("letters"); let L="";
     const row=s=>`<li><button class="row" type="button" data-sub="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span><br><span class="pj">${esc(s.project)}</span></span><span></span></button></li>`;
@@ -629,38 +683,48 @@ function nextRows(nx){
 /* Faculty tours: how far along the written answers are, and the switch when they are done */
 const tourSeen=e=>st.seen.includes(e.id)||!!st.stamps[e.id];
 const tourKey=()=>st.role==="faculty"?st.sub:st.role==="admin"?"admin":null;
-function tourLeft(){ const k=tourKey(); if(!k) return ""; const w=tour(k).filter(e=>!e.ask), left=w.filter(e=>!tourSeen(e)).length; return w.length&&left?` · ${left} left on ${k==="admin"?"your tour":"this question"}`:""; }
-function tourDone(){ const k=tourKey(); if(!k) return ""; const w=tour(k).filter(e=>!e.ask); if(!w.length||w.some(e=>!tourSeen(e))) return "";
+function tourLeft(){ const k=tourKey(); if(!k) return ""; const w=tourFor(k).filter(e=>!e.ask), left=w.filter(e=>!tourSeen(e)).length; return w.length&&left?` · ${left} left on ${k==="admin"?"your tour":"this question"}`:""; }
+function tourDone(){ const k=tourKey(); if(!k) return ""; const w=tourFor(k).filter(e=>!e.ask); if(!w.length||w.some(e=>!tourSeen(e))) return "";
   if(k==="admin") return `<p class="muted" style="margin:0 0 8px">You have seen all ${w.length} stops on your tour. Visit next now picks from the rest of the program.</p>`;
-  return `<p class="muted" style="margin:0 0 8px">You have seen all ${w.length} students who wrote an answer to <b>${esc(LENS[st.sub].label)}</b>.</p>`; }
-function tourSwitch(nx){ if(st.role!=="faculty"||!tour(st.sub).length) return ""; const w=tour(st.sub).filter(e=>!e.ask); if(w.some(e=>!tourSeen(e))) return "";
-  return `<p class="k" style="margin-top:14px">Keep going with another question</p><div class="tiles">${Object.entries(LENS).filter(([k])=>k!==st.sub).map(([k,v])=>`<button class="tile wide" type="button" data-sub="${k}">${ICON[k]}<span><b>${esc(v.label)}</b><small>${tour(k).filter(e=>!e.ask).length} students wrote an answer</small></span></button>`).join("")}</div>`; }
+  return `<p class="muted" style="margin:0 0 8px">You have seen all ${w.length} students on <b>${esc(subLabel())}</b>.</p>`; }
+function tourSwitch(nx){ if(st.role!=="faculty"||!facultyList(st.sub).length) return ""; const w=facultyList(st.sub).filter(e=>!e.ask); if(w.some(e=>!tourSeen(e))) return "";
+  return `<p class="k" style="margin-top:14px">Keep going with another question</p><div class="tiles">${menu("how").filter(([k])=>k!==st.sub).map(([k,v])=>`<button class="tile wide" type="button" data-sub="${k}">${ICON[k]||ICON.how}<span><b>${esc(v)}</b><small>${facultyList(k).filter(e=>!e.ask).length} students</small></span></button>`).join("")}</div>`; }
+/* First screen: only the work tags beyond the one already shown above the name. Second screen: the how tags. */
+function tagRow(s,kind){
+  const li=kind==="how"?s.how.filter(k=>HOW[k]).map(k=>`<li class="how">${esc(HOW[k])}</li>`)
+    :s.work.filter(k=>WORK[k]&&k!==s.cat).map(k=>`<li>${esc(WORK[k])}</li>`);
+  return li.length?`<ul class="tags${kind==="how"?" below":""}" aria-label="${kind==="how"?"How the work was done":"Also"}">${li.join("")}</ul>`:"";
+}
 function pages(s){
   const fam=st.role==="family", mine=fam&&s.id===st.sub, f=esc(s.first);
-  const q=(fam?s.fam.concat([UNIVERSAL]):[st.role==="faculty"&&s.lens[st.sub]?s.lens[st.sub]:(s.pro||UNIVERSAL)]).filter(Boolean);
+  const lk=st.role==="faculty"?(LENS_FOR[st.sub]||(LENS[st.sub]?st.sub:"d")):null, fq=lk&&(s.lens[lk]||s.lens.d);
+  const q=(fam?s.fam.concat([UNIVERSAL]):[fq||s.pro||UNIVERSAL]).filter(Boolean);
   const P=[];
-  const stopAt=st.role==="admin"?tour("admin").findIndex(e=>e.id===s.id):-1, stopWhy=stopAt>=0?tour("admin")[stopAt].why:"";
+  const stopAt=st.role==="admin"?tourOf("admin").findIndex(e=>e.id===s.id):-1, stopWhy=stopAt>=0?tourOf("admin")[stopAt].why:"";
   const about=st.role==="admin"&&s.id===st.route[0]?`<p class="k">About this capstone <span class="draft">Draft wording</span></p>
-    <p class="t">Each student in this capstone built an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.</p>
-    <p class="t">Students present at their own laptops. Your tour has five stops, one from each area of work, chosen to show the range of the program.</p>`:"";
+    <p class="t">Each student in this capstone is preparing an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.</p>
+    <p class="t">Students present at their own laptops. Your tour has five stops, chosen to show the range of the program.</p>`:"";
   /* 1. who the student is, and what they did */
-  P.push({who:1,pre:`<header class="hero">${LOGO_WHITE}${photo(s,f)}
+  P.push({who:1,pre:`<header class="hero"><div class="side">${LOGO_WHITE}${photo(s,f)}</div>
       <div><p class="k">${mine?"You are here for":stopAt>=0?"Stop "+(stopAt+1)+" · "+esc(area(s)):esc(area(s))}</p><h1 class="name${s.name.length>18?" long":""}">${esc(s.name)}</h1>
         ${s.room!=null?`<div class="pills"><span class="pill">Room ${esc(s.room)}</span>${s.table!=null?`<span class="pill o">Table ${esc(s.table)}</span>`:""}</div>`
           :PLACE_HOLDER?`<div class="pills"><span class="pill">Room ${PLACE_HOLDER.room}</span><span class="pill o">Table ${PLACE_HOLDER.table}</span></div>`:""}</div></header>`,
-    h:`${stopWhy?`<p class="k">Why this stop</p><p class="t">${esc(stopWhy)}</p>`:""}${about}<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>
-    <p class="made">Drafted by AI from ${f}'s Interactive Poster. ${s.approved?`Read and approved by ${f}.`:`${f} has not approved this page yet.`}</p>
+    h:`${stopWhy?`<p class="k">Why this stop</p><p class="t">${esc(stopWhy)}</p>`:""}${about}<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>${tagRow(s,"work")}
+    <p class="made">${s.placeholder?`Generated by AI — yet to be reviewed by ${esc(s.name)}. No Poster Version 1 was submitted.`:`Drafted by AI from ${f}'s course submissions. ${s.approved?`Read and approved by ${f}.`:`${f} has not approved this page yet.`}`}</p>
     ${st.stamps[s.id]?`<span class="visited" role="img" aria-label="You stamped your visit to ${f}">${stamp(s.id,false,false)}</span>`:""}`});
   /* 2. what it shows, and what to ask */
-  P.push({q:1,h:`${s.claim?`<section class="claimbox"><p class="k">${fam?"What this shows about "+f:f+"'s claim"}</p><p class="claim">${esc(s.claim)}</p></section>`:""}
+  P.push({q:1,h:`${s.claim?`<section class="claimbox"><p class="k">${s.placeholder?"Proposed claim from earlier coursework":fam?"What this shows about "+f:f+"'s claim"}</p><p class="claim">${esc(s.claim)}</p></section>`:""}${tagRow(s,"how")}
     <p class="k">${q.length>1?"Questions you can ask "+f:"A question to ask "+f}</p><ul class="asks">${q.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`});
   /* 3. stamp, then who to visit next */
   const ts=st.stamps[s.id], nx=nextTwo(s.id);
   P.push({top:1,h:`<p class="k">Stamp your visit</p>
-    <div class="stampzone"><button class="target${ts?" done":""}" type="button" data-stamp="${s.id}" aria-pressed="${!!ts}">${ts?stamp(s.id,false,justStamped===s.id):"Tap to stamp your visit"}</button>
-      <p>${ts?`<b>Stamped ${new Date(ts).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b>Tap the stamp to undo.`:`${place(s)?`<b>${place(s)}</b>`:""}Stamp your passport when you have visited ${f}.`}</p></div>
+    ${ts?`<div class="stampzone noted"><button class="target done" type="button" data-stamp="${s.id}" aria-pressed="true" aria-label="Stamped. Tap to undo.">${stamp(s.id,false,justStamped===s.id)}</button>
+      <textarea id="note-${s.id}" data-note="${s.id}" maxlength="300" aria-label="A sentence or two about ${f} (optional)" placeholder="A sentence or two about ${f} (optional)">${esc(st.notes[s.id]||"")}</textarea></div>
+    <p class="stampline"><b>Stamped ${new Date(ts).toLocaleDateString("en-US",{month:"short",day:"numeric"})}.</b> Tap the stamp to undo. <span class="more">Your note stays on this phone until you share your visit from Passport.</span></p>`
+    :`<div class="stampzone"><button class="target" type="button" data-stamp="${s.id}" aria-pressed="false">Tap to stamp your visit</button>
+      <p>${place(s)?`<b>${place(s)}</b>`:""}Stamp your passport when you have visited ${f}.</p></div>`}
     ${st.role==="employer"?`<button class="follow${listed(s.id)?" on":""}" type="button" data-list="${s.id}" aria-pressed="${listed(s.id)}">${ICON.star}${listed(s.id)?"On my shortlist":"Worth a follow-up"}</button>`:""}
-    ${s.poster||s.linkedin?`<div class="two${s.poster&&s.linkedin?"":" solo"}">${s.poster?`<a class="btn" href="${esc(s.poster)}" target="_blank" rel="noopener" aria-label="${f}'s Interactive Poster">Interactive Poster</a>`:""}${s.linkedin?`<a class="btn ghost" href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="${f} on LinkedIn">LinkedIn</a>`:""}</div>`:""}
+    ${s.poster||s.linkedin?`<div class="two${s.poster&&s.linkedin?"":" solo"}">${s.poster?`<a class="btn" href="${esc(s.poster)}" target="_blank" rel="noopener" aria-label="${f}'s ${s.placeholder?"temporary poster":"Interactive Poster"}">${s.placeholder?"Temporary Poster":"Interactive Poster"}</a>`:""}${s.linkedin?`<a class="btn ghost" href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="${f} on LinkedIn">LinkedIn</a>`:""}</div>`:""}
     ${nx.length?`<p class="k" style="margin-top:4px">${st.role==="employer"&&st.list.length?"Visit next · like your shortlist":"Visit next"+tourLeft()}</p>${tourDone()}<ul class="rows">${nextRows(nx)}</ul>`:`<p class="muted">You have seen every student.</p>`}${tourSwitch(nx)}`});
   return P;
 }
@@ -673,46 +737,64 @@ function show(id){
   const at=st.route.indexOf(id);
   const where=at>=0?`Your tour · ${at+1} of ${st.route.length}`:(area(s)||"All students");
   const draft=s.approved?"":`<span class="draftnote" title="${esc(s.first)} has not approved this page yet.">Draft</span>`;
-  const top=pg===0||p.who?`${bars}<div class="bar"><span class="id eyebrow">${esc(where)}</span>${draft}${rolePill()}</div>`
-    :`${bars}<div class="bar"><span class="av" aria-hidden="true">${esc(ini(s))}</span><span class="id">${esc(s.name)}<small>${esc(place(s)||area(s))}${s.approved?"":" · Draft"}</small></span>${rolePill()}</div>`;
+  /* Back and Next sit at the top right as two round arrow buttons, beside the Draft mark */
+  const arrow=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+  const steps=`<span class="steps"><button class="back" type="button" data-turn="-1" aria-label="Back"${pg===0?" disabled":""}>${arrow("M15 5l-7 7 7 7")}</button>${last?(nx?`<button type="button" data-go="${nx.id}" aria-label="Next: ${esc(nx.first)}">${arrow("M9 5l7 7-7 7")}</button>`:`<button type="button" aria-label="Next" disabled>${arrow("M9 5l7 7-7 7")}</button>`):`<button type="button" data-turn="1" aria-label="Next">${arrow("M9 5l7 7-7 7")}</button>`}</span>`;
+  const top=pg===0||p.who?`${bars}<div class="bar"><span class="id eyebrow">${esc(where)}</span>${draft}${rolePill()}${steps}</div>`
+    :`${bars}<div class="bar"><span class="av" aria-hidden="true">${esc(ini(s))}</span><span class="id">${esc(s.name)}<small>${esc(place(s)||area(s))}</small></span>${draft}${rolePill()}${steps}</div>`;
   document.body.classList.add("pg");
   view.innerHTML=`<div class="pager"><article class="sheet">
     <div class="top">${top}</div>
     <div class="slide">${p.pre||""}<div class="one${p.top?" fromtop":""}">${p.h}</div></div>
-    <div class="nav"><button class="back" type="button" data-turn="-1"${pg===0?" hidden":""}>Back</button>
-      ${last?(nx?`<button type="button" data-go="${nx.id}" aria-label="Next: ${esc(nx.first)}">Next</button>`:""):`<button type="button" data-turn="1">Next</button>`}</div>
     ${tabs("route")}
   </article></div>`;
   justStamped=null;
 }
 
 /* ---------- all students ---------- */
+/* ---------- the Tour tab: the students picked for this visitor, in order ---------- */
+function tour(){
+  if(st.role&&!st.route.length) return ask();
+  let body;
+  if(!st.role) body=`<h1 class="h-q">Your tour</h1>
+    <p class="muted">Say who you are, and the site picks a few students for you to visit.</p>
+    <p><button class="chip" type="button" data-go="start">Choose who I am</button></p>`;
+  else{
+    const list=st.route.map(byId).filter(Boolean), done=list.filter(s=>st.stamps[s.id]).length;
+    const why=id=>{ const k=tourKey(); const e=k?tourFor(k).find(e=>e.id===id):null; return e&&e.why?`<span class="why">${esc(e.why)}</span>`:""; };
+    body=`<div class="headrow"><h1 class="h-q">Your tour</h1>${rolePill()}</div>
+    <p class="muted">${list.length} students picked for you${subLabel()?" · "+esc(subLabel()):""}. ${done} of ${list.length} stamped.</p>
+    <ul class="rows">${list.map(s=>`<li><button class="row${s.id===st.cur?" now":""}" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:s.id===st.cur?`<span class="tag">You are here</span>`:""}<br><span class="pj">${esc(s.project)}</span>${why(s.id)}</span>${whereCell(s)}</button></li>`).join("")}</ul>`;
+  }
+  view.innerHTML=`<div class="wrap">${body}</div>${tabs("route",true)}`;
+}
 function all(){
   view.innerHTML=`<div class="wrap"><div class="hrow"><h1 class="h-q">All ${S.length} students</h1>${rolePill()}</div>
     <input class="search" id="q" type="search" placeholder="Name or project" autocomplete="off" aria-label="Search students">
     <ul class="rows" id="allrows"></ul></div>${tabs("all",true)}`;
   const inp=document.getElementById("q"); const draw=()=>{ const t=norm(inp.value.trim());
-    const tr=st.role==="faculty"&&!t?tour(st.sub):[];
-    document.getElementById("allrows").innerHTML=(tr.length?`<li><p class="k">Your tour · ${esc(LENS[st.sub].label)}</p></li>`+tr.map((e,i)=>{ const s=byId(e.id); return `<li><button class="row" type="button" data-go="${s.id}"><span class="av">${i+1}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:""}<br><span class="pj">${esc(s.project)}</span><span class="why">${esc(e.why)}</span></span>${whereCell(s)}</button></li>`; }).join("")+`<li><p class="k" style="margin-top:14px">All ${S.length} students</p></li>`:"")+S.filter(s=>norm(s.name+" "+s.project+" "+area(s)).includes(t)).map(s=>`<li><button class="row" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:""}<br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")||`<li class="muted">No one matches that yet. Try part of a name.</li>`; };
+    const tr=st.role==="faculty"&&!t?facultyList(st.sub):[];
+    document.getElementById("allrows").innerHTML=(tr.length?`<li><p class="k">Your tour · ${esc(subLabel())}</p></li>`+tr.map((e,i)=>{ const s=byId(e.id); return `<li><button class="row" type="button" data-go="${s.id}"><span class="av">${i+1}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:""}<br><span class="pj">${esc(s.project)}</span><span class="why">${esc(e.why)}</span></span>${whereCell(s)}</button></li>`; }).join("")+`<li><p class="k" style="margin-top:14px">All ${S.length} students</p></li>`:"")+S.filter(s=>norm(s.name+" "+s.project+" "+area(s)).includes(t)).map(s=>`<li><button class="row" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span>${st.stamps[s.id]?`<span class="tag">Stamped</span>`:""}<br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")||`<li class="muted">No one matches that yet. Try part of a name.</li>`; };
   inp.addEventListener("input",draw); draw();
 }
 
 /* ---------- my passport ---------- */
 function my(){
   const n=stampCount(), stamped=S.filter(s=>st.stamps[s.id]), shortlist=st.list.map(byId).filter(Boolean);
-  const groups=hasRooms?[...new Set(S.map(s=>s.room))].map(r=>({title:r!=null?"Room "+r:"Room to come",list:S.filter(s=>s.room===r)}))
-    :[...new Set(S.map(s=>s.cat))].map(c=>({title:CATS[c]||"Students",list:S.filter(s=>s.cat===c)}));
+  const noted=stamped.filter(s=>(st.notes[s.id]||"").trim()), nn=noted.length;
+  const inOrder=stamped.slice().sort((a,b)=>st.stamps[a.id]-st.stamps[b.id]);
   view.innerHTML=`<div class="wrap"><div class="hrow"><h1 class="h-q">My passport</h1>${rolePill()}</div>
     <p class="muted">This is kept on your phone only. Nothing is shared unless you press the button below.</p>
     <div class="cover"><span class="otter" role="img" aria-label="Otter mark"></span><b>PASSPORT</b><span>Capstone Festival · December 2026</span><small>${st.role?esc(ROLES[st.role].label):"Visitor"}</small></div>
     ${st.role==="employer"?`<p class="k">My shortlist${shortlist.length?" · "+shortlist.length:""}</p>${shortlist.length?`<ul class="rows">${shortlist.map(s=>`<li><button class="row" type="button" data-go="${s.id}"><span class="av">${esc(ini(s))}</span><span><span class="nm">${esc(s.name)}</span><br><span class="pj">${esc(s.project)}</span></span>${whereCell(s)}</button></li>`).join("")}</ul>
       <button class="btn ghost" type="button" id="copylist" style="margin-top:10px">Copy my list</button><p class="muted" style="margin-top:6px">Names, projects and LinkedIn links, ready to paste.</p><pre class="out" id="listout" hidden></pre>`:`<p class="muted">Tap “Worth a follow-up” on a student's page to add them here.</p>`}`:""}
-    <p><b>${n} of ${S.length} stamps.</b> <span class="muted">Tap a circle to open that student.</span></p>
-    ${groups.map(g=>`<h2 class="room">${esc(g.title)}</h2><div class="grid">${g.list.map(s=>`<button class="slot" type="button" data-go="${s.id}" aria-label="${esc(s.name)}${s.table!=null?", table "+s.table:""}${st.stamps[s.id]?", stamped":""}">
-      <span class="ring${st.stamps[s.id]?" done":""}">${st.stamps[s.id]?stamp(s.id,true,false):(s.table!=null?"Table "+s.table:esc(ini(s)))}</span><em>${esc(s.first)}</em></button>`).join("")}</div>`).join("")}
+    <p><b>${n} of ${S.length} stamps.</b> <span class="muted">${n?"Tap a stamp to open that student.":"When you stamp a student, the stamp shows here."}</span></p>
+    ${n?`<div class="grid">${inOrder.map(s=>`<button class="slot" type="button" data-go="${s.id}" aria-label="${esc(s.name)}, stamped">
+      <span class="ring done">${stamp(s.id,true,false)}</span><em>${esc(s.first)}</em></button>`).join("")}</div>`:""}
     <div class="panel"><h2 class="label" style="margin:0">Share my visit with the organizers</h2>
       <p class="muted">Tick what to send. The two boxes at the end go only if you write in them.</p>
       <label class="check" for="c-stamps"><input type="checkbox" id="c-stamps" checked><span><b>${n===0?"My stamps":n===1?"My 1 stamp":`My ${n} stamps`}</b><small>${stamped.length?esc(stamped.map(s=>s.name).join(", ")):"None yet"}</small></span></label>
+      <label class="check" for="c-notes"><input type="checkbox" id="c-notes" checked><span><b>${nn===0?"My notes about students":nn===1?"My 1 note about a student":`My ${nn} notes about students`}</b><small>${nn?esc(noted.map(s=>s.name).join(", ")):"None yet. After you stamp a student, you can write a sentence or two about them."}</small></span></label>
       <label class="check" for="c-role"><input type="checkbox" id="c-role" checked><span><b>Who I am here as</b></span></label>
       <select class="search sub" id="v-role" aria-label="I am here as"><option value="">Choose one</option>${Object.keys(ROLES).map(k=>`<option value="${k}"${st.role===k?" selected":""}>${esc(ROLES[k].label)}</option>`).join("")}</select>
       <label for="v-name" class="muted"><b>My name</b> (optional)</label>
@@ -730,6 +812,8 @@ function my(){
     if($("c-role").checked){ const rk=$("v-role").value; d.visitor=rk?ROLES[rk].label:"not given"; L.push("Here as: "+d.visitor); }
     if($("c-stamps").checked){ d.visited=stamped.map(s=>s.name).join(", "); d.count=stamped.length; L.push("Students visited (stamps): "+(d.visited||"none yet"));
       if(st.role==="employer"&&shortlist.length){ d.shortlist=shortlist.map(s=>s.name).join(", "); L.push("Shortlist: "+d.shortlist); } }
+    if($("c-stamps").checked){ d.visited=stamped.map(s=>s.name).join(", "); d.count=stamped.length; L.push("Students visited (stamps): "+(d.visited||"none yet")); }
+    if($("c-notes").checked&&nn){ d.notes=noted.map(s=>({student:s.name,note:st.notes[s.id].trim()})); L.push("Notes about students:"); d.notes.forEach(x=>L.push("  "+x.student+": "+x.note)); }
     const nm=$("v-name").value.trim(), note=$("v-note").value.trim();
     if(nm){ d.name=nm; L.push("Name: "+nm); }
     if(note){ d.note=note; L.push("Comment: "+note); }
@@ -776,6 +860,23 @@ document.addEventListener("click",e=>{
   if(b.dataset.stamp){ const id=b.dataset.stamp; if(st.stamps[id]) delete st.stamps[id]; else { st.stamps[id]=Date.now(); justStamped=id; } save(); return show(id); }
   if(b.dataset.go){ if(b.dataset.change){ st.role=null; st.sub=null; st.route=[]; st.cur=null; shown=null; save(); }
     if(b.dataset.reset){ st.role=null; st.sub=null; st.route=[]; st.seen=[]; st.cur=null; shown=null; save(); } return go(b.dataset.go); }
+});
+/* swipe on a student screen: left goes on (from the stamp screen, to the next student), right goes back */
+let sw=null;
+document.addEventListener("touchstart",e=>{
+  sw=null; if(!document.body.classList.contains("pg")||e.touches.length!==1) return;
+  if(!e.target.closest(".slide")||e.target.closest("input,textarea,select")) return;
+  sw={x:e.touches[0].clientX,y:e.touches[0].clientY};
+},{passive:true});
+document.addEventListener("touchend",e=>{
+  if(!sw) return; const t=e.changedTouches[0], dx=t.clientX-sw.x, dy=t.clientY-sw.y; sw=null;
+  if(Math.abs(dx)<50||Math.abs(dx)<Math.abs(dy)*1.5) return;
+  const b=document.querySelector(dx<0?".steps button:not(.back)":".steps .back"); if(b&&!b.disabled) b.click();
+},{passive:true});
+/* a note about a student is saved on the phone as it is typed */
+document.addEventListener("input",e=>{
+  const t=e.target.closest&&e.target.closest("textarea[data-note]"); if(!t) return;
+  if(t.value.trim()) st.notes[t.dataset.note]=t.value; else delete st.notes[t.dataset.note]; save();
 });
 document.addEventListener("keydown",e=>{
   if(e.target.closest("input,textarea")) return;

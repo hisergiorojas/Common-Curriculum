@@ -37,6 +37,8 @@ Before you start, write two things.
 
 ## Level 1: Hiring manager's view
 
+(Page note: Level 1 is in 4 parts, each starting with a numbered band across the page: "1 Read the first screen", "2 Make your first call", "3 What this level stands for", "4 Explain your thinking". Parts 3 and 4 appear after "I have made my call".)
+
 **You are a software engineer, and your team is hiring one junior engineer. You have five minutes with this student's poster before you talk to them.**
 
 Jordan is graduating in December. This is the first screen of Jordan's Interactive Poster.
@@ -75,6 +77,8 @@ Jordan is graduating in December. This is the first screen of Jordan's Interacti
 *A good place to take a break. Your work is saved.*
 
 ## Level 2: Adapting to feedback
+
+(Page note: Level 2 is in four steps. Its first two steps are each in parts, each part starting with a band across the page; the bands have no number, because the step row already numbers the steps. Step 1: "Read the case and predict", "Pick a version and say why". Step 2: "See where each version led", "Look again at your pick", "Think about the trend". "Pick a version and say why" appears after "Show the three versions", step 2 after "Show what each version led to", and "Think about the trend" after the student has answered "Look again at your pick". The steps "Teach it back" and "Your own work" are one part each and have no band.)
 
 **When a hiring manager opens Jordan's cards, they can see how Jordan answered a maintainer's review and what Jordan changed because of it, and that tells them how Jordan would handle feedback on their team.**
 
@@ -163,6 +167,8 @@ If you received feedback and changed nothing, or have not shown your work to any
 
 ## Level 3: Crossing domains
 
+(Page note: Level 3 is in four steps. Its first two steps are each in parts, each part starting with a band across the page; the bands have no number, because the step row already numbers the steps. Step 1: "Read the case and predict", "Pick a version and say why". Step 2: "See where each version led", "What a hiring manager can check", "Think about the trend". "Pick a version and say why" appears after "Show the three versions", step 2 after "Show what each version led to", and "Think about the trend" after the student has answered "What a hiring manager can check". The steps "Teach it back" and "Your own work" are one part each and have no band.)
+
 **Jordan's fix is a few lines of code, but deciding what the screen should say took longer than writing them, because it needed knowledge about schools that the code could not supply.**
 
 Go back to September, before Jordan had written any fix. Jordan could make the bug happen: copy 40 lesson files, make 3 of them fail, and Kolibri still said "complete". The next question was what Kolibri should say instead. The bug report did not say.
@@ -248,6 +254,8 @@ If your work stays in one domain:
 
 ## Level 4: Directing your own learning
 
+(Page note: Level 4 is in four steps. Its first two steps are each in parts, each part starting with a band across the page; the bands have no number, because the step row already numbers the steps. Step 1: "Read the case and predict", "Pick a version and say why". Step 2: "See where each version led", "Look at your December evidence again", "Think about the trend". "Pick a version and say why" appears after "Show the three versions", step 2 after "Show what each version led to", and "Think about the trend" after the student has answered "Look at your December evidence again". The steps "Teach it back" and "Your own work" are one part each and have no band.)
+
 **Which part of Jordan's August explains the project you saw in December?**
 
 In August Jordan saved 12 postings for junior software engineer roles and read them side by side. 9 of the 12 asked for experience having code reviewed by other engineers. Jordan had built four class projects. Each one started from an empty folder, and each was built alone or with one classmate. No engineer had ever reviewed Jordan's code.
@@ -331,6 +339,8 @@ If you did not set a learning goal, or cannot recall it, choose one now:
 *A good place to take a break. Your work is saved.*
 
 ## Level 5: Reflect on your own work
+
+(Page note: Level 5 is in 4 parts, each starting with a numbered band across the page: "1 Sit in the hiring manager's seat", "2 Write your claim", "3 Tie your claim to the job market", "4 One step, with a date".)
 
 **Now you are back on your own side of the table. A hiring manager sits down at your laptop and reads your first screen.**
 

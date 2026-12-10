@@ -53,6 +53,8 @@ Expect to spend about 100 minutes in two sittings. You can take a break after Le
 
 ## Level 1: The ride
 
+(Page note: Level 1 is in 3 parts, each starting with a numbered band across the page: "1 Predict the two wirings", "2 Ride both wirings", "3 Explain your thinking". Parts 2 and 3 appear once both predictions are chosen. The paragraph that shows once both rows are in the table sits in part 2.)
+
 **Here is the whole thing: one battery pack, a front lamp and a rear lamp.** The pack is 6 volts and full. The two lamps are the same.
 
 **Predict.** You can wire the two lamps one after the other, so that everything that flows goes through the front lamp and then through the rear lamp. Or you can wire them side by side, each with its own pair of wires to the pack. In which wiring are the lamps brighter?
@@ -104,6 +106,8 @@ Exit button: Next: one lamp
 
 ## Level 2: One lamp
 
+(Page note: Level 2 is in 4 parts, each starting with a numbered band across the page: "1 Predict what the open switch does", "2 Open the switch, then move the sliders", "3 Practice", "4 Explain your thinking". Parts 2 to 4 appear once the prediction is chosen.)
+
 **Take the rear lamp away. One pack, one switch, one lamp, and a wire that goes all the way around.** Everything about the two rides follows from what happens in this one loop.
 
 **Predict.** The lamp is lit. Now the switch is opened, so there is a gap in the wire. The pack is still full. What happens?
@@ -130,11 +134,23 @@ Formula box: current = voltage / resistance
 
 (Page note: a live line in the formula box, made from the settings, for example: "current = voltage / resistance = 6 V / 12 Ω = 0.50 A". With the switch open it reads: "The loop is open: current = 0 A.")
 
+Wondering question under the formula box, closed until the student clicks it (added 9 Dec 2026, from Nancy's review of the bird-glide trail):
+
+**Are you wondering how to use the relationship with numbers?**
+
+Here is one worked through, with numbers that are different from the practice below. Suppose the pack is 9 V and the lamp is 30 Ω:
+
+1. Write the relationship: current = voltage / resistance.
+2. Put each number in with its unit: current = 9 V / 30 Ω.
+3. Divide: 9 / 30 = 0.3. Volts divided by ohms gives amps, so the current is 0.3 A.
+
+When a problem gives you the current and asks for one of the other two, the same relationship can be turned around: resistance = voltage / current, and voltage = current × resistance.
+
 **Practice.** The pack is 6 V and the lamp is 12 Ω. What is the current? Give the number and its unit.
 
 - Answer accepted: 0.5 A. (Page note: a box for the number and a box for the unit. Unit spellings accepted, in any case, with spaces, hyphens and dots ignored: a, amp, amps, ampere, amperes. A fraction such as 1/6 is read as a number.)
 - Correct: Correct. 6 V / 12 Ω = 0.5 A.
-- Wrong number: Not yet. Divide the voltage by the resistance.
+- Wrong number: Not yet. Divide the voltage by the resistance. The question "Are you wondering how to use the relationship with numbers?" above has one worked through, step by step.
 - Right number with no unit or another unit (a check, not a miss): The number is right. A current needs its unit. Which one?
 - No number: Enter a number first. (Page note: not counted as a check.)
 - After four misses: You can move on and come back to this problem.
@@ -169,6 +185,8 @@ The pack always pushes with the same voltage, so the lamp's resistance decides h
 Exit button: Next: one after the other
 
 ## Level 3: One after the other
+
+(Page note: Level 3 is in 4 parts, each starting with a numbered band across the page: "1 Predict the current after the rear lamp", "2 Read the currents and the voltages", "3 Practice", "4 Explain your thinking". Parts 2 to 4 appear once the prediction is chosen.)
 
 **Put the rear lamp back, on the same path as the front lamp.** There is one way around: out of the pack, through the front lamp, through the rear lamp, and back.
 
@@ -227,6 +245,8 @@ Each bit of charge leaves the pack carrying energy and gives it up in the lamps 
 Exit button: Next: side by side
 
 ## Level 4: Side by side
+
+(Page note: Level 4 is in 8 parts, each starting with a band across the page. The level has two steps, so the bands carry no number: the step row numbers the steps. Step 1, "Side by side": "Predict the current from the pack", "Watch the lamps side by side", "Power and energy", "Your ride home". Step 2, "Task 1. Work it out first.": "Work out the power and the resistance", "Ride your design", "Try one after the other", "Explain your thinking". Everything after the first band appears once the prediction is chosen.)
 
 **Now give each lamp its own pair of wires to the pack.** There are two ways around: one through the front lamp, one through the rear lamp.
 
@@ -315,7 +335,19 @@ Exit button: Next: inside the simulation
 
 ## Level 5: Inside the simulation
 
+(Page note: the first two steps of Level 5, before the program map, have one part each and no band. Each part of the program after that is a step page in two or three parts, each starting with a band across the page without a number: Set up the circuit: "Read the setup lines", "Practice". The current: "Read the four lines", "Predict the current", "Put the lines in order". The power, and one minute of energy: "Read the two lines", "Predict one pass of the loop", "Practice". The loop, and the answer: "Read the loop", "Predict how many passes", "Put the lines in order". Put it together: "Predict, then run it", "Explain your thinking"; the second appears with the runner, once a number is entered.)
+
 **Every ride on this page was worked out by a short program.** At this level you open it. It has no line that says "8 hours". It knows the relationships you have just used, and it applies them one minute at a time until the pack is empty.
+
+**One line first.** A program is a list of lines, and each line does one small job. Before you run the whole program, look at one line taken from it:
+
+`R1 = 12`
+
+This line holds the resistance of the front lamp, in ohms. Change the number and watch how long the lamps stay lit.
+
+(Page note, added 9 Dec 2026: a box above the runner. It shows the line `R1 = 12` with its number set by a slider "R1" from 6 to 36, step 6, default 12. Beside it a small graph draws the energy left in the pack against the time for that resistance, and under it the line: With R1 = {n} the lamps stay lit for {x} minutes. The graph and the line change with the slider. Nothing in the box is required and nothing in it is saved.)
+
+The whole program below has this line near its top. Every other line in it does a job as small as this one.
 
 First run it as it is.
 
@@ -602,6 +634,66 @@ After saving: Do your side trail, then come back to this page. Your plan is save
 
 When your report is written, press Copy my work to submit.
 
+## The record of how the student worked (added 9 Dec 2026)
+
+(Page note: the page keeps this record in the browser, apart from the saved work, and sends it nowhere. It is the last section of Copy my work to submit, it travels with Save my work and Bring back saved work, and Clear my saved work clears it too. Words in {braces} are filled in by the page with names that are already on the page: the names of the levels, the question titles, the labels of controls and buttons.)
+
+On the front page and in About this trail, with the words about Copy my work to submit:
+
+The page also keeps a record of how you work through the trail: the questions you open to read more, the feedback you ask for, and the time you spend at each level. The record stays in this browser. It is added to the end of your copy, so you can read it before you submit.
+
+The last section of the copied text:
+
+Heading: How I worked through this trail
+
+First line: The page kept this record in my browser. It began on {date}.
+
+For a student who started the trail before the record existed, one more line: I started this trail before that date, so my earlier work is not in this record.
+
+Days I worked on this trail: {dates}
+
+Time with the page open and in use, by level:
+  {level name}: {n} min (a level with less than a minute shows: less than 1 min)
+
+(Page note: the clock for a level runs while that level is on screen and the page is in front of the student, and it stops after two minutes without a click, a key or a scroll.)
+
+Questions I opened to read more:
+  {level name}: {question} (opened {n} times; once: opened 1 time)
+If none: none yet
+
+Questions I did not open:
+  {level name}: {question}
+
+Times I asked for AI feedback: {n} (the feedback is above, with each answer)
+
+Simulations and controls I used:
+  {level name}, {control name}: {n} changes (one: 1 change)
+
+What I did, in order:
+  {date}, {time}  {event}
+
+The events (a page uses the ones that fit what it has):
+- Opened {level name}
+- Opened the question: {question}
+- Answered a prediction: {prediction label}
+- Changed my answer to a prediction: {prediction label}
+- Checked a practice answer: correct
+- Checked a practice answer: not correct yet
+- Asked for AI feedback: {level name}
+- Changed {control name} ({n} changes)
+- Pressed {button name} (for a button that starts or checks an activity and has no line of its own here; the name is the label on the button)
+- Sent a message in {conversation name}
+- Asked for feedback on {conversation name}
+- Answered a question about an idea
+- Pressed Save my work
+- Brought back saved work
+- Pressed Copy my work to submit
+- Opened About this trail
+- Pressed Email Prof. Sathya
+- Came back to the page
+
+When the list is longer than the page keeps: The oldest events are counted above but are not listed here.
+
 ## Save my work, and bring it back (under every level)
 
 (Page note: the same block, words and behavior as on the bird glide and step counter pages, with this trail's name and its own saved-data name, cst286-two-lamps. Two buttons under every level: "Save my work" and "Bring back saved work". The time record is kept under the key cst286-trail-two-lamps-v1.save.)
@@ -659,7 +751,7 @@ Helping is welcome. On this page the student learns by predicting, running the s
 - Page code (COPY.l5.runnerTitle): The GlowScript program that works out the ride: the code is on the left and the graph of the energy left is on the right
 - Page code (COPY.l5.mapLabel): Map of the program
 - Practice questions and puzzles: Checks made:
-- Practice questions and puzzles: Use the arrow buttons, or drag a line, to move it.
+- Practice questions and puzzles: Drag a line up or down to change the order, or use the ↑ and ↓ buttons at the right of each line.
 - Practice questions and puzzles: Move this line up
 - Practice questions and puzzles: Move this line down
 - Practice questions and puzzles: You can move on and come back to this puzzle.
