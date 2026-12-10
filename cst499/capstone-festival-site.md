@@ -32,6 +32,8 @@ All students and projects are made up (the same fifteen as before).
 
 9 Dec, late: on the Me page each card's Change opens its own single-card sheet, the shape the original role sheet had: the role card over the other roles, or the question card over the other options. The pill keeps the two-card sheet. Family's question button still opens the name search page. Code: `data-sheet="role-solo"` and `"sub-solo"`, the `solo` flag in `openRoles`.
 
+10 Dec: the university administrator now gets a curated tour, the way faculty do: five stops, one from each area, in an order chosen to show the range of the program, each with a one-line reason. Picked as option D from the canvas at claude.ai/artifact/2Hm97pwsnAEeKKbCRejTwL (A one stop per area, B a program-at-a-glance screen first, C a question like the other roles). The reason shows on the stop's first screen under "Why this stop" and again in Visit next; the hero eyebrow reads "Stop 2 · Web and mobile apps"; the About text sits on the first stop under the reason, no longer a screen of its own, and now says five stops, one per area. Once all five are seen, Visit next says so and picks from the rest of the program. The list is `tours.admin` in the data file, drafted in capstone-festival-admin-tour.md, ready for Sathya's check. Before this, the administrator got five students in a row with no spread, because the one-per-room rule had no rooms to work with.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
@@ -59,7 +61,7 @@ All students and projects are made up (the same fifteen as before).
 - Family: their own student, with the eyebrow "You are here for". Then one student in the same room and one in another room.
 - Hiring manager and Student: students in the chosen area first, then one from another area.
 - Faculty: students whose posters show the chosen lens, spread across rooms.
-- University administrator: one table per area, with a short program story above the first card (draft wording below).
+- University administrator: five curated stops, one per area, each with a reason (capstone-festival-admin-tour.md), with a short program story on the first stop (draft wording below).
 - When the planned students run out, the next two are the nearest tables the visitor has not opened.
 
 ## One student, three screens
@@ -95,7 +97,7 @@ Measured on 23 Nov on the smallest common phone screen, 360 by 640 visible, with
 
 ## Administrator story (draft wording)
 Each student in this capstone built an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.
-Students present at their own laptops. Each table below shows a different area of work.
+Students present at their own laptops. Your tour has five stops, one from each area of work, chosen to show the range of the program.
 
 ## My passport
 - "This is kept on your phone only. Nothing is shared unless you press the button below."

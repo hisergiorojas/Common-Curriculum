@@ -450,6 +450,7 @@ function buildRoute(){
     list=[me,rest[0],rest[1]].filter(Boolean); st.route=list.map(s=>s.id); save(); return; }
   const lensed=T.filter(s=>s.lens[sub]), inCat=T.filter(s=>s.cat===sub);
   if(r==="faculty"&&tour(sub).length){ st.route=tour(sub).map(e=>e.id); save(); return; }
+  if(r==="admin"&&tour("admin").length){ st.route=tour("admin").map(e=>e.id); save(); return; }
   if(r==="faculty") list=onePerRoom(lensed.length?lensed:T,4);
   else if(r==="admin") list=onePerRoom(T,5);
   else if(sub==="any") list=r==="student"?coverage(T,5):onePerRoom(T,4);
@@ -465,6 +466,7 @@ function nextTwo(cur){
   const planned=st.route.filter(id=>!seen.has(id)&&!st.stamps[id]).map(byId).filter(Boolean);
   const pool=S.filter(s=>!seen.has(s.id)&&!st.stamps[s.id]&&!st.route.includes(s.id));
   for(const k in WHY) delete WHY[k];
+  if(st.role==="admin"&&tour("admin").length){ const T=tour("admin"), nx=T.filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]="Stop "+(T.indexOf(e)+1)+" · "+e.why; if(nx.length) return nx.map(e=>byId(e.id)); }
   if(st.role==="faculty"&&tour(st.sub).length){ const nx=tour(st.sub).filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]=e.why; return nx.map(e=>byId(e.id)); }
   if(st.role==="employer"&&st.list.length){ const stars=st.list.map(byId).filter(Boolean), like=s=>stars.reduce((n,x)=>n+Math.max(0,alike(x,s)),0);
     const nx=planned.concat(pool).filter(s=>!st.list.includes(s.id)).sort((x,y)=>like(y)-like(x)||(fits(y)-fits(x))||(st.route.includes(y.id)-st.route.includes(x.id))).slice(0,2);
@@ -623,8 +625,10 @@ function nextRows(nx){
 }
 /* Faculty tours: how far along the written answers are, and the switch when they are done */
 const tourSeen=e=>st.seen.includes(e.id)||!!st.stamps[e.id];
-function tourLeft(){ if(st.role!=="faculty") return ""; const w=tour(st.sub).filter(e=>!e.ask), left=w.filter(e=>!tourSeen(e)).length; return w.length&&left?` · ${left} left on this question`:""; }
-function tourDone(){ if(st.role!=="faculty") return ""; const w=tour(st.sub).filter(e=>!e.ask); if(!w.length||w.some(e=>!tourSeen(e))) return "";
+const tourKey=()=>st.role==="faculty"?st.sub:st.role==="admin"?"admin":null;
+function tourLeft(){ const k=tourKey(); if(!k) return ""; const w=tour(k).filter(e=>!e.ask), left=w.filter(e=>!tourSeen(e)).length; return w.length&&left?` · ${left} left on ${k==="admin"?"your tour":"this question"}`:""; }
+function tourDone(){ const k=tourKey(); if(!k) return ""; const w=tour(k).filter(e=>!e.ask); if(!w.length||w.some(e=>!tourSeen(e))) return "";
+  if(k==="admin") return `<p class="muted" style="margin:0 0 8px">You have seen all ${w.length} stops on your tour. Visit next now picks from the rest of the program.</p>`;
   return `<p class="muted" style="margin:0 0 8px">You have seen all ${w.length} students who wrote an answer to <b>${esc(LENS[st.sub].label)}</b>.</p>`; }
 function tourSwitch(nx){ if(st.role!=="faculty"||!tour(st.sub).length) return ""; const w=tour(st.sub).filter(e=>!e.ask); if(w.some(e=>!tourSeen(e))) return "";
   return `<p class="k" style="margin-top:14px">Keep going with another question</p><div class="tiles">${Object.entries(LENS).filter(([k])=>k!==st.sub).map(([k,v])=>`<button class="tile wide" type="button" data-sub="${k}">${ICON[k]}<span><b>${esc(v.label)}</b><small>${tour(k).filter(e=>!e.ask).length} students wrote an answer</small></span></button>`).join("")}</div>`; }
@@ -632,15 +636,16 @@ function pages(s){
   const fam=st.role==="family", mine=fam&&s.id===st.sub, f=esc(s.first);
   const q=(fam?s.fam.concat([UNIVERSAL]):[st.role==="faculty"&&s.lens[st.sub]?s.lens[st.sub]:(s.pro||UNIVERSAL)]).filter(Boolean);
   const P=[];
-  if(st.role==="admin"&&s.id===st.route[0]) P.push({h:`<p class="k">About this capstone <span class="draft">Draft wording</span></p>
+  const stopAt=st.role==="admin"?tour("admin").findIndex(e=>e.id===s.id):-1, stopWhy=stopAt>=0?tour("admin")[stopAt].why:"";
+  const about=st.role==="admin"&&s.id===st.route[0]?`<p class="k">About this capstone <span class="draft">Draft wording</span></p>
     <p class="t">Each student in this capstone built an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.</p>
-    <p class="t">Students present at their own laptops. Each table on your tour shows a different area of work.</p>`});
+    <p class="t">Students present at their own laptops. Your tour has five stops, one from each area of work, chosen to show the range of the program.</p>`:"";
   /* 1. who the student is, and what they did */
   P.push({who:1,pre:`<header class="hero">${LOGO_WHITE}${photo(s,f)}
-      <div><p class="k">${mine?"You are here for":esc(area(s))}</p><h1 class="name${s.name.length>18?" long":""}">${esc(s.name)}</h1>
+      <div><p class="k">${mine?"You are here for":stopAt>=0?"Stop "+(stopAt+1)+" · "+esc(area(s)):esc(area(s))}</p><h1 class="name${s.name.length>18?" long":""}">${esc(s.name)}</h1>
         ${s.room!=null?`<div class="pills"><span class="pill">Room ${esc(s.room)}</span>${s.table!=null?`<span class="pill o">Table ${esc(s.table)}</span>`:""}</div>`
           :PLACE_HOLDER?`<div class="pills"><span class="pill">Room ${PLACE_HOLDER.room}</span><span class="pill o">Table ${PLACE_HOLDER.table}</span></div>`:""}</div></header>`,
-    h:`<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>
+    h:`${stopWhy?`<p class="k">Why this stop</p><p class="t">${esc(stopWhy)}</p>`:""}${about}<p class="k">${fam?"What "+f+" did":"The project"}</p>${fam?"":`<p class="proj">${esc(s.project)}</p>`}<p class="t">${esc(fam?s.plain:s.desc)}</p>
     <p class="made">Drafted by AI from ${f}'s Interactive Poster. ${s.approved?`Read and approved by ${f}.`:`${f} has not approved this page yet.`}</p>
     ${st.stamps[s.id]?`<span class="visited" role="img" aria-label="You stamped your visit to ${f}">${stamp(s.id,false,false)}</span>`:""}`});
   /* 2. what it shows, and what to ask */

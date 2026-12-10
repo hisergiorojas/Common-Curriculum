@@ -9,6 +9,28 @@ window.FESTIVAL_DATA = {
     "games": "Games and interactive"
   },
   "tours": {
+    "admin": [
+      {
+        "id": "student-ethan-stucky",
+        "why": "Built a sensor simulation for a company, Aprentech, after the real vehicle did not arrive, and can say what testing that gave up."
+      },
+      {
+        "id": "student-jasmeen-hothi",
+        "why": "Built the service tracker that College Corps staff report from, and is planning tests with pod leaders."
+      },
+      {
+        "id": "student-justin-andreoli",
+        "why": "One of four students on DisceRNA, a game that teaches RNA motif analysis, and can say how the biology changed what the game scores."
+      },
+      {
+        "id": "student-jacob-banducci",
+        "why": "Tested two ways of scoring AI estimates against each other, and found the model rankings changed at different rates under each."
+      },
+      {
+        "id": "student-aliyah-mcdowell",
+        "why": "Chose the broad Security+ certificate after reviewing job listings, and can say what specialization that gave up."
+      }
+    ],
     "d": [
       {
         "id": "student-ethan-stucky",
