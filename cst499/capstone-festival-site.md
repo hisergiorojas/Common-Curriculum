@@ -69,6 +69,8 @@ All students and projects are made up (the same fifteen as before).
 
 12 Dec, later: faculty routes take the room too. A question's curated list is walked room by room like the administrator's, the room with the most stops first and the curated order kept inside each room, so "Worked on a team" runs 112, 111, 110 with two room changes instead of about seven. Visit next and the Tour tab follow the same order. Show me a mix uses the student mix rule with the ways of working in place of areas: two picks from the room on screen and one from another room, each carrying a way of working not yet seen, the reason reading "New: Gathered evidence before deciding" and so on. The three curated lists are unchanged; four of the six questions still share the decision list, cut to the tag. Checked with the tab round trip for a question and for the mix.
 
+12 Dec, later: each of the six faculty questions now has its own curated list. Four new lists (team, 9 stops; evidence, 7; pivot, 4; partner, 3) are drafted in capstone-festival-faculty-tours.md for Sathya's check, each reason written for its question from the student's claim, description and page questions. Directed AI and Brought in another field keep their lists from 7 Dec. The page uses a question's own list when the data has one, else the old cut of the decision list, and walks it room by room. Desiree Torres is left off the partner list while her poster is a placeholder. Checked all six with the tab round trip.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science

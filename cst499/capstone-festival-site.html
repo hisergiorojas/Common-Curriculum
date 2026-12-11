@@ -363,7 +363,7 @@ const byRoom=L=>{ if(!L.some(e=>byId(e.id).room!=null)) return L; const rooms=[]
 const tourOf=k=>{ const L=(TOURS[k]||[]).filter(e=>e&&byId(e.id)); return k==="admin"?byRoom(L):L; };
 /* A faculty question is a "how" tag. Its tour is the curated list for the question the tag maps to, kept to students who carry the tag; an empty cut falls back to the whole list. */
 const lensOf=k=>LENS_FOR[k]||(LENS[k]?k:"d");
-function facultyList(k){ if(!k||k==="any") return []; const L=tourOf(lensOf(k)), cut=L.filter(e=>has(byId(e.id),"how",k)); return byRoom(cut.length?cut:L); }
+function facultyList(k){ if(!k||k==="any") return []; if(tourOf(k).length) return byRoom(tourOf(k)); const L=tourOf(lensOf(k)), cut=L.filter(e=>has(byId(e.id),"how",k)); return byRoom(cut.length?cut:L); }
 const tourFor=k=>k==="admin"?tourOf("admin"):facultyList(k);
 const CATS=DATA.areas||{};
 /* Two kinds of tag on each student: what the work is (work) and how the work was done (how).
