@@ -49,6 +49,8 @@ All students and projects are made up (the same fifteen as before).
 
 11 Dec, later: "this room" for a family's Visit next is the room of the student on screen, not their own student's room. Before, a family who followed the outside pick into a new room was still offered two from the room they had left. Likeness is still scored against their own student. Checked: from Jacob in room 111 the picks are two in 111 and one in 110.
 
+11 Dec, later still: a student's Visit next works the same way as a family's, with the area they are curious about in place of a person. Three options: the two unseen students in the room they are standing in, then one from another room. Within each, the chosen area comes first, then the closest to the tags they have stamped or seen so far, then the planned tour, then the table. With Show me a mix there is no area, so the tags decide. Each reason starts with In this room or In another room. Checked: from Ryan in room 112 with Machine learning, two in 112 and Jacob in 111; after moving to Jacob, two in 111 and one in 110.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
