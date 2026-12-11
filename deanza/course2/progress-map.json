@@ -45,6 +45,34 @@
       "type": "page"
     },
     {
+      "artifactId": "cis502-schedule-a-15-minute-check-in",
+      "canvasId": 3673,
+      "canvasModuleId": 2091,
+      "canvasModuleItemId": 18106,
+      "canvasPageUrl": "schedule-a-15-minute-check-in",
+      "canvasType": "page",
+      "completionRequirement": null,
+      "localPath": "course2/sprints/sprint-0/schedule-a-15-minute-check-in.md",
+      "slug": "schedule-a-15-minute-check-in",
+      "sprint": 0,
+      "title": "Schedule a 15-minute check-in",
+      "type": "page"
+    },
+    {
+      "artifactId": "cis502-personalize-your-ai-coach",
+      "canvasId": 3674,
+      "canvasModuleId": 2091,
+      "canvasModuleItemId": 18111,
+      "canvasPageUrl": "personalize-your-ai-coach",
+      "canvasType": "page",
+      "completionRequirement": null,
+      "localPath": "course2/sprints/sprint-0/personalize-your-ai-coach.md",
+      "slug": "personalize-your-ai-coach",
+      "sprint": 0,
+      "title": "Personalize your AI coach",
+      "type": "page"
+    },
+    {
       "artifactId": "cis502-return-to-your-problem",
       "canvasId": 3662,
       "canvasModuleId": 2092,
@@ -69,7 +97,7 @@
       "localPath": "course2/sprints/sprint-1/where-im-starting.md",
       "slug": "where-im-starting",
       "sprint": 1,
-      "title": "Own your progress \u00b7 Where I\u2019m starting",
+      "title": "Own your progress \u00b7 Where I\u2019m starting Canvas Walkthrough",
       "type": "assignment"
     },
     {
@@ -97,7 +125,21 @@
       "localPath": "course2/sprints/sprint-1/options-and-direction.md",
       "slug": "options-and-direction",
       "sprint": 1,
-      "title": "Options and direction",
+      "title": "Options and direction Canvas Walkthrough",
+      "type": "assignment"
+    },
+    {
+      "artifactId": "cis502-sprint-1-reflection",
+      "canvasId": 7247,
+      "canvasModuleId": 2092,
+      "canvasModuleItemId": 18107,
+      "canvasPageUrl": null,
+      "canvasType": "assignment",
+      "completionRequirement": "must_submit",
+      "localPath": "course2/sprints/sprint-1/sprint-1-reflection.md",
+      "slug": "sprint-1-reflection",
+      "sprint": 1,
+      "title": "Sprint 1 Reflection",
       "type": "assignment"
     },
     {
@@ -125,7 +167,7 @@
       "localPath": "course2/sprints/sprint-2/first-draft-of-the-plan.md",
       "slug": "first-draft-of-the-plan",
       "sprint": 2,
-      "title": "Own your progress \u00b7 First draft of the plan",
+      "title": "Own your progress \u00b7 First draft of the plan Canvas Walkthrough",
       "type": "assignment"
     },
     {
@@ -153,7 +195,21 @@
       "localPath": "course2/sprints/sprint-2/draft-solution-design.md",
       "slug": "draft-solution-design",
       "sprint": 2,
-      "title": "Draft solution design",
+      "title": "Draft solution design Canvas Walkthrough",
+      "type": "assignment"
+    },
+    {
+      "artifactId": "cis502-sprint-2-reflection",
+      "canvasId": 7248,
+      "canvasModuleId": 2093,
+      "canvasModuleItemId": 18108,
+      "canvasPageUrl": null,
+      "canvasType": "assignment",
+      "completionRequirement": "must_submit",
+      "localPath": "course2/sprints/sprint-2/sprint-2-reflection.md",
+      "slug": "sprint-2-reflection",
+      "sprint": 2,
+      "title": "Sprint 2 Reflection",
       "type": "assignment"
     },
     {
@@ -181,7 +237,7 @@
       "localPath": "course2/sprints/sprint-3/own-your-progress-first-trial-update.md",
       "slug": "own-your-progress-first-trial-update",
       "sprint": 3,
-      "title": "Own your progress \u00b7 First trial update",
+      "title": "Own your progress \u00b7 First trial update Canvas Walkthrough",
       "type": "assignment"
     },
     {
@@ -209,7 +265,21 @@
       "localPath": "course2/sprints/sprint-3/heres-my-first-version.md",
       "slug": "heres-my-first-version",
       "sprint": 3,
-      "title": "Here\u2019s my first version",
+      "title": "Here\u2019s my first version Canvas Walkthrough",
+      "type": "assignment"
+    },
+    {
+      "artifactId": "cis502-sprint-3-reflection",
+      "canvasId": 7249,
+      "canvasModuleId": 2094,
+      "canvasModuleItemId": 18109,
+      "canvasPageUrl": null,
+      "canvasType": "assignment",
+      "completionRequirement": "must_submit",
+      "localPath": "course2/sprints/sprint-3/sprint-3-reflection.md",
+      "slug": "sprint-3-reflection",
+      "sprint": 3,
+      "title": "Sprint 3 Reflection",
       "type": "assignment"
     },
     {
@@ -237,7 +307,7 @@
       "localPath": "course2/sprints/sprint-4/revision-update.md",
       "slug": "revision-update",
       "sprint": 4,
-      "title": "Own your progress \u00b7 Revision update",
+      "title": "Own your progress \u00b7 Revision update Canvas Walkthrough",
       "type": "assignment"
     },
     {
@@ -265,7 +335,21 @@
       "localPath": "course2/sprints/sprint-4/what-i-changed-and-why.md",
       "slug": "what-i-changed-and-why",
       "sprint": 4,
-      "title": "Here\u2019s what I changed and why",
+      "title": "Here\u2019s what I changed and why Canvas Walkthrough",
+      "type": "assignment"
+    },
+    {
+      "artifactId": "cis502-sprint-4-reflection",
+      "canvasId": 7250,
+      "canvasModuleId": 2095,
+      "canvasModuleItemId": 18110,
+      "canvasPageUrl": null,
+      "canvasType": "assignment",
+      "completionRequirement": "must_submit",
+      "localPath": "course2/sprints/sprint-4/sprint-4-reflection.md",
+      "slug": "sprint-4-reflection",
+      "sprint": 4,
+      "title": "Sprint 4 Reflection",
       "type": "assignment"
     },
     {
@@ -307,7 +391,7 @@
       "localPath": "course2/sprints/sprint-5/the-story-and-the-reflection.md",
       "slug": "the-story-and-the-reflection",
       "sprint": 5,
-      "title": "The story and the reflection",
+      "title": "The story and the reflection Canvas Walkthrough",
       "type": "assignment"
     }
   ],
