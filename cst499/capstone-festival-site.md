@@ -67,6 +67,8 @@ All students and projects are made up (the same fifteen as before).
 
 12 Dec, later: a sixth administrator stop, Rene Reyes (mobile, room 112), drafted for Sathya's check. The five stops covered six of the eight areas and five of the six ways of working; Rene adds mobile apps and directing AI, built a working iOS product, and sits in a room already on the walk. Cloud is still without a stop, since its four students are all mid-certificate with nothing built yet. The About line on stop 1 now says six stops. Room 112 now has the most stops, so the walk starts there: Jasmeen, Justin and Rene in 112, Ethan and Jacob in 111, Aliyah in 110, and the program story moves to Jasmeen's stop.
 
+12 Dec, later: faculty routes take the room too. A question's curated list is walked room by room like the administrator's, the room with the most stops first and the curated order kept inside each room, so "Worked on a team" runs 112, 111, 110 with two room changes instead of about seven. Visit next and the Tour tab follow the same order. Show me a mix uses the student mix rule with the ways of working in place of areas: two picks from the room on screen and one from another room, each carrying a way of working not yet seen, the reason reading "New: Gathered evidence before deciding" and so on. The three curated lists are unchanged; four of the six questions still share the decision list, cut to the tag. Checked with the tab round trip for a question and for the mix.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science

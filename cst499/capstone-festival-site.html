@@ -363,7 +363,7 @@ const byRoom=L=>{ if(!L.some(e=>byId(e.id).room!=null)) return L; const rooms=[]
 const tourOf=k=>{ const L=(TOURS[k]||[]).filter(e=>e&&byId(e.id)); return k==="admin"?byRoom(L):L; };
 /* A faculty question is a "how" tag. Its tour is the curated list for the question the tag maps to, kept to students who carry the tag; an empty cut falls back to the whole list. */
 const lensOf=k=>LENS_FOR[k]||(LENS[k]?k:"d");
-function facultyList(k){ if(!k||k==="any") return []; const L=tourOf(lensOf(k)), cut=L.filter(e=>has(byId(e.id),"how",k)); return cut.length?cut:L; }
+function facultyList(k){ if(!k||k==="any") return []; const L=tourOf(lensOf(k)), cut=L.filter(e=>has(byId(e.id),"how",k)); return byRoom(cut.length?cut:L); }
 const tourFor=k=>k==="admin"?tourOf("admin"):facultyList(k);
 const CATS=DATA.areas||{};
 /* Two kinds of tag on each student: what the work is (work) and how the work was done (how).
@@ -507,6 +507,7 @@ function buildRoute(){
   if(r==="family"){ fromFirst(byId(sub)); return; }
   const lensed=T.filter(s=>has(s,"how",sub)), inCat=T.filter(s=>has(s,"work",sub));
   if(r==="student"||r==="employer"){ fromFirst(sub!=="any"&&inCat.length?inCat[0]:coverage(T,1)[0]); return; }
+  if(r==="faculty"&&sub==="any"){ fromFirst(coverage(T,1)[0]); return; }
   if(r==="faculty"&&sub!=="any"&&facultyList(sub).length){ st.route=facultyList(sub).map(e=>e.id); save(); return; }
   if(r==="admin"&&tourOf("admin").length){ st.route=tourOf("admin").map(e=>e.id); save(); return; }
   if(r==="faculty") list=onePerRoom(sub!=="any"&&lensed.length?lensed:T,4);
@@ -537,6 +538,14 @@ function nextTwo(cur){
       WHY[s.id]=[room,where,b&&b.n>0?"Like "+b.x.first+(sh?" · "+sh:""):""].filter(Boolean).join(" · "); }
     const kept=st.route.filter(id=>id===cur||seen.has(id)||st.stamps[id]); st.route=kept.concat(nx.map(s=>s.id).filter(id=>!kept.includes(id))); save();
     return nx; }
+  /* a faculty member on a mix: two picks from the room on screen and one from another room, each carrying a way of working not yet seen */
+  if(st.role==="faculty"&&st.sub==="any"){ const here=me.room!=null?me.room:null, been=S.filter(s=>seen.has(s.id)||st.stamps[s.id]), have=new Set(been.flatMap(s=>s.how)), onTour=s=>planned.includes(s);
+    const fresh=s=>s.how.filter(h=>!have.has(h)), rank=l=>l.filter(onTour).concat(l.filter(s=>!onTour(s)).sort((x,y)=>fresh(y).length-fresh(x).length||((x.table||0)-(y.table||0))));
+    const open=planned.concat(pool), roomL=here!=null?open.filter(s=>s.room===here):[], outL=open.filter(s=>here==null||s.room!==here);
+    const inR=rank(roomL).slice(0,2); for(const s of inR) for(const h of s.how) have.add(h); const outR=rank(outL).slice(0,1);
+    const nx=inR.concat(outR); for(const s of rank(roomL).concat(rank(outL))) if(nx.length<3&&!nx.includes(s)) nx.push(s);
+    const seenHow=new Set(been.flatMap(s=>s.how)); for(const s of nx){ const n=s.how.filter(h=>!seenHow.has(h)).map(h=>HOW[h]||h); WHY[s.id]=[here!=null?(s.room===here?"In this room":"In another room"):"",n.length?"New: "+n[0]:""].filter(Boolean).join(" · "); for(const h of s.how) seenHow.add(h); }
+    const kept=st.route.filter(id=>id===cur||seen.has(id)||st.stamps[id]); st.route=kept.concat(nx.map(s=>s.id).filter(id=>!kept.includes(id))); save(); return nx; }
   /* a student is standing in the room of the student on screen: two picks from that room and one from another room. With an area, the area comes first, then the closest to what they have liked so far; with Show me a mix, the picks spread across areas and tags they have not seen yet */
   if(st.role==="student"){ const w=picture(), any=st.sub==="any", inArea=s=>!any&&has(s,"work",st.sub), here=me.room!=null?me.room:null;
     /* planned stops come first, so Visit next follows the tour the Tour tab shows */
