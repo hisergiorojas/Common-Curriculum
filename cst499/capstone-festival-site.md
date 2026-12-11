@@ -51,6 +51,8 @@ All students and projects are made up (the same fifteen as before).
 
 11 Dec, later still: a student's Visit next works the same way as a family's, with the area they are curious about in place of a person. Three options: the two unseen students in the room they are standing in, then one from another room. Within each, the chosen area comes first, then the closest to the tags they have stamped or seen so far, then the planned tour, then the table. With Show me a mix there is no area, so the tags decide. Each reason starts with In this room or In another room. Checked: from Ryan in room 112 with Machine learning, two in 112 and Jacob in 111; after moving to Jacob, two in 111 and one in 110.
 
+11 Dec, evening: with Show me a mix, a student's three options are breadth, not closeness. The two in the room and the one outside each cover an area or tags the student has not seen or stamped yet, picked by the same coverage rule as the mix tour, in table order; the reason shows the area and "new area" when it is one. A chosen area is unchanged. Checked from Kyan (machine learning) in room 110: security and cloud in the room, games outside.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
