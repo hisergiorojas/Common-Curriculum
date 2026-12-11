@@ -53,6 +53,8 @@ All students and projects are made up (the same fifteen as before).
 
 11 Dec, evening: with Show me a mix, a student's three options are breadth, not closeness. The two in the room and the one outside each cover an area or tags the student has not seen or stamped yet, picked by the same coverage rule as the mix tour, in table order; the reason shows the area and "new area" when it is one. A chosen area is unchanged. Checked from Kyan (machine learning) in room 110: security and cloud in the room, games outside.
 
+11 Dec, night: the Tour tab and Visit next disagreed for families and students, since the tour was still built by the older rules while Visit next used the room. Now both tours are the first stop plus the three Visit next picks from it, so the Tour tab lists four stops that match the cards, and Visit next gives planned stops precedence as the tour goes on. The first stop is unchanged: the family's own student, the first student in the chosen area, or the spread rule's first pick for a mix. Checked for all three after a round of the Students, Passport and Me tabs.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science

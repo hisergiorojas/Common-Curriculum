@@ -499,12 +499,11 @@ const listed=id=>st.list.includes(id);
 function buildRoute(){
   const r=st.role, sub=st.sub; let list=[];
   const unstamped=S.filter(s=>!st.stamps[s.id]), T=unstamped.length?unstamped:S;
-  if(r==="family"){ const me=byId(sub);
-    /* the family is standing in their student's room, so the tour stays there while the room has students to offer */
-    const room=me.room!=null?T.filter(s=>s.id!==me.id&&s.room===me.room):[];
-    const rest=mostAlike(me,room.length>=2?room:T.filter(s=>s.id!==me.id));
-    list=[me,rest[0],rest[1]].filter(Boolean); st.route=list.map(s=>s.id); save(); return; }
+  /* a family's or a student's tour is the first stop plus the three Visit next picks from it, so the Tour tab and Visit next agree */
+  const fromFirst=first=>{ st.route=[first.id]; const nx=nextTwo(first.id); st.route=[first.id].concat(nx.map(s=>s.id)); save(); };
+  if(r==="family"){ fromFirst(byId(sub)); return; }
   const lensed=T.filter(s=>has(s,"how",sub)), inCat=T.filter(s=>has(s,"work",sub));
+  if(r==="student"){ fromFirst(sub!=="any"&&inCat.length?inCat[0]:coverage(T,1)[0]); return; }
   if(r==="faculty"&&sub!=="any"&&facultyList(sub).length){ st.route=facultyList(sub).map(e=>e.id); save(); return; }
   if(r==="admin"&&tourOf("admin").length){ st.route=tourOf("admin").map(e=>e.id); save(); return; }
   if(r==="faculty") list=onePerRoom(sub!=="any"&&lensed.length?lensed:T,4);
@@ -534,10 +533,13 @@ function nextTwo(cur){
     return nx; }
   /* a student is standing in the room of the student on screen: two picks from that room and one from another room. With an area, the area comes first, then the closest to what they have liked so far; with Show me a mix, the picks spread across areas and tags they have not seen yet */
   if(st.role==="student"){ const w=picture(), any=st.sub==="any", inArea=s=>!any&&has(s,"work",st.sub), here=me.room!=null?me.room:null;
-    const rank=l=>l.slice().sort((x,y)=>(inArea(y)-inArea(x))||(liking(y,w)-liking(x,w))||(st.route.includes(y.id)-st.route.includes(x.id))||((x.table||0)-(y.table||0)));
+    /* planned stops come first, so Visit next follows the tour the Tour tab shows */
+    const onTour=s=>planned.includes(s), rank=l=>l.slice().sort((x,y)=>(onTour(y)-onTour(x))||(inArea(y)-inArea(x))||(liking(y,w)-liking(x,w))||((x.table||0)-(y.table||0)));
     const been=S.filter(s=>seen.has(s.id)||st.stamps[s.id]), byTable=l=>l.slice().sort((x,y)=>(x.table||0)-(y.table||0));
     const open=planned.concat(pool), roomL=here!=null?open.filter(s=>s.room===here):[], outL=open.filter(s=>here==null||s.room!==here);
-    const inR=any?coverage(byTable(roomL),2,been):rank(roomL), outR=any?coverage(byTable(outL),1,been.concat(inR)):rank(outL);
+    /* with a mix, planned stops in the right bucket are used as they are, and the spread rule fills the rest */
+    const spread=(l,n,have)=>{ const p=l.filter(onTour).slice(0,n); return p.concat(coverage(byTable(l.filter(s=>!p.includes(s))),n-p.length,have.concat(p))); };
+    const inR=any?spread(roomL,2,been):rank(roomL), outR=any?spread(outL,1,been.concat(inR)):rank(outL);
     const nx=inR.slice(0,2).concat(outR.slice(0,1)); if(any&&nx.length<3) for(const s of coverage(byTable(roomL.concat(outL)),3,been)) if(!nx.includes(s)&&nx.length<3) nx.push(s); for(const s of inR.concat(outR)) if(nx.length<3&&!nx.includes(s)) nx.push(s);
     const plain=t=>any||!(t.startsWith(st.sub)||st.sub.startsWith(t)), say=l=>l.filter(plain).slice(0,2).join(", ");
     for(const s of nx){ const sh=say(shared(s,w)), room=here!=null?(s.room===here?"In this room":"In another room"):"";
