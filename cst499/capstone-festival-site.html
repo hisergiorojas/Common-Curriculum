@@ -581,8 +581,10 @@ const ICONS={
 };
 function tabs(active,fixed){
   const n=stampCount();
-  const t=(k,label)=>`<a href="#${k}"${active===k?' aria-current="page"':""}>${ICONS[k]}${label}${k==="my"&&n?`<span class="n" aria-label="${n} stamps">${n}</span>`:""}</a>`;
-  return `<nav class="tabs${fixed?" fixed":""}" aria-label="Sections"><div class="in">${t("route","Tour")}${t("all","Students")}${t("my","Passport")}${t("me","Me")}</div></nav>`;
+  const t=(k,label,icon)=>`<a href="#${k}"${active===k?' aria-current="page"':""}>${icon||ICONS[k]}${label}${k==="my"&&n?`<span class="n" aria-label="${n} stamps">${n}</span>`:""}</a>`;
+  /* the Me tab says Me until a role is picked, then carries that role's name and icon */
+  const me=st.role&&ROLES[st.role]?t("me",ROLE_SHORT[st.role],ROLE_ICON[st.role]):t("me","Me");
+  return `<nav class="tabs${fixed?" fixed":""}" aria-label="Sections"><div class="in">${t("route","Tour")}${t("all","Students")}${t("my","Passport")}${me}</div></nav>`;
 }
 
 /* ---------- front door ---------- */

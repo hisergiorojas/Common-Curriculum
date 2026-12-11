@@ -59,6 +59,8 @@ All students and projects are made up (the same fifteen as before).
 
 12 Dec, later: once a hiring manager has someone on the shortlist, shared tags with the shortlisted students rank first, ahead of the chosen area, so the picks stay in the same room with the same kind of work as the student they liked. With an empty shortlist the chosen area still leads. Checked with Game development and Any of these, with the tab round trip.
 
+12 Dec, later: the Me tab in the bottom bar says Me with the person icon until a role is picked, then carries the role's short name and icon (Family, Hiring, Faculty, Admin, Student), the same pair the pill uses. The page it opens is unchanged. Checked for every role and for no role.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
