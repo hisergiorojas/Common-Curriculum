@@ -59,6 +59,20 @@
       "type": "page"
     },
     {
+      "artifactId": "cis502-personalize-your-ai-coach",
+      "canvasId": 3674,
+      "canvasModuleId": 2091,
+      "canvasModuleItemId": 18111,
+      "canvasPageUrl": "personalize-your-ai-coach",
+      "canvasType": "page",
+      "completionRequirement": null,
+      "localPath": "course2/sprints/sprint-0/personalize-your-ai-coach.md",
+      "slug": "personalize-your-ai-coach",
+      "sprint": 0,
+      "title": "Personalize your AI coach",
+      "type": "page"
+    },
+    {
       "artifactId": "cis502-return-to-your-problem",
       "canvasId": 3662,
       "canvasModuleId": 2092,
