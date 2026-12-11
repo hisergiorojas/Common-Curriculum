@@ -407,7 +407,6 @@ const UNIVERSAL="What was the hardest decision you made, and what did you give u
 const S=(DATA.students||[]).filter(r=>r&&r.id&&r.name).map(r=>Object.assign({first:String(r.name).split(" ")[0],project:"",cat:"",desc:"",plain:"",claim:"",pro:"",room:null,table:null},r,
   {fam:Array.isArray(r.fam)?r.fam:[],tags:Array.isArray(r.tags)?r.tags:[],lens:r.lens||{},work:Array.isArray(r.work)?r.work:[],how:Array.isArray(r.how)?r.how:[],approved:!!(DATA.allApproved||r.approved)}));
 const hasRooms=S.some(s=>s.room!=null);
-const FAMILY_STAY=3; /* how many students a family sees before Visit next may leave their student's room */
 // Shown on a student's first screen until the data file gives that student a room. Set to null to show nothing.
 const PLACE_HOLDER={room:"X",table:"Y"};
 const area=s=>CATS[s.cat]||"";
@@ -541,10 +540,13 @@ function nextTwo(cur){
     for(const s of nx){ const sh=say(shared(s,w)); WHY[s.id]=has(s,"work",st.sub)?(sh?"Same area · also "+sh:"Same area"):(area(s)||"Another area")+(sh?" · also "+sh:" · something different"); }
     return nx; }
   if(st.role==="student"&&st.sub==="any"&&planned.length<2) return planned.concat(coverage(pool,2-planned.length,S.filter(s=>seen.has(s.id)||st.stamps[s.id]).concat(planned)));
-  /* a family stays in their student's room for the first few visits, then likeness decides across the rooms, same room first on ties */
-  const home=st.role==="family"?byId(st.sub):null, stayHome=home&&home.room!=null&&st.seen.length<=FAMILY_STAY&&pool.some(s=>s.room===home.room);
-  const others=(stayHome?pool.filter(s=>s.room===home.room):pool)
-    .sort((x,y)=>(st.role==="family"?alike(home,y)-alike(home,x):0)||(home&&home.room!=null?((y.room===home.room)-(x.room===home.room)):0)||(fits(y)-fits(x))||(Math.abs((x.room||0)-(me.room||0))-Math.abs((y.room||0)-(me.room||0)))||((x.table||0)-(y.table||0)));
+  /* a family is standing in their student's room: two picks from that room and one from another room, each the most like their student */
+  if(st.role==="family"&&byId(st.sub)){ const home=byId(st.sub), rank=l=>l.slice().sort((x,y)=>alike(home,y)-alike(home,x)||((x.table||0)-(y.table||0)));
+    const open=planned.concat(pool).filter(s=>s.id!==home.id), inR=home.room!=null?rank(open.filter(s=>s.room===home.room)):[], outR=rank(open.filter(s=>home.room==null||s.room!==home.room));
+    const nx=inR.slice(0,2).concat(outR.slice(0,1)); for(const s of inR.concat(outR)) if(nx.length<3&&!nx.includes(s)) nx.push(s);
+    for(const s of nx) WHY[s.id]=home.room!=null?(s.room===home.room?"In this room":"In another room"):""; return nx; }
+  const others=pool
+    .sort((x,y)=>(fits(y)-fits(x))||(Math.abs((x.room||0)-(me.room||0))-Math.abs((y.room||0)-(me.room||0)))||((x.table||0)-(y.table||0)));
   return planned.concat(others).slice(0,2);
 }
 
