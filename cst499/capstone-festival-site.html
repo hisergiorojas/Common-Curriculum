@@ -525,7 +525,8 @@ function nextTwo(cur){
   if(st.role==="faculty"&&facultyList(st.sub).length){ const nx=facultyList(st.sub).filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]=e.why; return nx.map(e=>byId(e.id)); }
   /* a hiring manager is standing in the room of the student on screen: two picks from that room and one from another room, the chosen area first, then the closest to the shortlist. The tour is kept in step so the Tour tab shows the same stops */
   if(st.role==="employer"){ const stars=st.list.map(byId).filter(Boolean), like=s=>stars.reduce((n,x)=>n+Math.max(0,alike(x,s)),0), any=st.sub==="any", inArea=s=>!any&&has(s,"work",st.sub), here=me.room!=null?me.room:null;
-    const rank=l=>l.slice().sort((x,y)=>(inArea(y)-inArea(x))||(like(y)-like(x))||(planned.includes(y)-planned.includes(x))||((x.table||0)-(y.table||0)));
+    /* with a shortlist, shared tags with the shortlisted students come first; without one, the chosen area leads */
+    const rank=l=>l.slice().sort((x,y)=>(stars.length?(like(y)-like(x))||(inArea(y)-inArea(x)):(inArea(y)-inArea(x)))||(planned.includes(y)-planned.includes(x))||((x.table||0)-(y.table||0)));
     const open=planned.concat(pool).filter(s=>!st.list.includes(s.id)), inR=here!=null?rank(open.filter(s=>s.room===here)):[], outR=rank(open.filter(s=>here==null||s.room!==here));
     const nx=inR.slice(0,2).concat(outR.slice(0,1)); for(const s of inR.concat(outR)) if(nx.length<3&&!nx.includes(s)) nx.push(s);
     for(const s of nx){ const room=here!=null?(s.room===here?"In this room":"In another room"):"", where=any?(area(s)||""):inArea(s)?"Same area":(area(s)||"Another area");
