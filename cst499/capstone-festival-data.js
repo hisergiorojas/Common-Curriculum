@@ -52,6 +52,10 @@ window.FESTIVAL_DATA = {
       {
         "id": "student-aliyah-mcdowell",
         "why": "Chose the broad Security+ certificate after reviewing job listings, and can say what specialization that gave up."
+      },
+      {
+        "id": "student-rene-reyes",
+        "why": "Built the iOS side of Influ, a marketplace that connects shops with local influencers, and can say what testing with real shops still has to show."
       }
     ],
     "d": [

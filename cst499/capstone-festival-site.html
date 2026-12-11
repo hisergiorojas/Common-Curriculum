@@ -357,7 +357,7 @@ textarea{width:100%;min-height:76px;font:inherit;padding:12px 14px;border:1.5px 
    This page holds the design and the wording only. The data format is described in capstone-festival-site.md. */
 const DATA=window.FESTIVAL_DATA||{areas:{},students:[]};
 const TOURS=DATA.tours||{}; /* faculty tours: one ordered list per lens, each entry {id, why, ask}; drafted in capstone-festival-faculty-tours.md */
-/* the administrator's five stops are walked room by room: the room with the most stops first (ties to the curated first stop's room), the curated order kept inside each room */
+/* the administrator's curated stops are walked room by room: the room with the most stops first (ties to the curated first stop's room), the curated order kept inside each room */
 const byRoom=L=>{ if(!L.some(e=>byId(e.id).room!=null)) return L; const rooms=[]; for(const e of L){ const r=byId(e.id).room; const g=rooms.find(x=>x.room===r); if(g) g.stops.push(e); else rooms.push({room:r,stops:[e]}); }
   return rooms.sort((a,b)=>b.stops.length-a.stops.length).flatMap(g=>g.stops); };
 const tourOf=k=>{ const L=(TOURS[k]||[]).filter(e=>e&&byId(e.id)); return k==="admin"?byRoom(L):L; };
@@ -724,7 +724,7 @@ function pages(s){
   const stopAt=st.role==="admin"?tourOf("admin").findIndex(e=>e.id===s.id):-1, stopWhy=stopAt>=0?tourOf("admin")[stopAt].why:"";
   const about=st.role==="admin"&&s.id===st.route[0]?`<p class="k">About this capstone <span class="draft">Draft wording</span></p>
     <p class="t">Each student in this capstone is preparing an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.</p>
-    <p class="t">Students present at their own laptops. Your tour has five stops, chosen to show the range of the program.</p>`:"";
+    <p class="t">Students present at their own laptops. Your tour has six stops, chosen to show the range of the program.</p>`:"";
   /* 1. who the student is, and what they did */
   P.push({who:1,pre:`<header class="hero"><div class="side">${LOGO_WHITE}${photo(s,f)}</div>
       <div><p class="k">${mine?"You are here for":stopAt>=0?"Stop "+(stopAt+1)+" · "+esc(area(s)):esc(area(s))}</p><h1 class="name${s.name.length>18?" long":""}">${esc(s.name)}</h1>

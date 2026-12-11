@@ -65,6 +65,8 @@ All students and projects are made up (the same fifteen as before).
 
 12 Dec, later: the administrator's five curated stops are walked room by room. The room with the most stops comes first (a tie goes to the room of the curated first stop), the curated order is kept inside each room, and the stop numbers, Visit next and the Tour tab follow the new order. With the room plan of 10 Dec that is Ethan and Jacob in 111, Jasmeen and Justin in 112, then Aliyah in 110: two room changes instead of four. The reasons and the program story on stop 1 are unchanged.
 
+12 Dec, later: a sixth administrator stop, Rene Reyes (mobile, room 112), drafted for Sathya's check. The five stops covered six of the eight areas and five of the six ways of working; Rene adds mobile apps and directing AI, built a working iOS product, and sits in a room already on the walk. Cloud is still without a stop, since its four students are all mid-certificate with nothing built yet. The About line on stop 1 now says six stops. Room 112 now has the most stops, so the walk starts there: Jasmeen, Justin and Rene in 112, Ethan and Jacob in 111, Aliyah in 110, and the program story moves to Jasmeen's stop.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
@@ -130,7 +132,7 @@ Measured on 23 Nov on the smallest common phone screen, 360 by 640 visible, with
 
 ## Administrator story (draft wording)
 Each student in this capstone built an Interactive Poster. It opens with one claim about a skill the student can show, then the work behind it, a decision they made, and an obstacle they met.
-Students present at their own laptops. Your tour has five stops, chosen to show the range of the program.
+Students present at their own laptops. Your tour has six stops, chosen to show the range of the program.
 
 ## My passport
 - "This is kept on your phone only. Nothing is shared unless you press the button below."
