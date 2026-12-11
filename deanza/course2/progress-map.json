@@ -45,6 +45,20 @@
       "type": "page"
     },
     {
+      "artifactId": "cis502-schedule-a-15-minute-check-in",
+      "canvasId": 3673,
+      "canvasModuleId": 2091,
+      "canvasModuleItemId": 18106,
+      "canvasPageUrl": "schedule-a-15-minute-check-in",
+      "canvasType": "page",
+      "completionRequirement": null,
+      "localPath": "course2/sprints/sprint-0/schedule-a-15-minute-check-in.md",
+      "slug": "schedule-a-15-minute-check-in",
+      "sprint": 0,
+      "title": "Schedule a 15-minute check-in",
+      "type": "page"
+    },
+    {
       "artifactId": "cis502-return-to-your-problem",
       "canvasId": 3662,
       "canvasModuleId": 2092,
@@ -98,6 +112,20 @@
       "slug": "options-and-direction",
       "sprint": 1,
       "title": "Options and direction Canvas Walkthrough",
+      "type": "assignment"
+    },
+    {
+      "artifactId": "cis502-sprint-1-reflection",
+      "canvasId": 7247,
+      "canvasModuleId": 2092,
+      "canvasModuleItemId": 18107,
+      "canvasPageUrl": null,
+      "canvasType": "assignment",
+      "completionRequirement": "must_submit",
+      "localPath": "course2/sprints/sprint-1/sprint-1-reflection.md",
+      "slug": "sprint-1-reflection",
+      "sprint": 1,
+      "title": "Sprint 1 Reflection",
       "type": "assignment"
     },
     {
@@ -157,6 +185,20 @@
       "type": "assignment"
     },
     {
+      "artifactId": "cis502-sprint-2-reflection",
+      "canvasId": 7248,
+      "canvasModuleId": 2093,
+      "canvasModuleItemId": 18108,
+      "canvasPageUrl": null,
+      "canvasType": "assignment",
+      "completionRequirement": "must_submit",
+      "localPath": "course2/sprints/sprint-2/sprint-2-reflection.md",
+      "slug": "sprint-2-reflection",
+      "sprint": 2,
+      "title": "Sprint 2 Reflection",
+      "type": "assignment"
+    },
+    {
       "artifactId": "cis502-get-ready-for-the-first-trial",
       "canvasId": 3666,
       "canvasModuleId": 2094,
@@ -213,6 +255,20 @@
       "type": "assignment"
     },
     {
+      "artifactId": "cis502-sprint-3-reflection",
+      "canvasId": 7249,
+      "canvasModuleId": 2094,
+      "canvasModuleItemId": 18109,
+      "canvasPageUrl": null,
+      "canvasType": "assignment",
+      "completionRequirement": "must_submit",
+      "localPath": "course2/sprints/sprint-3/sprint-3-reflection.md",
+      "slug": "sprint-3-reflection",
+      "sprint": 3,
+      "title": "Sprint 3 Reflection",
+      "type": "assignment"
+    },
+    {
       "artifactId": "cis502-compare-the-trial-with-your-plan",
       "canvasId": 3668,
       "canvasModuleId": 2095,
@@ -266,6 +322,20 @@
       "slug": "what-i-changed-and-why",
       "sprint": 4,
       "title": "Here\u2019s what I changed and why Canvas Walkthrough",
+      "type": "assignment"
+    },
+    {
+      "artifactId": "cis502-sprint-4-reflection",
+      "canvasId": 7250,
+      "canvasModuleId": 2095,
+      "canvasModuleItemId": 18110,
+      "canvasPageUrl": null,
+      "canvasType": "assignment",
+      "completionRequirement": "must_submit",
+      "localPath": "course2/sprints/sprint-4/sprint-4-reflection.md",
+      "slug": "sprint-4-reflection",
+      "sprint": 4,
+      "title": "Sprint 4 Reflection",
       "type": "assignment"
     },
     {
