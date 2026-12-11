@@ -61,6 +61,8 @@ All students and projects are made up (the same fifteen as before).
 
 12 Dec, later: the Me tab in the bottom bar says Me with the person icon until a role is picked, then carries the role's short name and icon (Family, Hiring, Faculty, Admin, Student), the same pair the pill uses. The page it opens is unchanged. Checked for every role and for no role.
 
+12 Dec, later: the role pill is gone from the top of every page (student screens, Tour, Students, Passport, the question page). The Me tab in the bottom bar now carries the role, and the Me page's Change buttons are the one place to change it. The sheet code stays for those buttons.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science
