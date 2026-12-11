@@ -63,6 +63,8 @@ All students and projects are made up (the same fifteen as before).
 
 12 Dec, later: the role pill is gone from the top of every page (student screens, Tour, Students, Passport, the question page). The Me tab in the bottom bar now carries the role, and the Me page's Change buttons are the one place to change it. The sheet code stays for those buttons.
 
+12 Dec, later: the administrator's five curated stops are walked room by room. The room with the most stops comes first (a tie goes to the room of the curated first stop), the curated order is kept inside each room, and the stop numbers, Visit next and the Tour tab follow the new order. With the room plan of 10 Dec that is Ethan and Jacob in 111, Jasmeen and Justin in 112, then Aliyah in 110: two room changes instead of four. The reasons and the program story on stop 1 are unchanged.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science

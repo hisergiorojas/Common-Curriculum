@@ -11,3 +11,5 @@ Ready for Sathya's check. Five stops, spread across the areas of work, in this o
 Also considered: Lucas Tan (software, a fix in Zeek with a pull request to come), Julius Sumagang (security, a working file monitor), Augustin Morales (data, a full pipeline from an outside source to a dashboard).
 
 The About text on the first stop now reads: "Students present at their own laptops. Your tour has five stops, chosen to show the range of the program."
+
+12 Dec: the page walks these five room by room, the room with the most stops first and the curated order kept inside each room. With the room plan of 10 Dec the walk is Ethan Stucky and Jacob Banducci in room 111, Jasmeen Hothi and Justin Andreoli in room 112, then Aliyah McDowell in room 110. The stop numbers on the page follow that walk, so they differ from the numbers above.
