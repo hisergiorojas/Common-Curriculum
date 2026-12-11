@@ -55,6 +55,8 @@ All students and projects are made up (the same fifteen as before).
 
 11 Dec, night: the Tour tab and Visit next disagreed for families and students, since the tour was still built by the older rules while Visit next used the room. Now both tours are the first stop plus the three Visit next picks from it, so the Tour tab lists four stops that match the cards, and Visit next gives planned stops precedence as the tour goes on. The first stop is unchanged: the family's own student, the first student in the chosen area, or the spread rule's first pick for a mix. Checked for all three after a round of the Students, Passport and Me tabs.
 
+12 Dec: a hiring manager's Visit next works like a student's, with the shortlist as a rank. Three options: two unseen students in the room they are standing in, then one from another room. Within each, the chosen area comes first, then the closest to the shortlist, then the planned tour, then the table. Shortlisted students are not offered again. The reason reads room, area, then Like [name] with the shared tags when the shortlist has someone alike. Because the shortlist changes the ranking, the remaining tour is rebuilt from the current stop each time Visit next is drawn, so the Tour tab always matches the cards. Checked with Game development and Any of these, before and after shortlisting the first stop, after a round of the other tabs.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science

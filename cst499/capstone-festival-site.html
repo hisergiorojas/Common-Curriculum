@@ -503,7 +503,7 @@ function buildRoute(){
   const fromFirst=first=>{ st.route=[first.id]; const nx=nextTwo(first.id); st.route=[first.id].concat(nx.map(s=>s.id)); save(); };
   if(r==="family"){ fromFirst(byId(sub)); return; }
   const lensed=T.filter(s=>has(s,"how",sub)), inCat=T.filter(s=>has(s,"work",sub));
-  if(r==="student"){ fromFirst(sub!=="any"&&inCat.length?inCat[0]:coverage(T,1)[0]); return; }
+  if(r==="student"||r==="employer"){ fromFirst(sub!=="any"&&inCat.length?inCat[0]:coverage(T,1)[0]); return; }
   if(r==="faculty"&&sub!=="any"&&facultyList(sub).length){ st.route=facultyList(sub).map(e=>e.id); save(); return; }
   if(r==="admin"&&tourOf("admin").length){ st.route=tourOf("admin").map(e=>e.id); save(); return; }
   if(r==="faculty") list=onePerRoom(sub!=="any"&&lensed.length?lensed:T,4);
@@ -523,13 +523,15 @@ function nextTwo(cur){
   for(const k in WHY) delete WHY[k];
   if(st.role==="admin"&&tourOf("admin").length){ const T=tourOf("admin"), nx=T.filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]="Stop "+(T.indexOf(e)+1)+" · "+e.why; if(nx.length) return nx.map(e=>byId(e.id)); }
   if(st.role==="faculty"&&facultyList(st.sub).length){ const nx=facultyList(st.sub).filter(e=>!seen.has(e.id)&&!st.stamps[e.id]).slice(0,2); for(const e of nx) WHY[e.id]=e.why; return nx.map(e=>byId(e.id)); }
-  if(st.role==="employer"&&st.list.length){ const stars=st.list.map(byId).filter(Boolean), like=s=>stars.reduce((n,x)=>n+Math.max(0,alike(x,s)),0);
-    const open=planned.concat(pool).filter(s=>!st.list.includes(s.id)).sort((x,y)=>like(y)-like(x)||(fits(y)-fits(x))||(st.route.includes(y.id)-st.route.includes(x.id)));
-    /* one pick in the chosen area and one from another area, each the closest to the shortlist; with "Any of these" there is no area, so the two closest */
-    const hasArea=st.sub&&st.sub!=="any", inA=hasArea?open.filter(s=>has(s,"work",st.sub)):open, outA=hasArea?open.filter(s=>!has(s,"work",st.sub)):[];
-    const nx=hasArea?[inA[0],outA[0]].filter(Boolean):open.slice(0,2); if(nx.length<2) for(const s of open) if(!nx.includes(s)&&nx.length<2) nx.push(s);
-    for(const s of nx){ const b=stars.map(x=>({x,n:alike(x,s)})).sort((a,c)=>c.n-a.n)[0]; const sh=s.tags.filter(t=>b.x.tags.includes(t)).slice(0,2).join(", ");
-      WHY[s.id]=(hasArea&&!has(s,"work",st.sub)?(area(s)||"Another area")+" · ":"")+"Like "+b.x.first+(sh?" · "+sh:s.cat===b.x.cat?" · same area":""); }
+  /* a hiring manager is standing in the room of the student on screen: two picks from that room and one from another room, the chosen area first, then the closest to the shortlist. The tour is kept in step so the Tour tab shows the same stops */
+  if(st.role==="employer"){ const stars=st.list.map(byId).filter(Boolean), like=s=>stars.reduce((n,x)=>n+Math.max(0,alike(x,s)),0), any=st.sub==="any", inArea=s=>!any&&has(s,"work",st.sub), here=me.room!=null?me.room:null;
+    const rank=l=>l.slice().sort((x,y)=>(inArea(y)-inArea(x))||(like(y)-like(x))||(planned.includes(y)-planned.includes(x))||((x.table||0)-(y.table||0)));
+    const open=planned.concat(pool).filter(s=>!st.list.includes(s.id)), inR=here!=null?rank(open.filter(s=>s.room===here)):[], outR=rank(open.filter(s=>here==null||s.room!==here));
+    const nx=inR.slice(0,2).concat(outR.slice(0,1)); for(const s of inR.concat(outR)) if(nx.length<3&&!nx.includes(s)) nx.push(s);
+    for(const s of nx){ const room=here!=null?(s.room===here?"In this room":"In another room"):"", where=any?(area(s)||""):inArea(s)?"Same area":(area(s)||"Another area");
+      const b=stars.map(x=>({x,n:alike(x,s)})).sort((a,c)=>c.n-a.n)[0], sh=b&&b.n>0?s.tags.filter(t=>b.x.tags.includes(t)).slice(0,2).join(", "):"";
+      WHY[s.id]=[room,where,b&&b.n>0?"Like "+b.x.first+(sh?" · "+sh:""):""].filter(Boolean).join(" · "); }
+    const kept=st.route.filter(id=>id===cur||seen.has(id)||st.stamps[id]); st.route=kept.concat(nx.map(s=>s.id).filter(id=>!kept.includes(id))); save();
     return nx; }
   /* a student is standing in the room of the student on screen: two picks from that room and one from another room. With an area, the area comes first, then the closest to what they have liked so far; with Show me a mix, the picks spread across areas and tags they have not seen yet */
   if(st.role==="student"){ const w=picture(), any=st.sub==="any", inArea=s=>!any&&has(s,"work",st.sub), here=me.room!=null?me.room:null;
