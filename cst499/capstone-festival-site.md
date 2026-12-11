@@ -47,6 +47,8 @@ All students and projects are made up (the same fifteen as before).
 
 11 Dec: the family tour stays in the room. A family is standing at their student's table, so the two stops after their student come from the same room when it has at least two others. Visit next then shows three options instead of two: the two students in that room most like their student, each marked "In this room", and one from another room marked "In another room". When the room is used up, all three come from other rooms. The rooms went into the data the same day from Sathya's room plan, so this is live; checked with Ryan Hopper's family in room 112.
 
+11 Dec, later: "this room" for a family's Visit next is the room of the student on screen, not their own student's room. Before, a family who followed the outside pick into a new room was still offered two from the room they had left. Likeness is still scored against their own student. Checked: from Jacob in room 111 the picks are two in 111 and one in 110.
+
 ## Front door (fits one phone screen)
 - The Cal State Monterey Bay logo at the top left (the copy in cowork/fall-2026-courses/csumb-logo.jpg)
 - Eyebrow: B.S. Computer Science

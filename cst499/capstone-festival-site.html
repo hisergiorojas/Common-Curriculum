@@ -540,11 +540,11 @@ function nextTwo(cur){
     for(const s of nx){ const sh=say(shared(s,w)); WHY[s.id]=has(s,"work",st.sub)?(sh?"Same area · also "+sh:"Same area"):(area(s)||"Another area")+(sh?" · also "+sh:" · something different"); }
     return nx; }
   if(st.role==="student"&&st.sub==="any"&&planned.length<2) return planned.concat(coverage(pool,2-planned.length,S.filter(s=>seen.has(s.id)||st.stamps[s.id]).concat(planned)));
-  /* a family is standing in their student's room: two picks from that room and one from another room, each the most like their student */
-  if(st.role==="family"&&byId(st.sub)){ const home=byId(st.sub), rank=l=>l.slice().sort((x,y)=>alike(home,y)-alike(home,x)||((x.table||0)-(y.table||0)));
-    const open=planned.concat(pool).filter(s=>s.id!==home.id), inR=home.room!=null?rank(open.filter(s=>s.room===home.room)):[], outR=rank(open.filter(s=>home.room==null||s.room!==home.room));
+  /* a family is standing in the room of the student on screen: two picks from that room and one from another room, each the most like their own student */
+  if(st.role==="family"&&byId(st.sub)){ const home=byId(st.sub), here=me.room!=null?me.room:home.room, rank=l=>l.slice().sort((x,y)=>alike(home,y)-alike(home,x)||((x.table||0)-(y.table||0)));
+    const open=planned.concat(pool).filter(s=>s.id!==home.id), inR=here!=null?rank(open.filter(s=>s.room===here)):[], outR=rank(open.filter(s=>here==null||s.room!==here));
     const nx=inR.slice(0,2).concat(outR.slice(0,1)); for(const s of inR.concat(outR)) if(nx.length<3&&!nx.includes(s)) nx.push(s);
-    for(const s of nx) WHY[s.id]=home.room!=null?(s.room===home.room?"In this room":"In another room"):""; return nx; }
+    for(const s of nx) WHY[s.id]=here!=null?(s.room===here?"In this room":"In another room"):""; return nx; }
   const others=pool
     .sort((x,y)=>(fits(y)-fits(x))||(Math.abs((x.room||0)-(me.room||0))-Math.abs((y.room||0)-(me.room||0)))||((x.table||0)-(y.table||0)));
   return planned.concat(others).slice(0,2);
